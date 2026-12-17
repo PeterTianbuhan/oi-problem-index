@@ -247,22 +247,21 @@ CEOI 2024	D1	3	ojuz:CEOI24_editor	https://oj.uz/problems/source/ceoi2024
 CEOI 2024	D2	1	ojuz:CEOI24_toy	https://oj.uz/problems/source/ceoi2024
 CEOI 2024	D2	2	ojuz:CEOI24_stations	https://oj.uz/problems/source/ceoi2024
 CEOI 2024	D2	3	ojuz:CEOI24_sprinklers	https://oj.uz/problems/source/ceoi2024
-COCI 2025/2026 #2	-	1	ojuz:COCI25_minesweeper	https://oj.uz/problems/source/coci20252026
-COCI 2025/2026 #2	-	2	ojuz:COCI25_dodatna	https://oj.uz/problems/source/coci20252026
-COCI 2025/2026 #2	-	3	ojuz:COCI25_natjecanje	https://oj.uz/problems/source/coci20252026
-COCI 2025/2026 #2	-	4	ojuz:COCI25_rastuci	https://oj.uz/problems/source/coci20252026
-COCI 2025/2026 #2	-	5	ojuz:COCI25_tornjevi	https://oj.uz/problems/source/coci20252026
-COCI 2025/2026 #3	-	1	ojuz:COCI25_kist	https://oj.uz/problems/source/coci20252026
-COCI 2025/2026 #3	-	2	ojuz:COCI25_festival	https://oj.uz/problems/source/coci20252026
-COCI 2025/2026 #3	-	3	ojuz:COCI25_domjenak	https://oj.uz/problems/source/coci20252026
-COCI 2025/2026 #3	-	4	ojuz:COCI25_drzava	https://oj.uz/problems/source/coci20252026
-COCI 2025/2026 #3	-	5	ojuz:COCI25_ravnalo	https://oj.uz/problems/source/coci20252026
-COCI 2025/2026 #4	-	1	ojuz:COCI26_zombie	https://oj.uz/problems/source/coci20252026
-COCI 2025/2026 #4	-	2	ojuz:COCI26_tomahawk	https://oj.uz/problems/source/coci20252026
-COCI 2025/2026 #4	-	3	ojuz:COCI26_magija	https://oj.uz/problems/source/coci20252026
-COCI 2025/2026 #4	-	4	ojuz:COCI26_sladoled	https://oj.uz/problems/source/coci20252026
-COCI 2025/2026 #4	-	5	ojuz:COCI26_tjelesni	https://oj.uz/problems/source/coci20252026
-COCI 2025/2026 #4	-	6	ojuz:COCI26_matcha	https://oj.uz/problems/source/coci20252026
+COCI 2025/2026 #2	-	1	ojuz:COCI25_minesweeper	https://hsin.hr/coci/archive/2025_2026/contest2_tasks.pdf
+COCI 2025/2026 #2	-	2	ojuz:COCI25_dodatna	https://hsin.hr/coci/archive/2025_2026/contest2_tasks.pdf
+COCI 2025/2026 #2	-	3	ojuz:COCI25_natjecanje	https://hsin.hr/coci/archive/2025_2026/contest2_tasks.pdf
+COCI 2025/2026 #2	-	4	ojuz:COCI25_rastuci	https://hsin.hr/coci/archive/2025_2026/contest2_tasks.pdf
+COCI 2025/2026 #2	-	5	ojuz:COCI25_tornjevi	https://hsin.hr/coci/archive/2025_2026/contest2_tasks.pdf
+COCI 2025/2026 #3	-	1	ojuz:COCI25_kist	https://hsin.hr/coci/archive/2025_2026/contest3_tasks.pdf
+COCI 2025/2026 #3	-	2	ojuz:COCI25_festival	https://hsin.hr/coci/archive/2025_2026/contest3_tasks.pdf
+COCI 2025/2026 #3	-	3	ojuz:COCI25_domjenak	https://hsin.hr/coci/archive/2025_2026/contest3_tasks.pdf
+COCI 2025/2026 #3	-	4	ojuz:COCI25_drzava	https://hsin.hr/coci/archive/2025_2026/contest3_tasks.pdf
+COCI 2025/2026 #3	-	5	ojuz:COCI25_ravnalo	https://hsin.hr/coci/archive/2025_2026/contest3_tasks.pdf
+COCI 2025/2026 #4	-	1	ojuz:COCI26_zombie	https://hsin.hr/coci/archive/2025_2026/contest4_tasks.pdf
+COCI 2025/2026 #4	-	2	ojuz:COCI26_tomahawk	https://hsin.hr/coci/archive/2025_2026/contest4_tasks.pdf
+COCI 2025/2026 #4	-	3	ojuz:COCI26_magija	https://hsin.hr/coci/archive/2025_2026/contest4_tasks.pdf
+COCI 2025/2026 #4	-	4	ojuz:COCI26_sladoled	https://hsin.hr/coci/archive/2025_2026/contest4_tasks.pdf
+COCI 2025/2026 #4	-	5	ojuz:COCI26_tjelesni	https://hsin.hr/coci/archive/2025_2026/contest4_tasks.pdf
 COI 2014 Final	-	1	ojuz:COI14_css	https://oj.uz/problems/source/coi2014
 COI 2014 Final	-	3	ojuz:COI14_mostovi	https://oj.uz/problems/source/coi2014
 COI 2014 Final	-	4	ojuz:COI14_nizovi	https://oj.uz/problems/source/coi2014
@@ -331,17 +330,17 @@ EGOI 2026	D2	1	ojuz:EGOI26_wateringplants	https://oj.uz/problems/source/egoi2026
 EGOI 2026	D2	2	ojuz:EGOI26_cakes	https://oj.uz/problems/source/egoi2026
 EGOI 2026	D2	3	ojuz:EGOI26_foxfamilies	https://oj.uz/problems/source/egoi2026
 EGOI 2026	D2	4	ojuz:EGOI26_seatingplan	https://oj.uz/problems/source/egoi2026
-eJOI 2019	D1	1	ojuz:eJOI19_xoranges	https://oj.uz/problems/source/ejoi2019
-eJOI 2019	D1	2	ojuz:eJOI19_rack	https://oj.uz/problems/source/ejoi2019
-eJOI 2019	D1	3	ojuz:eJOI19_covering	https://oj.uz/problems/source/ejoi2019
-eJOI 2019	D2	2	ojuz:eJOI19_adventure	https://oj.uz/problems/source/ejoi2019
-eJOI 2019	D2	3	ojuz:eJOI19_colouring	https://oj.uz/problems/source/ejoi2019
-eJOI 2020	D1	1	ojuz:eJOI20_fountain	https://oj.uz/problems/source/ejoi2020
-eJOI 2020	D1	3	ojuz:eJOI20_exam	https://oj.uz/problems/source/ejoi2020
-eJOI 2020	D2	1	ojuz:eJOI20_xorsort	https://oj.uz/problems/source/ejoi2020
-eJOI 2020	D2	3	ojuz:eJOI20_game	https://oj.uz/problems/source/ejoi2020
-eJOI 2021	D1	1	ojuz:eJOI21_addk	https://oj.uz/problems/source/ejoi2021
-eJOI 2021	D1	2	ojuz:eJOI21_kpart	https://oj.uz/problems/source/ejoi2021
+eJOI 2019	D1	1	ejoi:2019/D1/1	https://ejoi.eu/Problems/DownloadTaskFile/1056
+eJOI 2019	D1	2	ejoi:2019/D1/2	https://ejoi.eu/Problems/DownloadTaskFile/1057
+eJOI 2019	D1	3	ejoi:2019/D1/3	https://ejoi.eu/Problems/DownloadTaskFile/1058
+eJOI 2019	D2	2	ejoi:2019/D2/2	https://ejoi.eu/Problems/DownloadTaskFile/1060
+eJOI 2019	D2	3	ejoi:2019/D2/3	https://ejoi.eu/Problems/DownloadTaskFile/1061
+eJOI 2020	D1	1	ejoi:2020/D1/1	https://ejoi.eu/Problems/DownloadTaskFile/1050
+eJOI 2020	D1	3	ejoi:2020/D1/3	https://ejoi.eu/Problems/DownloadTaskFile/1052
+eJOI 2020	D2	1	ejoi:2020/D2/1	https://ejoi.eu/Problems/DownloadTaskFile/1053
+eJOI 2020	D2	3	ejoi:2020/D2/3	https://ejoi.eu/Problems/DownloadTaskFile/1055
+eJOI 2021	D1	1	ejoi:2021/D1/1	https://ejoi.eu/Problems/DownloadTaskFile/1044
+eJOI 2021	D1	2	ejoi:2021/D1/2	https://ejoi.eu/Problems/DownloadTaskFile/1045
 info(1)cup 2017 International Round	-	1	ojuz:info1cup17_eastereggs	https://oj.uz/problems/source/info1cup2017
 info(1)cup 2017 International Round	-	2	ojuz:info1cup17_xorsum	https://oj.uz/problems/source/info1cup2017
 info(1)cup 2017 International Round	-	3	ojuz:info1cup17_binary	https://oj.uz/problems/source/info1cup2017
@@ -576,28 +575,28 @@ NOISG 2017	-	2	ojuz:NOI17_roadsideadverts	https://oj.uz/problems/source/sgnoi201
 NOISG 2017	-	3	ojuz:NOI17_hotspot	https://oj.uz/problems/source/sgnoi2017
 NOISG 2017	-	4	ojuz:NOI17_rmq	https://oj.uz/problems/source/sgnoi2017
 NOISG 2017	-	5	ojuz:NOI17_pokemonmaster	https://oj.uz/problems/source/sgnoi2017
-NOISG 2018 Final	-	1	ojuz:NOI18_collectmushrooms	https://oj.uz/problems/source/sgnoi2018
-NOISG 2018 Final	-	2	ojuz:NOI18_journey	https://oj.uz/problems/source/sgnoi2018
-NOISG 2018 Final	-	3	ojuz:NOI18_lightningrod	https://oj.uz/problems/source/sgnoi2018
-NOISG 2018 Final	-	4	ojuz:NOI18_citymapping	https://oj.uz/problems/source/sgnoi2018
-NOISG 2018 Final	-	5	ojuz:NOI18_safety	https://oj.uz/problems/source/sgnoi2018
+NOISG 2018 Final	-	1	noisg:2018/final/1	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2018/statements/NOI%202018%20Tasks.pdf#page=1
+NOISG 2018 Final	-	2	noisg:2018/final/2	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2018/statements/NOI%202018%20Tasks.pdf#page=5
+NOISG 2018 Final	-	3	noisg:2018/final/3	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2018/statements/NOI%202018%20Tasks.pdf#page=10
+NOISG 2018 Final	-	4	noisg:2018/final/4	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2018/statements/NOI%202018%20Tasks.pdf#page=13
+NOISG 2018 Final	-	5	noisg:2018/final/5	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2018/statements/NOI%202018%20Tasks.pdf#page=17
 NOISG 2018 Preliminary	-	1	ojuz:NOI18_snail	https://oj.uz/problems/source/sgnoi2018
 NOISG 2018 Preliminary	-	2	ojuz:NOI18_knapsack	https://oj.uz/problems/source/sgnoi2018
 NOISG 2018 Preliminary	-	3	ojuz:NOI18_island	https://oj.uz/problems/source/sgnoi2018
-NOISG 2019 Final	-	1	ojuz:NOI19_pilot	https://oj.uz/problems/source/sgnoi2019
-NOISG 2019 Final	-	2	ojuz:NOI19_lasers	https://oj.uz/problems/source/sgnoi2019
-NOISG 2019 Final	-	3	ojuz:NOI19_feast	https://oj.uz/problems/source/sgnoi2019
-NOISG 2019 Final	-	4	ojuz:NOI19_riggedroads	https://oj.uz/problems/source/sgnoi2019
-NOISG 2019 Final	-	5	ojuz:NOI19_shuffle	https://oj.uz/problems/source/sgnoi2019
+NOISG 2019 Final	-	1	noisg:2019/final/1	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2019/pilot/statement/pilot.pdf#page=1
+NOISG 2019 Final	-	2	noisg:2019/final/2	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2019/lasers/statement/lasers.pdf#page=1
+NOISG 2019 Final	-	3	noisg:2019/final/3	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2019/feast/statement/feast.pdf#page=1
+NOISG 2019 Final	-	4	noisg:2019/final/4	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2019/riggedroads/statement/riggedroads.pdf#page=1
+NOISG 2019 Final	-	5	noisg:2019/final/5	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2019/shuffle/statement/shuffle.pdf#page=1
 NOISG 2019 Preliminary	-	1	ojuz:NOI19_palindrome	https://oj.uz/problems/source/sgnoi2019
 NOISG 2019 Preliminary	-	2	ojuz:NOI19_lostarray	https://oj.uz/problems/source/sgnoi2019
 NOISG 2019 Preliminary	-	3	ojuz:NOI19_charges	https://oj.uz/problems/source/sgnoi2019
 NOISG 2019 Preliminary	-	4	ojuz:NOI19_squarerect	https://oj.uz/problems/source/sgnoi2019
-NOISG 2020 Final	-	1	ojuz:NOI20_labels	https://oj.uz/problems/source/sgnoi2020
-NOISG 2020 Final	-	2	ojuz:NOI20_discharging	https://oj.uz/problems/source/sgnoi2020
-NOISG 2020 Final	-	3	ojuz:NOI20_progression	https://oj.uz/problems/source/sgnoi2020
-NOISG 2020 Final	-	4	ojuz:NOI20_arcade	https://oj.uz/problems/source/sgnoi2020
-NOISG 2020 Final	-	5	ojuz:NOI20_aesthetic	https://oj.uz/problems/source/sgnoi2020
+NOISG 2020 Final	-	1	noisg:2020/final/1	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2020_finals/tasks/labels/statement/labels.pdf#page=1
+NOISG 2020 Final	-	2	noisg:2020/final/2	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2020_finals/tasks/discharging/statement/discharging.pdf#page=1
+NOISG 2020 Final	-	3	noisg:2020/final/3	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2020_finals/tasks/progression/statement/progression.pdf#page=1
+NOISG 2020 Final	-	4	noisg:2020/final/4	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2020_finals/tasks/arcade/statement/arcade.pdf#page=1
+NOISG 2020 Final	-	5	noisg:2020/final/5	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2020_finals/tasks/aesthetic/statement/aesthetic.pdf#page=1
 NOISG 2020 Preliminary	-	1	ojuz:NOI20_mountains	https://oj.uz/problems/source/sgnoi2020
 NOISG 2020 Preliminary	-	2	ojuz:NOI20_visitingsingapore	https://oj.uz/problems/source/sgnoi2020
 NOISG 2020 Preliminary	-	3	ojuz:NOI20_solarstorm	https://oj.uz/problems/source/sgnoi2020
@@ -605,36 +604,36 @@ NOISG 2020 Qualification	-	1	ojuz:NOI20_crypto	https://oj.uz/problems/source/sgn
 NOISG 2020 Qualification	-	2	ojuz:NOI20_fuelstation	https://oj.uz/problems/source/sgnoi2020
 NOISG 2020 Qualification	-	3	ojuz:NOI20_relaymarathon	https://oj.uz/problems/source/sgnoi2020
 NOISG 2020 Qualification	-	4	ojuz:NOI20_firefighting	https://oj.uz/problems/source/sgnoi2020
-NOISG 2022 Final	-	1	ojuz:NOI22_votingcity	https://oj.uz/problems/source/sgnoi2022
-NOISG 2022 Final	-	2	ojuz:NOI22_gymbadges	https://oj.uz/problems/source/sgnoi2022
-NOISG 2022 Final	-	3	ojuz:NOI22_towers	https://oj.uz/problems/source/sgnoi2022
-NOISG 2022 Final	-	4	ojuz:NOI22_grapevine	https://oj.uz/problems/source/sgnoi2022
-NOISG 2022 Final	-	5	ojuz:NOI22_fruits	https://oj.uz/problems/source/sgnoi2022
-NOISG 2023 Final	-	1	ojuz:NOI23_topical	https://oj.uz/problems/source/sgnoi2023
-NOISG 2023 Final	-	2	ojuz:NOI23_inspections	https://oj.uz/problems/source/sgnoi2023
-NOISG 2023 Final	-	3	ojuz:NOI23_airplane	https://oj.uz/problems/source/sgnoi2023
-NOISG 2023 Final	-	4	ojuz:NOI23_curtains	https://oj.uz/problems/source/sgnoi2023
-NOISG 2023 Final	-	5	ojuz:NOI23_toxic	https://oj.uz/problems/source/sgnoi2023
+NOISG 2022 Final	-	1	noisg:2022/final/1	https://github.com/noisg/noi_2022_finals/blob/f9d02ebf38b140224f209162da1984c3fb6ec1ff/statements.pdf#page=1
+NOISG 2022 Final	-	2	noisg:2022/final/2	https://github.com/noisg/noi_2022_finals/blob/f9d02ebf38b140224f209162da1984c3fb6ec1ff/statements.pdf#page=5
+NOISG 2022 Final	-	3	noisg:2022/final/3	https://github.com/noisg/noi_2022_finals/blob/f9d02ebf38b140224f209162da1984c3fb6ec1ff/statements.pdf#page=8
+NOISG 2022 Final	-	4	noisg:2022/final/4	https://github.com/noisg/noi_2022_finals/blob/f9d02ebf38b140224f209162da1984c3fb6ec1ff/statements.pdf#page=12
+NOISG 2022 Final	-	5	noisg:2022/final/5	https://github.com/noisg/noi_2022_finals/blob/f9d02ebf38b140224f209162da1984c3fb6ec1ff/statements.pdf#page=16
+NOISG 2023 Final	-	1	noisg:2023/final/1	https://github.com/noisg/noi_2023/blob/1a91e75b68031ae3b266a905817b78060bebc91b/final/statements.pdf#page=2
+NOISG 2023 Final	-	2	noisg:2023/final/2	https://github.com/noisg/noi_2023/blob/1a91e75b68031ae3b266a905817b78060bebc91b/final/statements.pdf#page=6
+NOISG 2023 Final	-	3	noisg:2023/final/3	https://github.com/noisg/noi_2023/blob/1a91e75b68031ae3b266a905817b78060bebc91b/final/statements.pdf#page=9
+NOISG 2023 Final	-	4	noisg:2023/final/4	https://github.com/noisg/noi_2023/blob/1a91e75b68031ae3b266a905817b78060bebc91b/final/statements.pdf#page=12
+NOISG 2023 Final	-	5	noisg:2023/final/5	https://github.com/noisg/noi_2023/blob/1a91e75b68031ae3b266a905817b78060bebc91b/final/statements.pdf#page=15
 NOISG 2023 Qualification	-	1	ojuz:NOI23_area	https://oj.uz/problems/source/sgnoi2023
 NOISG 2023 Qualification	-	2	ojuz:NOI23_swords	https://oj.uz/problems/source/sgnoi2023
 NOISG 2023 Qualification	-	3	ojuz:NOI23_dolls	https://oj.uz/problems/source/sgnoi2023
 NOISG 2023 Qualification	-	4	ojuz:NOI23_burgers	https://oj.uz/problems/source/sgnoi2023
 NOISG 2023 Qualification	-	5	ojuz:NOI23_network	https://oj.uz/problems/source/sgnoi2023
-NOISG 2024 Final	-	1	ojuz:NOI24_problemsetter	https://oj.uz/problems/source/sgnoi2024
-NOISG 2024 Final	-	2	ojuz:NOI24_shops	https://oj.uz/problems/source/sgnoi2024
-NOISG 2024 Final	-	3	ojuz:NOI24_toxic	https://oj.uz/problems/source/sgnoi2024
-NOISG 2024 Final	-	4	ojuz:NOI24_coin	https://oj.uz/problems/source/sgnoi2024
-NOISG 2024 Final	-	5	ojuz:NOI24_field	https://oj.uz/problems/source/sgnoi2024
+NOISG 2024 Final	-	1	noisg:2024/final/1	https://github.com/noisg/noi-2024-final/blob/0036b3feb3a071a05b972e33d2ddd26d2ab972b7/statements.pdf#page=2
+NOISG 2024 Final	-	2	noisg:2024/final/2	https://github.com/noisg/noi-2024-final/blob/0036b3feb3a071a05b972e33d2ddd26d2ab972b7/statements.pdf#page=6
+NOISG 2024 Final	-	3	noisg:2024/final/3	https://github.com/noisg/noi-2024-final/blob/0036b3feb3a071a05b972e33d2ddd26d2ab972b7/statements.pdf#page=9
+NOISG 2024 Final	-	4	noisg:2024/final/4	https://github.com/noisg/noi-2024-final/blob/0036b3feb3a071a05b972e33d2ddd26d2ab972b7/statements.pdf#page=14
+NOISG 2024 Final	-	5	noisg:2024/final/5	https://github.com/noisg/noi-2024-final/blob/0036b3feb3a071a05b972e33d2ddd26d2ab972b7/statements.pdf#page=17
 NOISG 2024 Preliminary	-	1	ojuz:NOI24_tourist	https://oj.uz/problems/source/sgnoi2024
 NOISG 2024 Preliminary	-	2	ojuz:NOI24_party	https://oj.uz/problems/source/sgnoi2024
 NOISG 2024 Preliminary	-	3	ojuz:NOI24_photo	https://oj.uz/problems/source/sgnoi2024
 NOISG 2024 Preliminary	-	4	ojuz:NOI24_park	https://oj.uz/problems/source/sgnoi2024
 NOISG 2024 Preliminary	-	5	ojuz:NOI24_explosives	https://oj.uz/problems/source/sgnoi2024
-NOISG 2025 Final	-	1	ojuz:NOI25_monsters	https://oj.uz/problems/source/sgnoi2025
-NOISG 2025 Final	-	2	ojuz:NOI25_thumper	https://oj.uz/problems/source/sgnoi2025
-NOISG 2025 Final	-	3	ojuz:NOI25_reachability	https://oj.uz/problems/source/sgnoi2025
-NOISG 2025 Final	-	4	ojuz:NOI25_robots	https://oj.uz/problems/source/sgnoi2025
-NOISG 2025 Final	-	5	ojuz:NOI25_flooding	https://oj.uz/problems/source/sgnoi2025
+NOISG 2025 Final	-	1	noisg:2025/final/1	https://github.com/noisg/noi-2025-finals/blob/ee99224f11f55e7a459a0c2047e4ea5fa87db4db/statement.pdf#page=2
+NOISG 2025 Final	-	2	noisg:2025/final/2	https://github.com/noisg/noi-2025-finals/blob/ee99224f11f55e7a459a0c2047e4ea5fa87db4db/statement.pdf#page=6
+NOISG 2025 Final	-	3	noisg:2025/final/3	https://github.com/noisg/noi-2025-finals/blob/ee99224f11f55e7a459a0c2047e4ea5fa87db4db/statement.pdf#page=10
+NOISG 2025 Final	-	4	noisg:2025/final/4	https://github.com/noisg/noi-2025-finals/blob/ee99224f11f55e7a459a0c2047e4ea5fa87db4db/statement.pdf#page=14
+NOISG 2025 Final	-	5	noisg:2025/final/5	https://github.com/noisg/noi-2025-finals/blob/ee99224f11f55e7a459a0c2047e4ea5fa87db4db/statement.pdf#page=19
 NOISG 2025 Preliminary	-	1	ojuz:NOI25_trainorbus	https://oj.uz/problems/source/sgnoi2025
 NOISG 2025 Preliminary	-	2	ojuz:NOI25_duckbuttons	https://oj.uz/problems/source/sgnoi2025
 NOISG 2025 Preliminary	-	3	ojuz:NOI25_snacks	https://oj.uz/problems/source/sgnoi2025

@@ -17,11 +17,11 @@
 位置 | 题目 | 题号
 --- | --- | ---
 D1 T1 | [观鸟者 · Birdwatchers](https://ceoi2026.acm.si/res/CEOI26-day1-tasks.pdf) | [洛谷 P17163](https://www.luogu.com.cn/problem/P17163) · [LOJ 5767](https://loj.ac/p/5767) · [oj.uz CEOI26\_birdwatchers](https://oj.uz/problem/view/CEOI26_birdwatchers)
-D1 T2 | [DFS](https://ceoi2026.acm.si/res/CEOI26-day1-tasks.pdf) | [LOJ 5768](https://loj.ac/p/5768) · [oj.uz CEOI26\_dfs](https://oj.uz/problem/view/CEOI26_dfs)
+D1 T2 | [DFS](https://ceoi2026.acm.si/res/CEOI26-day1-tasks.pdf) | [洛谷 P17164](https://www.luogu.com.cn/problem/P17164) · [LOJ 5768](https://loj.ac/p/5768) · [oj.uz CEOI26\_dfs](https://oj.uz/problem/view/CEOI26_dfs)
 D1 T3 | [寻宝 · Treasure Hunt](https://ceoi2026.acm.si/res/CEOI26-day1-tasks.pdf) | [洛谷 P17165](https://www.luogu.com.cn/problem/P17165) · [LOJ 5769](https://loj.ac/p/5769) · [oj.uz CEOI26\_hunt](https://oj.uz/problem/view/CEOI26_hunt)
 D2 T1 | [剪花 · Flower Cutting](https://ceoi2026.acm.si/res/CEOI26-day2-tasks.pdf) | [洛谷 P17166](https://www.luogu.com.cn/problem/P17166) · [LOJ 5770](https://loj.ac/p/5770) · [oj.uz CEOI26\_flowers](https://oj.uz/problem/view/CEOI26_flowers)
 D2 T2 | [塔 · Towers](https://ceoi2026.acm.si/res/CEOI26-day2-tasks.pdf) | [洛谷 P17167](https://www.luogu.com.cn/problem/P17167) · [LOJ 5771](https://loj.ac/p/5771) · [oj.uz CEOI26\_towers](https://oj.uz/problem/view/CEOI26_towers)
-D2 T3 | [Vim](https://ceoi2026.acm.si/res/CEOI26-day2-tasks.pdf) | [LOJ 5772](https://loj.ac/p/5772) · [oj.uz CEOI26\_vim](https://oj.uz/problem/view/CEOI26_vim)
+D2 T3 | [Vim](https://ceoi2026.acm.si/res/CEOI26-day2-tasks.pdf) | [洛谷 P17168](https://www.luogu.com.cn/problem/P17168) · [LOJ 5772](https://loj.ac/p/5772) · [oj.uz CEOI26\_vim](https://oj.uz/problem/view/CEOI26_vim)
 
 ## 2025
 
@@ -42,7 +42,7 @@ D2 T3 | [Theseus](https://ceoi2025.utcluj.ro/uploads/docs/1752234865_clasament.p
 
 位置 | 题目 | 题号
 --- | --- | ---
-D1 T1 | [海战 · Naval battle](https://oj.uz/problems/source/ceoi2024) | [LOJ 4172](https://loj.ac/p/4172) · [oj.uz CEOI24\_battle](https://oj.uz/problem/view/CEOI24_battle)
+D1 T1 | [海战 · Naval battle](https://oj.uz/problems/source/ceoi2024) | [洛谷 P10801](https://www.luogu.com.cn/problem/P10801) · [LOJ 4172](https://loj.ac/p/4172) · [oj.uz CEOI24\_battle](https://oj.uz/problem/view/CEOI24_battle)
 D1 T2 | [核酸检测 · COVID tests](https://oj.uz/problems/source/ceoi2024) | [洛谷 P10802](https://www.luogu.com.cn/problem/P10802) · [LOJ 4173](https://loj.ac/p/4173) · [oj.uz CEOI24\_covid](https://oj.uz/problem/view/CEOI24_covid)
 D1 T3 | [文本编辑器 · Text editor](https://oj.uz/problems/source/ceoi2024) | [洛谷 P10803](https://www.luogu.com.cn/problem/P10803) · [LOJ 4174](https://loj.ac/p/4174) · [oj.uz CEOI24\_editor](https://oj.uz/problem/view/CEOI24_editor)
 D2 T1 | [玩具谜题 · Toy](https://oj.uz/problems/source/ceoi2024) | [洛谷 P10804](https://www.luogu.com.cn/problem/P10804) · [LOJ 4175](https://loj.ac/p/4175) · [oj.uz CEOI24\_toy](https://oj.uz/problem/view/CEOI24_toy)
@@ -95,7 +95,7 @@ D2 T3 | [水井 · Wells](https://oj.uz/problems/source/ceoi2021) | [洛谷 P817
 位置 | 题目 | 题号
 --- | --- | ---
 D1 T1 | [花式围栏 · Fancy Fence](https://oj.uz/problems/source/ceoi2020) | [洛谷 P6801](https://www.luogu.com.cn/problem/P6801) · [LOJ 3348](https://loj.ac/p/3348) · [oj.uz CEOI20\_fancyfence](https://oj.uz/problem/view/CEOI20_fancyfence)
-D1 T2 | [道路 · Roads](https://oj.uz/problems/source/ceoi2020) | [LOJ 3349](https://loj.ac/p/3349) · [oj.uz CEOI20\_roads](https://oj.uz/problem/view/CEOI20_roads)
+D1 T2 | [道路 · Roads](https://oj.uz/problems/source/ceoi2020) | [洛谷 P6802](https://www.luogu.com.cn/problem/P6802) · [LOJ 3349](https://loj.ac/p/3349) · [oj.uz CEOI20\_roads](https://oj.uz/problem/view/CEOI20_roads)
 D1 T3 | [星际迷航 · Star Trek](https://oj.uz/problems/source/ceoi2020) | [洛谷 P6803](https://www.luogu.com.cn/problem/P6803) · [LOJ 3350](https://loj.ac/p/3350) · [oj.uz CEOI20\_startrek](https://oj.uz/problem/view/CEOI20_startrek)
 D2 T1 | [权力药水 · The Potion of Great Power](https://oj.uz/problems/source/ceoi2020) | [洛谷 P6804](https://www.luogu.com.cn/problem/P6804) · [LOJ 3351](https://loj.ac/p/3351) · [oj.uz CEOI20\_potion](https://oj.uz/problem/view/CEOI20_potion)
 D2 T2 | [春季大扫除 · Spring cleaning](https://oj.uz/problems/source/ceoi2020) | [洛谷 P6805](https://www.luogu.com.cn/problem/P6805) · [LOJ 3352](https://loj.ac/p/3352) · [oj.uz CEOI20\_cleaning](https://oj.uz/problem/view/CEOI20_cleaning)
@@ -174,7 +174,7 @@ D2 T5 | [核能国度 · Nuclearia](https://oj.uz/problems/source/ceoi2015) | [L
 D1 T1 | [Carnival](https://oj.uz/problems/source/ceoi2014) | [洛谷 P15509](https://www.luogu.com.cn/problem/P15509) · [LOJ 3286](https://loj.ac/p/3286) · [oj.uz CEOI14\_carnival](https://oj.uz/problem/view/CEOI14_carnival)
 D1 T2 | [The Forest of Fangorn](https://oj.uz/problems/source/ceoi2014) | [洛谷 P15510](https://www.luogu.com.cn/problem/P15510) · [LOJ 3287](https://loj.ac/p/3287) · [oj.uz CEOI14\_fangorn](https://oj.uz/problem/view/CEOI14_fangorn) · [DMOJ ceoi14p2](https://dmoj.ca/problem/ceoi14p2)
 D1 T3 | [Question (Grader is different from the original contest)](https://oj.uz/problems/source/ceoi2014) | [oj.uz CEOI14\_question\_grader](https://oj.uz/problem/view/CEOI14_question_grader)
-D2 T1 | [007](https://oj.uz/problems/source/ceoi2014) | [LOJ 3289](https://loj.ac/p/3289) · [oj.uz CEOI14\_007](https://oj.uz/problem/view/CEOI14_007)
+D2 T1 | [007](https://oj.uz/problems/source/ceoi2014) | [洛谷 P6543](https://www.luogu.com.cn/problem/P6543) · [LOJ 3289](https://loj.ac/p/3289) · [BZOJ 4492](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3533) · [oj.uz CEOI14\_007](https://oj.uz/problem/view/CEOI14_007)
 D2 T2 | [蛋糕 · Cake](https://oj.uz/problems/source/ceoi2014) | [洛谷 P6544](https://www.luogu.com.cn/problem/P6544) · [LOJ 3290](https://loj.ac/p/3290) · [BZOJ 3642](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2683) · [oj.uz CEOI14\_cake](https://oj.uz/problem/view/CEOI14_cake)
 D2 T3 | [城墙 · Wall](https://oj.uz/problems/source/ceoi2014) | [LOJ 3291](https://loj.ac/p/3291) · [oj.uz CEOI14\_wall](https://oj.uz/problem/view/CEOI14_wall)
 
@@ -202,8 +202,8 @@ D1 T1 | [工作规划 · Job Scheduling](https://oj.uz/problems/source/ceoi2012)
 D1 T2 | [印刷电路板 · Printed Circuit Board](https://oj.uz/problems/source/ceoi2012) | [洛谷 P6237](https://www.luogu.com.cn/problem/P6237) · [LOJ 2852](https://loj.ac/p/2852) · [BZOJ 2856](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1897) · [oj.uz CEOI12\_circuit](https://oj.uz/problem/view/CEOI12_circuit)
 D1 T3 | [Sailing Race](https://oj.uz/problems/source/ceoi2012) | [洛谷 P15505](https://www.luogu.com.cn/problem/P15505) · [LOJ 2853](https://loj.ac/p/2853) · [BZOJ 2859](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1900) · [oj.uz CEOI12\_race](https://oj.uz/problem/view/CEOI12_race)
 D2 T1 | [Highway design](https://oj.uz/problems/source/ceoi2012) | [洛谷 P15506](https://www.luogu.com.cn/problem/P15506) · [LOJ 2854](https://loj.ac/p/2854) · [oj.uz CEOI12\_highway](https://oj.uz/problem/view/CEOI12_highway)
-— | [网络](https://loj.ac/p/2856) | [LOJ 2856](https://loj.ac/p/2856)
 — | [废物回收](https://loj.ac/p/2855) | [洛谷 P15507](https://www.luogu.com.cn/problem/P15507) · [LOJ 2855](https://loj.ac/p/2855)
+— | [网络](https://loj.ac/p/2856) | [洛谷 P15508](https://www.luogu.com.cn/problem/P15508) · [LOJ 2856](https://loj.ac/p/2856) · [BZOJ 2858](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1899)
 
 ## 2011
 
@@ -215,7 +215,7 @@ D1 T1 | [Balloons](https://oj.uz/problems/source/ceoi2011) | [洛谷 P4697](http
 D1 T2 | [Matching](https://oj.uz/problems/source/ceoi2011) | [洛谷 P4696](https://www.luogu.com.cn/problem/P4696) · [LOJ 2507](https://loj.ac/p/2507) · [oj.uz CEOI11\_mat](https://oj.uz/problem/view/CEOI11_mat)
 D1 T3 | [Treasure Hunt](https://oj.uz/problems/source/ceoi2011) | [洛谷 P7543](https://www.luogu.com.cn/problem/P7543) · [LOJ 2486](https://loj.ac/p/2486) · [oj.uz CEOI11\_tre](https://oj.uz/problem/view/CEOI11_tre)
 D2 T1 | [Hotel](https://oj.uz/problems/source/ceoi2011) | [洛谷 P4698](https://www.luogu.com.cn/problem/P4698) · [LOJ 2514](https://loj.ac/p/2514) · [BZOJ 2385](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1426) · [oj.uz CEOI11\_hot](https://oj.uz/problem/view/CEOI11_hot)
-D2 T2 | [Teams](https://oj.uz/problems/source/ceoi2011) | [洛谷 P4699](https://www.luogu.com.cn/problem/P4699) · [LOJ 2515](https://loj.ac/p/2515) · [oj.uz CEOI11\_tea](https://oj.uz/problem/view/CEOI11_tea)
+D2 T2 | [Teams](https://oj.uz/problems/source/ceoi2011) | [洛谷 P4699](https://www.luogu.com.cn/problem/P4699) · [LOJ 2515](https://loj.ac/p/2515) · [BZOJ 2587](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1628) · [oj.uz CEOI11\_tea](https://oj.uz/problem/view/CEOI11_tea)
 D2 T3 | [Traffic](https://oj.uz/problems/source/ceoi2011) | [洛谷 P4700](https://www.luogu.com.cn/problem/P4700) · [LOJ 2516](https://loj.ac/p/2516) · [BZOJ 2387](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1428) · [oj.uz CEOI11\_tra](https://oj.uz/problem/view/CEOI11_tra)
 
 ## 2010

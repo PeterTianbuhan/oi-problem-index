@@ -1,0 +1,87 @@
+handle	same_as	basis
+acwing:134	bzoj:2457	进阶指南 0x12 · 附录第 477 页 · BJOI 2011 · 双端队列
+acwing:147	dmoj:apio07p2	进阶指南 0x17 · 附录第 477 页 · CTSC 与 APIO 2007 共用题 · 数据备份
+acwing:198	luogu:P1463	进阶指南 0x32 · 附录第 479 页 · HAOI 2007 · 反素数
+acwing:199	bzoj:1257	进阶指南 0x32 · 附录第 479 页 · CQOI 2007 · 余数之和
+acwing:209	luogu:P3265	进阶指南 0x35 · 附录第 480 页 · JLOI 2015 · 装备购买
+acwing:215	poi:14/zap	进阶指南 0x37 · 附录第 480 页 · POI 2007 · ZAP
+acwing:228	bzoj:2115	进阶指南 0x3B · 附录第 480 页 · WC 2011 · XOR
+acwing:229	luogu:P4301	进阶指南 0x3B · 附录第 480 页 · CQOI 2013 · 新 Nim 游戏
+acwing:256	luogu:P4735	最大异或和 · 两种操作、查询参数、初始长度和操作数上限三十万。
+acwing:270	bzoj:3674	进阶指南 0x49 · 可持久化并查集的强制在线版，核对章节、异或规则和三类操作。
+acwing:302	luogu:P5785	进阶指南 0x5A · 附录第 484 页 · SDOI 2012 · 任务安排 3，允许任务用时为负数
+acwing:335	dmoj:apio10p1	进阶指南 0x5E · 附录第 485 页 · APIO 2010 · 特别行动队
+acwing:358	ioi:2008/isl	进阶指南 0x64 · 附录第 486 页 · IOI 2008 · 岛屿
+acwing:363	poi:15/blo	进阶指南 0x66 · 附录第 486 页 · POI 2008 · BLO
+acwing:390	luogu:P4408	进阶指南 0x6B · 附录第 488 页 · NOI 2003 · 逃学的小孩
+acwing:391	luogu:P4281	进阶指南 0x6B · 附录第 488 页 · AHOI 2008 · 聚会
+acwing:392	poi:19/ran	进阶指南 0x6B · 附录第 488 页 · POI 2012 · Rendezvous
+acwing:396	luogu:P3225	进阶指南 0x6B · 附录第 488 页 · HNOI 2012 · 矿场搭建
+acwing:402	luogu:P4819	进阶指南 0x6B · 附录第 488 页 · 中山市选 2011 · 杀人游戏
+acwing:403	bzoj:1997	进阶指南 0x6B · 附录第 488 页 · HNOI 2010 · Planar
+bzoj:1651	poj:3190	USACO 2006 年 2 月 · Stall Reservations · 两版都要求输出最少牛栏数和每头牛的安排，允许不同最优方案，五个时间段一致。
+bzoj:2716	ch:4701	进阶指南 0x47 · 天使玩偶 · 公开习题目录并列 CH 4701 和 BZOJ 2716
+bzoj:2724	luogu:P4168	进阶指南 0x44 · 蒲公英 · 公开习题目录并列 CH 4401 和 BZOJ 2724
+bzoj:2973	ch:3401	进阶指南 0x34 · 石头游戏 · 公开习题目录并列 CH 3401 和 BZOJ 2973
+bzoj:3032	ch:0502	进阶指南 0x05 · 七夕祭 · 公开习题目录并列 CH 0502 和 BZOJ 3032
+bzoj:3033	luogu:P10950	太鼓达人 · 环形传感器、字典序和 K 的范围一致
+bzoj:3043	ch:0304	进阶指南 0x03 · 区间增减、最少次数与结果数，原值小于 2 的 31 次方，样例相同。
+bzoj:3058	ch:6B06	进阶指南 0x6B · 四叶草魔杖 · 公开习题目录并列 CH 6B06 和 BZOJ 3058
+bzoj:3224	ch:4601	进阶指南 0x46 · 普通平衡树 · 公开习题目录并列 CH 4601 和 BZOJ 3224
+ch:3B13	bzoj:3029	进阶指南 0x3B · 守卫者的挑战 · 挑战成功场数、背包容量和过关概率
+ch:5E02	ioi:1999/flower	进阶指南 0x5E · 附录第 484 页 · IOI 1999 · 花店橱窗
+ch:1806	bzoj:2351	进阶指南 0x18 · 附录第 477 页 · BJOI 2011 · Matrix
+ch:2907	luogu:P2960	进阶指南 0x29 · 乳草的入侵，作者附录注明 USACO 2009 年 10 月。
+ch:2908	luogu:P1032	进阶指南 0x29 · 附录第 479 页 · NOIP 2002 提高组 · 字串变换
+ch:3801	bzoj:3054	进阶指南 0x38 · Rainbow 的信号 · 随机区间上三种位运算的期望
+ch:4908	ioi:2011/race	进阶指南 0x49 · 附录第 482 页 · IOI 2011 · Race
+ch:4912	poi:18/met	进阶指南 0x49 · 附录第 482 页 · POI 2011 · Meteors
+ch:6402	bzoj:3047	进阶指南 0x64 · Freda 的传呼机 · 仙人掌图上带权最短路查询
+ch:6803	bzoj:3035	进阶指南 0x68 · 导弹防御塔 · 炮塔、入侵者、发射和冷却时间
+ch:#56C	luogu:P10930	进阶指南 0x63 · 附录第 486 页 · Contest Hunter Round 56 C · 异象石，译题注明原场次
+loj:104	luogu:P3369	普通平衡树 · 六种操作、值域和完整样例一致
+loj:10022	luogu:P1763	埃及分数 · 同一最优规则、分母限制与分解样例
+loj:10088	poj:1275	Tehran 2000 · 出纳员问题 · 核对上限、一日 24 小时职位需求、五名应聘者样例和无解输出。
+loj:10123	luogu:P2880	USACO 2007 Balanced Lineup · 牛数上限五万、询问上限十八万，区间极差与三个样例答案一致。
+loj:10126	loj:132	一本通 4.3 例 2 · 题页直接转引 LOJ 132，配套站 1548 的操作、数值范围和完整样例相同。
+loj:10156	luogu:P2016	战略游戏 · 树的点覆盖，节点格式、规模和样例一致
+luogu:P2865	poj:3255	USACO 2006 年 11 月 · Roadblocks · 核对严格次短路、规模上限、四点样例与答案。
+luogu:P3435	poi:13/okr	POI 2006 · OKR，逐前缀求最长周期之和，任务代码及样例吻合
+luogu:P4667	dmoj:btoi11p3	BalticOI 2011 · Switch the Lamp On · 单组电路板、上限和样例相同
+luogu:P10453	ch:0502	七夕祭 · 行列、摊点数上限均十万，样例及移动要求相同
+luogu:P10456	poj:2965	The Pilots Brothers’ refrigerator · 四阶开关、翻转与输出坐标，核对共同英文题面与样例。
+luogu:P10458	poj:2083	Fractal · 多组阶数，负一结束，以短横线分隔各图，核对共同英文题面与样例。
+luogu:P10459	poj:3714	Raid · 区分两类点、欧氏距离与三位小数输出，核对共同英文题面与样例。
+luogu:P10462	poj:1220	Number Base Conversion · 大小写数码、进制范围和输出编排，核对共同英文题面与样例。
+luogu:P10465	bzoj:2457	双端队列 · 输入长度上限二十万、样例和最少队列数相符
+luogu:P10467	poj:3349	Snowflake Snow Snowflakes · 六臂循环和反射、样例及判定文本，核对共同英文题面与样例。
+luogu:P10477	poj:1635	Subway tree systems · 上下行编码与 same、different 结果，核对共同英文题面与样例。
+luogu:P10481	poj:2676	Sudoku · 先给组数，每盘九行，空位用零，核对共同英文题面与样例。
+luogu:P10482	poj:3074	Sudoku · 每盘一行，空位用点，输入遇 end 结束，核对共同英文题面与样例。
+luogu:P10485	poj:3322	Bloxorz I · 方块状态、终止符及样例相同，核对共同英文题面与样例。
+luogu:P10492	poj:2044	Weather Forecast · 连续降雨限制、逐日禁区和多组样例，核对共同英文题面与样例。
+luogu:P10496	poj:3696	The Luckiest number · 整除条件、终止符和 Case 输出，核对共同英文题面与样例。
+luogu:P10497	poj:2182	Lost Cows · 由前方较小编号数量恢复每头牛的编号，核对共同英文题面与样例。
+luogu:P10500	bzoj:3054	Rainbow 的信号 · 位运算顺序、三个期望值与数列长度十万相同
+luogu:P10501	poj:2311	Cutting Game · 多组长宽、胜负条件与输出相同，核对共同英文题面与样例。
+luogu:P10502	poj:3233	Matrix Power Series · 方阵幂和，规模、模数及样例相同，核对共同英文题面与样例。
+luogu:P10504	bzoj:3029	守卫者的挑战 · 挑战场数至多二百，资源上限两千，概率、属性与样例相符
+luogu:P10931	loj:10131	暗的连锁 · 新增边上限二十万，答案上限、四点样例与输出均相同。
+luogu:P10932	bzoj:3047	Freda 的传呼机 · 仙人掌图最短路，边数、查询数和三组样例相符
+luogu:P10936	bzoj:3035	导弹防御塔 · 炮塔、入侵者、坐标和时间上限相同，样例与浮点答案一致
+luogu:P10941	poj:1275	Tehran 2000 · Cashier Employment · 逐小时需求、样例、应聘人数上限和无解输出相同。
+luogu:P10943	poj:2195	Going Home · 棋盘字符、终止符和最少总步数，核对共同英文题面与样例。
+luogu:P10944	poj:2762	Going from u to v or from v to u · 有向图组数和判定条件，核对共同英文题面与样例。
+luogu:P10949	ch:6B06	四叶草魔杖 · 点数上限十六、魔力与费用范围、样例数值相同
+poj:1037	luogu:P7690	进阶指南 0x5C · 附录第 484 页 · CEOI 2002 · A Decorative Fence
+poj:1038	luogu:P7689	进阶指南 0x5E · 附录第 485 页 · CEOI 2002 · Bugs Integrated, Inc.
+poj:1084	uva:1603	Square Destroyer · 火柴编号、缺边和多组样例相符
+poj:1160	luogu:P10967	Post Office · 只输出距离和，核对村庄、邮局规模与样例
+poj:1167	luogu:P10489	The Buses · 只输出线路数，核对到站时刻与样例
+poj:1179	ioi:1998/polygon	进阶指南 0x53 · 附录第 483 页 · IOI 1998 · Polygon
+poj:1236	ioi:1996/network	进阶指南 0x67 · 附录第 486 页 · IOI 1996 · Network of Schools
+poj:1390	uva:10559	Blocks · 同色方块计分与两组 Case 输出相符
+poj:1733	luogu:P5937	进阶指南 0x41 · 附录第 481 页 · CEOI 1999 · Parity Game
+poj:2259	uva:540	Team Queue · 分组队列、指令和 Scenario 输出相符
+poj:2282	uva:1640	The Counting Problem · 十位数频率、区间与终止符相符
+poj:2286	uva:1343	The Rotation Game · 八种旋转和最短解字典序相符

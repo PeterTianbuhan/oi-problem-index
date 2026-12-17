@@ -1,0 +1,40 @@
+source_id	kind	title	scope	url	expected	includes
+ahoi	contest	安徽省选 2012–2014、2017–2018	2018 年初中组另列四题，其余组别按公开试卷与省选档案列出。	https://www.a-learner.com/blog/oi/provincial_oi	32	AHOI 2013|AHOI 2014|AHOI 2017|AHOI 2018|AHOI 2012|AHOI 2018 初中组
+aoapc	reference	《算法竞赛入门经典》第 2 版	UVa 配套目录的第 3 至 12 章，分别记录例题和习题。	https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=827	419	算法竞赛入门经典（第 2 版）/*
+apio	contest	APIO 2007–2026 国际卷	每届三道计分题，保留交互题，地区卷另列。	https://oj.uz/problems/source/apio	60	APIO ????
+at-practice	reference	AtCoder DP、ACL 练习、典型 90 题	选定三个官方专题的全部题位。	https://atcoder.jp/contests/dp/tasks	128	AtCoder/dp|AtCoder/practice2|AtCoder/typical90
+atcoder	contest	AtCoder ABC、ARC、AGC	按 AtCoder Problems 快照中完整匹配三位数字轮次的比赛题位，截至 ABC488、ARC234、AGC080。快照中没有 ABC316 或 AGC042。	https://kenkoooo.com/atcoder/resources/contest-problem.json	4666	AtCoder a[brg]c[0-9][0-9][0-9]
+baltic	contest	BalticOI 2012–2026	波罗的海信息学奥林匹克。2012 年保留档案连续题号，2023 年保留字母，2019 年 Necklace 的两个子任务只对应一个原卷位置。	https://boi.cses.fi/tasks.php	90	BalticOI 201[2-9]|BalticOI 202[0-6]
+bio	contest	英国 BIO 1997–2026 第一轮	每年试卷的三个大题。每题内部的编程、推导和书面小问不另拆。	https://www.olympiad.org.uk/problems.html	90	BIO ???? Round 1
+ccc	contest	加拿大 CCC 1996–2026	高级组从 1996 年起，初级组从 2000 年起，每卷五题。题号交叉时保留两份卷面位置，Nukit 和 A Coin Game 在两组的限制不同。	https://cemc.uwaterloo.ca/resources/past-contests	290	CCC ???? Junior|CCC ???? Senior
+cco	contest	CCO 1996–2026	加拿大决赛和前身 CCC 第二阶段，31 届各六题。保留赛题卷面的比赛日或档案连续编号。	https://cemc.uwaterloo.ca/resources/past-contests	186	CCO ????
+ceoi	contest	CEOI 2017–2026	中欧信息学奥林匹克。2021 年第二天第一题据原题译文补记。	https://oj.uz/problems/source/ceoi	60	CEOI 201[7-9]|CEOI 202[0-6]
+coci	contest	COCI 2006/07–2025/26 及 2026/27 前三轮	克罗地亚公开赛。按原卷或带题序的译文记录 126 轮，含 2026 年 3 月的第六轮。第四轮的镜像附题 Matcha 只记入镜像引用。	https://hsin.hr/coci/	708	COCI ????/???? #*
+cqoi	contest	重庆省选 2014、2015	两届各五题，按省选目录的位置列出。	https://www.a-learner.com/blog/oi/provincial_oi	10	CQOI 2014|CQOI 2015
+cses	reference	CSES Problem Set	原站十八章，按章内位置记录。	https://cses.fi/problemset/	400	CSES Problem Set/*
+csp	contest	CSP-J/S 2019–2026	第二轮全国卷，以及档案中明确标明的 2019 江西和 2022 山东卷。	https://www.noi.cn/zxzy/lnzl/jszl/	79	CSP-[JS] *
+egoi	contest	EGOI 2021–2026	按主办方统计页逐年核对，两天各四题，含交互任务。	https://stats.egoi.org/tasks/	48	EGOI ????
+ejoi	contest	欧洲青少年信息学奥赛 2017–2026	每届两天，每天三题。2018 年按试卷所印 A 至 F 排序，官网列表和译者标注的字母另存为引用。其余年份沿用主办方任务表的日内顺序。	https://ejoi.eu/Problems	60	eJOI ????
+flow	reference	网络流 24 题	核对两个题站的公开组合，按原问题归并，题面有疑问的保留标记。	https://www.luogu.com.cn/training/100916	24	网络流 24 题/*
+gesp	contest	CCF GESP 2023-03 至 2026-09	C++ 各级编程题。2023 年 3 月二级另据公开题目，两组题位按补充档案核对。	https://gesp.ccf.org.cn/101/1010/index.html	216	GESP *
+hkoi	contest	HKOI 2010–2019、2021–2026	香港信息學奧林匹克決賽，初級組和高級組。依公開卷核對編程題，剔除另列的第 0 題。	https://hkoi.org/en/past-problems/	126	HKOI ???? Junior|HKOI ???? Senior
+hnoi	contest	湖南省选 2011–2019	前两届每天四题，后七届每天三题。2017、2018 年共用题保留安徽和湖南两份出现记录。	https://wzoi.cn/s/28	58	HNOI 2011|HNOI 2012|HNOI 2013|HNOI 2014|HNOI 2015|HNOI 2016|HNOI 2017|HNOI 2018|HNOI 2019
+icpc-wf	contest	ICPC World Finals 1990–2025	依历届决赛题册的字母与标题，2022 年保留 P 至 Z。同题跨年允许共用编号。	https://archive.algo.is/icpc/	365	ICPC World Finals ????
+ioi	contest	IOI 1989–2026	国际奥赛正赛，按官方任务代码、比赛日和题序。	https://stats.ioinformatics.org/tasks/	215	IOI ????
+joi	contest	JOI 2013–2025 本选及 2026 半决赛	十三届本选各五题，另核对改制后 2026 年半决赛六题。春季选拔另列。	https://www2.ioi-jp.org/problem_archive.php	71	JOI 201[3-9] Final|JOI 202[0-5] Final|JOI 2026 Semifinal
+joi-open	contest	JOI Open 2013–2025	日本公开赛。2014 年分两天，2018 年有四题，其余每届三题。	https://www2.ioi-jp.org/problem_archive.php	43	JOI ???? Open
+joig	contest	JOIG 2021–2026 及 JOIGST 2022–2025	日本女子信息学奥赛与春季选拔，分别按官方题号和 AtCoder 比赛日核对。	https://www2.ioi-jp.org/problem_archive.php	77	JOIG ????|JOIG ???? Final|JOIGST ????
+joint	contest	联合省选 2020–2026	2020、2021 年分 A、B 卷，后五届各一卷，按比赛日保留共用题。	https://www.cnblogs.com/LFCode/p/211224-20-21-province-selection-problems.html	54	联合省选 *
+joisc	contest	JOISC 2012–2025 及 JOI 2026 Final	日本春季选拔的四个比赛日。2026 年沿用主办方新名称。	https://www2.ioi-jp.org/problem_archive.php	183	JOISC ????|JOI 2026 Final
+ktsc	contest	韩国 IOI 选拔 2019–2026	两轮选拔，按官网每轮公布的任务代码和题位。	https://www.ioikorea.kr/archives/ioitst/	64	KTSC *
+noi	contest	NOI 1991–2026	全国赛存档的实际题位，1995 年第一天第四题在原档注明已删除。	https://www.noi.cn/zxzy/lnzl/jszl/	208	NOI ????
+noip	contest	NOIP 1995–2018、2020–2026	普及组、提高组和后续全国卷。1996 年提高组原档有重号，按两份独立题库的题序补正。	https://www.noi.cn/zxzy/lnzl/jszl/	231	NOIP *
+noisg	contest	新加坡 NOI 2018–2026 决赛	每届五题。依据主办方存档的题面编号，保留 2021 年 Archaeologist、2026 年 Lemon 等通信题。	https://github.com/noisg/sg_noi_archive	45	NOISG 201[89] Final|NOISG 202[0-6] Final
+scoi	contest	四川省选 2015、2016	两届省选的两日试卷，每天三题。	https://wzoi.cn/s/28	12	SCOI 2015|SCOI 2016
+sdoi	contest	山东省选 2009–2019、2022	每届两轮。2018 和 2019 第一轮含多省联考，2012 两份体育课样例有冲突，分别保留。2022 每轮三题。	https://www.a-learner.com/blog/oi/provincial_oi	138	SDOI 2009 R1|SDOI 2009 R2|SDOI 2010 R1|SDOI 2010 R2|SDOI 2011 R1|SDOI 2011 R2|SDOI 2012 R1|SDOI 2012 R2|SDOI 2013 R1|SDOI 2013 R2|SDOI 2014 R1|SDOI 2014 R2|SDOI 2015 R1|SDOI 2015 R2|SDOI 2016 R1|SDOI 2016 R2|SDOI 2017 R1|SDOI 2017 R2|SDOI 2018 R1|SDOI 2018 R2|SDOI 2019 R1|SDOI 2019 R2|SDOI 2022 R1|SDOI 2022 R2
+srqc	reference	《深入浅出程序设计竞赛》	基础和进阶配套训练共四十章。只统计原配套页面列出的题目。	https://www.luogu.com.cn/training/100	640	深入浅出程序设计竞赛/*
+tedukuri	reference	《算法竞赛进阶指南》第六次修订	作者附录第 475–488 页共 330 行。按页内题目行号保留所有并列编号，无题号的一行按页和行定位。	https://github.com/lydrainbowcat/tedukuri/tree/b0471bb0bcf6216a45b818d6be2288e23a02347c	356	算法竞赛进阶指南/*
+usaco	contest	USACO 2011-11 至 2026 Open	历届计分题，按场次和组别。2017 Open 金组按赛后公告保留两题。	https://usaco.org/index.php?page=contests	722	USACO *
+ybt	reference	《信息学奥赛一本通·提高篇》	LibreOJ 配套例题和练习 10000–10249，按公开章节与题号核对。	https://loj.ac/p/10000	250	信息学奥赛一本通·提高篇/*
+yosupo	reference	Library Checker 分类目录	按上游分类文件逐项核对。仅收录分类内已发布的任务。	https://github.com/yosupo06/library-checker-problems	236	Library Checker/*
+zjoi	contest	浙江省选 2006–2020、2022	2006 至 2009 年每届八题，此后选定的十二届各六题。2009 年按两份目录复核，2014 年含提交答案题 2048。	https://wzoi.cn/s/28	104	ZJOI 2006|ZJOI 2007|ZJOI 2008|ZJOI 2009|ZJOI 2010|ZJOI 2011|ZJOI 2012|ZJOI 2013|ZJOI 2014|ZJOI 2015|ZJOI 2016|ZJOI 2017|ZJOI 2018|ZJOI 2019|ZJOI 2020|ZJOI 2022

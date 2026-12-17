@@ -24,10 +24,19 @@ uoj:261	luogu:P1600	NOIP 2016 提高组 D1 T2 · 天天爱跑步
 
 不收录私有题目、题面、题解、评测文件、用户数据或带有授权参数的链接。提交代码和数据时同意按 [SOURCES.md](SOURCES.md) 中对应条款提供。
 
+## 修改已有归属
+
+保留最初的 [assignments.tsv](data/identity/assignments.tsv) 和已发布的变更记录。先调整题号及同题对应，再运行 `python3 tools/maintain.py plan`，查看哪些编号需要加入、合并或拆分。表中所有编号必须能按顺序重放出与 `data/same` 一致的分组。
+
+在 [changes.tsv](data/identity/changes.tsv) 末尾添加记录。新建题目用 `issue`，给已有题目补充新题号用 `attach`。合并时用 `merge` 给出两边各一个现存题号。误合并时用 `split` 为所有分支分配新号，同一序号下原来的每一个题号恰好列一次。参见[数据格式](docs/schema.md)和第 944 项变更。
+
+确认不同的题放在 [separate.tsv](data/identity/separate.tsv) 中，证据不足、需保留疑点时用 `hold`。已经确认是加强版或改编版的，用版本关系描述差别。若涉及[选定来源](data/scope/sources.tsv)，同时更新对应位置和范围，检查来源中的其他题位有没有错位。
+
 ## 验证
 
 ```sh
 python3 index.py build
+python3 tools/duplicates.py --check
 python3 -m unittest discover -s tests
 python3 tools/browse.py
 git diff --check
@@ -53,3 +62,8 @@ python3 tools/catalog_delta.py atcoder problems.json contest-problem.json
 ```
 
 输出中 `new-handle` 表示未收录题号，`new-position` 表示缺少比赛位置，`title` 表示标题变化，`conflict` 表示该位置已经指向其他题。脚本只列出候选，保留原表中的历史记录。核对后再更新表格。
+
+
+## 发行版本
+
+在下一次发布前，用 `python3 tools/maintain.py upgrade 旧版.sqlite` 核对所有旧号和历史归属。确认变更后再由维护者执行 `python3 tools/maintain.py seal 新标签`，标签采用 `v年.月.日.序号` 格式。重新构建并复测，再按[复现发布包](docs/schema.md#复现发布包)生成公开文件。普通数据修正无需自己签发版本。

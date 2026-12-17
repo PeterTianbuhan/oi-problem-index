@@ -4,7 +4,6 @@ loj:10002	uva:10382	一本通 · 1.1 例 3 · 喷水装置
 loj:10003	luogu:P1248	一本通 · 两车间调度
 loj:10004	luogu:P1230	一本通 · 小伟的电视节目奖金调度
 loj:10006	luogu:P1181	一本通 · 数列分段 I
-loj:10009	luogu:P1717	一本通 · 佳佳的鱼塘
 loj:10010	luogu:P2512	一本通 · 1.1 练习 6 · 糖果传递
 loj:10011	poj:2456	一本通 · 1.2 例 1 · 愤怒的牛
 loj:10012	poj:2018	一本通 · 1.2 例 2 · Best Cow Fences
@@ -12,18 +11,16 @@ loj:10014	luogu:P1182	一本通 · 数列分段 II
 loj:10015	luogu:P1661	一本通 · 点的四向扩散
 loj:10017	luogu:P2571	一本通 · 1.2 练习 4 · 传送带
 loj:10018	luogu:P1025	一本通 · 1.3 例 1 · 数的划分
-loj:10019	luogu:P1731	一本通 · 1.3 例 2 · 生日蛋糕
+loj:10019	poj:1190	一本通 1.3 例 2，体积系数一万、层数二十，与原卷样例一致。
 loj:10020	luogu:P1120	一本通 · 1.3 例 3 · 小木棍
 loj:10021	poj:2248	一本通 · 1.3 例 4 · Addition Chains
-loj:10023	poj:1691	一本通 · 1.3 练习 2 · 平板涂色
 loj:10025	luogu:P1074	一本通 · 1.3 练习 4 · 靶形数独
 loj:10026	loj:2632	一本通 · 1.4 例 1 · 电路维修
-loj:10027	ioi:1996/magic	一本通 · 1.4 例 2 · 魔板
+loj:10027	luogu:P2730	USACO 训练 · 魔板，要求最短且字典序最小，操作序列与样例相同
 loj:10028	poj:1915	一本通 · 1.4 例 3 · Knight Moves
-loj:10030	uva:1714	一本通 · 1.4 练习 2 · Keyboarding
+loj:10030	icpc-wf:2015/F	ICPC World Finals 2015 F · Keyboarding · 原卷与 luogu:P6909 每文件一组，UVa 1714 要处理多组。
 loj:10031	luogu:P4289	一本通 · 1.4 练习 3 · 移动玩具
 loj:10032	loj:2653	一本通 · 1.4 练习 4 · 山峰和山谷
-loj:10033	loj:103	一本通 · 一本通 2.1 题目转引 LOJ 103
 loj:10035	poj:2406	一本通 · 2.1 练习 1 · Power Strings
 loj:10036	poj:2752	一本通 · 2.1 练习 2 · Seek the Name, Seek the Fame
 loj:10037	loj:2823	一本通 · 2.1 练习 3 · Friends
@@ -37,13 +34,11 @@ loj:10046	poi:13/okr	一本通 · 2.2 练习 2 · OKR-Periods of Words
 loj:10047	bzoj:3620	一本通 · 2.2 练习 3 · 似乎在梦中见过的样子
 loj:10048	usaco:529	一本通 · 2.2 练习 4 · Censoring
 loj:10049	poj:3630	一本通 · 2.3 例 1 · Phone List
-loj:10050	luogu:P10471	一本通 · 整数对最大异或
 loj:10051	codechef:REBXOR	一本通 · 2.3 例 3 · Nikitosh 和异或
 loj:10052	uva:644	一本通 · 2.3 练习 1 · Immediate Decodability
 loj:10053	luogu:P2292	一本通 · 2.3 练习 2 · L 语言
 loj:10054	luogu:P2922	一本通 · 2.3 练习 3 · Secret Message 秘密信息
 loj:10055	luogu:P3294	一本通 · 2.3 练习 4 · 背单词
-loj:10056	poj:3764	一本通 · 2.3 练习 5 · The XOR-longest Path
 loj:10057	hdu:2222	一本通 · 2.4 例 1 · Keywords Search
 loj:10058	luogu:P5231	一本通 · 2.4 练习 1 · 玄武密码
 loj:10059	usaco:533	一本通 · 2.4 练习 2 · Censoring
@@ -51,8 +46,6 @@ loj:10060	luogu:P3966	一本通 · 2.4 练习 3 · 单词
 loj:10061	luogu:P2322	一本通 · 2.4 练习 4 · 最短母串
 loj:10062	luogu:P2444	一本通 · 2.4 练习 5 · 病毒
 loj:10063	luogu:P4052	一本通 · 2.4 练习 6 · 文本生成器
-loj:10064	luogu:P10929	一本通 · 黑暗城堡 · 最短路树计数
-loj:10065	poj:2349	一本通 · 3.1 例 2 · 北极通讯网络
 loj:10070	luogu:P4208	一本通 · 3.1 练习 5 · 最小生成树计数
 loj:10071	loj:10133	一本通 · 3.1 练习 6 · 次小生成树
 loj:10072	poj:1734	一本通 · 3.2 例 1 · Sightseeing Trip
@@ -83,23 +76,17 @@ loj:10101	luogu:P5058	一本通 · 3.6 练习 2 · 嗅探器
 loj:10103	poj:2117	一本通 · 3.6 练习 4 · 电力
 loj:10104	poi:15/blo	一本通 · 3.6 练习 5 · Blockade
 loj:10105	uoj:117	一本通 · 3.7 例 1 · 欧拉回路
-loj:10107	uoj:117	一本通 · 一本通转引 LOJ 10105
 loj:10109	poj:1041	一本通 · 3.7 练习 3 · John's Trip
 loj:10110	bzoj:3033	一本通 · 3.7 练习 4 · 太鼓达人
 loj:10111	bzoj:2503	一本通 · 3.7 练习 5 · 相框
 loj:10112	luogu:P5921	一本通 · 3.7 练习 6 · 原始生物
-loj:10113	loj:130	一本通 · 一本通转引 LOJ 130
 loj:10114	timus:1028	一本通 · 4.1 例 2 · 数星星 Stars
 loj:10117	luogu:P5057	一本通 · 4.1 练习 2 · 简单题
 loj:10118	loj:133	一本通 · 一本通转引 LOJ 133
-loj:10123	poj:3264	一本通 · 4.2 练习 2 · Balanced Lineup
 loj:10124	luogu:P1311	一本通 · 4.2 练习 3 · 选择客栈
-loj:10125	loj:130	一本通 · 一本通转引 LOJ 130
-loj:10126	poj:3468	一本通 · 4.3 例 2 · A Simple Problem with Integers
 loj:10127	luogu:P1198	一本通 · 4.3 练习 1 · 最大数
 loj:10128	bzoj:3211	一本通 · 4.3 练习 2 · 花神游历各国
 loj:10129	luogu:P2023	一本通 · 4.3 练习 3 · 维护序列
-loj:10131	poj:3417	一本通 · 4.4 例 2 · 暗的连锁
 loj:10132	luogu:P10930	一本通 · 4.4 例 3 · 异象石
 loj:10133	luogu:P4180	一本通 · 4.4 例 4 · 次小生成树
 loj:10136	luogu:P4281	一本通 · 4.4 练习 3 · 聚会
@@ -130,10 +117,9 @@ loj:10173	luogu:P2704	一本通 · 5.4 练习 2 · 炮兵阵地
 loj:10174	dmoj:apio07p3	一本通 · 5.4 练习 3 · 动物园
 loj:10175	poj:2823	一本通 · 5.5 例 1 · 滑动窗口
 loj:10177	luogu:P2627	一本通 · 5.5 例 3 · 修剪草坪
-loj:10179	poi:12/ban	一本通 · POI 2005 · Banknoty
 loj:10182	luogu:P2216	一本通 · 5.5 练习 3 · 理想的正方形
 loj:10183	luogu:P2569	一本通 · 5.5 练习 4 · 股票交易
-loj:10184	ioi:2002/batch	IOI 2002 · Batch Scheduling · N ≤ 5000
+loj:10184	luogu:P2365	任务安排 · 两版上限均为五千，任务范围与样例相同
 loj:10187	cf:311B	一本通 · 5.6 例 4 · Cats Transport
 loj:10188	luogu:P3195	一本通 · 5.6 练习 1 · 玩具装箱
 loj:10189	luogu:P2120	一本通 · 5.6 练习 2 · 仓库建设

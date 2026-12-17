@@ -1,0 +1,8 @@
+handle	same_as	basis
+atcoder:practice2_a	yosupo:unionfind	ACL Practice A · 原页注明 Library Checker，核对输入、输出及限制 · 加边与连通性查询，顶点和操作数上限二十万
+atcoder:practice2_b	yosupo:point_add_range_sum	ACL Practice B · 原页注明 Library Checker，核对输入、输出及限制 · 单点加、左闭右开区间求和，两个规模上限五十万
+atcoder:practice2_c	yosupo:sum_of_floor_of_linear	ACL Practice C · 原页注明 Library Checker，核对输入、输出及限制 · 逐项下取整求和，组数十万，N、M 上限十亿
+atcoder:practice2_f	yosupo:convolution_mod	ACL Practice F · 原页注明 Library Checker，核对输入、输出及限制 · 模 998244353 的卷积，两个序列的长度上限 524288
+atcoder:practice2_g	yosupo:scc	ACL Practice G · 原页注明 Library Checker，核对输入、输出及限制 · 按拓扑序列出强连通分量，允许重边，顶点和边上限五十万
+atcoder:practice2_i	yosupo:number_of_substrings	ACL Practice I · 原页注明 Library Checker，核对输入、输出及限制 · 小写英文字串中不同非空子串的个数，长度上限五十万
+atcoder:practice2_k	yosupo:range_affine_range_sum	ACL Practice K · 原页注明 Library Checker，核对输入、输出及限制 · 区间仿射变换与区间和，模 998244353，两个规模上限五十万

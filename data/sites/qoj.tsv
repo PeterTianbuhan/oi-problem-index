@@ -2,12 +2,14 @@ handle	title	url
 qoj:72	Mergers	https://qoj.ac/problem/72
 qoj:261	2015 - Pipes	https://qoj.ac/problem/261
 qoj:292	酗酒者	https://qoj.ac/problem/292
+qoj:293	名为 Threes 的游戏	https://qoj.ac/problem/293
 qoj:294	电路板	https://qoj.ac/problem/294
+qoj:295	编码干扰	https://qoj.ac/problem/295
 qoj:296	括号序列计数	https://qoj.ac/problem/296
 qoj:297	里面还是外面	https://qoj.ac/problem/297
 qoj:371	2017 - Dragon 2	https://qoj.ac/problem/371
 qoj:402	2016 - Matryoshka	https://qoj.ac/problem/402
-qoj:415	消防	https://qoj.ac/problem/415
+qoj:415	王的象棋世界	https://qoj.ac/problem/415
 qoj:436	Swapping Cities	https://qoj.ac/problem/436
 qoj:789	2017 - One-Way Streets	https://qoj.ac/contest/193/problem/789
 qoj:793	2017 - Palindromic Partitions	https://qoj.ac/problem/793/
@@ -84,6 +86,13 @@ qoj:4132	逃考	https://qoj.ac/problem/4132
 qoj:4133	项链	https://qoj.ac/problem/4133
 qoj:4134	保护出题人	https://qoj.ac/problem/4134
 qoj:4135	城市规划	https://qoj.ac/problem/4135
+qoj:4136	Longge 的问题	https://qoj.ac/problem/4136
+qoj:4137	棋盘覆盖	https://qoj.ac/problem/4137
+qoj:4138	走迷宫	https://qoj.ac/problem/4138
+qoj:4139	最近最远点对	https://qoj.ac/problem/4139
+qoj:4140	任务安排	https://qoj.ac/problem/4140
+qoj:4141	体育课	https://qoj.ac/problem/4141
+qoj:4142	吊灯	https://qoj.ac/problem/4142
 qoj:4143	体育课	https://qoj.ac/problem/4143
 qoj:4144	基站建设	https://qoj.ac/problem/4144
 qoj:4145	拯救小云公主	https://qoj.ac/problem/4145
@@ -96,6 +105,7 @@ qoj:4151	拦截导弹	https://qoj.ac/problem/4151
 qoj:4152	工作安排	https://qoj.ac/problem/4152
 qoj:4153	迷宫探险	https://qoj.ac/problem/4153
 qoj:4154	黑白棋	https://qoj.ac/problem/4154
+qoj:4155	消防	https://qoj.ac/problem/4155
 qoj:4156	火星移民	https://qoj.ac/problem/4156
 qoj:4157	贪食蛇	https://qoj.ac/problem/4157
 qoj:4158	保密	https://qoj.ac/problem/4158
@@ -130,7 +140,14 @@ qoj:6206	2022 - Magic Cards	https://qoj.ac/contest/1336/problem/6206
 qoj:6404	Shuttle Tour	https://qoj.ac/contest/1221/problem/6404
 qoj:6669	QOJ 6669 Mapa	https://qoj.ac/problem/6669
 qoj:7083	Equanimous	https://qoj.ac/problem/7083
+qoj:7298	2048	https://qoj.ac/problem/7298
 qoj:8116	Kocke	https://qoj.ac/problem/8116
+qoj:8288	单旋	https://qoj.ac/problem/8288
+qoj:8289	影魔	https://qoj.ac/problem/8289
+qoj:8290	礼物	https://qoj.ac/problem/8290
+qoj:8291	大佬	https://qoj.ac/problem/8291
+qoj:8292	队长快跑	https://qoj.ac/problem/8292
+qoj:8293	抛硬币	https://qoj.ac/problem/8293
 qoj:11240	QOJ 11240 - Suffixes and Palindromes	https://qoj.ac/problem/11240
 qoj:11446	Alpine Valley	https://qoj.ac/problem/11446
 qoj:11449	2019 - Olympiads	https://qoj.ac/contest/2090/problem/11449

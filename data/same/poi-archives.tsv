@@ -1,0 +1,11 @@
+handle	same_as	basis
+bzoj:1101	poi:14/zap	POI 2007 ZAP · 两次询问与答案一致，存档附解释
+bzoj:1123	poi:15/blo	POI 2008 BLO · 五座城镇、五条道路和五个答案相同
+bzoj:2527	poi:18/met	POI 2011 MET · 三个国家的陨石样例及 NIE 输出一致
+bzoj:2791	poi:19/ran	POI 2012 RAN · 十二个点的查询与五对答案相同
+loj:2169	poi:18/met	POI 2011 MET · 各国限额、事件样例和 NIE 输出一致
+luogu:P3423	poi:12/ban	POI 2005 BAN · 洛谷和原题均需输出各面额张数，允许多种最优方案。
+luogu:P3455	poi:14/zap	POI 2007 · 题源代码 ZAP · 查询指定最大公约数的数对数
+luogu:P3469	poi:15/blo	POI 2008 · 题源代码 BLO · 封锁一个城镇后无法完成的有序访问对数
+luogu:P3527	poi:18/met	POI 2011 · 题源代码 MET · 环形陨石雨与各国达标时间
+luogu:P3533	poi:19/ran	POI 2012 · 题源代码 RAN · 在单向道路上会合的步数

@@ -15,6 +15,7 @@
 D1 T1 | [Ferris Wheel](https://oj.uz/problems/source/egoi2026) | [洛谷 P16539](https://www.luogu.com.cn/problem/P16539) · [LOJ 5773](https://loj.ac/p/5773) · [oj.uz EGOI26\_ferriswheel](https://oj.uz/problem/view/EGOI26_ferriswheel)
 D1 T2 | [Ovenmasters](https://oj.uz/problems/source/egoi2026) | [洛谷 P16540](https://www.luogu.com.cn/problem/P16540) · [LOJ 5774](https://loj.ac/p/5774) · [oj.uz EGOI26\_ovenmasters](https://oj.uz/problem/view/EGOI26_ovenmasters)
 D1 T3 | [Biscuits](https://oj.uz/problems/source/egoi2026) | [洛谷 P16541](https://www.luogu.com.cn/problem/P16541) · [LOJ 5775](https://loj.ac/p/5775) · [oj.uz EGOI26\_biscuits](https://oj.uz/problem/view/EGOI26_biscuits)
+D1 T4 | [人口普查 / Census](https://stats.egoi.org/tasks/census/) | [洛谷 P16542](https://www.luogu.com.cn/problem/P16542)
 D2 T1 | [Watering Plants](https://oj.uz/problems/source/egoi2026) | [洛谷 P16543](https://www.luogu.com.cn/problem/P16543) · [LOJ 5777](https://loj.ac/p/5777) · [oj.uz EGOI26\_wateringplants](https://oj.uz/problem/view/EGOI26_wateringplants)
 D2 T2 | [Cakes](https://oj.uz/problems/source/egoi2026) | [洛谷 P16544](https://www.luogu.com.cn/problem/P16544) · [LOJ 5778](https://loj.ac/p/5778) · [oj.uz EGOI26\_cakes](https://oj.uz/problem/view/EGOI26_cakes)
 D2 T3 | [Fox Families](https://oj.uz/problems/source/egoi2026) | [洛谷 P16545](https://www.luogu.com.cn/problem/P16545) · [LOJ 5779](https://loj.ac/p/5779) · [oj.uz EGOI26\_foxfamilies](https://oj.uz/problem/view/EGOI26_foxfamilies)
@@ -32,7 +33,7 @@ D1 T3 | [Monster-Go](https://oj.uz/problems/source/egoi2025) | [洛谷 P13341](h
 D1 T4 | [Wind Turbines](https://oj.uz/problems/source/egoi2025) | [洛谷 P13342](https://www.luogu.com.cn/problem/P13342) · [LOJ 5323](https://loj.ac/p/5323) · [oj.uz EGOI25\_windturbines](https://oj.uz/problem/view/EGOI25_windturbines)
 D2 T1 | [A String Problem](https://oj.uz/problems/source/egoi2025) | [洛谷 P13343](https://www.luogu.com.cn/problem/P13343) · [LOJ 5324](https://loj.ac/p/5324) · [oj.uz EGOI25\_stringproblem](https://oj.uz/problem/view/EGOI25_stringproblem)
 D2 T2 | [Currents](https://oj.uz/problems/source/egoi2025) | [洛谷 P13344](https://www.luogu.com.cn/problem/P13344) · [LOJ 5325](https://loj.ac/p/5325) · [oj.uz EGOI25\_currents](https://oj.uz/problem/view/EGOI25_currents)
-D2 T3 | [IMO](https://oj.uz/problems/source/egoi2025) | [LOJ 5326](https://loj.ac/p/5326) · [oj.uz EGOI25\_imo](https://oj.uz/problem/view/EGOI25_imo)
+D2 T3 | [IMO](https://oj.uz/problems/source/egoi2025) | [洛谷 P13345](https://www.luogu.com.cn/problem/P13345) · [LOJ 5326](https://loj.ac/p/5326) · [oj.uz EGOI25\_imo](https://oj.uz/problem/view/EGOI25_imo)
 D2 T4 | [Laser Strike](https://oj.uz/problems/source/egoi2025) | [洛谷 P13346](https://www.luogu.com.cn/problem/P13346) · [oj.uz EGOI25\_laserstrike](https://oj.uz/problem/view/EGOI25_laserstrike)
 
 ## 2024
@@ -44,6 +45,7 @@ D2 T4 | [Laser Strike](https://oj.uz/problems/source/egoi2025) | [洛谷 P13346]
 D1 T1 | [Infinite Race](https://oj.uz/problems/source/egoi2024) | [洛谷 P10844](https://www.luogu.com.cn/problem/P10844) · [LOJ 4958](https://loj.ac/p/4958) · [oj.uz EGOI24\_infiniterace2](https://oj.uz/problem/view/EGOI24_infiniterace2)
 D1 T2 | [Bouquet](https://oj.uz/problems/source/egoi2024) | [洛谷 P10845](https://www.luogu.com.cn/problem/P10845) · [LOJ 4959](https://loj.ac/p/4959) · [oj.uz EGOI24\_bouquet](https://oj.uz/problem/view/EGOI24_bouquet)
 D1 T3 | [Team Coding](https://oj.uz/problems/source/egoi2024) | [洛谷 P10846](https://www.luogu.com.cn/problem/P10846) · [LOJ 4960](https://loj.ac/p/4960) · [oj.uz EGOI24\_teamcoding](https://oj.uz/problem/view/EGOI24_teamcoding)
+D1 T4 | [Garden Decorations / 花园装饰](https://stats.egoi.org/tasks/gardendecorations/) | [洛谷 P10847](https://www.luogu.com.cn/problem/P10847)
 D2 T1 | [Circle Passing](https://oj.uz/problems/source/egoi2024) | [洛谷 P10848](https://www.luogu.com.cn/problem/P10848) · [LOJ 4962](https://loj.ac/p/4962) · [oj.uz EGOI24\_circlepassing](https://oj.uz/problem/view/EGOI24_circlepassing)
 D2 T2 | [Bike Parking / 车位分配 · Bikeparking](https://oj.uz/problems/source/egoi2024) | [洛谷 P10849](https://www.luogu.com.cn/problem/P10849) · [LOJ 4963](https://loj.ac/p/4963) · [oj.uz EGOI24\_bikeparking](https://oj.uz/problem/view/EGOI24_bikeparking)
 D2 T3 | [Light Bulbs](https://oj.uz/problems/source/egoi2024) | [洛谷 P10850](https://www.luogu.com.cn/problem/P10850) · [LOJ 4964](https://loj.ac/p/4964) · [oj.uz EGOI24\_lightbulbs](https://oj.uz/problem/view/EGOI24_lightbulbs)

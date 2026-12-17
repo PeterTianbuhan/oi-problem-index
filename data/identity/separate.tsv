@@ -1,0 +1,169 @@
+left_handle	right_handle	status	source	note
+bzoj:1545	ioi:2002/batch	different	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/1545.html	前者在混合树上求最少工作日，后者按固定顺序分批并最小化总费用。
+bzoj:1954	loj:10056	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/1954.html	两页样例均从一编号，但 BZOJ 存档同时给出多组及从零编号的表述，不能确认实测输入是否一致。
+bzoj:2052	poj:1777	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/2052.html	编号和标题前缀相同，镜像没有正文，尚无法确认格式。
+bzoj:2598	ioi:2011/garden	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/2598.html	存档保留 count_routes 和 answer 接口说明，却另有标准输入样例。实际提交方式待核。
+bzoj:2621	luogu:P3052	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/2621.html	样例只给最少趟数，但存档的输出格式还要求列出方案。
+bzoj:2621	usaco:129	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/2621.html	页面保留原题的每趟安排要求，样例却只给最少趟数，实际评测版本尚待确认。
+bzoj:3089	dmoj:coci09c4p4	different	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/3089.html	同名 Ograda，前者最少保留若干矩形并保持轮廓，后者用固定宽度的滚筒漆木板。
+bzoj:3204	luogu:P4841	different	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/3204.html	山东省选题维护网格并查询连通块数，集训队题对有标号连通图计数。
+bzoj:3247	ioi:2013/wombats	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/3247.html	ioi2013 · wombats · 存档只有标题，尚不能区分原接口和标准输入输出版。
+bzoj:3248	ioi:2013/robots	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/3248.html	存档没有题面，无法确定是否是标准输入输出版。
+bzoj:3354	ioi:2009/hiring	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/3354.html	ioi2009 · Hiring · 存档样例只给招聘人数，原题另需输出人员编号，存档图片中的要求待核。
+bzoj:3535	bzoj:3540	different	https://usaco.org/index.php?page=viewproblem2&cpid=436	USACO 2014-open · Gold 多种牛，要求至少 K 个品种等量。Silver 两种牛，允许部分白牛改色。
+bzoj:3551	luogu:P7834	different	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/3551.html	强制在线版的解码规则有差异，洛谷对点号和排名另取模并加一。
+bzoj:3825	bzoj:3892	different	https://usaco.org/index.php?page=viewproblem2&cpid=495	USACO 2014-12 · Gold 动态更新检查点，并查询区间的最短路程。Silver 一次行程至多跳过 K 个检查点。
+bzoj:3826	bzoj:3893	different	https://usaco.org/index.php?page=viewproblem2&cpid=496	USACO 2014-12 · Gold 求避免追赶所需的最少车道数。Silver 求规定时间后的牛群数。
+bzoj:3851	luogu:P16188	different	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/3851.html	前者统计符合条件的子序列，后者是浙江省选的 2048 提交答案题。
+bzoj:3940	bzoj:3942	different	https://usaco.org/index.php?page=viewproblem2&cpid=533	USACO 2015-02 · Gold 同时删除多个模式串，总长上限十万。Silver 单模式串，长度上限与主串相同，未限制为一百。
+bzoj:4093	bzoj:4097	different	https://usaco.org/index.php?page=viewproblem2&cpid=364	USACO 2013-12 · Gold 允许两万座农场，航线经过给定枢纽。Silver 至多二百座农场，前 K 个为枢纽。
+bzoj:4099	bzoj:4101	different	https://usaco.org/index.php?page=viewproblem2&cpid=554	USACO 2015-open · Gold 计算所有不能逃出的区间总长。Silver 给定起点，求阻止逃脱需要增补的最小大小。
+bzoj:4108	icpc-wf:2015/C	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/4108.html	供餐题的存档对测试组数明确表示存疑。
+bzoj:4112	icpc-wf:2015/G	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/4112.html	存档只有征集译文的提示，无法确认输入输出。
+bzoj:4115	icpc-wf:2015/J	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/4115.html	题面残缺，没有保留输入输出及示例。
+bzoj:4118	icpc-wf:2015/M	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/4118.html	存档没有输入输出和样例。
+bzoj:4409	bzoj:4412	different	https://usaco.org/index.php?page=viewproblem2&cpid=626	USACO 2016-02 · Platinum 最多七个入口，距离线性计费，房间上限一千。Gold 每格最终一头牛，平方代价，房间上限十万。
+bzoj:4450	luogu:P6975	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/4450.html	Neerc2015 · Cactus Jubilee · 缺少可核验的仙人掌题面与样例。
+bzoj:4509	bzoj:4525	different	https://usaco.org/index.php?page=viewproblem2&cpid=597	USACO 2016-01 · Gold 一次连锁爆炸，求最小初始半径。Silver 指定 K 头牛同时攻击，求最小半径。
+bzoj:4744	bzoj:4749	different	https://usaco.org/index.php?page=viewproblem2&cpid=669	USACO 2016-12 · Gold 统一发射功率，求全体连通的最小代价。Silver 给定各自功率，求单点可到达的最多牛数。
+bzoj:4779	bzoj:4782	different	https://usaco.org/index.php?page=viewproblem2&cpid=741	USACO 2017-open · Gold 求能区分两个群体的最短连续片段。Silver 求能区分两个群体的位置三元组数量。
+bzoj:4989	bzoj:4992	different	https://usaco.org/index.php?page=viewproblem2&cpid=720	USACO 2017-02 · Platinum 环形移动排列以减少交叉，规模十万。Gold 网格行走，每三步额外付费。
+bzoj:4989	bzoj:4995	different	https://usaco.org/index.php?page=viewproblem2&cpid=720	USACO 2017-02 · Platinum 环形移动排列以减少交叉，规模十万。Silver 按到达时间安排过路，题面存档的输入输出与该组第一题吻合。
+bzoj:4990	bzoj:4993	different	https://usaco.org/index.php?page=viewproblem2&cpid=721	USACO 2017-02 · Platinum 不交叉匹配，长度上限十万。Gold 不交叉匹配，长度上限一千。
+bzoj:4990	bzoj:4996	different	https://usaco.org/index.php?page=viewproblem2&cpid=721	USACO 2017-02 · Platinum 不交叉匹配，长度上限十万。Silver 连续信号灯修复，题面存档的输入输出与该组第二题吻合。
+bzoj:4991	bzoj:4994	different	https://usaco.org/index.php?page=viewproblem2&cpid=722	USACO 2017-02 · Platinum 统计不友好的交叉对，带编号差限制。Gold 每个编号出现两次，统计交错对。
+bzoj:4991	bzoj:4997	different	https://usaco.org/index.php?page=viewproblem2&cpid=722	USACO 2017-02 · Platinum 统计不友好的交叉对，带编号差限制。Silver 围栏阻断的牧场，统计无法互通的牛对。
+bzoj:4992	bzoj:4995	different	https://usaco.org/index.php?page=viewproblem2&cpid=717	USACO 2017-02 · Gold 网格行走，每三步额外付费。Silver 按到达时间安排过路，题面存档的输入输出与该组第一题吻合。
+bzoj:4993	bzoj:4996	different	https://usaco.org/index.php?page=viewproblem2&cpid=718	USACO 2017-02 · Gold 不交叉匹配，长度上限一千。Silver 连续信号灯修复，题面存档的输入输出与该组第二题吻合。
+bzoj:4994	bzoj:4997	different	https://usaco.org/index.php?page=viewproblem2&cpid=719	USACO 2017-02 · Gold 每个编号出现两次，统计交错对。Silver 围栏阻断的牧场，统计无法互通的牛对。
+bzoj:5186	bzoj:5189	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/5189.html	Cow at Large 的另一份记录缺题面，不能根据相邻编号推断组别。
+bzoj:5188	usaco:788	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/5188.html	存档无题面，不能确定是否为小数据的银组版本。
+bzoj:5188	usaco:789	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/5188.html	存档无题面，不能确定是否为大数据的金组版本。
+bzoj:5277	bzoj:5278	different	https://usaco.org/index.php?page=viewproblem2&cpid=840	USACO 2018-open · Platinum 模拟双向排序的工作量计数器。Gold 求双向冒泡的轮数。
+bzoj:5370	luogu:P5370	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/5370.html	Pkusc2018 · 主斗地 · 存档未保留可核对的题面和样例。
+bzoj:5468	luogu:P5645	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/5468.html	PKUWC2018 · 斗地主 · 存档引用编号 PDF，尚未确认计分规则。
+ch:1101	ch:1102	different	https://github.com/WHZStudio/ACAG-Code	作者的目录并列两题号，分别为枚举出站方案和统计方案总数。
+dmoj:apio07p3	uoj:5	different	https://dmoj.ca/problem/apio07p3	环形动物园安排与字符串前后缀计数是两项不同的任务。
+dmoj:coci06c3p1	dmoj:coci09c3p5	different	https://hsin.hr/coci/archive/2006_2007/contest3_tasks.pdf	同名 Patuljci，早期题选出帽子上数字之和为一百的七人，后者查询区间颜色。
+dmoj:coci09c3p3	dmoj:coci11c1p5	different	https://hsin.hr/coci/archive/2011_2012/contest1_tasks.pdf	同名 Sort，前者按出现频率排列输入，后者统计递减段反转的次数。
+dmoj:coci09c4p4	dmoj:coci11c4p4	different	https://hsin.hr/coci/archive/2011_2012/contest4_tasks.pdf	同名 Ograda，前者计算未刷到的面积与涂刷次数，后者重排木板并输出方案。
+google:kickstart/2018/round_d/candies	google:kickstart/2020/round_c/candies	different	https://github.com/google/coding-competitions-archive/blob/87385db7dbd81b281225412b8ad496334536d016/kickstart/2018/round_d/candies/statement.pdf	同名不同题，2018 年求满足限制的区间，2020 年有修改和交替加权查询。
+ioi:2007/aliens	ioi:2016/aliens	different	https://stats.ioinformatics.org/tasks/2007/aliens	前者为与评测器交互的定位任务，后者为拍照覆盖问题。
+loj:10068	loj:10076	different	https://loj.ac/p/10068	秘密的牛奶运输求连接所有销售点的次小生成树，Roadblocks 求严格次短路。四点样例和答案相同。
+loj:10113	loj:10125	different	https://ybt.ssoier.cn/problem_show.php?pid=1535	数列操作先读入初始数组，用 0 查询。区间和从全零开始，用 1 查询。
+loj:10115	luogu:P1047	different	https://loj.ac/p/10115	前者支持区间种树和统计，后者统计删除若干区间后剩余的树。
+loj:10164	loj:10166	different	https://loj.ac/p/10164	分别统计各位不降的整数和数位和满足取模条件的整数。
+loj:10202	luogu:P1833	different	https://loj.ac/p/10202	一本通题源为 Equations，求方程解数。另一题为赏花时间安排。
+loj:3308	loj:4822	different	https://loj.ac/p/3308	分别来自联合省选 2020 B 卷与 2025 年，题名相同，给出的计算任务与约束不同。
+luogu:B4284	luogu:B4290	different	https://www.luogu.com.cn/problem/B4284	同届同名，前者输入两种互质面值，后者输入 N 种。
+luogu:P1004	luogu:P2774	different	https://www.luogu.com.cn/problem/P1004	从方格中走两次取数与选取不相邻格子的条件不同。
+luogu:P1004	luogu:P7074	different	https://www.luogu.com.cn/problem/P1004	两次向右向下取数与一次允许向上移动的路径规则不同。
+luogu:P1020	luogu:P1158	different	https://www.luogu.com.cn/problem/P1020	前者分析按高度拦截的序列，后者为两套拦截系统选择半径。
+luogu:P1036	luogu:P15800	different	https://www.luogu.com.cn/problem/P1036	NOIP 2002 选数要求选取指定个数使和为质数，另一题的选法和目标不同。
+luogu:P10476	bzoj:3075	different	https://www.luogu.com.cn/problem/P10476	两题都叫 Necklace，一题比较项链在旋转下是否相同，另一题要求删除字符避免目标串。
+luogu:P1120	luogu:P11229	different	https://www.luogu.com.cn/problem/P1120	前者拼回等长木棍，后者用木棍拼数。
+luogu:P11344	loj:4285	different	https://www.luogu.com.cn/problem/P11344	2023 R1 的圆桌交互题与 2021 R2 的会议室不是同一任务。
+luogu:P1250	luogu:P9755	different	https://www.luogu.com.cn/problem/P1250	区间至少种几棵与按时完成树木生长任务的约束不同。
+luogu:P1441	luogu:P2347	different	https://www.luogu.com.cn/problem/P1441	前者允许先删砝码，后者按六种给定面值统计可称重量。
+luogu:P2774	luogu:P7074	different	https://www.luogu.com.cn/problem/P2774	不相邻点集与单条路径是不同的选择条件。
+luogu:P6604	loj:6057	different	https://www.luogu.com.cn/problem/P6604	同名加强版，洛谷取异或和，LibreOJ 求和后取模，输入生成规则也不同。
+poj:1442	ioi:2006/blackbox	different	http://poj.org/problem?id=1442	同名 Black Box 的动态第 k 小问题与 IOI 2006 的交互任务分开。
+poj:1915	uva:439	different	http://poj.org/problem?id=1915	棋盘尺寸、坐标表示和输入方式不同。
+poj:1961	uva:1371	different	https://onlinejudge.org/external/13/1371.pdf	前者求各前缀的重复次数，后者求使给定串为近似周期的最小编辑距离上限。
+poj:2376	poj:3171	different	http://poj.org/problem?id=2376	同名 Cleaning Shifts 分别求最少区间数与最小雇佣费用。
+poj:2676	poj:3074	different	http://poj.org/problem?id=2676	两道都是数独，前者给出组数并分行，后者每盘一行并以 end 结束。
+poj:3076	poj:2676	different	http://poj.org/problem?id=3076	分别为十六阶和九阶数独。
+poj:3076	poj:3074	different	http://poj.org/problem?id=3076	分别为十六阶和九阶数独。
+poj:3417	poj:3694	different	http://poj.org/problem?id=3417	前者要求删除一条树边与一条非树边，后者要求逐次加边后统计桥。
+poj:3974	ioi:2000/palin	different	http://poj.org/problem?id=3974	最长回文子串与将序列补成回文所需的最少插入数分开。
+qoj:4141	qoj:4143	hold	https://qoj.ac/problem/4141	同为山东 2012 体育课，第一轮第二天和第二轮第一天分别列号，区间操作描述相同，样例操作数和答案有冲突，暂不归并。
+qoj:415	qoj:4155	different	https://qoj.ac/problem/4155	QOJ 415 是王的象棋世界。QOJ 4155 是山东省选的消防。
+tioj:1739	dmoj:apio14p3	different	https://tioj.ck.tp.edu.tw/problems/1739	2008 年的 Beads 按次序查询交换器，2014 年的 Beads and Wires 为另一题。
+usaco:1011	usaco:1015	different	https://usaco.org/index.php?page=viewproblem2&cpid=1011	USACO 2020-02 · 铜组求面积最大值，银组求所有符合条件的三角形的面积之和。
+usaco:1019	usaco:1020	different	https://usaco.org/index.php?page=viewproblem2&cpid=1019	USACO 2020-02 · 金组逐个判断能否分割成恰好 K 长的路径，铂金组要求最长的路径长度下界。
+usaco:102	usaco:894	different	https://usaco.org/index.php?page=viewproblem2&cpid=102	Grass Planting · 前者要进行树上路径更新并查询一条边，后者求需要几种草。
+usaco:1037	usaco:1356	different	https://usaco.org/index.php?page=viewproblem2&cpid=1037	Cowntact Tracing · 前者有带时间的接触记录，后者给出树形的接触关系和结束时的状态。
+usaco:1043	usaco:1045	different	https://usaco.org/index.php?page=viewproblem2&cpid=1043	USACO 2020-open · 金组把所有可能的周期去重求和，铂金组对每个排列的周期求积。
+usaco:1059	usaco:1135	different	https://usaco.org/index.php?page=viewproblem2&cpid=1059	Do You Know Your ABCs? · 前者给出七个数并还原唯一解，后者只给出一部分数，要求统计可能的三元组。
+usaco:1061	usaco:1064	different	https://usaco.org/index.php?page=viewproblem2&cpid=1061	USACO 2020-12 · 铜组输出每头牛吃到的草量，银组按阻挡关系统计直接和间接责任。
+usaco:1107	usaco:1111	different	https://usaco.org/index.php?page=viewproblem2&cpid=1107	USACO 2021-02 · 铜组根据生肖和关系推算年龄差，银组要规划时间旅行。
+usaco:1108	usaco:1110	different	https://usaco.org/index.php?page=viewproblem2&cpid=1108	USACO 2021-02 · 铜组统计舒适牛，银组求为消除舒适牛还得添加的最少数量。
+usaco:1162	usaco:1166	different	https://usaco.org/index.php?page=viewproblem2&cpid=1162	USACO 2021-12 · 一份输入给定排列，另一份对所有可能的排列求和取模。
+usaco:1181	usaco:1185	different	https://usaco.org/index.php?page=viewproblem2&cpid=1181	USACO 2022-01 · 铜组使各项相同并最小化花费，金组在给定各项上限时统计可行输入数。
+usaco:1203	usaco:1213	different	https://usaco.org/index.php?page=viewproblem2&cpid=1203	USACO 2022-02 · 铜组只能合并相邻项，铂金组允许拆分并有多次询问。
+usaco:1209	usaco:1206	different	https://usaco.org/index.php?page=viewproblem2&cpid=1209	USACO 2022-02 · 金组给出品种组合并统计分配方案，银组为每头牛求可得的最优礼物。
+usaco:1227	usaco:1541	different	https://usaco.org/index.php?page=viewproblem2&cpid=1227	Photoshoot · 前者求最少反转次数，后者求每次修改后照片的最大吸引力。
+usaco:124	usaco:245	different	https://usaco.org/index.php?page=viewproblem2&cpid=124	Tractor · 前者问到达原点至少要清理多少个草捆，后者问能到达一半区域所需的最小动力。
+usaco:1281	usaco:1278	different	https://usaco.org/index.php?page=viewproblem2&cpid=1281	USACO 2023-01 · 金组输出多次替换后的一段子串，银组求转换字符串的最少按键数。
+usaco:1283	usaco:1280	different	https://usaco.org/index.php?page=viewproblem2&cpid=1283	USACO 2023-01 · 金组统计最优路线数，银组要求构造一条。
+usaco:1299	usaco:1308	different	https://usaco.org/index.php?page=viewproblem2&cpid=1299	USACO 2023-02 · 铜组统计在给定天数内吃掉的草捆，铂金组动态维护吃草日期之和。
+usaco:1330	usaco:1328	different	https://usaco.org/index.php?page=viewproblem2&cpid=1330	USACO 2023-open · 金组求达到最大值所需的最小删除代价，银组求所有子串的函数和。
+usaco:1330	usaco:1332	different	https://usaco.org/index.php?page=viewproblem2&cpid=1330	USACO 2023-open · 金组考虑删除代价，铂金组支持改字符并计算所有子串的函数和。
+usaco:1378	usaco:1374	different	https://usaco.org/index.php?page=viewproblem2&cpid=1378	USACO 2024-01 · 金组统计可行序列数，银组要求字典序最小的构造。
+usaco:1396	usaco:1402	different	https://usaco.org/index.php?page=viewproblem2&cpid=1396	USACO 2024-02 · 铜组给定方向和时长并求最终剩余量，金组要求逐分钟输出剩余量。
+usaco:1445	usaco:1453	different	https://usaco.org/index.php?page=viewproblem2&cpid=1445	USACO 2024-12 · 铜组找出一次出错下可能的叫声，铂金组要求以最小花费得到给定数量的叫声。
+usaco:1469	usaco:1470	different	https://usaco.org/index.php?page=viewproblem2&cpid=1469	USACO 2025-01 · 铜组按被检查的牛数输出操作数的分布，银组求所有操作中被检查的牛数之和。
+usaco:1546	usaco:1591	different	https://usaco.org/index.php?page=viewproblem2&cpid=1546	Milk Buckets · 前者在合并桶前选择交换方案，后者要维护修改并回答水池里有多少牛奶。
+usaco:246	usaco:361	different	https://usaco.org/index.php?page=viewproblem2&cpid=246	Milk Scheduling · 前者给出挤奶顺序约束并最小化总时间，后者给出截止时间并最大化产奶量。
+usaco:280	usaco:285	different	https://usaco.org/index.php?page=viewproblem2&cpid=280	USACO 2013-open · 一份要覆盖互斥的牛并最小化照片数，另一份由若干张照片反推斑点牛的最大数量。
+usaco:413	usaco:416	different	https://usaco.org/index.php?page=viewproblem2&cpid=413	USACO 2014-03 · 一份在数轴上选点，另一份在方格中计算菱形覆盖。
+usaco:413	usaco:418	different	https://usaco.org/index.php?page=viewproblem2&cpid=413	USACO 2014-03 · 一维草堆和二维散点的距离、选址及输入都不同。
+usaco:418	usaco:416	different	https://usaco.org/index.php?page=viewproblem2&cpid=418	USACO 2014-03 · 金组输入稀疏草堆坐标，允许半格选址。银组输入方阵且只能选格心。
+usaco:430	usaco:435	different	https://usaco.org/index.php?page=viewproblem2&cpid=430	USACO 2014-open · 铜组要求恰有一位与其余数字不同，银组要求某个数字至少占一半。
+usaco:431	usaco:433	different	https://usaco.org/index.php?page=viewproblem2&cpid=431	USACO 2014-open · 铜组按实际品种统计，银组允许把白牛涂色。
+usaco:431	usaco:436	different	https://usaco.org/index.php?page=viewproblem2&cpid=431	USACO 2014-open · 铜组只分两类且允许全部同类，金组需要至少 K 个品种等量。
+usaco:489	usaco:493	different	https://usaco.org/index.php?page=viewproblem2&cpid=489	Cow Jog 铜组只读位置和速度，银组还给定结束时刻。
+usaco:489	usaco:496	different	https://usaco.org/index.php?page=viewproblem2&cpid=489	Cow Jog 铜组统计最终分组，金组允许分车道行走。
+usaco:507	usaco:512	different	https://usaco.org/index.php?page=viewproblem2&cpid=507	USACO 2015-01 · 前者只能购买一条路线，后者可以换乘，还要求费用最低时的最少航段数。
+usaco:526	usaco:529	different	https://usaco.org/index.php?page=viewproblem2&cpid=526	单模式串的上限在铜组为一百，在银组可达主串长度。
+usaco:547	usaco:550	different	https://usaco.org/index.php?page=viewproblem2&cpid=547	USACO 2015-open · 铜组统计不能逃脱的区间总长，银组给定起点并求最小加固量。
+usaco:548	usaco:553	different	https://usaco.org/index.php?page=viewproblem2&cpid=548	USACO 2015-open · 铜组统计不同回文串，金组统计路径，同串的不同走法分别计数。
+usaco:577	usaco:573	different	https://usaco.org/index.php?page=viewproblem2&cpid=577	铂金组可选任意分界，金组固定为前后各半。
+usaco:578	usaco:1189	different	https://usaco.org/index.php?page=viewproblem2&cpid=578	Counting Haybales · 前者支持区间操作，后者统计满足条件的草堆摆放方案。
+usaco:578	usaco:666	different	https://usaco.org/index.php?page=viewproblem2&cpid=578	Counting Haybales · 前者支持区间加和最小值、和查询，后者对静态坐标作区间计数。
+usaco:591	usaco:696	different	https://usaco.org/index.php?page=viewproblem2&cpid=591	Promotion Counting · 前者由赛前赛后人数计算各档晋级人数，后者在公司层级树上为每头牛统计表现更好的下属。
+usaco:592	usaco:594	different	https://usaco.org/index.php?page=viewproblem2&cpid=592	USACO 2016-01 · 铜组从一个草堆引发连锁爆炸，银组用 K 头牛直接覆盖全部草堆。
+usaco:592	usaco:597	different	https://usaco.org/index.php?page=viewproblem2&cpid=592	USACO 2016-01 · 铜组最大化连锁引爆的数量，金组求引爆全部的最小初始威力。
+usaco:593	usaco:601	different	https://usaco.org/index.php?page=viewproblem2&cpid=593	USACO 2016-01 · 铜组问同一格再次被割到的时间差，铂金组统计满足时间间隔的垂直相交次数。
+usaco:599	usaco:602	different	https://usaco.org/index.php?page=viewproblem2&cpid=599	金组先顺时针走到能定位，铂金组求使最坏绕行最小的策略。
+usaco:615	usaco:620	different	https://usaco.org/index.php?page=viewproblem2&cpid=615	USACO 2016-02 · 一份求不超过桶容量的最大装入量，另一份在限定操作次数内最小化与目标的差。
+usaco:616	usaco:1255	different	https://usaco.org/index.php?page=viewproblem2&cpid=616	Circular Barn · 前者选择一个入口，后者是环形房间中的取牛博弈。
+usaco:616	usaco:618	different	https://usaco.org/index.php?page=viewproblem2&cpid=616	USACO 2016-02 · 铜组选入口使路程最短，银组重排已有的牛并最小化距离平方和。
+usaco:616	usaco:621	different	https://usaco.org/index.php?page=viewproblem2&cpid=616	USACO 2016-02 · 铜组选入口使路程最短，金组把原有的牛分配到各房并按距离平方收费。
+usaco:618	usaco:1255	different	https://usaco.org/index.php?page=viewproblem2&cpid=618	Circular Barn · 前者重排各个房间的牛，后者求环形房间中博弈的胜者。
+usaco:618	usaco:621	different	https://usaco.org/index.php?page=viewproblem2&cpid=618	Circular Barn 房间上限分别为一千和十万，保留两个组别。
+usaco:621	usaco:1255	different	https://usaco.org/index.php?page=viewproblem2&cpid=621	Circular Barn · 前者按距离平方计消耗，后者求环形房间中博弈的胜者。
+usaco:626	usaco:1255	different	https://usaco.org/index.php?page=viewproblem2&cpid=626	Circular Barn · 前者选择 K 个入口，后者求环形房间中博弈的胜者。
+usaco:626	usaco:618	different	https://usaco.org/index.php?page=viewproblem2&cpid=626	USACO 2016-02 · 铂金组选 K 个入口，银组给出各房现有的牛并按距离平方计费。
+usaco:640	usaco:649	different	https://usaco.org/index.php?page=viewproblem2&cpid=640	USACO 2016-open · 铜组识别两块可平移的碎片，铂金组统计三块彩色碎片的组合。
+usaco:663	usaco:1067	different	https://usaco.org/index.php?page=viewproblem2&cpid=663	Square Pasture · 前者找能覆盖两个矩形的最小正方形，后者统计能用正方形围住的不同牛群。
+usaco:666	usaco:1189	different	https://usaco.org/index.php?page=viewproblem2&cpid=666	Counting Haybales · 前者对静态坐标作区间计数，后者对草堆摆放方案计数取模。
+usaco:688	usaco:691	different	https://usaco.org/index.php?page=viewproblem2&cpid=688	USACO 2017-01 · 铜组推断手势编码与胜场，银组已知手势并允许一次换手。
+usaco:688	usaco:694	different	https://usaco.org/index.php?page=viewproblem2&cpid=688	USACO 2017-01 · 铜组推断手势编码与胜场，金组选最多改变 K 次手势的策略。
+usaco:711	usaco:714	different	https://usaco.org/index.php?page=viewproblem2&cpid=711	USACO 2017-02 · 铜组统计目击记录中的过路次数，银组求鸡与牛的最大配对数。
+usaco:711	usaco:717	different	https://usaco.org/index.php?page=viewproblem2&cpid=711	USACO 2017-02 · 铜组统计目击记录中的过路次数，金组求按周期付费的网格最短路。
+usaco:711	usaco:720	different	https://usaco.org/index.php?page=viewproblem2&cpid=711	USACO 2017-02 · 铜组统计过路次数，铂金组循环移动一侧的排列以减少交叉。
+usaco:712	usaco:715	different	https://usaco.org/index.php?page=viewproblem2&cpid=712	USACO 2017-02 · 铜组统计圆上的弦交叉数，银组最少修理连续区间中的故障信号灯。
+usaco:712	usaco:718	different	https://usaco.org/index.php?page=viewproblem2&cpid=712	USACO 2017-02 · 铜组统计圆上的弦交叉数，金组求不相交的斑马线最多条数。
+usaco:712	usaco:721	different	https://usaco.org/index.php?page=viewproblem2&cpid=712	USACO 2017-02 · 铜组统计圆上的弦交叉数，铂金组求满足品种限制的最多不相交连线。
+usaco:713	usaco:716	different	https://usaco.org/index.php?page=viewproblem2&cpid=713	USACO 2017-02 · 铜组求排队最早结束时间，银组统计必须过马路才能见面的牛对。
+usaco:713	usaco:719	different	https://usaco.org/index.php?page=viewproblem2&cpid=713	USACO 2017-02 · 铜组求排队最早结束时间，金组统计圆上相交的路径对。
+usaco:713	usaco:722	different	https://usaco.org/index.php?page=viewproblem2&cpid=713	USACO 2017-02 · 铜组求排队最早结束时间，铂金组统计品种不友好的相交对。
+usaco:736	usaco:741	different	https://usaco.org/index.php?page=viewproblem2&cpid=736	USACO 2017-open · 铜组统计有区分力的单个位点，金组要求最短连续基因片段。
+usaco:738	usaco:1161	different	https://usaco.org/index.php?page=viewproblem2&cpid=738	Paired Up · 前者结对挤奶并最小化耗时，后者优化极大匹配中落单牛的总权值。
+usaco:738	usaco:1165	different	https://usaco.org/index.php?page=viewproblem2&cpid=738	Paired Up · 前者结对挤奶并最小化耗时，后者在两种牛间作极大匹配并优化落单牛的总权值。
+usaco:760	usaco:764	different	https://usaco.org/index.php?page=viewproblem2&cpid=760	USACO 2017-12 · 铜组倒推三次重排前的序列，银组统计重排任意多次仍有牛的位置。
+usaco:790	bzoj:5189	hold	https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/JudgeOnline/5189.html	同届 Cow at Large 金组只求一个起点，存档无法确认是否为此版。
+usaco:790	usaco:793	different	https://usaco.org/index.php?page=viewproblem2&cpid=790	Cow at Large 金组给定起点，铂金组对所有起点作答。
+usaco:807	usaco:812	different	https://usaco.org/index.php?page=viewproblem2&cpid=807	USACO 2018-02 · 铜组给定两个传送端点处理一次运输，银组为多次运输共同选择一个端点。
+usaco:809	usaco:815	different	https://usaco.org/index.php?page=viewproblem2&cpid=809	USACO 2018-02 · 铜组找可能的最少和最多出逃次数，金组针对每个给定次数求最少修改数。
+usaco:813	usaco:811	different	https://usaco.org/index.php?page=viewproblem2&cpid=813	USACO 2018-02 · 金组逐双判断能否通过，银组允许中途换靴，求最少弃靴数。
+usaco:832	usaco:838	different	https://usaco.org/index.php?page=viewproblem2&cpid=832	USACO 2018-open · 铜组求一号牛最早可排到的位置，金组求尽量多满足观测记录的最优排列。
+usaco:837	usaco:834	different	https://usaco.org/index.php?page=viewproblem2&cpid=837	USACO 2018-open · 金组的冒泡循环含正反两个方向的扫描，银组只有正向扫描。
+usaco:840	usaco:834	different	https://usaco.org/index.php?page=viewproblem2&cpid=840	USACO 2018-open · 铂金组统计递归分区的工作量，银组统计冒泡排序的循环次数。
+usaco:89	usaco:229	different	https://usaco.org/index.php?page=viewproblem2&cpid=89	Cow Lineup · 分别求包含所有品种的最短区间，以及删除若干品种后最长的同种连续段。
+usaco:916	usaco:920	different	https://usaco.org/index.php?page=viewproblem2&cpid=916	USACO 2019-02 · 铜组构造草种分配方案，银组给出同类和异类限制并计数。
+usaco:95	usaco:97	different	https://usaco.org/index.php?page=viewproblem2&cpid=95	铜组每张照片至多有一头牛主动移动，编号为 1 至 N。银组可有多头移动，编号可达十亿。
+usaco:988	usaco:1227	different	https://usaco.org/index.php?page=viewproblem2&cpid=988	Photoshoot · 前者由相邻和恢复排列，后者求最少反转次数。
+usaco:988	usaco:1541	different	https://usaco.org/index.php?page=viewproblem2&cpid=988	Photoshoot · 前者由相邻和恢复排列，后者求每次修改后照片的最大吸引力。
+ybt:1667	loj:10245	hold	https://ybt.ssoier.cn/problem_show.php?pid=1667	巧克力棒两版要求处理十轮。相同的十轮输入在配套站只有九行样例输出，尚无法据此核实。

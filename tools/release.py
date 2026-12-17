@@ -13,6 +13,7 @@ from contextlib import contextmanager
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import index
+from tools import maintain, targets
 
 
 def sha256(path):
@@ -39,13 +40,42 @@ def export(db, path):
     return count
 
 
-def package(folder, core):
+def export_map(db, dest):
+    """One handle per line. Split PIDs have one row per possible destination."""
+    with compressed(dest) as out:
+        out.write(b"reference\tpid\tstatus\n")
+        for h, pid in db.execute("SELECT handle,pid FROM catalog ORDER BY handle"):
+            out.write(f"{h}\t{pid}\tcurrent\n".encode("utf-8"))
+        for h, pid, status in db.execute("""
+                SELECT requested,pid,CASE WHEN requested=pid THEN 'current'
+                    WHEN EXISTS (SELECT 1 FROM redirect r WHERE r.old_pid=requested AND r.pid!=v.pid)
+                    THEN 'split' ELSE 'merged' END
+                FROM resolved v ORDER BY requested,pid"""):
+            out.write(f"{h}\t{pid}\t{status}\n".encode("utf-8"))
+
+
+def package(folder, core, metadata):
     name = "oi-core" if core else "oi"
     path = folder / (name + ".sqlite")
     counts = index.build(path, core=core)
     db = sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)
     db.row_factory = sqlite3.Row
     try:
+        seal = maintain.verify_seal(db)
+        if core:
+            if metadata["checkpoint"] != seal:
+                raise ValueError("inconsistent identity checkpoints")
+        else:
+            metadata["checkpoint"] = seal
+            metadata["review"] = maintain.review(db)
+            export_map(db, folder / "identifiers.tsv.gz")
+            selected = targets.reconcile(db)
+            metadata["selection"] = selected["summary"]
+            if len(selected["items"]) != counts["targets"]:
+                raise ValueError("target export incomplete")
+            with compressed(folder / "targets.jsonl.gz") as out:
+                for item in selected["items"]:
+                    out.write((json.dumps(item, ensure_ascii=False, separators=(",", ":")) + "\n").encode())
         with compressed(folder / (name + ".sqlite.gz")) as out, path.open("rb") as source:
             shutil.copyfileobj(source, out)
         if export(db, folder / (name + ".jsonl.gz")) != counts["problem"]:
@@ -61,15 +91,20 @@ def main():
     dest.mkdir(exist_ok=True, parents=True)
     with tempfile.TemporaryDirectory(dir=dest.parent) as work:
         folder = Path(work)
+        metadata = {}
         manifest = {
-            "format": 1,
-            "oi": package(folder, False),
-            "oi-core": package(folder, True),
+            "format": 2,
+            "oi": package(folder, False, metadata),
+            "oi-core": package(folder, True, metadata),
+            **metadata,
             "source_sha256": {p.relative_to(index.ROOT).as_posix(): sha256(p)
                               for p in sorted(index.BASE.glob("*/*.tsv"))},
             "attribution": "See SOURCES.md. oi includes OI Wiki and CP-Algorithms CC BY-SA 4.0 references. "
                            "oi-core omits both reference tables. Underlying works retain their own terms.",
         }
+        for key in manifest["oi"]:
+            if key not in {"citation", "oi_wiki", "cp_algorithms"} and manifest["oi"][key] != manifest["oi-core"][key]:
+                raise ValueError("registry mismatch between editions: " + key)
         for name in ("SOURCES.md", "LICENSES/CC0-1.0.txt", "LICENSES/CC-BY-SA-4.0.txt"):
             shutil.copyfile(index.ROOT / name, folder / Path(name).name)
         (folder / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")

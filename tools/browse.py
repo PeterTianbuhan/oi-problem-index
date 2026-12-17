@@ -20,7 +20,11 @@ SERIES = [
     ("USACO", r"USACO \d{4}.*"),
     ("联合省选", r"联合省选 \d{4}.*"),
     ("JOISC", r"JOISC \d{4}|JOI 2026 Final"),
-    ("JOI", r"JOI \d{4} (?:Open|Final)"),
+    ("JOI", r"JOI \d{4} (?:Open|Final|Semifinal)"),
+    ("CCO", r"CCO \d{4}"),
+    ("NOISG", r"NOISG \d{4} Final"),
+    ("CCC", r"CCC \d{4} (?:Junior|Senior)"),
+    ("COCI", r"COCI \d{4}/\d{4} #\d+"),
     ("JOIG", r"JOIG(?:ST)? \d{4}.*"),
     ("HKOI", r"HKOI \d{4} .*"),
     ("GESP", r"GESP \d{4}-\d{2} .*"),
@@ -37,7 +41,9 @@ DISPLAY = {"luogu": "洛谷 ", "uoj": "UOJ ", "loj": "LOJ ", "bzoj": "BZOJ ", "u
            "ojuz": "oj.uz ", "dmoj": "DMOJ ", "ch": "CH ", "acwing": "AcWing ", "poj": "POJ ",
            "ioi": "IOI ", "noi": "NOI ", "noip": "NOIP ", "atcoder": "AtCoder ",
            "uva": "UVa ", "kattis": "Kattis ", "qoj": "QOJ ", "wzoi": "温中 OI ",
-           "biko": "BIKO ", "timus": "Timus ", "bio": "BIO ", "hkoi": "HKOI "}
+           "noisg": "NOISG ", "ejoi": "eJOI ",
+           "biko": "BIKO ", "timus": "Timus ", "bio": "BIO ", "hkoi": "HKOI ",
+           "ybt": "一本通 ", "boi": "BOI ", "wcipeg": "PEG "}
 ORDER = list(DISPLAY)
 
 
@@ -72,9 +78,10 @@ def edition(db, name):
         sites = sorted(index.rows(db, "SELECT * FROM site WHERE id=?", r["id"]), key=order_site)
         titles = {s["handle"]: s["title"] for s in sites}
         title = label(titles[r["handle"]])
-        if name.startswith(("IOI ", "APIO ", "JOI", "ICPC ", "COCI ", "BalticOI ", "CEOI ",
+        if name.startswith(("IOI ", "APIO ", "JOI", "ICPC ", "COCI ", "CCC ", "CCO ", "NOISG ", "BalticOI ", "CEOI ",
                             "EGOI ", "eJOI ", "KTSC ")):
-            title = re.sub(r"^APIO '\d+ P\d+ - ", "", title)
+            title = re.sub(r"^(?:APIO|CCO|CCC) '\d+ [PJS]\d+ - ", "", title)
+            title = re.sub(r"^COCI '\d+ Contest \d+ #\d+ (?:- )?", "", title)
             cn = next((label(s["title"]) for s in sites if s["handle"].startswith(("luogu:", "loj:", "uoj:"))
                        and re.search("[一-龥]", label(s["title"]))), None)
             if cn and cn != title and cn.casefold().find(title.casefold()) < 0:

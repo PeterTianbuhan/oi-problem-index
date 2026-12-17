@@ -12,6 +12,9 @@ import tempfile
 import unicodedata
 from urllib.parse import parse_qsl, unquote, urlsplit
 
+import registry
+import selection
+
 ROOT = Path(__file__).resolve().parent
 BASE = ROOT / "data"
 DEFAULT_DB = ROOT / "dist" / "oi.sqlite"
@@ -118,7 +121,8 @@ def read_rows(folder, group, *, optional=(), core=False):
                         if not re.fullmatch(r"[A-Za-z0-9_-]+", row[2]):
                             raise ValueError("invalid task position")
                     if group == "variants" and row[2] not in ("strengthened", "simplified", "part-1", "part-2", "standard-io", "subtask",
-                                                              "modified-limits", "modified-grader"):
+                                                              "modified-limits", "modified-grader", "modified-input",
+                                                              "modified-output", "modified-format"):
                         raise ValueError("unknown variant relation")
                 except ValueError as exc:
                     raise ValueError(f"{path}:{lineno}: {exc}") from exc
@@ -157,8 +161,13 @@ def keys(handle):
         yield "lg" + n.casefold()
         yield "洛谷" + n.casefold()
         yield "luogu" + n.casefold()
-    elif site in {"cf", "loj", "uoj", "bzoj", "cses", "poj", "hdu", "acwing", "usaco", "uva", "spoj", "qoj"}:
+    elif site in {"cf", "loj", "uoj", "bzoj", "cses", "poj", "hdu", "acwing", "usaco", "uva", "spoj", "qoj", "ybt"}:
         yield site + n.casefold()
+        if site == "ybt":
+            yield "一本通" + n
+        if site == "poj":
+            yield "pku" + n.casefold()
+            yield "pku:" + n.casefold()
         if site == "cf":
             yield "codeforces" + n.casefold()
         if site == "loj":
@@ -192,6 +201,17 @@ def event_names(event):
                 yield match[0]
     if prefix.startswith("joisc"):
         yield "joist" + prefix[5:]
+    if re.fullmatch(r"balticoi\d{4}", prefix):
+        yield "boi" + prefix[-4:]
+    match = re.fullmatch(r"ccc(\d{4})(junior|senior)", prefix)
+    if match:
+        yield "ccc" + match[1] + match[2][0]
+        yield "ccc" + match[1][-2:] + match[2][0]
+    match = re.fullmatch(r"coci(\d{4})/(\d{4})#(\d+)", prefix)
+    if match:
+        yield prefix.replace("/", "-")
+        yield f"coci{match[1]}/{match[2][-2:]}#{match[3]}"
+        yield f"coci{match[1][-2:]}c{match[3]}"
     if prefix == "joi2026final":
         yield from ("joisc2026", "joist2026", "joifinal2026")
     if prefix == "joig2026final":
@@ -229,6 +249,24 @@ def event_keys(event, day, task):
     if task == "-":
         return
     for name in event_names(event):
+        if name.startswith("coci") and task.isdigit():
+            yield name + "p" + task
+        # The 2018 PDFs print letters. The organiser's web list displays B
+        # and C in the opposite order, which we retain as a separate reference.
+        if event == "eJOI 2018" and day in {"D1", "D2"} and task in {"1", "2", "3"}:
+            yield name + chr(ord("a") + 3 * (int(day[1:]) - 1) + int(task) - 1)
+        # Also accept the Canadian and Baltic archives' continuous
+        # numbering for known two-day, three-task papers.
+        if re.fullmatch(r"(?:CCO|BalticOI) \d{4}", event) and task.isdigit():
+            number = None
+            if (day in ("D1", "D2") and 1 <= int(task) <= 3 and
+                    (event.startswith("CCO ") or event >= "BalticOI 2013")):
+                number = 3 * (int(day[1:]) - 1) + int(task)
+                yield name + "t" + str(number)
+            elif day == "-" and 1 <= int(task) <= 6:
+                number = int(task)
+            if number is not None:
+                yield name + "p" + str(number)
         if day == "-":
             if event.startswith("yukicoder #") and task.isdigit() and 1 <= int(task) <= 26:
                 yield name + chr(96 + int(task))
@@ -291,6 +329,18 @@ def load_data(db, data=BASE, optional=(), *, core=False):
                 db.execute(f"INSERT INTO {table} VALUES ({','.join(['?'] * len(row))})", row)
             except sqlite3.IntegrityError as exc:
                 raise ValueError(f"conflict in {group}: {row[:4]}") from exc
+    # External numbering is qualified by its publisher. Never overwrite the
+    # official paper with a mirror's letter or a web directory's table order.
+    for publisher, event, loc, h in db.execute("""
+            SELECT work, section, locator, handle FROM citation
+            WHERE work IN ('LibreOJ 译题题号', 'eJOI 官网目录')"""):
+        prefix = "LOJ " if publisher == "LibreOJ 译题题号" else "官网目录 "
+        db.execute("INSERT OR IGNORE INTO lookup VALUES (?,?)",
+                   (normalize(prefix + event + loc), roots[h]))
+    # Existing third-party fixtures without an OPI registry remain local, unnumbered data.
+    if data.resolve() == BASE.resolve() or (data / "identity").exists():
+        registry.install(db, data / "identity", roots, check_url, verify_seed=data.resolve() == BASE.resolve())
+        selection.install(db, data / "scope", roots, check_url, required=data.resolve() == BASE.resolve())
     db.commit()
     if db.execute("PRAGMA integrity_check").fetchone()[0] != "ok" or db.execute("PRAGMA foreign_key_check").fetchone():
         raise ValueError("database integrity check failed")
@@ -309,6 +359,14 @@ def counts(db):
         "SELECT count(*) FROM citation WHERE work='AtCoder' AND section GLOB 'adt_*'").fetchone()[0]
     ret["cp_algorithms"] = db.execute("SELECT count(*) FROM citation WHERE work='CP-Algorithms'").fetchone()[0]
     ret["oi_wiki"] = db.execute("SELECT count(*) FROM citation WHERE work='OI Wiki'").fetchone()[0]
+    if registry.enabled(db):
+        ret["selected_sources"] = db.execute("SELECT count(*) FROM selected_source").fetchone()[0]
+        ret["selected_positions"] = db.execute("SELECT count(*) FROM source_position").fetchone()[0]
+        ret["targets"] = db.execute("SELECT count(*) FROM target").fetchone()[0]
+        ret["identity_holds"] = db.execute("SELECT count(*) FROM separation WHERE status='hold'").fetchone()[0]
+        ret["active_pids"] = db.execute("SELECT count(*) FROM identity").fetchone()[0]
+        ret["retired_pids"] = db.execute("SELECT count(DISTINCT old_pid) FROM redirect").fetchone()[0]
+        ret["decisions"] = db.execute("SELECT count(DISTINCT seq) FROM identity_change").fetchone()[0]
     return ret
 
 
@@ -323,8 +381,12 @@ def build(dest, data=BASE, optional=(), *, core=False):
                 raise ValueError("refusing to replace a non-database file")
         old = sqlite3.connect(dest.resolve().as_uri() + "?mode=ro", uri=True)
         try:
-            if {r[0] for r in old.execute("SELECT name FROM sqlite_master WHERE type='table'")} != {
-                    "site", "same", "variant", "citation", "lookup", "contest", "problem", "topic"}:
+            expected = {"site", "same", "variant", "citation", "lookup", "contest", "problem", "topic"}
+            if registry.enabled(old):
+                expected |= registry.TABLES
+                if old.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='selected_source'").fetchone():
+                    expected |= selection.TABLES
+            if {r[0] for r in old.execute("SELECT name FROM sqlite_master WHERE type='table'")} != expected:
                 raise ValueError("refusing to replace an unrelated database")
         finally:
             old.close()
@@ -343,13 +405,17 @@ def build(dest, data=BASE, optional=(), *, core=False):
 
 
 def rows(db, sql, param):
-    return [dict(r) for r in db.execute(sql, (param,))]
+    cursor = db.execute(sql, (param,))
+    fields = [col[0] for col in cursor.description]
+    return [dict(zip(fields, r)) for r in cursor]
 
 
 def entry(db, root):
     title = db.execute("SELECT title FROM problem WHERE id=?", (root,)).fetchone()[0]
     return {
         "id": root, "title": title,
+        **({**registry.describe(db, root), "selected_by": selection.reasons(db, root)}
+           if registry.enabled(db) else {}),
         "sites": rows(db, "SELECT handle,title,url FROM site WHERE id=? ORDER BY handle", root),
         "events": rows(db, "SELECT event,day,task,handle,source FROM appearances WHERE id=? ORDER BY event,day,task", root),
         "references": rows(db, "SELECT work,section,locator,handle,source FROM bibliography WHERE id=? ORDER BY work,section,locator", root),
@@ -371,6 +437,7 @@ def url_handle(text):
     host = (parsed.hostname or "").removeprefix("www.")
     path = parsed.path.rstrip("/")
     paths = {
+        "wcipeg.com": (r"/problem/([a-zA-Z0-9_]+)", "wcipeg:"),
         "luogu.com.cn": (r"/problem/([A-Za-z0-9_-]+)", "luogu:"),
         "loj.ac": (r"/(?:p|problem)/(\d+)", "loj:"),
         "uoj.ac": (r"/problem/(\d+)", "uoj:"),
@@ -464,7 +531,9 @@ def url_handle(text):
         ("usaco.org", "/index.php"): ("cpid", "usaco:"),
         ("onlinejudge.org", "/index.php"): ("problem", "uva-internal:"),
         ("uva.onlinejudge.org", "/index.php"): ("problem", "uva-internal:"),
+        ("ybt.ssoier.cn", "/problem_show.php"): ("pid", "ybt:"),
         ("poj.org", "/problem"): ("id", "poj:"),
+        ("acm.pku.edu.cn", "/JudgeOnline/problem"): ("id", "poj:"),
         ("acm.hdu.edu.cn", "/showproblem.php"): ("pid", "hdu:"),
         ("acm.timus.ru", "/problem.aspx"): ("num", "timus:"),
     }
@@ -485,13 +554,27 @@ def exact(db, query):
         ids = db.execute("SELECT DISTINCT id FROM site WHERE url=? ORDER BY id", (s,)).fetchall()
         if ids:
             return [r[0] for r in ids]
-        s = url_handle(s)
+        try:
+            s = url_handle(s)
+        except ValueError:  # Malformed URL in a batch should not discard the other inputs.
+            return []
         if not s:
             return []
     return [r[0] for r in db.execute("SELECT id FROM lookup WHERE term=? ORDER BY id", (normalize(s),))]
 
 
 def search(db, query, limit):
+    return with_numbers(db, _search(db, query, limit))
+
+
+def with_numbers(db, result):
+    if registry.enabled(db):
+        for item in result:
+            item["pid"] = registry.pid_for(db, item["id"])
+    return result
+
+
+def _search(db, query, limit):
     ids = exact(db, query)
     if ids:
         return [{"id": i, "title": db.execute("SELECT title FROM problem WHERE id=?", (i,)).fetchone()[0]} for i in ids[:limit]]
@@ -532,13 +615,63 @@ def contest(db, event):
     for name in by_name:
         matches.extend(rows(db, """SELECT a.event, a.day, a.task, a.id, p.title, a.source
                           FROM appearances a JOIN problem p ON p.id=a.id WHERE a.event=?""", name))
-    return sorted(matches, key=lambda r: (ordering(r["event"]), ordering(r["day"]),
-                                          r["task"] == "-", ordering(r["task"]), r["id"]))
+    matches.sort(key=lambda r: (ordering(r["event"]), ordering(r["day"]),
+                                r["task"] == "-", ordering(r["task"]), r["id"]))
+    return with_numbers(db, matches)
+
+
+def dedup(db, lines):
+    """Group only unambiguous, exact references. Keep every source line for later corrections."""
+    items, review = {}, []
+    for line, raw in enumerate(lines, 1):
+        query = raw.rstrip("\r\n")
+        ids = exact(db, query)
+        source = {"line": line, "input": query}
+        if len(ids) != 1:
+            review.append({**source, "status": "ambiguous" if ids else "unknown",
+                           "pids": [registry.pid_for(db, h) for h in ids]})
+            continue
+        root = ids[0]
+        if root not in items:
+            title = db.execute("SELECT title FROM problem WHERE id=?", (root,)).fetchone()[0]
+            items[root] = {"pid": registry.pid_for(db, root), "title": title, "inputs": []}
+        items[root]["inputs"].append(source)
+    return {"items": list(items.values()), "review": review}
+
+
+def compare(db, left, right):
+    """Compare confirmed identities only. Different IDs alone do not establish non-equivalence."""
+    ids = [exact(db, term) for term in (left, right)]
+    result = {"left": [registry.pid_for(db, i) for i in ids[0]],
+              "right": [registry.pid_for(db, i) for i in ids[1]]}
+    if not all(ids):
+        return {**result, "relation": "unknown"}
+    if any(len(side) != 1 for side in ids):
+        return {**result, "relation": "ambiguous"}
+    a, b = ids[0][0], ids[1][0]
+    if a == b:
+        evidence = rows(db, """SELECT m.handle,m.same_as,m.basis,s.url,t.url AS target_url
+                          FROM site s JOIN same m USING(handle) JOIN site t ON t.handle=m.same_as
+                          WHERE s.id=? ORDER BY m.handle""", a)
+        return {**result, "relation": "same", "links": evidence}
+    for table, first, second in (("variant", "handle", "original"),
+                                 ("separation", "left_handle", "right_handle")):
+        for x, y in ((a, b), (b, a)):
+            cur = db.execute(f"""SELECT r.* FROM site s JOIN {table} r ON s.handle=r.{first}
+                               JOIN site t ON t.handle=r.{second}
+                               WHERE s.id=? AND t.id=? ORDER BY r.{first},r.{second}""", (x, y))
+            fields = [col[0] for col in cur.description]
+            evidence = [dict(zip(fields, r)) for r in cur]
+            if evidence:
+                kind = "variant" if table == "variant" else (
+                    "different" if evidence[0]["status"] == "different" else "unresolved")
+                return {**result, "relation": kind, "links": evidence}
+    return {**result, "relation": "unresolved"}
 
 
 def render(value):
     if isinstance(value, dict) and "sites" in value:
-        print(value["title"], "·", value["id"])
+        print(value["title"], "·", value.get("pid", value["id"]))
         for s in value["events"]:
             location = " ".join(t for t in (s["day"], "T" + s["task"] if s["task"].isdigit() else s["task"]) if t != "-")
             print("  ", (s["event"] + " " + location).strip())
@@ -577,7 +710,13 @@ def main():
         sub.add_argument("query", nargs="+")
         if v == "search":
             sub.add_argument("--limit", type=int, default=20)
-    cmds.add_parser("batch", help="resolve one handle, URL or contest position per line on stdin")
+    cmds.add_parser("batch", help="resolve one handle, PID, URL or contest position per line on stdin")
+    cmds.add_parser("dedup", help="group exact stdin references by PID and preserve uncertain inputs")
+    hist = cmds.add_parser("history", help="look up a permanent ID and its decisions")
+    hist.add_argument("pid")
+    pair = cmds.add_parser("compare", help="compare two exact problem references")
+    pair.add_argument("left")
+    pair.add_argument("right")
     args = parser.parse_args()
     if args.cmd == "build":
         render(build(args.db, optional=args.extra_refs, core=args.core))
@@ -594,6 +733,20 @@ def main():
     db = sqlite3.connect(args.db.resolve().as_uri() + "?mode=ro", uri=True)
     db.row_factory = sqlite3.Row
     try:
+        has_numbers = registry.enabled(db)
+        if args.cmd in {"history", "compare", "dedup"} and not has_numbers:
+            parser.error("this database has no permanent IDs; use a registry-enabled release")
+        if args.cmd == "dedup":
+            print(json.dumps(dedup(db, sys.stdin), ensure_ascii=False, indent=2))
+            return 0
+        if args.cmd == "history":
+            result = registry.history(db, normalize(args.pid))
+            print(json.dumps(result, indent=2, ensure_ascii=False))
+            return 0 if len(result["targets"]) == 1 else 2
+        if args.cmd == "compare":
+            result = compare(db, args.left, args.right)
+            print(json.dumps(result, indent=2, ensure_ascii=False))
+            return 2 if result["relation"] in {"unknown", "ambiguous", "unresolved"} else 0
         if args.cmd == "batch":
             for line in sys.stdin:
                 s = line.rstrip("\r\n")
@@ -602,7 +755,10 @@ def main():
                 except ValueError:
                     matches = []
                 status = "unknown" if not matches else "ok" if len(matches) == 1 else "ambiguous"
-                print(json.dumps({"input": s, "status": status, "ids": matches}, ensure_ascii=False))
+                reply = {"input": s, "status": status, "ids": matches}
+                if has_numbers:
+                    reply["pids"] = [registry.pid_for(db, i) for i in matches]
+                print(json.dumps(reply, ensure_ascii=False))
             return 0
         q = " ".join(getattr(args, "query", []))
         if args.cmd == "stats":
@@ -610,7 +766,10 @@ def main():
         elif args.cmd == "show":
             ids = exact(db, q)
             if len(ids) != 1:
-                print(json.dumps({"status": "ambiguous" if ids else "unknown", "ids": ids}, ensure_ascii=False))
+                reply = {"status": "ambiguous" if ids else "unknown", "ids": ids}
+                if has_numbers:
+                    reply["pids"] = [registry.pid_for(db, i) for i in ids]
+                print(json.dumps(reply, ensure_ascii=False))
                 return 2
             result = entry(db, ids[0])
         elif args.cmd == "contest":

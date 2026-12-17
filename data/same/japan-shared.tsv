@@ -1,0 +1,20 @@
+handle	same_as	basis
+atcoder:joig2026final_d	ojuz:JOI26_casino	カジノ (Casino) · 与 JOI 2026 Final D2 T1 共用。函数接口相同，Q 至多三万，满分均要求 L* 为 51，部分分公式不同。
+atcoder:joig2026final_h	ojuz:JOI26_stamps	スタンプラリー 5 (Collecting Stamps 5) · 与 JOI 2026 Final D3 T3 共用。对照两份日文原卷，差别仅在子任务分值和卷面排版。
+atcoder:joig2026final_l	ojuz:JOI26_voltage	電圧 2 (Voltage 2) · 与 JOI 2026 Final D4 T3 共用。实现接口相同，N 至多五百，M 至多一千，子任务配置不同。
+atcoder:joigsc2022_c	ojuz:JOI22_team	チーム戦 (Team Contest) · 与 JOISC 2022 D2 T3 共用。原卷任务内容、限制和样例相同。
+atcoder:joigsc2022_d	ojuz:JOI22_copypaste3	コピー & ペースト 3 (Copy and Paste 3) · 与 JOISC 2022 D2 T1 共用。对照两份日文原卷，差别仅在子任务分值和卷面排版。
+atcoder:joigsc2022_g	ojuz:JOI22_dango3	一流の団子職人 (Super Dango Maker) · 与 JOISC 2022 D4 T1 共用。对照两份日文原卷，差别仅在子任务分值和卷面排版。
+atcoder:joigsc2022_h	ojuz:JOI22_reconstruction	復興事業 (Reconstruction Project) · 与 JOISC 2022 D4 T3 共用。对照两份日文原卷，差别仅在子任务分值和卷面排版。
+atcoder:joigsp2023_c	ojuz:JOI23_council	議会 (Council) · 与 JOISC 2023 D2 T2 共用。对照两份日文原卷，差别仅在子任务分值和卷面排版。
+atcoder:joigsp2023_d	atcoder:joisp2023_d	ベルトコンベア (Belt Conveyor) · 与 JOISC 2023 D2 T1 共用。对照两份日文原卷，差别仅在子任务分值和卷面排版。
+atcoder:joigsp2023_g	ojuz:JOI23_travel	ビ太郎の旅 (Bitaro's travel) · 与 JOISC 2023 D4 T3 共用。对照两份日文原卷，差别仅在子任务分值和卷面排版。
+atcoder:joigsp2023_h	atcoder:joisp2023_j	最後の戦い (The Last Battle) · 与 JOISC 2023 D4 T1 共用。两卷满分均要求 L* 达到 43，部分分换算表不同。
+atcoder:joigsp2024_c	ojuz:JOI24_boardgame	ボードゲーム (Board Game) · 与 JOISC 2024 D2 T1 共用。对照两份日文原卷，差别仅在子任务分值和卷面排版。
+atcoder:joigsp2024_d	ojuz:JOI24_tricolor	三色灯 (Tricolor Lights) · 与 JOISC 2024 D2 T2 共用。两卷均按 Anna 的点灯结果和所选整数确定询问，函数与全局约束相同，部分分公式不同。
+atcoder:joigsp2024_g	ojuz:JOI24_island	島巡り (Island Hopping) · 与 JOISC 2024 D4 T2 共用。对照两份日文原卷，差别仅在子任务分值和卷面排版。
+atcoder:joigsp2024_h	ojuz:JOI24_tabletennis	卓球 (Table Tennis) · 与 JOISC 2024 D4 T3 共用。N 不超过五千且场景规模总和至多五千，子任务划分不同。
+atcoder:joigsp2025_c	ojuz:JOI25_ambulance	救急車 (Ambulance) · 与 JOISC 2025 D2 T1 共用。对照两份日文原卷，差别仅在子任务分值和卷面排版。
+atcoder:joigsp2025_g	ojuz:JOI25_multi	マルチコミュニケーション (Multi Communication) · 与 JOISC 2025 D3 T3 共用。同为输出型任务，附加生成示例的说明不同。
+atcoder:joigsp2025_h	ojuz:JOI25_brave3	勇者ビ太郎 3 (Bitaro the Brave 3) · 与 JOISC 2025 D3 T1 共用。对照两份日文原卷，差别仅在子任务分值和卷面排版。
+atcoder:joigsp2025_k	ojuz:JOI25_uiro	ういろう (Uiro) · 与 JOISC 2025 D4 T3 共用。对照两份日文原卷，差别仅在子任务分值和卷面排版。

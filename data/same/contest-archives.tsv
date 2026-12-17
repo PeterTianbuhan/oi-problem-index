@@ -1,0 +1,21 @@
+handle	same_as	basis
+bzoj:1063	luogu:P4201	NOI 2008 道路设计 · 样例和计数规则
+bzoj:1407	luogu:P2421	NOI 2002 野人 · 三名野人的寿命与洞穴样例，存档在答案后附有注释
+bzoj:1408	luogu:P5746	NOI 2002 机器人 · 样例、指令与输出要求
+bzoj:1416	luogu:P4204	NOI 2006 神奇口袋 · 两个样例与两组分数答案均相同
+bzoj:1492	luogu:P4027	NOI 2007 货币兑换 · 交易规则与浮点样例
+bzoj:1791	ioi:2008/isl	IOI 2008 岛屿 · 岛数上限一百万，七座岛样例
+bzoj:1793	ioi:2008/fsh	IOI 2008 鱼 · 核对宝石、取模与样例
+bzoj:1795	ioi:2008/pbs	IOI 2008 金字塔地基 · 含预算和无预算两组样例
+bzoj:1796	ioi:2008/tel	IOI 2008 传送器 · 传送规则与首组样例
+bzoj:1805	ioi:2007/sails	IOI 2007 船帆 · 六根旗杆的输入输出一致，存档将解释附在答案之后
+bzoj:1807	ioi:2007/pairs	IOI 2007 动物对数 · 前两组坐标样例和两组答案
+bzoj:1812	ioi:2005/riv	IOI 2005 河流 · 运费定义与样例
+bzoj:1843	ioi:2006/pyramid	IOI 2006 D1T2 · 地形输入、两层左上角坐标的输出顺序、样例与官方题面一致。
+bzoj:2437	luogu:P1971	NOI 2011 兔兔与蛋蛋 · 三组棋盘样例和错误步数输出相符
+bzoj:2535	luogu:P1954	NOI 2010 航空管制 · 要求输出可行序列和各航班最早起飞序号
+bzoj:3352	ioi:2009/salesman	IOI 2009 旅行商 · 展销会的时间、地点、利润与答案
+bzoj:4943	uoj:315	NOI 2017 D1T2 · 存档链接到第一天试题，公开赛题记录将该编号与 UOJ 315 和洛谷 P3823 并列。
+loj:2447	luogu:P1971	NOI 2011 D2T3 · 题意、三组棋盘输入和输出逐项对应
+luogu:P11344	ioitst:2023/1/workshop	韩国选拔 2023 R1 · 比对圆桌游戏、morning、afternoon、evening 三个函数与评分表。
+luogu:P12583	loj:4739	韩国选拔 2019 R1 山羊 · 核对坐标、查询、样例与各子任务分值。

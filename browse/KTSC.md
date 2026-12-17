@@ -75,7 +75,7 @@ T4 | [病毒 · 바이러스](https://www.ioikorea.kr/archives/ioitst/2024/) | [
 T1 | [地牢 · 던전](https://www.ioikorea.kr/archives/ioitst/2023/) | [洛谷 P11341](https://www.luogu.com.cn/problem/P11341) · [LOJ 4264](https://loj.ac/p/4264) · [BIKO 1809](https://www.biko.kr/problem/1809) · [ioitst:2023/1/dungeon](https://assets.ioikorea.or.kr/ioitst/2023/1/dungeon/dungeon_statement.pdf)
 T2 | [外环道路 2 · 외곽 순환 도로 2](https://www.ioikorea.kr/archives/ioitst/2023/) | [洛谷 P11342](https://www.luogu.com.cn/problem/P11342) · [LOJ 4265](https://loj.ac/p/4265) · [BIKO 1810](https://www.biko.kr/problem/1810) · [ioitst:2023/1/ringroad2](https://assets.ioikorea.or.kr/ioitst/2023/1/ringroad2/ringroad2_statement.pdf)
 T3 | [出租车旅行 · 택시 여행](https://www.ioikorea.kr/archives/ioitst/2023/) | [洛谷 P11343](https://www.luogu.com.cn/problem/P11343) · [LOJ 4266](https://loj.ac/p/4266) · [BIKO 1811](https://www.biko.kr/problem/1811) · [ioitst:2023/1/taxi](https://assets.ioikorea.or.kr/ioitst/2023/1/taxi/taxi_statement.pdf)
-T4 | [야유회](https://www.ioikorea.kr/archives/ioitst/2023/) | [BIKO 1812](https://www.biko.kr/problem/1812) · [ioitst:2023/1/workshop](https://assets.ioikorea.or.kr/ioitst/2023/1/workshop/workshop_statement.pdf)
+T4 | [会议室 · 야유회](https://www.ioikorea.kr/archives/ioitst/2023/) | [洛谷 P11344](https://www.luogu.com.cn/problem/P11344) · [BIKO 1812](https://www.biko.kr/problem/1812) · [ioitst:2023/1/workshop](https://assets.ioikorea.or.kr/ioitst/2023/1/workshop/workshop_statement.pdf)
 
 ### KTSC 2023 R2
 
@@ -132,19 +132,19 @@ T4 | [路灯 / streetlight · 가로등](https://www.ioikorea.kr/archives/ioitst
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [字符串查找 · 문자열 찾기](https://www.ioikorea.kr/archives/ioitst/2020/) | [LOJ 4288](https://loj.ac/p/4288) · [BIKO 1833](https://www.biko.kr/problem/1833) · [ioitst:2020/1/match](https://assets.ioikorea.or.kr/ioitst/2020/1/match/match_statement.pdf)
-T2 | [穿越 · 뚫기](https://www.ioikorea.kr/archives/ioitst/2020/) | [LOJ 4289](https://loj.ac/p/4289) · [BIKO 1834](https://www.biko.kr/problem/1834) · [ioitst:2020/1/breakthru](https://assets.ioikorea.or.kr/ioitst/2020/1/breakthru/breakthru_statement.pdf)
-T3 | [捷径 · 지름길](https://www.ioikorea.kr/archives/ioitst/2020/) | [LOJ 4290](https://loj.ac/p/4290) · [BIKO 1835](https://www.biko.kr/problem/1835) · [ioitst:2020/1/shortcut](https://assets.ioikorea.or.kr/ioitst/2020/1/shortcut/shortcut_statement.pdf)
-T4 | [涂色 · 칠하기](https://www.ioikorea.kr/archives/ioitst/2020/) | [LOJ 4291](https://loj.ac/p/4291) · [BIKO 1836](https://www.biko.kr/problem/1836) · [ioitst:2020/1/paint](https://assets.ioikorea.or.kr/ioitst/2020/1/paint/paint_statement.pdf)
+T1 | [字符串查找 · 문자열 찾기](https://www.ioikorea.kr/archives/ioitst/2020/) | [洛谷 P11705](https://www.luogu.com.cn/problem/P11705) · [LOJ 4288](https://loj.ac/p/4288) · [BIKO 1833](https://www.biko.kr/problem/1833) · [ioitst:2020/1/match](https://assets.ioikorea.or.kr/ioitst/2020/1/match/match_statement.pdf)
+T2 | [穿越 · 뚫기](https://www.ioikorea.kr/archives/ioitst/2020/) | [洛谷 P11706](https://www.luogu.com.cn/problem/P11706) · [LOJ 4289](https://loj.ac/p/4289) · [BIKO 1834](https://www.biko.kr/problem/1834) · [ioitst:2020/1/breakthru](https://assets.ioikorea.or.kr/ioitst/2020/1/breakthru/breakthru_statement.pdf)
+T3 | [捷径 · 지름길](https://www.ioikorea.kr/archives/ioitst/2020/) | [洛谷 P11707](https://www.luogu.com.cn/problem/P11707) · [LOJ 4290](https://loj.ac/p/4290) · [BIKO 1835](https://www.biko.kr/problem/1835) · [ioitst:2020/1/shortcut](https://assets.ioikorea.or.kr/ioitst/2020/1/shortcut/shortcut_statement.pdf)
+T4 | [涂色 · 칠하기](https://www.ioikorea.kr/archives/ioitst/2020/) | [洛谷 P11708](https://www.luogu.com.cn/problem/P11708) · [LOJ 4291](https://loj.ac/p/4291) · [BIKO 1836](https://www.biko.kr/problem/1836) · [ioitst:2020/1/paint](https://assets.ioikorea.or.kr/ioitst/2020/1/paint/paint_statement.pdf)
 
 ### KTSC 2020 R2
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [魔法转盘 · 마법의 다이얼](https://www.ioikorea.kr/archives/ioitst/2020/) | [LOJ 4292](https://loj.ac/p/4292) · [BIKO 1837](https://www.biko.kr/problem/1837) · [ioitst:2020/2/dial](https://assets.ioikorea.or.kr/ioitst/2020/2/dial/dial_statement.pdf)
-T2 | [一二三 · 하나 둘 셋](https://www.ioikorea.kr/archives/ioitst/2020/) | [LOJ 4293](https://loj.ac/p/4293) · [BIKO 1838](https://www.biko.kr/problem/1838) · [ioitst:2020/2/onetwothree](https://assets.ioikorea.or.kr/ioitst/2020/2/onetwothree/onetwothree_statement.pdf)
-T3 | [列车的移动 · 열차의 이동](https://www.ioikorea.kr/archives/ioitst/2020/) | [LOJ 4295](https://loj.ac/p/4295) · [BIKO 1839](https://www.biko.kr/problem/1839) · [ioitst:2020/2/train](https://assets.ioikorea.or.kr/ioitst/2020/2/train/train_statement.pdf)
-T4 | [冰战 · 아이싱](https://www.ioikorea.kr/archives/ioitst/2020/) | [LOJ 4294](https://loj.ac/p/4294) · [BIKO 1840](https://www.biko.kr/problem/1840) · [ioitst:2020/2/ising](https://assets.ioikorea.or.kr/ioitst/2020/2/ising/ising_statement.pdf)
+T1 | [魔法转盘 · 마법의 다이얼](https://www.ioikorea.kr/archives/ioitst/2020/) | [洛谷 P11709](https://www.luogu.com.cn/problem/P11709) · [LOJ 4292](https://loj.ac/p/4292) · [BIKO 1837](https://www.biko.kr/problem/1837) · [ioitst:2020/2/dial](https://assets.ioikorea.or.kr/ioitst/2020/2/dial/dial_statement.pdf)
+T2 | [一二三 · 하나 둘 셋](https://www.ioikorea.kr/archives/ioitst/2020/) | [洛谷 P11710](https://www.luogu.com.cn/problem/P11710) · [LOJ 4293](https://loj.ac/p/4293) · [BIKO 1838](https://www.biko.kr/problem/1838) · [ioitst:2020/2/onetwothree](https://assets.ioikorea.or.kr/ioitst/2020/2/onetwothree/onetwothree_statement.pdf)
+T3 | [列车的移动 · 열차의 이동](https://www.ioikorea.kr/archives/ioitst/2020/) | [洛谷 P11711](https://www.luogu.com.cn/problem/P11711) · [LOJ 4295](https://loj.ac/p/4295) · [BIKO 1839](https://www.biko.kr/problem/1839) · [ioitst:2020/2/train](https://assets.ioikorea.or.kr/ioitst/2020/2/train/train_statement.pdf)
+T4 | [冰战 · 아이싱](https://www.ioikorea.kr/archives/ioitst/2020/) | [洛谷 P11712](https://www.luogu.com.cn/problem/P11712) · [LOJ 4294](https://loj.ac/p/4294) · [BIKO 1840](https://www.biko.kr/problem/1840) · [ioitst:2020/2/ising](https://assets.ioikorea.or.kr/ioitst/2020/2/ising/ising_statement.pdf)
 
 ## 2019
 
@@ -152,16 +152,16 @@ T4 | [冰战 · 아이싱](https://www.ioikorea.kr/archives/ioitst/2020/) | [LOJ
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [树 · 트리](https://www.ioikorea.kr/archives/ioitst/2019/) | [LOJ 4738](https://loj.ac/p/4738) · [BIKO 4957](https://www.biko.kr/problem/4957) · [ioitst:2019/1/tree](https://assets.ioikorea.or.kr/ioitst/2019/1/tree/tree_statement.pdf)
-T2 | [山羊 · 염소](https://www.ioikorea.kr/archives/ioitst/2019/) | [LOJ 4739](https://loj.ac/p/4739) · [BIKO 4958](https://www.biko.kr/problem/4958) · [ioitst:2019/1/goat](https://assets.ioikorea.or.kr/ioitst/2019/1/goat/goat_statement.pdf)
-T3 | [产油国 · 산유국](https://www.ioikorea.kr/archives/ioitst/2019/) | [LOJ 4740](https://loj.ac/p/4740) · [BIKO 4959](https://www.biko.kr/problem/4959) · [ioitst:2019/1/oil](https://assets.ioikorea.or.kr/ioitst/2019/1/oil/oil_statement.pdf)
-T4 | [广播站 · 방송국](https://www.ioikorea.kr/archives/ioitst/2019/) | [LOJ 4741](https://loj.ac/p/4741) · [BIKO 4960](https://www.biko.kr/problem/4960) · [ioitst:2019/1/stations](https://assets.ioikorea.or.kr/ioitst/2019/1/stations/stations_statement.pdf)
+T1 | [树 · 트리](https://www.ioikorea.kr/archives/ioitst/2019/) | [洛谷 P12582](https://www.luogu.com.cn/problem/P12582) · [LOJ 4738](https://loj.ac/p/4738) · [BIKO 4957](https://www.biko.kr/problem/4957) · [ioitst:2019/1/tree](https://assets.ioikorea.or.kr/ioitst/2019/1/tree/tree_statement.pdf)
+T2 | [山羊【暂时无法评测】 · 염소](https://www.ioikorea.kr/archives/ioitst/2019/) | [洛谷 P12583](https://www.luogu.com.cn/problem/P12583) · [LOJ 4739](https://loj.ac/p/4739) · [BIKO 4958](https://www.biko.kr/problem/4958) · [ioitst:2019/1/goat](https://assets.ioikorea.or.kr/ioitst/2019/1/goat/goat_statement.pdf)
+T3 | [产油国 · 산유국](https://www.ioikorea.kr/archives/ioitst/2019/) | [洛谷 P12584](https://www.luogu.com.cn/problem/P12584) · [LOJ 4740](https://loj.ac/p/4740) · [BIKO 4959](https://www.biko.kr/problem/4959) · [ioitst:2019/1/oil](https://assets.ioikorea.or.kr/ioitst/2019/1/oil/oil_statement.pdf)
+T4 | [广播站 · 방송국](https://www.ioikorea.kr/archives/ioitst/2019/) | [洛谷 P12585](https://www.luogu.com.cn/problem/P12585) · [LOJ 4741](https://loj.ac/p/4741) · [BIKO 4960](https://www.biko.kr/problem/4960) · [ioitst:2019/1/stations](https://assets.ioikorea.or.kr/ioitst/2019/1/stations/stations_statement.pdf)
 
 ### KTSC 2019 R2
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [嫩芽 · 새싹](https://www.ioikorea.kr/archives/ioitst/2019/) | [LOJ 4742](https://loj.ac/p/4742) · [BIKO 4961](https://www.biko.kr/problem/4961) · [ioitst:2019/2/sprout](https://assets.ioikorea.or.kr/ioitst/2019/2/sprout/sprout_statement.pdf)
-T2 | [外星仙人掌 · 외계 선인장](https://www.ioikorea.kr/archives/ioitst/2019/) | [LOJ 4743](https://loj.ac/p/4743) · [BIKO 4962](https://www.biko.kr/problem/4962) · [ioitst:2019/2/cactus](https://assets.ioikorea.or.kr/ioitst/2019/2/cactus/cactus_statement.pdf)
-T3 | [多边形 · 다각형](https://www.ioikorea.kr/archives/ioitst/2019/) | [LOJ 4744](https://loj.ac/p/4744) · [BIKO 4963](https://www.biko.kr/problem/4963) · [ioitst:2019/2/polygon](https://assets.ioikorea.or.kr/ioitst/2019/2/polygon/polygon_statement.pdf)
-T4 | [大平原 · 대평원](https://www.ioikorea.kr/archives/ioitst/2019/) | [LOJ 4745](https://loj.ac/p/4745) · [BIKO 4964](https://www.biko.kr/problem/4964) · [ioitst:2019/2/plain](https://assets.ioikorea.or.kr/ioitst/2019/2/plain/plain_statement.pdf)
+T1 | [嫩芽 · 새싹](https://www.ioikorea.kr/archives/ioitst/2019/) | [洛谷 P12586](https://www.luogu.com.cn/problem/P12586) · [LOJ 4742](https://loj.ac/p/4742) · [BIKO 4961](https://www.biko.kr/problem/4961) · [ioitst:2019/2/sprout](https://assets.ioikorea.or.kr/ioitst/2019/2/sprout/sprout_statement.pdf)
+T2 | [外星仙人掌 · 외계 선인장](https://www.ioikorea.kr/archives/ioitst/2019/) | [洛谷 P12587](https://www.luogu.com.cn/problem/P12587) · [LOJ 4743](https://loj.ac/p/4743) · [BIKO 4962](https://www.biko.kr/problem/4962) · [ioitst:2019/2/cactus](https://assets.ioikorea.or.kr/ioitst/2019/2/cactus/cactus_statement.pdf)
+T3 | [多边形 · 다각형](https://www.ioikorea.kr/archives/ioitst/2019/) | [洛谷 P12588](https://www.luogu.com.cn/problem/P12588) · [LOJ 4744](https://loj.ac/p/4744) · [BIKO 4963](https://www.biko.kr/problem/4963) · [ioitst:2019/2/polygon](https://assets.ioikorea.or.kr/ioitst/2019/2/polygon/polygon_statement.pdf)
+T4 | [大平原 · 대평원](https://www.ioikorea.kr/archives/ioitst/2019/) | [洛谷 P12589](https://www.luogu.com.cn/problem/P12589) · [LOJ 4745](https://loj.ac/p/4745) · [BIKO 4964](https://www.biko.kr/problem/4964) · [ioitst:2019/2/plain](https://assets.ioikorea.or.kr/ioitst/2019/2/plain/plain_statement.pdf)

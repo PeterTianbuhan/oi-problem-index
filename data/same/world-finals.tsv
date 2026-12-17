@@ -208,67 +208,9 @@ icpc-wf:2012/I	uva:1287	ICPC WF 2012 I · A Safe Bet
 icpc-wf:2012/J	uva:1288	ICPC WF 2012 J · Shortest Flight Path
 icpc-wf:2012/K	uva:1289	ICPC WF 2012 K · Stacking Plates
 icpc-wf:2012/L	uva:1290	ICPC WF 2012 L · Takeover Wars
-icpc-wf:2013/A	uva:1572	ICPC WF 2013 A · Self-Assembly
-icpc-wf:2013/B	uva:1573	ICPC WF 2013 B · Hey, Better Bettor
-icpc-wf:2013/C	uva:1574	ICPC WF 2013 C · Surely You Congest
 icpc-wf:2013/D	uva:1575	ICPC WF 2013 D · Factors
-icpc-wf:2013/E	uva:1576	ICPC WF 2013 E · Harvard
-icpc-wf:2013/F	uva:1577	ICPC WF 2013 F · Low Power
-icpc-wf:2013/G	uva:1578	ICPC WF 2013 G · Map Tiles
-icpc-wf:2013/H	uva:1579	ICPC WF 2013 H · Matryoshka
-icpc-wf:2013/I	uva:1580	ICPC WF 2013 I · Pirate Chest
-icpc-wf:2013/J	uva:1581	ICPC WF 2013 J · Pollution Solution
-icpc-wf:2013/K	uva:1582	ICPC WF 2013 K · Up a Tree
-icpc-wf:2014/A	uva:1697	ICPC WF 2014 A · Baggage
-icpc-wf:2014/B	uva:1698	ICPC WF 2014 B · Buffed Buffet
-icpc-wf:2014/C	uva:1699	ICPC WF 2014 C · Crane Balancing
-icpc-wf:2014/D	uva:1700	ICPC WF 2014 D · Game Strategy
-icpc-wf:2014/E	uva:1701	ICPC WF 2014 E · Maze Reduction
-icpc-wf:2014/F	uva:1702	ICPC WF 2014 F · Messenger
-icpc-wf:2014/G	uva:1703	ICPC WF 2014 G · Metal Processing Plant
-icpc-wf:2014/H	uva:1704	ICPC WF 2014 H · Pachinko
-icpc-wf:2014/I	uva:1705	ICPC WF 2014 I · Sensor Network
-icpc-wf:2014/J	uva:1706	ICPC WF 2014 J · Skiing
-icpc-wf:2014/K	uva:1707	ICPC WF 2014 K · Surveillance
-icpc-wf:2014/L	uva:1708	ICPC WF 2014 L · Wire Crossing
-icpc-wf:2015/A	uva:1709	ICPC WF 2015 A · Amalgamated Artichokes
-icpc-wf:2015/B	uva:1710	ICPC WF 2015 B · Asteroids
-icpc-wf:2015/C	uva:1711	ICPC WF 2015 C · Catering
-icpc-wf:2015/D	uva:1712	ICPC WF 2015 D · Cutting Cheese
-icpc-wf:2015/E	uva:1713	ICPC WF 2015 E · Evolution in Parallel
-icpc-wf:2015/F	luogu:P6909	ICPC WF 2015 F · Keyboarding
 icpc-wf:2015/G	uva:1715	ICPC WF 2015 G · Pipe Stream
-icpc-wf:2015/H	uva:1716	ICPC WF 2015 H · Qanat
-icpc-wf:2015/I	uva:1717	ICPC WF 2015 I · Ship Traffic
 icpc-wf:2015/J	uva:1718	ICPC WF 2015 J · Tile Cutting
-icpc-wf:2015/K	uva:1719	ICPC WF 2015 K · Tours
-icpc-wf:2015/L	uva:1720	ICPC WF 2015 L · Weather Report
-icpc-wf:2015/M	uva:1721	ICPC WF 2015 M · Window Manager
-icpc-wf:2016/A	uva:1736	ICPC WF 2016 A · Balanced Diet
-icpc-wf:2016/B	uva:1737	ICPC WF 2016 B · Branch Assignment
-icpc-wf:2016/C	uva:1738	ICPC WF 2016 C · Ceiling Function
-icpc-wf:2016/D	uva:1739	ICPC WF 2016 D · Clock Breaking
-icpc-wf:2016/E	uva:1740	ICPC WF 2016 E · Forever Young
-icpc-wf:2016/F	uva:1741	ICPC WF 2016 F · Longest Rivers
-icpc-wf:2016/G	uva:1742	ICPC WF 2016 G · Oil
-icpc-wf:2016/H	uva:1743	ICPC WF 2016 H · Polygonal Puzzle
-icpc-wf:2016/I	uva:1744	ICPC WF 2016 I · Road Times
-icpc-wf:2016/J	uva:1745	ICPC WF 2016 J · Spin Doctor
-icpc-wf:2016/K	uva:1746	ICPC WF 2016 K · String Theory
-icpc-wf:2016/L	uva:1747	ICPC WF 2016 L · Swap Space
-icpc-wf:2016/M	uva:1748	ICPC WF 2016 M · What Really Happened on Mars?
-icpc-wf:2017/A	uva:1749	ICPC WF 2017 A · Airport Construction
-icpc-wf:2017/B	uva:1750	ICPC WF 2017 B · Get a Clue!
-icpc-wf:2017/C	uva:1751	ICPC WF 2017 C · Mission Improbable
-icpc-wf:2017/D	uva:1752	ICPC WF 2017 D · Money for Nothing
-icpc-wf:2017/E	uva:1753	ICPC WF 2017 E · Need for Speed
-icpc-wf:2017/F	uva:1754	ICPC WF 2017 F · Posterize
-icpc-wf:2017/G	uva:1755	ICPC WF 2017 G · Replicate Replicate Rfplicbte
-icpc-wf:2017/H	uva:1756	ICPC WF 2017 H · Scenery
-icpc-wf:2017/I	uva:1757	ICPC WF 2017 I · Secret Chamber at Mount Rushmore
-icpc-wf:2017/J	uva:1758	ICPC WF 2017 J · Son of Pipe Stream
-icpc-wf:2017/K	uva:1759	ICPC WF 2017 K · Tarot Sham Boast
-icpc-wf:2017/L	uva:1760	ICPC WF 2017 L · Visual Python++
 icpc-wf:2018/A	kattis:catch	ICPC WF 2018 A · Catch the Plane
 icpc-wf:2018/B	kattis:comma	ICPC WF 2018 B · Comma Sprinkler
 icpc-wf:2018/C	kattis:conquertheworld	ICPC WF 2018 C · Conquer The World
@@ -347,96 +289,96 @@ icpc-wf:2024/I	kattis:steppeonit	ICPC WF 2024 I · Steppe on It
 icpc-wf:2024/J	kattis:thesilkroad	ICPC WF 2024 J · The Silk Road . . . with Robots!
 icpc-wf:2024/K	kattis:towerofnoiha	ICPC WF 2024 K · Tower of noiHa
 icpc-wf:2024/L	kattis:whereaminow	ICPC WF 2024 L · Where Am I Now?
-kattis:airport	uva:1749	ICPC WF 2017 A · Airport Construction
+kattis:airport	icpc-wf:2017/A	ICPC World Finals 2017 A · Airport Construction · 原卷与 luogu:P6929 每文件一组，UVa 1749 要处理多组。
 kattis:archaeologicalrecovery	icpc-wf:2022/Z	ICPC WF 2022 · Archaeological Recovery
-kattis:artichoke	uva:1709	ICPC WF 2015 A · Amalgamated Artichokes
+kattis:artichoke	icpc-wf:2015/A	ICPC World Finals 2015 A · Amalgamated Artichokes · 原卷与 luogu:P6904 每文件一组，UVa 1709 要处理多组。
 kattis:askewedreasoning	icpc-wf:2025/A	ICPC WF 2025 · A-Skew-ed Reasoning
-kattis:assembly	uva:1572	ICPC WF 2013 A · Self-Assembly
-kattis:asteroids	uva:1710	ICPC WF 2015 B · Asteroids
-kattis:baggage	uva:1697	ICPC WF 2014 A · Baggage
-kattis:balanceddiet2	uva:1736	ICPC WF 2016 A · Balanced Diet
-kattis:bettor	uva:1573	ICPC WF 2013 B · Hey, Better Bettor
+kattis:assembly	icpc-wf:2013/A	ICPC World Finals 2013 A · Self-Assembly · 原卷与 luogu:P10615 每文件一组，UVa 1572 要处理多组。
+kattis:asteroids	icpc-wf:2015/B	ICPC World Finals 2015 B · Asteroids · 原卷与 luogu:P6905 每文件一组，UVa 1710 要处理多组。
+kattis:baggage	icpc-wf:2014/A	ICPC World Finals 2014 A · Baggage · 原卷与 luogu:P6892 每文件一组，UVa 1697 要处理多组。
+kattis:balanceddiet2	icpc-wf:2016/A	ICPC World Finals 2016 A · Balanced Diet · 原卷与 luogu:P6917 每文件一组，UVa 1736 要处理多组。
+kattis:bettor	icpc-wf:2013/B	ICPC World Finals 2013 B · Hey, Better Bettor · 原卷与 luogu:P10616 每文件一组，UVa 1573 要处理多组。
 kattis:blackboardgame	icpc-wf:2025/B	ICPC WF 2025 · Blackboard Game
 kattis:bottles	uva:1280	ICPC WF 2012 B · Curvy Little Bottles
-kattis:branch	uva:1737	ICPC WF 2016 B · Branch Assignment
+kattis:branch	icpc-wf:2016/B	ICPC World Finals 2016 B · Branch Assignment · 原卷与 luogu:P6918 每文件一组，UVa 1737 要处理多组。
 kattis:brideofpipestream	icpc-wf:2025/C	ICPC WF 2025 · Bride of Pipe Stream
-kattis:buffet	uva:1698	ICPC WF 2014 B · Buffed Buffet
+kattis:buffet	icpc-wf:2014/B	ICPC World Finals 2014 B · Buffed Buffet · 原卷与 luogu:P6893 每文件一组，UVa 1698 要处理多组。
 kattis:buggyrover	icpc-wf:2025/D	ICPC WF 2025 · Buggy Rover
 kattis:bustour	uva:1281	ICPC WF 2012 C · Bus Tour
-kattis:catering	uva:1711	ICPC WF 2015 C · Catering
-kattis:ceiling	uva:1738	ICPC WF 2016 C · Ceiling Function
-kattis:cheese	uva:1712	ICPC WF 2015 D · Cutting Cheese
-kattis:clock	uva:1739	ICPC WF 2016 D · Clock Breaking
-kattis:clue	uva:1750	ICPC WF 2017 B · Get a Clue!
+kattis:catering	icpc-wf:2015/C	ICPC World Finals 2015 C · Catering · 原卷与 luogu:P6906 每文件一组，UVa 1711 要处理多组。
+kattis:ceiling	icpc-wf:2016/C	ICPC World Finals 2016 C · Ceiling Function · 原卷与 luogu:P6919 每文件一组，UVa 1738 要处理多组。
+kattis:cheese	icpc-wf:2015/D	ICPC World Finals 2015 D · Cutting Cheese · 原卷与 luogu:P6907 每文件一组，UVa 1712 要处理多组。
+kattis:clock	icpc-wf:2016/D	ICPC World Finals 2016 D · Clock Breaking · 原卷与 luogu:P6920 每文件一组，UVa 1739 要处理多组。
+kattis:clue	icpc-wf:2017/B	ICPC World Finals 2017 B · Get a Clue! · 原卷与 luogu:P6930 每文件一组，UVa 1750 要处理多组。
 kattis:compression2	icpc-wf:2022/Y	ICPC WF 2022 · Compression
-kattis:congest	uva:1574	ICPC WF 2013 C · Surely You Congest
-kattis:crane	uva:1699	ICPC WF 2014 C · Crane Balancing
+kattis:congest	icpc-wf:2013/C	ICPC World Finals 2013 C · Surely You Congest · 原卷与 luogu:P10617 每文件一组，UVa 1574 要处理多组。
+kattis:crane	icpc-wf:2014/C	ICPC World Finals 2014 C · Crane Balancing · 原卷与 luogu:P6894 每文件一组，UVa 1699 要处理多组。
 kattis:deliveryservice	icpc-wf:2025/E	ICPC WF 2025 · Delivery Service
 kattis:doingthecontainershuffle	icpc-wf:2022/Q	ICPC WF 2022 · Doing the Container Shuffle
-kattis:evolution	uva:1713	ICPC WF 2015 E · Evolution in Parallel
+kattis:evolution	icpc-wf:2015/E	ICPC World Finals 2015 E · Evolution in Parallel · 原卷与 luogu:P6908 每文件一组，UVa 1713 要处理多组。
 kattis:factors	uva:1575	ICPC WF 2013 D · Factors
 kattis:fibonacci	uva:1282	ICPC WF 2012 D · Fibonacci Words
 kattis:flightpath	uva:1288	ICPC WF 2012 J · Shortest Flight Path
-kattis:foreveryoung	uva:1740	ICPC WF 2016 E · Forever Young
-kattis:game	uva:1700	ICPC WF 2014 D · Game Strategy
-kattis:harvard	uva:1576	ICPC WF 2013 E · Harvard
+kattis:foreveryoung	icpc-wf:2016/E	ICPC World Finals 2016 E · Forever Young · 原卷与 luogu:P6921 每文件一组，UVa 1740 要处理多组。
+kattis:game	icpc-wf:2014/D	ICPC World Finals 2014 D · Game Strategy · 原卷与 luogu:P6895 每文件一组，UVa 1700 要处理多组。
+kattis:harvard	icpc-wf:2013/E	ICPC World Finals 2013 E · Harvard · 原卷与 luogu:P10619 每文件一组，UVa 1576 要处理多组。
 kattis:herdingcats	icpc-wf:2025/F	ICPC WF 2025 · Herding Cats
-kattis:improbable	uva:1751	ICPC WF 2017 C · Mission Improbable
+kattis:improbable	icpc-wf:2017/C	ICPC World Finals 2017 C · Mission Improbable · 原卷与 luogu:P6931 每文件一组，UVa 1751 要处理多组。
 kattis:infiltration2	uva:1283	ICPC WF 2012 E · Infiltration
-kattis:keyboard	luogu:P6909	ICPC WF 2015 F · Keyboarding
+kattis:keyboard	icpc-wf:2015/F	ICPC World Finals 2015 F · Keyboarding · 原卷与 luogu:P6909 每文件一组，UVa 1714 要处理多组。
 kattis:keys	uva:1284	ICPC WF 2012 F · Keys
 kattis:lavamoat	icpc-wf:2025/G	ICPC WF 2025 · Lava Moat
-kattis:low	uva:1577	ICPC WF 2013 F · Low Power
-kattis:maptiles	uva:1578	ICPC WF 2013 G · Map Tiles
-kattis:mars	uva:1748	ICPC WF 2016 M · What Really Happened on Mars?
-kattis:matryoshka	uva:1579	ICPC WF 2013 H · Matryoshka
-kattis:maze	uva:1701	ICPC WF 2014 E · Maze Reduction
-kattis:messenger	uva:1702	ICPC WF 2014 F · Messenger
-kattis:metal	uva:1703	ICPC WF 2014 G · Metal Processing Plant
+kattis:low	icpc-wf:2013/F	ICPC World Finals 2013 F · Low Power · 原卷与 luogu:P10620 每文件一组，UVa 1577 要处理多组。
+kattis:maptiles	icpc-wf:2013/G	ICPC World Finals 2013 G · Map Tiles · 原卷与 luogu:P10621 每文件一组，UVa 1578 要处理多组。
+kattis:mars	icpc-wf:2016/M	ICPC World Finals 2016 M · What Really Happened on Mars? · 原卷与 luogu:P6928 每文件一组，UVa 1748 要处理多组。
+kattis:matryoshka	icpc-wf:2013/H	ICPC World Finals 2013 H · Matryoshka · 原卷与 luogu:P10622 每文件一组，UVa 1579 要处理多组。
+kattis:maze	icpc-wf:2014/E	ICPC World Finals 2014 E · Maze Reduction · 原卷与 luogu:P6896 每文件一组，UVa 1701 要处理多组。
+kattis:messenger	icpc-wf:2014/F	ICPC World Finals 2014 F · Messenger · 原卷与 luogu:P6897 每文件一组，UVa 1702 要处理多组。
+kattis:metal	icpc-wf:2014/G	ICPC World Finals 2014 G · Metal Processing Plant · 原卷与 luogu:P6898 每文件一组，UVa 1703 要处理多组。
 kattis:minflow	uva:1285	ICPC WF 2012 G · Minimum Cost Flow
-kattis:money	uva:1752	ICPC WF 2017 D · Money for Nothing
-kattis:oil2	uva:1742	ICPC WF 2016 G · Oil
-kattis:pachinko	uva:1704	ICPC WF 2014 H · Pachinko
+kattis:money	icpc-wf:2017/D	ICPC World Finals 2017 D · Money for Nothing · 原卷与 luogu:P6932 每文件一组，UVa 1752 要处理多组。
+kattis:oil2	icpc-wf:2016/G	ICPC World Finals 2016 G · Oil · 原卷与 luogu:P1691 每文件一组，UVa 1742 要处理多组。
+kattis:pachinko	icpc-wf:2014/H	ICPC World Finals 2014 H · Pachinko · 原卷与 luogu:P6899 每文件一组，UVa 1704 要处理多组。
 kattis:pipe	uva:1715	ICPC WF 2015 G · Pipe Stream
-kattis:pirate	uva:1580	ICPC WF 2013 I · Pirate Chest
-kattis:pollution	uva:1581	ICPC WF 2013 J · Pollution Solution
-kattis:posterize	uva:1754	ICPC WF 2017 F · Posterize
-kattis:puzzle2	uva:1743	ICPC WF 2016 H · Polygonal Puzzle
-kattis:qanat	uva:1716	ICPC WF 2015 H · Qanat
+kattis:pirate	icpc-wf:2013/I	ICPC World Finals 2013 I · Pirate Chest · 原卷与 luogu:P10623 每文件一组，UVa 1580 要处理多组。
+kattis:pollution	icpc-wf:2013/J	ICPC World Finals 2013 J · Pollution Solution · 原卷与 luogu:P10624 每文件一组，UVa 1581 要处理多组。
+kattis:posterize	icpc-wf:2017/F	ICPC World Finals 2017 F · Posterize · 原卷与 luogu:P6934 每文件一组，UVa 1754 要处理多组。
+kattis:puzzle2	icpc-wf:2016/H	ICPC World Finals 2016 H · Polygonal Puzzle · 原卷与 luogu:P6923 每文件一组，UVa 1743 要处理多组。
+kattis:qanat	icpc-wf:2015/H	ICPC World Finals 2015 H · Qanat · 原卷与 luogu:P6911 每文件一组，UVa 1716 要处理多组。
 kattis:quartets	icpc-wf:2022/X	ICPC WF 2022 · Quartets
 kattis:rangers	uva:1279	ICPC WF 2012 A · Asteroid Rangers
-kattis:replicate	uva:1755	ICPC WF 2017 G · Replicate Replicate Rfplicbte
-kattis:rivers	uva:1741	ICPC WF 2016 F · Longest Rivers
-kattis:roadtimes	uva:1744	ICPC WF 2016 I · Road Times
+kattis:replicate	icpc-wf:2017/G	ICPC World Finals 2017 G · Replicate Replicate Rfplicbte · 原卷与 luogu:P6935 每文件一组，UVa 1755 要处理多组。
+kattis:rivers	icpc-wf:2016/F	ICPC World Finals 2016 F · Longest Rivers · 原卷与 luogu:P6922 每文件一组，UVa 1741 要处理多组。
+kattis:roadtimes	icpc-wf:2016/I	ICPC World Finals 2016 I · Road Times · 原卷与 luogu:P6924 每文件一组，UVa 1744 要处理多组。
 kattis:roomservice	uva:1286	ICPC WF 2012 H · Room Service
 kattis:safebet	uva:1287	ICPC WF 2012 I · A Safe Bet
-kattis:scenery	uva:1756	ICPC WF 2017 H · Scenery
+kattis:scenery	icpc-wf:2017/H	ICPC World Finals 2017 H · Scenery · 原卷与 luogu:P6936 每文件一组，UVa 1756 要处理多组。
 kattis:scorevalues	icpc-wf:2025/H	ICPC WF 2025 · Score Values
-kattis:secretchamber	uva:1757	ICPC WF 2017 I · Secret Chamber at Mount Rushmore
-kattis:sensor	uva:1705	ICPC WF 2014 I · Sensor Network
-kattis:ship	uva:1717	ICPC WF 2015 I · Ship Traffic
-kattis:skiing	uva:1706	ICPC WF 2014 J · Skiing
+kattis:secretchamber	icpc-wf:2017/I	ICPC World Finals 2017 I · Secret Chamber at Mount Rushmore · 原卷与 luogu:P6937 每文件一组，UVa 1757 要处理多组。
+kattis:sensor	icpc-wf:2014/I	ICPC World Finals 2014 I · Sensor Network · 原卷与 luogu:P6900 每文件一组，UVa 1705 要处理多组。
+kattis:ship	icpc-wf:2015/I	ICPC World Finals 2015 I · Ship Traffic · 原卷与 luogu:P6912 每文件一组，UVa 1717 要处理多组。
+kattis:skiing	icpc-wf:2014/J	ICPC World Finals 2014 J · Skiing · 原卷与 luogu:P6901 每文件一组，UVa 1706 要处理多组。
 kattis:slotmachine	icpc-wf:2025/I	ICPC WF 2025 · Slot Machine
-kattis:sonofpipestream	uva:1758	ICPC WF 2017 J · Son of Pipe Stream
-kattis:speed	uva:1753	ICPC WF 2017 E · Need for Speed
-kattis:spin	uva:1745	ICPC WF 2016 J · Spin Doctor
+kattis:sonofpipestream	icpc-wf:2017/J	ICPC World Finals 2017 J · Son of Pipe Stream · 原卷与 luogu:P6938 每文件一组，UVa 1758 要处理多组。
+kattis:speed	icpc-wf:2017/E	ICPC World Finals 2017 E · Need for Speed · 原卷与 luogu:P6933 每文件一组，UVa 1753 要处理多组。
+kattis:spin	icpc-wf:2016/J	ICPC World Finals 2016 J · Spin Doctor · 原卷与 luogu:P6925 每文件一组，UVa 1745 要处理多组。
 kattis:stacking	uva:1289	ICPC WF 2012 K · Stacking Plates
 kattis:stackingcups	icpc-wf:2025/J	ICPC WF 2025 · Stacking Cups
-kattis:string	uva:1746	ICPC WF 2016 K · String Theory
-kattis:surveillance	uva:1707	ICPC WF 2014 K · Surveillance
-kattis:swapspace	uva:1747	ICPC WF 2016 L · Swap Space
+kattis:string	icpc-wf:2016/K	ICPC World Finals 2016 K · String Theory · 原卷与 luogu:P6926 每文件一组，UVa 1746 要处理多组。
+kattis:surveillance	icpc-wf:2014/K	ICPC World Finals 2014 K · Surveillance · 原卷与 luogu:P6902 每文件一组，UVa 1707 要处理多组。
+kattis:swapspace	icpc-wf:2016/L	ICPC World Finals 2016 L · Swap Space · 原卷与 luogu:P6927 每文件一组，UVa 1747 要处理多组。
 kattis:takeover	uva:1290	ICPC WF 2012 L · Takeover Wars
-kattis:tarotshamboast	uva:1759	ICPC WF 2017 K · Tarot Sham Boast
+kattis:tarotshamboast	icpc-wf:2017/K	ICPC World Finals 2017 K · Tarot Sham Boast · 原卷与 luogu:P6939 每文件一组，UVa 1759 要处理多组。
 kattis:tiles	uva:1718	ICPC WF 2015 J · Tile Cutting
-kattis:tours	uva:1719	ICPC WF 2015 K · Tours
+kattis:tours	icpc-wf:2015/K	ICPC World Finals 2015 K · Tours · 原卷与 luogu:P6914 每文件一组，UVa 1719 要处理多组。
 kattis:toytraintracks	icpc-wf:2022/U	ICPC WF 2022 · Toy Train Tracks
 kattis:treasuremap2	icpc-wf:2025/K	ICPC WF 2025 · Treasure Map
-kattis:tree	uva:1582	ICPC WF 2013 K · Up a Tree
-kattis:visual	uva:1760	ICPC WF 2017 L · Visual Python++
+kattis:tree	icpc-wf:2013/K	ICPC World Finals 2013 K · Up a Tree · 原卷与 luogu:P10625 每文件一组，UVa 1582 要处理多组。
+kattis:visual	icpc-wf:2017/L	ICPC World Finals 2017 L · Visual Python++ · 原卷与 luogu:P6940 每文件一组，UVa 1760 要处理多组。
 kattis:walkingonsunshine	icpc-wf:2025/L	ICPC WF 2025 · Walking on Sunshine
-kattis:weather	uva:1720	ICPC WF 2015 L · Weather Report
-kattis:windows	uva:1721	ICPC WF 2015 M · Window Manager
-kattis:wire	uva:1708	ICPC WF 2014 L · Wire Crossing
+kattis:weather	icpc-wf:2015/L	ICPC World Finals 2015 L · Weather Report · 原卷与 luogu:P6915 每文件一组，UVa 1720 要处理多组。
+kattis:windows	icpc-wf:2015/M	ICPC World Finals 2015 M · Window Manager · 原卷与 luogu:P6916 每文件一组，UVa 1721 要处理多组。
+kattis:wire	icpc-wf:2014/L	ICPC World Finals 2014 L · Wire Crossing · 原卷与 luogu:P6903 每文件一组，UVa 1708 要处理多组。
 loj:6403	kattis:catch	ICPC WF 2018 · Catch the Plane · 6403
 loj:6404	kattis:comma	ICPC WF 2018 · Comma Sprinkler · 6404
 loj:6405	kattis:conquertheworld	ICPC WF 2018 · Conquer The World · 6405
@@ -448,18 +390,18 @@ loj:6410	kattis:single	ICPC WF 2018 · Single Cut of Failure · 6410
 loj:6411	kattis:triangles3	ICPC WF 2018 · Triangles · 6411
 loj:6412	kattis:uncrossedknights	ICPC WF 2018 · Uncrossed Knight's Tour · 6412
 loj:6413	kattis:newfiber	ICPC WF 2018 · Wireless is the New Fiber · 6413
-loj:6470	uva:1749	ICPC WF 2017 · Airport Construction · 6470
-loj:6471	uva:1750	ICPC WF 2017 · Get a Clue! · 6471
-loj:6472	uva:1751	ICPC WF 2017 · Mission Improbable · 6472
-loj:6473	uva:1752	ICPC WF 2017 · Money for Nothing · 6473
-loj:6474	uva:1753	ICPC WF 2017 · Need for Speed · 6474
-loj:6475	uva:1754	ICPC WF 2017 · Posterize · 6475
-loj:6476	uva:1755	ICPC WF 2017 · Replicate Replicate Rfplicbte · 6476
-loj:6477	uva:1756	ICPC WF 2017 · Scenery · 6477
-loj:6478	uva:1757	ICPC WF 2017 · Secret Chamber at Mount Rushmore · 6478
-loj:6479	uva:1758	ICPC WF 2017 · Son of Pipe Stream · 6479
-loj:6480	uva:1759	ICPC WF 2017 · Tarot Sham Boast · 6480
-loj:6481	uva:1760	ICPC WF 2017 · Visual Python++ · 6481
+loj:6470	icpc-wf:2017/A	ICPC World Finals 2017 A · Airport Construction · 原卷与 luogu:P6929 每文件一组，UVa 1749 要处理多组。
+loj:6471	icpc-wf:2017/B	ICPC World Finals 2017 B · Get a Clue! · 原卷与 luogu:P6930 每文件一组，UVa 1750 要处理多组。
+loj:6472	icpc-wf:2017/C	ICPC World Finals 2017 C · Mission Improbable · 原卷与 luogu:P6931 每文件一组，UVa 1751 要处理多组。
+loj:6473	icpc-wf:2017/D	ICPC World Finals 2017 D · Money for Nothing · 原卷与 luogu:P6932 每文件一组，UVa 1752 要处理多组。
+loj:6474	icpc-wf:2017/E	ICPC World Finals 2017 E · Need for Speed · 原卷与 luogu:P6933 每文件一组，UVa 1753 要处理多组。
+loj:6475	icpc-wf:2017/F	ICPC World Finals 2017 F · Posterize · 原卷与 luogu:P6934 每文件一组，UVa 1754 要处理多组。
+loj:6476	icpc-wf:2017/G	ICPC World Finals 2017 G · Replicate Replicate Rfplicbte · 原卷与 luogu:P6935 每文件一组，UVa 1755 要处理多组。
+loj:6477	icpc-wf:2017/H	ICPC World Finals 2017 H · Scenery · 原卷与 luogu:P6936 每文件一组，UVa 1756 要处理多组。
+loj:6478	icpc-wf:2017/I	ICPC World Finals 2017 I · Secret Chamber at Mount Rushmore · 原卷与 luogu:P6937 每文件一组，UVa 1757 要处理多组。
+loj:6479	icpc-wf:2017/J	ICPC World Finals 2017 J · Son of Pipe Stream · 原卷与 luogu:P6938 每文件一组，UVa 1758 要处理多组。
+loj:6480	icpc-wf:2017/K	ICPC World Finals 2017 K · Tarot Sham Boast · 原卷与 luogu:P6939 每文件一组，UVa 1759 要处理多组。
+loj:6481	icpc-wf:2017/L	ICPC World Finals 2017 L · Visual Python++ · 原卷与 luogu:P6940 每文件一组，UVa 1760 要处理多组。
 loj:6577	kattis:azulejos	ICPC WF 2019 · Azulejos · 6577
 loj:6578	kattis:beautifulbridges	ICPC WF 2019 · Beautiful Bridges · 6578
 loj:6579	kattis:checks	ICPC WF 2019 · Checks Post Facto · 6579
@@ -540,7 +482,7 @@ loj:6992	icpc-wf:2025/J	ICPC WF 2025 · Stacking Cups · 6992
 loj:6993	icpc-wf:2025/K	ICPC WF 2025 · Treasure Map · 6993
 loj:6994	icpc-wf:2025/L	ICPC WF 2025 · Walking on Sunshine · 6994
 luogu:P1237	uva:219	ICPC WF 1992 E · Department of Redundancy Department
-luogu:P1691	uva:1742	ICPC WF 2016 G · Oil
+luogu:P1691	icpc-wf:2016/G	ICPC World Finals 2016 G · Oil · 原卷与 luogu:P1691 每文件一组，UVa 1742 要处理多组。
 luogu:P2583	uva:1025	ICPC WF 2003 H · A Spy in the Metro
 luogu:P2836	uva:222	ICPC WF 1993 A · Budget Travel
 luogu:P6251	kattis:azulejos	ICPC WF 2019 A · Azulejos
@@ -554,54 +496,54 @@ luogu:P6258	kattis:hobsonstrains	ICPC WF 2019 H · Hobson’s Trains
 luogu:P6259	kattis:karel	ICPC WF 2019 I · Karel the Robot
 luogu:P6260	kattis:minigolf	ICPC WF 2019 J · Miniature Golf
 luogu:P6261	kattis:trafficblights	ICPC WF 2019 K · Traffic Blights
-luogu:P6892	uva:1697	ICPC WF 2014 A · Baggage
-luogu:P6893	uva:1698	ICPC WF 2014 B · Buffed Buffet
-luogu:P6894	uva:1699	ICPC WF 2014 C · Crane Balancing
-luogu:P6895	uva:1700	ICPC WF 2014 D · Game Strategy
-luogu:P6896	uva:1701	ICPC WF 2014 E · Maze Reduction
-luogu:P6897	uva:1702	ICPC WF 2014 F · Messenger
-luogu:P6898	uva:1703	ICPC WF 2014 G · Metal Processing Plant
-luogu:P6899	uva:1704	ICPC WF 2014 H · Pachinko
-luogu:P6900	uva:1705	ICPC WF 2014 I · Sensor Network
-luogu:P6901	uva:1706	ICPC WF 2014 J · Skiing
-luogu:P6902	uva:1707	ICPC WF 2014 K · Surveillance
-luogu:P6903	uva:1708	ICPC WF 2014 L · Wire Crossing
-luogu:P6904	uva:1709	ICPC WF 2015 A · Amalgamated Artichokes
-luogu:P6905	uva:1710	ICPC WF 2015 B · Asteroids
-luogu:P6906	uva:1711	ICPC WF 2015 C · Catering
-luogu:P6907	uva:1712	ICPC WF 2015 D · Cutting Cheese
-luogu:P6908	uva:1713	ICPC WF 2015 E · Evolution in Parallel
+luogu:P6892	icpc-wf:2014/A	ICPC World Finals 2014 A · Baggage · 原卷与 luogu:P6892 每文件一组，UVa 1697 要处理多组。
+luogu:P6893	icpc-wf:2014/B	ICPC World Finals 2014 B · Buffed Buffet · 原卷与 luogu:P6893 每文件一组，UVa 1698 要处理多组。
+luogu:P6894	icpc-wf:2014/C	ICPC World Finals 2014 C · Crane Balancing · 原卷与 luogu:P6894 每文件一组，UVa 1699 要处理多组。
+luogu:P6895	icpc-wf:2014/D	ICPC World Finals 2014 D · Game Strategy · 原卷与 luogu:P6895 每文件一组，UVa 1700 要处理多组。
+luogu:P6896	icpc-wf:2014/E	ICPC World Finals 2014 E · Maze Reduction · 原卷与 luogu:P6896 每文件一组，UVa 1701 要处理多组。
+luogu:P6897	icpc-wf:2014/F	ICPC World Finals 2014 F · Messenger · 原卷与 luogu:P6897 每文件一组，UVa 1702 要处理多组。
+luogu:P6898	icpc-wf:2014/G	ICPC World Finals 2014 G · Metal Processing Plant · 原卷与 luogu:P6898 每文件一组，UVa 1703 要处理多组。
+luogu:P6899	icpc-wf:2014/H	ICPC World Finals 2014 H · Pachinko · 原卷与 luogu:P6899 每文件一组，UVa 1704 要处理多组。
+luogu:P6900	icpc-wf:2014/I	ICPC World Finals 2014 I · Sensor Network · 原卷与 luogu:P6900 每文件一组，UVa 1705 要处理多组。
+luogu:P6901	icpc-wf:2014/J	ICPC World Finals 2014 J · Skiing · 原卷与 luogu:P6901 每文件一组，UVa 1706 要处理多组。
+luogu:P6902	icpc-wf:2014/K	ICPC World Finals 2014 K · Surveillance · 原卷与 luogu:P6902 每文件一组，UVa 1707 要处理多组。
+luogu:P6903	icpc-wf:2014/L	ICPC World Finals 2014 L · Wire Crossing · 原卷与 luogu:P6903 每文件一组，UVa 1708 要处理多组。
+luogu:P6904	icpc-wf:2015/A	ICPC World Finals 2015 A · Amalgamated Artichokes · 原卷与 luogu:P6904 每文件一组，UVa 1709 要处理多组。
+luogu:P6905	icpc-wf:2015/B	ICPC World Finals 2015 B · Asteroids · 原卷与 luogu:P6905 每文件一组，UVa 1710 要处理多组。
+luogu:P6906	icpc-wf:2015/C	ICPC World Finals 2015 C · Catering · 原卷与 luogu:P6906 每文件一组，UVa 1711 要处理多组。
+luogu:P6907	icpc-wf:2015/D	ICPC World Finals 2015 D · Cutting Cheese · 原卷与 luogu:P6907 每文件一组，UVa 1712 要处理多组。
+luogu:P6908	icpc-wf:2015/E	ICPC World Finals 2015 E · Evolution in Parallel · 原卷与 luogu:P6908 每文件一组，UVa 1713 要处理多组。
 luogu:P6910	uva:1715	ICPC WF 2015 G · Pipe Stream
-luogu:P6911	uva:1716	ICPC WF 2015 H · Qanat
-luogu:P6912	uva:1717	ICPC WF 2015 I · Ship Traffic
+luogu:P6911	icpc-wf:2015/H	ICPC World Finals 2015 H · Qanat · 原卷与 luogu:P6911 每文件一组，UVa 1716 要处理多组。
+luogu:P6912	icpc-wf:2015/I	ICPC World Finals 2015 I · Ship Traffic · 原卷与 luogu:P6912 每文件一组，UVa 1717 要处理多组。
 luogu:P6913	uva:1718	ICPC WF 2015 J · Tile Cutting
-luogu:P6914	uva:1719	ICPC WF 2015 K · Tours
-luogu:P6915	uva:1720	ICPC WF 2015 L · Weather Report
-luogu:P6916	uva:1721	ICPC WF 2015 M · Window Manager
-luogu:P6917	uva:1736	ICPC WF 2016 A · Balanced Diet
-luogu:P6918	uva:1737	ICPC WF 2016 B · Branch Assignment
-luogu:P6919	uva:1738	ICPC WF 2016 C · Ceiling Function
-luogu:P6920	uva:1739	ICPC WF 2016 D · Clock Breaking
-luogu:P6921	uva:1740	ICPC WF 2016 E · Forever Young
-luogu:P6922	uva:1741	ICPC WF 2016 F · Longest Rivers
-luogu:P6923	uva:1743	ICPC WF 2016 H · Polygonal Puzzle
-luogu:P6924	uva:1744	ICPC WF 2016 I · Road Times
-luogu:P6925	uva:1745	ICPC WF 2016 J · Spin Doctor
-luogu:P6926	uva:1746	ICPC WF 2016 K · String Theory
-luogu:P6927	uva:1747	ICPC WF 2016 L · Swap Space
-luogu:P6928	uva:1748	ICPC WF 2016 M · What Really Happened on Mars?
-luogu:P6929	uva:1749	ICPC WF 2017 A · Airport Construction
-luogu:P6930	uva:1750	ICPC WF 2017 B · Get a Clue!
-luogu:P6931	uva:1751	ICPC WF 2017 C · Mission Improbable
-luogu:P6932	uva:1752	ICPC WF 2017 D · Money for Nothing
-luogu:P6933	uva:1753	ICPC WF 2017 E · Need for Speed
-luogu:P6934	uva:1754	ICPC WF 2017 F · Posterize
-luogu:P6935	uva:1755	ICPC WF 2017 G · Replicate Replicate Rfplicbte
-luogu:P6936	uva:1756	ICPC WF 2017 H · Scenery
-luogu:P6937	uva:1757	ICPC WF 2017 I · Secret Chamber at Mount Rushmore
-luogu:P6938	uva:1758	ICPC WF 2017 J · Son of Pipe Stream
-luogu:P6939	uva:1759	ICPC WF 2017 K · Tarot Sham Boast
-luogu:P6940	uva:1760	ICPC WF 2017 L · Visual Python++
+luogu:P6914	icpc-wf:2015/K	ICPC World Finals 2015 K · Tours · 原卷与 luogu:P6914 每文件一组，UVa 1719 要处理多组。
+luogu:P6915	icpc-wf:2015/L	ICPC World Finals 2015 L · Weather Report · 原卷与 luogu:P6915 每文件一组，UVa 1720 要处理多组。
+luogu:P6916	icpc-wf:2015/M	ICPC World Finals 2015 M · Window Manager · 原卷与 luogu:P6916 每文件一组，UVa 1721 要处理多组。
+luogu:P6917	icpc-wf:2016/A	ICPC World Finals 2016 A · Balanced Diet · 原卷与 luogu:P6917 每文件一组，UVa 1736 要处理多组。
+luogu:P6918	icpc-wf:2016/B	ICPC World Finals 2016 B · Branch Assignment · 原卷与 luogu:P6918 每文件一组，UVa 1737 要处理多组。
+luogu:P6919	icpc-wf:2016/C	ICPC World Finals 2016 C · Ceiling Function · 原卷与 luogu:P6919 每文件一组，UVa 1738 要处理多组。
+luogu:P6920	icpc-wf:2016/D	ICPC World Finals 2016 D · Clock Breaking · 原卷与 luogu:P6920 每文件一组，UVa 1739 要处理多组。
+luogu:P6921	icpc-wf:2016/E	ICPC World Finals 2016 E · Forever Young · 原卷与 luogu:P6921 每文件一组，UVa 1740 要处理多组。
+luogu:P6922	icpc-wf:2016/F	ICPC World Finals 2016 F · Longest Rivers · 原卷与 luogu:P6922 每文件一组，UVa 1741 要处理多组。
+luogu:P6923	icpc-wf:2016/H	ICPC World Finals 2016 H · Polygonal Puzzle · 原卷与 luogu:P6923 每文件一组，UVa 1743 要处理多组。
+luogu:P6924	icpc-wf:2016/I	ICPC World Finals 2016 I · Road Times · 原卷与 luogu:P6924 每文件一组，UVa 1744 要处理多组。
+luogu:P6925	icpc-wf:2016/J	ICPC World Finals 2016 J · Spin Doctor · 原卷与 luogu:P6925 每文件一组，UVa 1745 要处理多组。
+luogu:P6926	icpc-wf:2016/K	ICPC World Finals 2016 K · String Theory · 原卷与 luogu:P6926 每文件一组，UVa 1746 要处理多组。
+luogu:P6927	icpc-wf:2016/L	ICPC World Finals 2016 L · Swap Space · 原卷与 luogu:P6927 每文件一组，UVa 1747 要处理多组。
+luogu:P6928	icpc-wf:2016/M	ICPC World Finals 2016 M · What Really Happened on Mars? · 原卷与 luogu:P6928 每文件一组，UVa 1748 要处理多组。
+luogu:P6929	icpc-wf:2017/A	ICPC World Finals 2017 A · Airport Construction · 原卷与 luogu:P6929 每文件一组，UVa 1749 要处理多组。
+luogu:P6930	icpc-wf:2017/B	ICPC World Finals 2017 B · Get a Clue! · 原卷与 luogu:P6930 每文件一组，UVa 1750 要处理多组。
+luogu:P6931	icpc-wf:2017/C	ICPC World Finals 2017 C · Mission Improbable · 原卷与 luogu:P6931 每文件一组，UVa 1751 要处理多组。
+luogu:P6932	icpc-wf:2017/D	ICPC World Finals 2017 D · Money for Nothing · 原卷与 luogu:P6932 每文件一组，UVa 1752 要处理多组。
+luogu:P6933	icpc-wf:2017/E	ICPC World Finals 2017 E · Need for Speed · 原卷与 luogu:P6933 每文件一组，UVa 1753 要处理多组。
+luogu:P6934	icpc-wf:2017/F	ICPC World Finals 2017 F · Posterize · 原卷与 luogu:P6934 每文件一组，UVa 1754 要处理多组。
+luogu:P6935	icpc-wf:2017/G	ICPC World Finals 2017 G · Replicate Replicate Rfplicbte · 原卷与 luogu:P6935 每文件一组，UVa 1755 要处理多组。
+luogu:P6936	icpc-wf:2017/H	ICPC World Finals 2017 H · Scenery · 原卷与 luogu:P6936 每文件一组，UVa 1756 要处理多组。
+luogu:P6937	icpc-wf:2017/I	ICPC World Finals 2017 I · Secret Chamber at Mount Rushmore · 原卷与 luogu:P6937 每文件一组，UVa 1757 要处理多组。
+luogu:P6938	icpc-wf:2017/J	ICPC World Finals 2017 J · Son of Pipe Stream · 原卷与 luogu:P6938 每文件一组，UVa 1758 要处理多组。
+luogu:P6939	icpc-wf:2017/K	ICPC World Finals 2017 K · Tarot Sham Boast · 原卷与 luogu:P6939 每文件一组，UVa 1759 要处理多组。
+luogu:P6940	icpc-wf:2017/L	ICPC World Finals 2017 L · Visual Python++ · 原卷与 luogu:P6940 每文件一组，UVa 1760 要处理多组。
 luogu:P6941	kattis:catch	ICPC WF 2018 A · Catch the Plane
 luogu:P6942	kattis:comma	ICPC WF 2018 B · Comma Sprinkler
 luogu:P6943	kattis:conquertheworld	ICPC WF 2018 C · Conquer The World
@@ -640,17 +582,17 @@ luogu:P9447	kattis:spiderwalk	ICPC WF 2021 I · Spider Walk
 luogu:P9448	kattis:splitstream	ICPC WF 2021 J · Splitstream
 luogu:P9449	kattis:takeonmeme	ICPC WF 2021 K · Take On Meme
 luogu:P9450	kattis:whereami	ICPC WF 2021 L · Where Am I?
-luogu:P10615	uva:1572	ICPC WF 2013 A · Self-Assembly
-luogu:P10616	uva:1573	ICPC WF 2013 B · Hey, Better Bettor
-luogu:P10617	uva:1574	ICPC WF 2013 C · Surely You Congest
+luogu:P10615	icpc-wf:2013/A	ICPC World Finals 2013 A · Self-Assembly · 原卷与 luogu:P10615 每文件一组，UVa 1572 要处理多组。
+luogu:P10616	icpc-wf:2013/B	ICPC World Finals 2013 B · Hey, Better Bettor · 原卷与 luogu:P10616 每文件一组，UVa 1573 要处理多组。
+luogu:P10617	icpc-wf:2013/C	ICPC World Finals 2013 C · Surely You Congest · 原卷与 luogu:P10617 每文件一组，UVa 1574 要处理多组。
 luogu:P10618	uva:1575	ICPC WF 2013 D · Factors
-luogu:P10619	uva:1576	ICPC WF 2013 E · Harvard
-luogu:P10620	uva:1577	ICPC WF 2013 F · Low Power
-luogu:P10621	uva:1578	ICPC WF 2013 G · Map Tiles
-luogu:P10622	uva:1579	ICPC WF 2013 H · Matryoshka
-luogu:P10623	uva:1580	ICPC WF 2013 I · Pirate Chest
-luogu:P10624	uva:1581	ICPC WF 2013 J · Pollution Solution
-luogu:P10625	uva:1582	ICPC WF 2013 K · Up a Tree
+luogu:P10619	icpc-wf:2013/E	ICPC World Finals 2013 E · Harvard · 原卷与 luogu:P10619 每文件一组，UVa 1576 要处理多组。
+luogu:P10620	icpc-wf:2013/F	ICPC World Finals 2013 F · Low Power · 原卷与 luogu:P10620 每文件一组，UVa 1577 要处理多组。
+luogu:P10621	icpc-wf:2013/G	ICPC World Finals 2013 G · Map Tiles · 原卷与 luogu:P10621 每文件一组，UVa 1578 要处理多组。
+luogu:P10622	icpc-wf:2013/H	ICPC World Finals 2013 H · Matryoshka · 原卷与 luogu:P10622 每文件一组，UVa 1579 要处理多组。
+luogu:P10623	icpc-wf:2013/I	ICPC World Finals 2013 I · Pirate Chest · 原卷与 luogu:P10623 每文件一组，UVa 1580 要处理多组。
+luogu:P10624	icpc-wf:2013/J	ICPC World Finals 2013 J · Pollution Solution · 原卷与 luogu:P10624 每文件一组，UVa 1581 要处理多组。
+luogu:P10625	icpc-wf:2013/K	ICPC World Finals 2013 K · Up a Tree · 原卷与 luogu:P10625 每文件一组，UVa 1582 要处理多组。
 luogu:P12295	kattis:riddleofthesphinx	ICPC WF 2022 W · Riddle of the Sphinx
 luogu:P12296	kattis:schedule	ICPC WF 2023 B · Schedule
 luogu:P12297	kattis:threekindsofdice	ICPC WF 2022 V · Three Kinds of Dice
@@ -716,16 +658,16 @@ spoj:BALLOON	uva:1009	ICPC WF 2002 · Balloons in a Box
 spoj:BUSINESS	uva:1108	ICPC WF 2011 · Mining Your Own Business
 spoj:DESERT	uva:1011	ICPC WF 2002 · Crossing the Desert
 spoj:FERRY	uva:1012	ICPC WF 2002 · Ferries
-spoj:FN16ASGN	uva:1737	ICPC WF 2016 · Branch Assignment
-spoj:FN16BASE	uva:1740	ICPC WF 2016 · Forever Young
-spoj:FN16CEIL	uva:1738	ICPC WF 2016 · Ceiling Function
-spoj:FN16CLK	uva:1739	ICPC WF 2016 · Clock Breaking
-spoj:FN16DIET	uva:1736	ICPC WF 2016 · Balanced Diet
-spoj:FN16MARS	uva:1748	ICPC WF 2016 · What Really Happened on Mars?
-spoj:FN16QUOT	uva:1746	ICPC WF 2016 · String Theory
-spoj:FN16RIVER	uva:1741	ICPC WF 2016 · Longest Rivers
-spoj:FN16ROAD	uva:1744	ICPC WF 2016 · Road Times
-spoj:FN16SWAP	uva:1747	ICPC WF 2016 · Swap Space
+spoj:FN16ASGN	icpc-wf:2016/B	ICPC World Finals 2016 B · Branch Assignment · 原卷与 luogu:P6918 每文件一组，UVa 1737 要处理多组。
+spoj:FN16BASE	icpc-wf:2016/E	ICPC World Finals 2016 E · Forever Young · 原卷与 luogu:P6921 每文件一组，UVa 1740 要处理多组。
+spoj:FN16CEIL	icpc-wf:2016/C	ICPC World Finals 2016 C · Ceiling Function · 原卷与 luogu:P6919 每文件一组，UVa 1738 要处理多组。
+spoj:FN16CLK	icpc-wf:2016/D	ICPC World Finals 2016 D · Clock Breaking · 原卷与 luogu:P6920 每文件一组，UVa 1739 要处理多组。
+spoj:FN16DIET	icpc-wf:2016/A	ICPC World Finals 2016 A · Balanced Diet · 原卷与 luogu:P6917 每文件一组，UVa 1736 要处理多组。
+spoj:FN16MARS	icpc-wf:2016/M	ICPC World Finals 2016 M · What Really Happened on Mars? · 原卷与 luogu:P6928 每文件一组，UVa 1748 要处理多组。
+spoj:FN16QUOT	icpc-wf:2016/K	ICPC World Finals 2016 K · String Theory · 原卷与 luogu:P6926 每文件一组，UVa 1746 要处理多组。
+spoj:FN16RIVER	icpc-wf:2016/F	ICPC World Finals 2016 F · Longest Rivers · 原卷与 luogu:P6922 每文件一组，UVa 1741 要处理多组。
+spoj:FN16ROAD	icpc-wf:2016/I	ICPC World Finals 2016 I · Road Times · 原卷与 luogu:P6924 每文件一组，UVa 1744 要处理多组。
+spoj:FN16SWAP	icpc-wf:2016/L	ICPC World Finals 2016 L · Swap Space · 原卷与 luogu:P6927 每文件一组，UVa 1747 要处理多组。
 spoj:HOSPITAL	uva:212	ICPC WF 1991 · Use of Hospital Facilities
 spoj:ISLHOP	uva:1013	ICPC WF 2002 · Island Hopping
 spoj:OIL	uva:1014	ICPC WF 2002 · Toil for Oil
@@ -735,3 +677,4 @@ spoj:SSORT	uva:1016	ICPC WF 2002 · Silly Sort
 spoj:TOWER	uva:807	ICPC WF 1998 · Towers of Powers
 spoj:UCODES	uva:1010	ICPC WF 2002 · Undecodable Codes
 spoj:VHUFFM	uva:240	ICPC WF 1995 · Variable Radix Huffman Encoding
+luogu:P6909	icpc-wf:2015/F	ICPC World Finals 2015 F · Keyboarding · 原卷与 luogu:P6909 每文件一组，UVa 1714 要处理多组。

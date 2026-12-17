@@ -150,17 +150,17 @@ dmoj:ioi26p4	ioi:2026/classroom	IOI 2026 · classroom
 dmoj:ioi26p5	ioi:2026/magiccity	IOI 2026 · magiccity
 dmoj:ioi26p6	ioi:2026/partition	IOI 2026 · partition
 dmoj:ioi94p1	ioi:1994/triangle	IOI 1994 · triangle
-dmoj:ioi94p2	ioi:1994/castle	IOI 1994 · castle
+dmoj:ioi94p2	luogu:P1457	IOI 1994 · The Castle · 原卷只输出三行且墙可任选最优解。两份改编版另输出拆墙后的面积，并规定多解选法。
 dmoj:ioi94p4	ioi:1994/clocks	IOI 1994 · clocks
 dmoj:ioi95p1	ioi:1995/packing	IOI 1995 · packing
 dmoj:ioi95p2	ioi:1995/shopping	IOI 1995 · shopping
 dmoj:ioi95p4	ioi:1995/letter	IOI 1995 · letter
 dmoj:ioi95p5	ioi:1995/race	IOI 1995 · race
-dmoj:ioi96p1	ioi:1996/game	IOI 1996 · game
+dmoj:ioi96p1	luogu:P2734	IOI 1996 · A Game · 原卷用 MyMove 和 YourMove 与评测器对弈。两个改编版均直接计算双方最优分数。
 dmoj:ioi96p2	ioi:1996/job	IOI 1996 · job
 dmoj:ioi96p3	ioi:1996/network	IOI 1996 · network
 dmoj:ioi96p4	ioi:1996/sorting	IOI 1996 · sorting
-dmoj:ioi96p5	ioi:1996/prefix	IOI 1996 · prefix
+dmoj:ioi96p5	luogu:P1470	IOI 1996 · Longest Prefix · 原卷读入构件数，目标串分文件给出。两个练习版改为以句点行结束构件表，再读目标串。
 dmoj:ioi97p1	ioi:1997/mars	IOI 1997 · mars
 dmoj:ioi97p3	ioi:1997/toxic	IOI 1997 · toxic
 dmoj:ioi97p4	ioi:1997/maps	IOI 1997 · maps
@@ -236,24 +236,13 @@ loj:5801	ioi:2026/monuments	IOI 2026 · monuments
 loj:5802	ioi:2026/tiling	IOI 2026 · tiling
 loj:5804	ioi:2026/magiccity	IOI 2026 · magiccity
 luogu:P1203	ioi:1993/necklace	IOI 1993 · necklace
-luogu:P1213	ioi:1994/clocks	IOI 1994 · clocks
-luogu:P1216	ioi:1994/triangle	IOI 1994 · triangle
 luogu:P1340	ioi:2003/maintain	IOI 2003 · maintain
 luogu:P1435	ioi:2000/palin	IOI 2000 · palin
-luogu:P1457	ioi:1994/castle	IOI 1994 · castle
-luogu:P1459	ioi:1996/sorting	IOI 1996 · sorting
-luogu:P1468	ioi:1998/party	IOI 1998 · party
-luogu:P1470	ioi:1996/prefix	IOI 1996 · prefix
 luogu:P1854	ioi:1999/flower	IOI 1999 · flower
 luogu:P1856	ioi:1998/picture	IOI 1998 · picture
-luogu:P2365	ioi:2002/batch	IOI 2002 · batch
-luogu:P2724	ioi:1998/contact	IOI 1998 · contact
-luogu:P2730	ioi:1996/magic	IOI 1996 · magic
-luogu:P2734	ioi:1996/game	IOI 1996 · game
 luogu:P2746	ioi:1996/network	IOI 1996 · network
 luogu:P2749	ioi:1998/starry	IOI 1998 · starry
 luogu:P2750	ioi:2001/twofive	IOI 2001 · twofive
-luogu:P2751	ioi:1996/job	IOI 1996 · job
 luogu:P3354	ioi:2005/riv	IOI 2005 · riv
 luogu:P3836	ioi:2017/nowruz	IOI 2017 · nowruz
 luogu:P3837	ioi:2017/wiring	IOI 2017 · wiring
@@ -344,8 +333,6 @@ luogu:P9602	ioi:2023/soccer	IOI 2023 · soccer
 luogu:P9603	ioi:2023/beechtree	IOI 2023 · beechtree
 luogu:P9604	ioi:2023/overtaking	IOI 2023 · overtaking
 luogu:P9605	ioi:2023/robot	IOI 2023 · robot
-luogu:P10489	ioi:1994/buses	IOI 1994 · buses
-luogu:P10967	ioi:2000/post	IOI 2000 · post
 luogu:P11049	ioi:2024/nile	IOI 2024 · nile
 luogu:P11050	ioi:2024/message	IOI 2024 · message
 luogu:P11051	ioi:2024/tree	IOI 2024 · tree

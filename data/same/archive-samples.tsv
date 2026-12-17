@@ -1,0 +1,39 @@
+handle	same_as	basis
+bzoj:1013	luogu:P4035	JSOI 2008 球形空间产生器 · 不超过十维，给出球面点并输出球心坐标。已核对样例输入输出。
+bzoj:1036	luogu:P2590	ZJOI 2008 树的统计 · 三万节点、二十万操作，单点修改与路径和、最大值。已核对样例输入输出。
+bzoj:1328	uva:1603	Square Destroyer · 多组输入，边长至多五，边编号与最小破坏数相符。已核对样例输入输出。
+bzoj:1355	luogu:P4391	BalticOI 2009 Radio Transmission · 百万长度以内，求能覆盖该传输的最短周期。已核对样例输入输出。
+bzoj:1477	luogu:P1516	青蛙的约会 · 五个整数，环长小于二十一亿，无解时输出 Impossible。已核对样例输入输出。
+bzoj:1593	luogu:P2894	USACO 2008 年 2 月 Hotel · 五万间客房，连续入住和退房操作。已核对样例输入输出。
+bzoj:1690	poj:3621	USACO 2007 年 12 月 Sightseeing Cows · 一千个景点和五千条道路，求最大收益时间比。已核对样例输入输出。
+bzoj:1699	luogu:P2880	USACO 2007 年 1 月 Balanced Lineup · 五万头牛，区间最高与最低身高之差。已核对样例输入输出。
+bzoj:1715	luogu:P2850	USACO 2006 年 12 月 Wormholes · 五组以内，每组至多五百个农场、两千五百条道路、二百个虫洞。已核对样例输入输出。
+bzoj:1734	poj:2456	USACO 2005 Aggressive cows · 十万个牛棚，坐标至多十亿，最大化最小间距。已核对样例输入输出。
+bzoj:1735	poj:2226	USACO 2005 泥泞的牧场 · 五十以内的行列数，相同的泥地铺板目标。已核对样例输入输出。
+bzoj:1737	poj:2228	USACO 2005 Naptime · 最多 3830 个时段，环形选择且入睡时段不计收益。已核对样例输入输出。
+bzoj:1787	luogu:P4281	AHOI 2008 Meet · 三点集合，查询同一棵树的汇合点与距离总和。已核对样例输入输出。
+bzoj:1938	dmoj:coci09c1p6	COCI 2009/2010 第一轮 Aladin · 十亿长度、五万次更新或查询，区间内的取模数列。已核对样例输入输出。
+bzoj:1939	dmoj:coci09c5p4	COCI 2009/2010 第五轮 Zuma · 最多一百个球，消去阈值至多五，求最少插入数。已核对样例输入输出。
+bzoj:2038	luogu:P1494	小 Z 的袜子 · 五万长度及询问，输出区间内随机抽到同色袜子的最简分数。已核对样例输入输出。
+bzoj:2266	uva:12265	NWERC 2010 Selling Land · 多组草地与沼泽网格，按最优矩形周长输出频数，核对六行五列样例。
+bzoj:2890	poi:19/okr	POI Okropny wiersz · 五十万长度、二百万次子串最短整周期询问。已核对样例输入输出。
+bzoj:3138	ojuz:BOI13_vim	BalticOI 2013 Vim · 七万以内的长度，编辑操作和目标串规格相符。已核对样例输入输出。
+bzoj:3262	luogu:P3810	陌上花开 · 十万个三维点，坐标上界二十万，输出各等级频数。已核对样例输入输出。
+bzoj:3389	poj:2376	USACO 2004 年 12 月 Cleaning Shifts · 两万五千个区间，覆盖至一百万以内的终点。已核对样例输入输出。
+bzoj:3484	dmoj:btoi12p1	BalticOI 2012 Brackets · 三万长度，按给定和未知符号、两种括号的匹配规则计数。已核对样例输入输出。
+bzoj:3697	usaco:286	USACO 2013 Open Yin and Yang · 十万节点，要求平衡路径能够再分成两条平衡路径。已核对样例输入输出。
+bzoj:3803	bzoj:2503	Idea Frame · 无向图经拆点、并点变成一个环的最少操作，至多千点、五万边。已核对样例输入输出。
+bzoj:3918	ojuz:BOI14_postmen	BalticOI 2014 Senior Postmen · 至多五十万点和边，把所有边划分成简单环并输出方案。已核对样例输入输出。
+bzoj:4236	ojuz:JOI14_joioji	JOISC 2014 JOIOJI · 最长的 J、O、I 数量相同的子串，长度至多二十万。已核对样例输入输出。
+bzoj:4237	ojuz:JOI14_scarecrows	JOISC 2014 稻草人 · 二十万个点，两个方向的坐标各不相同，统计满足条件的矩形。已核对样例输入输出。
+bzoj:4242	ojuz:JOI14_bottle	JOISC 2014 水壶 · 二千以内的城市网格，最多二十万栋建筑和二十万组最小容量查询。已核对样例输入输出。
+bzoj:4248	ojuz:JOI15_aaqqz	JOISC 2015 AAQQZ · 长度及字母表至多三千，求操作后最长回文子串。已核对样例输入输出。
+bzoj:4249	ojuz:JOI15_walls	JOISC 2015 Walls · 二十万道防壁与二十万次攻击，求各防壁的最少移动次数。已核对样例输入输出。
+bzoj:4279	ojuz:JOI18_stove	JOI 2018 本选 Stove · 到访时刻及点火次数上限，求最短开炉时间。存档标题沿用赛季起始年。已核对样例输入输出。
+bzoj:4287	ojuz:BOI14_friends	BalticOI 2014 Three Friends · 重复两次后插入字符，恢复原串并区别无解、多解，长度至多 2000001。已核对样例输入输出。
+bzoj:4288	ojuz:BOI14_sequence	BalticOI 2014 Sequence · 十万以内的连续数，每个只给一个数位，求最小起点。已核对样例输入输出。
+bzoj:4290	ojuz:BOI14_portals	BalticOI 2014 Portals · 千行千列以内，起点 S 与终点 C，传送门的代价及最小耗时。已核对样例输入输出。
+bzoj:4299	luogu:P4587	区间内不能用子集和表示的最小正数 · 十万项和询问，总和不超过十亿。已核对样例输入输出。
+bzoj:4325	luogu:P2668	NOIP 2015 提高组第一天第三题 · 牌型和最少出牌次数相符，每手至多二十三张。已核对样例输入输出。
+bzoj:4326	luogu:P2680	NOIP 2015 提高组第二天第三题 · 三十万节点和运输计划，可把一条边的耗时减至零。已核对样例输入输出。
+bzoj:5181	ojuz:BOI16_swap	BalticOI 2016 Swap · 二十万节点的堆上交换，求字典序最小序列。已核对样例输入输出。

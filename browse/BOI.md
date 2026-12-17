@@ -107,6 +107,7 @@ D2 T3 | [病毒 · Viruses](https://oj.uz/problems/source/boi2020) | [LOJ 3337](
 
 位置 | 题目 | 题号
 --- | --- | ---
+D1 T1 | [Flash memory](https://boi2019.eio.ee/tasks/) | [BOI 2019/flash](https://boi2019.eio.ee/wp-content/uploads/2019/04/flash.en_.pdf)
 D1 T2 | [Nautilus](https://oj.uz/problems/source/boi2019) | [洛谷 P6226](https://www.luogu.com.cn/problem/P6226) · [LOJ 3202](https://loj.ac/p/3202) · [oj.uz BOI19\_nautilus](https://oj.uz/problem/view/BOI19_nautilus) · [DMOJ btoi19p2](https://dmoj.ca/problem/btoi19p2)
 D1 T3 | [山谷 · Valley](https://oj.uz/problems/source/boi2019) | [LOJ 3203](https://loj.ac/p/3203) · [oj.uz BOI19\_valley](https://oj.uz/problem/view/BOI19_valley) · [DMOJ btoi19p3](https://dmoj.ca/problem/btoi19p3)
 D2 T1 | [汤姆的餐厅 · Kitchen](https://oj.uz/problems/source/boi2019) | [LOJ 3204](https://loj.ac/p/3204) · [oj.uz BOI19\_kitchen](https://oj.uz/problem/view/BOI19_kitchen) · [DMOJ btoi19p4](https://dmoj.ca/problem/btoi19p4)
@@ -124,7 +125,7 @@ D1 T2 | [火星人的 DNA · Martian DNA](https://oj.uz/problems/source/boi2018)
 D1 T3 | [蠕虫之忧 · Worm Worries](https://oj.uz/problems/source/boi2018) | [洛谷 P4791](https://www.luogu.com.cn/problem/P4791) · [LOJ 2776](https://loj.ac/p/2776) · [oj.uz BOI18\_worm](https://oj.uz/problem/view/BOI18_worm) · [DMOJ btoi18p3](https://dmoj.ca/problem/btoi18p3)
 D2 T1 | [交流电 · Alternating Current](https://oj.uz/problems/source/boi2018) | [洛谷 P4794](https://www.luogu.com.cn/problem/P4794) · [LOJ 2777](https://loj.ac/p/2777) · [oj.uz BOI18\_alternating](https://oj.uz/problem/view/BOI18_alternating) · [DMOJ btoi18p4](https://dmoj.ca/problem/btoi18p4)
 D2 T2 | [基因工程 · Genetics](https://oj.uz/problems/source/boi2018) | [洛谷 P4795](https://www.luogu.com.cn/problem/P4795) · [LOJ 2778](https://loj.ac/p/2778) · [oj.uz BOI18\_genetics](https://oj.uz/problem/view/BOI18_genetics) · [DMOJ btoi18p5](https://dmoj.ca/problem/btoi18p5)
-D2 T3 | [路径 · Paths](https://oj.uz/problems/source/boi2018) | [LOJ 2779](https://loj.ac/p/2779) · [oj.uz BOI18\_paths](https://oj.uz/problem/view/BOI18_paths) · [DMOJ btoi18p6](https://dmoj.ca/problem/btoi18p6)
+D2 T3 | [路径 · Paths](https://oj.uz/problems/source/boi2018) | [洛谷 P4796](https://www.luogu.com.cn/problem/P4796) · [LOJ 2779](https://loj.ac/p/2779) · [oj.uz BOI18\_paths](https://oj.uz/problem/view/BOI18_paths) · [DMOJ btoi18p6](https://dmoj.ca/problem/btoi18p6)
 
 ## 2017
 
@@ -145,12 +146,12 @@ D2 T3 | [Plus Minus](https://oj.uz/problems/source/boi2017) | [洛谷 P6576](htt
 
 位置 | 题目 | 题号
 --- | --- | ---
-D1 T1 | [上司们 · Bosses](https://oj.uz/problems/source/boi2016) | [LOJ 2780](https://loj.ac/p/2780) · [oj.uz BOI16\_bosses](https://oj.uz/problem/view/BOI16_bosses) · [DMOJ btoi16p1](https://dmoj.ca/problem/btoi16p1)
-D1 T2 | [公园 · Park](https://oj.uz/problems/source/boi2016) | [LOJ 2781](https://loj.ac/p/2781) · [oj.uz BOI16\_park](https://oj.uz/problem/view/BOI16_park) · [DMOJ btoi16p2](https://dmoj.ca/problem/btoi16p2)
-D1 T3 | [螺旋 · Spiral](https://oj.uz/problems/source/boi2016) | [LOJ 2782](https://loj.ac/p/2782) · [oj.uz BOI16\_spiral](https://oj.uz/problem/view/BOI16_spiral) · [DMOJ btoi16p3](https://dmoj.ca/problem/btoi16p3)
-D2 T1 | [城市 · Cities](https://oj.uz/problems/source/boi2016) | [LOJ 2783](https://loj.ac/p/2783) · [oj.uz BOI16\_cities](https://oj.uz/problem/view/BOI16_cities) · [DMOJ btoi16p4](https://dmoj.ca/problem/btoi16p4)
-D2 T3 | [交换 · Swap](https://oj.uz/problems/source/boi2016) | [LOJ 2785](https://loj.ac/p/2785) · [oj.uz BOI16\_swap](https://oj.uz/problem/view/BOI16_swap) · [DMOJ btoi16p6](https://dmoj.ca/problem/btoi16p6)
-T5 | [迷宫 · Baltic OI '16 P5 - Maze](https://dmoj.ca/problem/btoi16p5) | [LOJ 2784](https://loj.ac/p/2784) · [DMOJ btoi16p5](https://dmoj.ca/problem/btoi16p5)
+D1 T1 | [上司们 · Bosses](https://oj.uz/problems/source/boi2016) | [LOJ 2780](https://loj.ac/p/2780) · [BZOJ 5182](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4223) · [oj.uz BOI16\_bosses](https://oj.uz/problem/view/BOI16_bosses) · [DMOJ btoi16p1](https://dmoj.ca/problem/btoi16p1)
+D1 T2 | [公园 · Park](https://oj.uz/problems/source/boi2016) | [LOJ 2781](https://loj.ac/p/2781) · [BZOJ 5183](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4224) · [oj.uz BOI16\_park](https://oj.uz/problem/view/BOI16_park) · [DMOJ btoi16p2](https://dmoj.ca/problem/btoi16p2)
+D1 T3 | [螺旋 · Spiral](https://oj.uz/problems/source/boi2016) | [LOJ 2782](https://loj.ac/p/2782) · [BZOJ 5184](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4225) · [oj.uz BOI16\_spiral](https://oj.uz/problem/view/BOI16_spiral) · [DMOJ btoi16p3](https://dmoj.ca/problem/btoi16p3)
+D2 T1 | [城市 · Cities](https://oj.uz/problems/source/boi2016) | [LOJ 2783](https://loj.ac/p/2783) · [BZOJ 5180](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4221) · [oj.uz BOI16\_cities](https://oj.uz/problem/view/BOI16_cities) · [DMOJ btoi16p4](https://dmoj.ca/problem/btoi16p4)
+D2 T2 | [迷宫 · Baltic OI '16 P5 - Maze](https://boi.cses.fi/files/boi2016_day2.pdf) | [LOJ 2784](https://loj.ac/p/2784) · [DMOJ btoi16p5](https://dmoj.ca/problem/btoi16p5)
+D2 T3 | [交换 · Swap](https://oj.uz/problems/source/boi2016) | [LOJ 2785](https://loj.ac/p/2785) · [BZOJ 5181](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4222) · [oj.uz BOI16\_swap](https://oj.uz/problem/view/BOI16_swap) · [DMOJ btoi16p6](https://dmoj.ca/problem/btoi16p6)
 
 ## 2015
 
@@ -158,12 +159,12 @@ T5 | [迷宫 · Baltic OI '16 P5 - Maze](https://dmoj.ca/problem/btoi16p5) | [LO
 
 位置 | 题目 | 题号
 --- | --- | ---
-D1 T1 | [保龄球 · Bowling](https://oj.uz/problems/source/boi2015) | [洛谷 P4731](https://www.luogu.com.cn/problem/P4731) · [LOJ 2705](https://loj.ac/p/2705) · [oj.uz BOI15\_bow](https://oj.uz/problem/view/BOI15_bow) · [DMOJ btoi15p1](https://dmoj.ca/problem/btoi15p1)
-D1 T2 | [文本编辑器 · Editor](https://oj.uz/problems/source/boi2015) | [洛谷 P4732](https://www.luogu.com.cn/problem/P4732) · [LOJ 2706](https://loj.ac/p/2706) · [oj.uz BOI15\_edi](https://oj.uz/problem/view/BOI15_edi) · [DMOJ btoi15p2](https://dmoj.ca/problem/btoi15p2)
-D1 T3 | [网络 · Network](https://oj.uz/problems/source/boi2015) | [洛谷 P4665](https://www.luogu.com.cn/problem/P4665) · [LOJ 2371](https://loj.ac/p/2371) · [oj.uz BOI15\_net](https://oj.uz/problem/view/BOI15_net) · [DMOJ btoi15p3](https://dmoj.ca/problem/btoi15p3)
-D2 T1 | [文件路径 · File Paths](https://oj.uz/problems/source/boi2015) | [洛谷 P6843](https://www.luogu.com.cn/problem/P6843) · [LOJ 2708](https://loj.ac/p/2708) · [oj.uz BOI15\_fil](https://oj.uz/problem/view/BOI15_fil) · [DMOJ btoi15p4](https://dmoj.ca/problem/btoi15p4)
-D2 T2 | [黑客 · Hacker](https://oj.uz/problems/source/boi2015) | [洛谷 P4734](https://www.luogu.com.cn/problem/P4734) · [LOJ 2709](https://loj.ac/p/2709) · [oj.uz BOI15\_hac](https://oj.uz/problem/view/BOI15_hac) · [DMOJ btoi15p5](https://dmoj.ca/problem/btoi15p5)
-D2 T3 | [拔河 · Tug of War](https://oj.uz/problems/source/boi2015) | [洛谷 P4733](https://www.luogu.com.cn/problem/P4733) · [LOJ 2707](https://loj.ac/p/2707) · [oj.uz BOI15\_tug](https://oj.uz/problem/view/BOI15_tug) · [DMOJ btoi15p6](https://dmoj.ca/problem/btoi15p6)
+D1 T1 | [保龄球 · Bowling](https://oj.uz/problems/source/boi2015) | [洛谷 P4731](https://www.luogu.com.cn/problem/P4731) · [LOJ 2705](https://loj.ac/p/2705) · [BZOJ 4119](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3160) · [oj.uz BOI15\_bow](https://oj.uz/problem/view/BOI15_bow) · [DMOJ btoi15p1](https://dmoj.ca/problem/btoi15p1)
+D1 T2 | [文本编辑器 · Editor](https://oj.uz/problems/source/boi2015) | [洛谷 P4732](https://www.luogu.com.cn/problem/P4732) · [LOJ 2706](https://loj.ac/p/2706) · [BZOJ 4120](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3161) · [oj.uz BOI15\_edi](https://oj.uz/problem/view/BOI15_edi) · [DMOJ btoi15p2](https://dmoj.ca/problem/btoi15p2)
+D1 T3 | [网络 · Network](https://oj.uz/problems/source/boi2015) | [洛谷 P4665](https://www.luogu.com.cn/problem/P4665) · [LOJ 2371](https://loj.ac/p/2371) · [BZOJ 4121](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3162) · [oj.uz BOI15\_net](https://oj.uz/problem/view/BOI15_net) · [DMOJ btoi15p3](https://dmoj.ca/problem/btoi15p3)
+D2 T1 | [文件路径 · File Paths](https://oj.uz/problems/source/boi2015) | [洛谷 P6843](https://www.luogu.com.cn/problem/P6843) · [LOJ 2708](https://loj.ac/p/2708) · [BZOJ 4122](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3163) · [oj.uz BOI15\_fil](https://oj.uz/problem/view/BOI15_fil) · [DMOJ btoi15p4](https://dmoj.ca/problem/btoi15p4)
+D2 T2 | [黑客 · Hacker](https://oj.uz/problems/source/boi2015) | [洛谷 P4734](https://www.luogu.com.cn/problem/P4734) · [LOJ 2709](https://loj.ac/p/2709) · [BZOJ 4123](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3164) · [oj.uz BOI15\_hac](https://oj.uz/problem/view/BOI15_hac) · [DMOJ btoi15p5](https://dmoj.ca/problem/btoi15p5)
+D2 T3 | [拔河 · Tug of War](https://oj.uz/problems/source/boi2015) | [洛谷 P4733](https://www.luogu.com.cn/problem/P4733) · [LOJ 2707](https://loj.ac/p/2707) · [BZOJ 4124](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3165) · [oj.uz BOI15\_tug](https://oj.uz/problem/view/BOI15_tug) · [DMOJ btoi15p6](https://dmoj.ca/problem/btoi15p6)
 
 ## 2014
 
@@ -172,11 +173,11 @@ D2 T3 | [拔河 · Tug of War](https://oj.uz/problems/source/boi2015) | [洛谷 
 位置 | 题目 | 题号
 --- | --- | ---
 D1 T1 | [警察与强盗 · Cop and Robber](https://oj.uz/problems/source/boi2014) | [LOJ 2822](https://loj.ac/p/2822) · [oj.uz BOI14\_coprobber](https://oj.uz/problem/view/BOI14_coprobber)
-D1 T2 | [三个朋友 · Three Friends](https://oj.uz/problems/source/boi2014) | [LOJ 10037](https://loj.ac/p/10037) · [LOJ 2823](https://loj.ac/p/2823) · [oj.uz BOI14\_friends](https://oj.uz/problem/view/BOI14_friends) · [DMOJ btoi14p2](https://dmoj.ca/problem/btoi14p2)
-D1 T3 | [序列 · Sequence](https://oj.uz/problems/source/boi2014) | [LOJ 2824](https://loj.ac/p/2824) · [oj.uz BOI14\_sequence](https://oj.uz/problem/view/BOI14_sequence) · [DMOJ btoi14p3](https://dmoj.ca/problem/btoi14p3)
-D2 T1 | [界限划定 · Demarcation](https://oj.uz/problems/source/boi2014) | [LOJ 2825](https://loj.ac/p/2825) · [oj.uz BOI14\_demarcation](https://oj.uz/problem/view/BOI14_demarcation) · [DMOJ btoi14p4](https://dmoj.ca/problem/btoi14p4)
-D2 T2 | [传送门 · Portals](https://oj.uz/problems/source/boi2014) | [LOJ 2826](https://loj.ac/p/2826) · [oj.uz BOI14\_portals](https://oj.uz/problem/view/BOI14_portals) · [DMOJ btoi14p5](https://dmoj.ca/problem/btoi14p5)
-D2 T3 | [老年邮递员 · Senior Postmen](https://oj.uz/problems/source/boi2014) | [LOJ 2827](https://loj.ac/p/2827) · [oj.uz BOI14\_postmen](https://oj.uz/problem/view/BOI14_postmen) · [DMOJ btoi14p6](https://dmoj.ca/problem/btoi14p6)
+D1 T2 | [三个朋友 · Three Friends](https://oj.uz/problems/source/boi2014) | [LOJ 10037](https://loj.ac/p/10037) · [LOJ 2823](https://loj.ac/p/2823) · [BZOJ 3916](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2957) · [BZOJ 4287](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3328) · [oj.uz BOI14\_friends](https://oj.uz/problem/view/BOI14_friends) · [DMOJ btoi14p2](https://dmoj.ca/problem/btoi14p2) · [一本通 1459](https://ybt.ssoier.cn/problem_show.php?pid=1459)
+D1 T3 | [序列 · Sequence](https://oj.uz/problems/source/boi2014) | [LOJ 2824](https://loj.ac/p/2824) · [BZOJ 3917](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2958) · [BZOJ 4288](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3329) · [oj.uz BOI14\_sequence](https://oj.uz/problem/view/BOI14_sequence) · [DMOJ btoi14p3](https://dmoj.ca/problem/btoi14p3)
+D2 T1 | [界限划定 · Demarcation](https://oj.uz/problems/source/boi2014) | [LOJ 2825](https://loj.ac/p/2825) · [BZOJ 3915](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2956) · [oj.uz BOI14\_demarcation](https://oj.uz/problem/view/BOI14_demarcation) · [DMOJ btoi14p4](https://dmoj.ca/problem/btoi14p4)
+D2 T2 | [传送门 · Portals](https://oj.uz/problems/source/boi2014) | [LOJ 2826](https://loj.ac/p/2826) · [BZOJ 3919](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2960) · [BZOJ 4290](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3331) · [oj.uz BOI14\_portals](https://oj.uz/problem/view/BOI14_portals) · [DMOJ btoi14p5](https://dmoj.ca/problem/btoi14p5)
+D2 T3 | [老年邮递员 · Senior Postmen](https://oj.uz/problems/source/boi2014) | [LOJ 2827](https://loj.ac/p/2827) · [BZOJ 3918](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2959) · [oj.uz BOI14\_postmen](https://oj.uz/problem/view/BOI14_postmen) · [DMOJ btoi14p6](https://dmoj.ca/problem/btoi14p6)
 
 ## 2013
 
@@ -184,12 +185,12 @@ D2 T3 | [老年邮递员 · Senior Postmen](https://oj.uz/problems/source/boi201
 
 位置 | 题目 | 题号
 --- | --- | ---
-D1 T1 | [Ball Machine](https://oj.uz/problems/source/boi2013) | [LOJ 2682](https://loj.ac/p/2682) · [oj.uz BOI13\_ballmachine](https://oj.uz/problem/view/BOI13_ballmachine) · [DMOJ btoi13p1](https://dmoj.ca/problem/btoi13p1)
+D1 T1 | [Ball Machine](https://oj.uz/problems/source/boi2013) | [LOJ 2682](https://loj.ac/p/2682) · [BZOJ 3133](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2174) · [oj.uz BOI13\_ballmachine](https://oj.uz/problem/view/BOI13_ballmachine) · [DMOJ btoi13p1](https://dmoj.ca/problem/btoi13p1)
 D1 T2 | [Palindrome-Free Numbers](https://oj.uz/problems/source/boi2013) | [LOJ 2683](https://loj.ac/p/2683) · [oj.uz BOI13\_numbers](https://oj.uz/problem/view/BOI13_numbers) · [DMOJ btoi13p2](https://dmoj.ca/problem/btoi13p2)
-D1 T3 | [Pipes](https://oj.uz/problems/source/boi2013) | [LOJ 2684](https://loj.ac/p/2684) · [oj.uz BOI13\_pipes](https://oj.uz/problem/view/BOI13_pipes) · [DMOJ btoi13p3](https://dmoj.ca/problem/btoi13p3)
-D2 T1 | [Brunhilda’s Birthday](https://oj.uz/problems/source/boi2013) | [洛谷 P6756](https://www.luogu.com.cn/problem/P6756) · [LOJ 2685](https://loj.ac/p/2685) · [oj.uz BOI13\_brunhilda](https://oj.uz/problem/view/BOI13_brunhilda) · [DMOJ btoi13p4](https://dmoj.ca/problem/btoi13p4)
-D2 T2 | [Tracks in the Snow](https://oj.uz/problems/source/boi2013) | [洛谷 P6757](https://www.luogu.com.cn/problem/P6757) · [LOJ 2686](https://loj.ac/p/2686) · [oj.uz BOI13\_tracks](https://oj.uz/problem/view/BOI13_tracks) · [DMOJ btoi13p5](https://dmoj.ca/problem/btoi13p5)
-D2 T3 | [Vim](https://oj.uz/problems/source/boi2013) | [LOJ 2687](https://loj.ac/p/2687) · [oj.uz BOI13\_vim](https://oj.uz/problem/view/BOI13_vim) · [DMOJ btoi13p6](https://dmoj.ca/problem/btoi13p6)
+D1 T3 | [Pipes](https://oj.uz/problems/source/boi2013) | [LOJ 2684](https://loj.ac/p/2684) · [BZOJ 3135](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2176) · [oj.uz BOI13\_pipes](https://oj.uz/problem/view/BOI13_pipes) · [DMOJ btoi13p3](https://dmoj.ca/problem/btoi13p3)
+D2 T1 | [Brunhilda’s Birthday](https://oj.uz/problems/source/boi2013) | [洛谷 P6756](https://www.luogu.com.cn/problem/P6756) · [LOJ 2685](https://loj.ac/p/2685) · [BZOJ 3136](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2177) · [oj.uz BOI13\_brunhilda](https://oj.uz/problem/view/BOI13_brunhilda) · [DMOJ btoi13p4](https://dmoj.ca/problem/btoi13p4)
+D2 T2 | [Tracks in the Snow](https://oj.uz/problems/source/boi2013) | [洛谷 P6757](https://www.luogu.com.cn/problem/P6757) · [LOJ 2686](https://loj.ac/p/2686) · [BZOJ 3137](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2178) · [oj.uz BOI13\_tracks](https://oj.uz/problem/view/BOI13_tracks) · [DMOJ btoi13p5](https://dmoj.ca/problem/btoi13p5)
+D2 T3 | [Vim](https://oj.uz/problems/source/boi2013) | [洛谷 P6758](https://www.luogu.com.cn/problem/P6758) · [LOJ 2687](https://loj.ac/p/2687) · [BZOJ 3138](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2179) · [oj.uz BOI13\_vim](https://oj.uz/problem/view/BOI13_vim) · [DMOJ btoi13p6](https://dmoj.ca/problem/btoi13p6)
 
 ## 2012
 
@@ -197,9 +198,9 @@ D2 T3 | [Vim](https://oj.uz/problems/source/boi2013) | [LOJ 2687](https://loj.ac
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [括号 · Baltic OI '12 P1 - Brackets](https://dmoj.ca/problem/btoi12p1) | [LOJ 3292](https://loj.ac/p/3292) · [DMOJ btoi12p1](https://dmoj.ca/problem/btoi12p1)
-T2 | [移动网络 · Baltic OI '12 P2 - Mobile](https://dmoj.ca/problem/btoi12p2) | [LOJ 3293](https://loj.ac/p/3293) · [DMOJ btoi12p2](https://dmoj.ca/problem/btoi12p2)
-T3 | [山峰 · Baltic OI '12 P3 - Peaks](https://dmoj.ca/problem/btoi12p3) | [LOJ 3294](https://loj.ac/p/3294) · [DMOJ btoi12p3](https://dmoj.ca/problem/btoi12p3)
+T1 | [括号 · Baltic OI '12 P1 - Brackets](https://dmoj.ca/problem/btoi12p1) | [LOJ 3292](https://loj.ac/p/3292) · [BZOJ 3484](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2525) · [DMOJ btoi12p1](https://dmoj.ca/problem/btoi12p1)
+T2 | [移动网络 · Baltic OI '12 P2 - Mobile](https://dmoj.ca/problem/btoi12p2) | [LOJ 3293](https://loj.ac/p/3293) · [BZOJ 3486](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2527) · [DMOJ btoi12p2](https://dmoj.ca/problem/btoi12p2)
+T3 | [山峰 · Baltic OI '12 P3 - Peaks](https://dmoj.ca/problem/btoi12p3) | [LOJ 3294](https://loj.ac/p/3294) · [BZOJ 3485](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2526) · [DMOJ btoi12p3](https://dmoj.ca/problem/btoi12p3)
 T4 | [城市烟花 · Baltic OI '12 P4 - Fireworks in RightAngleles](https://dmoj.ca/problem/btoi12p4) | [LOJ 3295](https://loj.ac/p/3295) · [DMOJ btoi12p4](https://dmoj.ca/problem/btoi12p4)
 T5 | [旋律 · Baltic OI '12 P5 - Melody](https://dmoj.ca/problem/btoi12p5) | [LOJ 3296](https://loj.ac/p/3296) · [DMOJ btoi12p5](https://dmoj.ca/problem/btoi12p5)
 T6 | [俄罗斯方块 · Baltic OI '12 P6 - Tiny](https://dmoj.ca/problem/btoi12p6) | [LOJ 3297](https://loj.ac/p/3297) · [DMOJ btoi12p6](https://dmoj.ca/problem/btoi12p6)
@@ -212,7 +213,7 @@ T6 | [俄罗斯方块 · Baltic OI '12 P6 - Tiny](https://dmoj.ca/problem/btoi12
 --- | --- | ---
 D1 T1 | [Growing Trees](https://oj.uz/problems/source/boi2011) | [LOJ 2630](https://loj.ac/p/2630) · [oj.uz BOI11\_grow](https://oj.uz/problem/view/BOI11_grow) · [DMOJ btoi11p1](https://dmoj.ca/problem/btoi11p1)
 T2 | [Baltic OI '11 P2 - Ice Cream](https://dmoj.ca/problem/btoi11p2) | [DMOJ btoi11p2](https://dmoj.ca/problem/btoi11p2)
-T3 | [电路维修 · Baltic OI '11 P3 - Switch the Lamp On](https://dmoj.ca/problem/btoi11p3) | [LOJ 10026](https://loj.ac/p/10026) · [LOJ 2632](https://loj.ac/p/2632) · [DMOJ btoi11p3](https://dmoj.ca/problem/btoi11p3)
+T3 | [电路维修 · Baltic OI '11 P3 - Switch the Lamp On](https://dmoj.ca/problem/btoi11p3) | [洛谷 P4667](https://www.luogu.com.cn/problem/P4667) · [LOJ 10026](https://loj.ac/p/10026) · [LOJ 2632](https://loj.ac/p/2632) · [BZOJ 2346](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1387) · [DMOJ btoi11p3](https://dmoj.ca/problem/btoi11p3)
 T4 | [宝藏与维京海盗 Treasures and Vikings · Baltic OI '11 P4 - Treasures and Vikings](https://dmoj.ca/problem/btoi11p4) | [LOJ 2633](https://loj.ac/p/2633) · [DMOJ btoi11p4](https://dmoj.ca/problem/btoi11p4)
 T5 | [会议 Meetings · Baltic OI '11 P5 - Meetings](https://dmoj.ca/problem/btoi11p5) | [LOJ 2634](https://loj.ac/p/2634) · [DMOJ btoi11p5](https://dmoj.ca/problem/btoi11p5)
 T6 | [剽窃 Plagiarism · Baltic OI '11 P6 - Plagiarism](https://dmoj.ca/problem/btoi11p6) | [LOJ 2635](https://loj.ac/p/2635) · [DMOJ btoi11p6](https://dmoj.ca/problem/btoi11p6)
@@ -238,11 +239,11 @@ T6 | [Baltic OI '10 P6 - Mines](https://dmoj.ca/problem/btoi10p6) | [LOJ 2681](h
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [甲虫 · Baltic OI '09 P1 - Beetle](https://dmoj.ca/problem/btoi09p1) | [LOJ 2857](https://loj.ac/p/2857) · [DMOJ btoi09p1](https://dmoj.ca/problem/btoi09p1)
+T1 | [甲虫 · Baltic OI '09 P1 - Beetle](https://dmoj.ca/problem/btoi09p1) | [LOJ 2857](https://loj.ac/p/2857) · [BZOJ 1358](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L399) · [BZOJ 1761](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L802) · [DMOJ btoi09p1](https://dmoj.ca/problem/btoi09p1)
 T2 | [糖果机器 · Baltic OI '09 P2 - Candy Machine](https://dmoj.ca/problem/btoi09p2) | [LOJ 2858](https://loj.ac/p/2858) · [DMOJ btoi09p2](https://dmoj.ca/problem/btoi09p2)
-T3 | [地铁信号故障 · Baltic OI '09 P3 - Subway Signaling Error](https://dmoj.ca/problem/btoi09p3) | [LOJ 2859](https://loj.ac/p/2859) · [DMOJ btoi09p3](https://dmoj.ca/problem/btoi09p3)
-T4 | [矩形 · Baltic OI '09 P4 - Rectangle](https://dmoj.ca/problem/btoi09p4) | [LOJ 2860](https://loj.ac/p/2860) · [DMOJ btoi09p4](https://dmoj.ca/problem/btoi09p4)
-T5 | [三角形划分 · Baltic OI '09 P5 - Triangulation](https://dmoj.ca/problem/btoi09p5) | [LOJ 2861](https://loj.ac/p/2861) · [DMOJ btoi09p5](https://dmoj.ca/problem/btoi09p5)
+T3 | [地铁信号故障 · Baltic OI '09 P3 - Subway Signaling Error](https://dmoj.ca/problem/btoi09p3) | [LOJ 2859](https://loj.ac/p/2859) · [BZOJ 1360](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L401) · [BZOJ 1763](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L804) · [DMOJ btoi09p3](https://dmoj.ca/problem/btoi09p3)
+T4 | [矩形 · Baltic OI '09 P4 - Rectangle](https://dmoj.ca/problem/btoi09p4) | [LOJ 2860](https://loj.ac/p/2860) · [BZOJ 1356](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L397) · [BZOJ 1765](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L806) · [DMOJ btoi09p4](https://dmoj.ca/problem/btoi09p4)
+T5 | [三角形划分 · Baltic OI '09 P5 - Triangulation](https://dmoj.ca/problem/btoi09p5) | [LOJ 2861](https://loj.ac/p/2861) · [BZOJ 1357](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L398) · [BZOJ 1760](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L801) · [DMOJ btoi09p5](https://dmoj.ca/problem/btoi09p5)
 T6 | [纪念碑 · Baltic OI '09 P6 - Monument](https://dmoj.ca/problem/btoi09p6) | [LOJ 2862](https://loj.ac/p/2862) · [DMOJ btoi09p6](https://dmoj.ca/problem/btoi09p6)
 
 ## 2008

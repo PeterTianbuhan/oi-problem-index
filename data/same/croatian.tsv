@@ -1,0 +1,74 @@
+handle	same_as	basis
+bzoj:2223	dmoj:coci09c3p5	COCI 2009/2010 #3 T5 · Patuljci · 区间众数，八行查询回答与原卷相同。
+bzoj:2672	dmoj:coci11c3p6	COCI 2011/2012 #3 T6 · Traka · 生产流程各至多十万，求完成所有产品的时间，核对原卷样例。
+bzoj:3176	dmoj:coci11c1p5	COCI 2011/2012 #1 T5 · Sort · 对区间反转排序，求调用反转的次数，排列长至多十万，核对原卷样例。
+bzoj:3177	dmoj:coci11c1p6	COCI 2011/2012 #1 T6 · Skakač · 三十以内的棋盘，骑士移动至多一百万步后的可能位置，核对原卷样例。
+bzoj:3178	dmoj:coci11c2p5	COCI 2011/2012 #2 T5 · Funkcija · 嵌套循环中累加次数对十亿零七取模，核对原卷样例。
+bzoj:3179	dmoj:coci11c2p6	COCI 2011/2012 #2 T6 · Raspored · 交货订单变更前后的最优收益，核对原卷样例。
+bzoj:3180	dmoj:coci11c4p4	COCI 2011/2012 #4 T4 · Ograda · 重排木板使相邻高度差绝对值之和最大，并输出方案，核对原卷样例。
+bzoj:3181	dmoj:coci11c4p5	COCI 2011/2012 #4 T5 · Broj · 最小质因子为给定素数的第 n 个数，超过十亿输出零，核对原卷样例。
+bzoj:3182	dmoj:coci11c5p5	COCI 2011/2012 #5 T5 · Blokovi · 叠放有质量的矩形，求最大悬伸，核对原卷样例。
+bzoj:3183	dmoj:coci10c2p6	COCI 2010/2011 #2 T6 · Crni · 不相交的非单格黑矩形对，模 10007，核对原卷样例。
+bzoj:3184	dmoj:coci10c3p6	COCI 2010/2011 #3 T6 · Mono · 字符矩阵中平移正交多边形，核对原卷样例。
+bzoj:3187	dmoj:coci10c6p6	COCI 2010/2011 #6 T6 · Voda · 网格障碍和水流，核对原卷样例。
+bzoj:3188	dmoj:coci10c7p6	COCI 2010/2011 #7 T6 · Upit · 区间覆盖、等差数列加、插入、区间和，核对原卷样例。
+bzoj:3189	dmoj:coci10c5p6	COCI 2010/2011 #5 T6 · Slika · 棋盘染色并保存和载入状态，输出最后的棋盘，核对原卷样例。
+bzoj:3743	dmoj:coci14c1p6	COCI 2014/2015 #1 T6 · Kamp · 树上接送所有人的最少时间，核对 LOJ 2806 所载样例。
+bzoj:3745	dmoj:coci14c2p6	COCI 2014/2015 #2 T6 · Norma · 五十万长度的序列，答案模十亿，核对 LOJ 2809 所载样例。
+bzoj:3810	dmoj:coci14c4p6	COCI 2014/2015 #4 T6 · Stanovi · 分割房间的最小不满意度，核对 LOJ 3017 所载样例。
+bzoj:3881	dmoj:coci14c5p6	COCI 2014/2015 #5 T6 · Divljak · 动态加入字符串并查询包含模式串的文本数，核对 LOJ 3733 所载样例。
+bzoj:4323	dmoj:coci14c7p6	COCI 2014/2015 #7 T6 · Police · 两个书架矩阵间的最少取书次数，核对原卷样例。
+luogu:P1873	dmoj:coci11c5p2	COCI 2011/2012 #5 T2 · EKO / 砍树 · 对照原卷的轮次、题位和 2 组样例。
+luogu:P4413	dmoj:coci06c2p1	COCI 2006/2007 #2 T1 · R2 · 对照原卷的轮次、题位和 2 组样例。
+luogu:P4414	dmoj:coci06c2p2	COCI 2006/2007 #2 T2 · ABC · 对照原卷的轮次、题位和 2 组样例。
+luogu:P4515	dmoj:coci09c6p4	COCI 2009/2010 #6 T4 · XOR · 对照原卷的轮次、题位和 3 组样例。
+luogu:P5052	ojuz:COCI18_go	COCI 2017/2018 #7 T3 · Go · 对照原卷的轮次、题位和 2 组样例。
+luogu:P6264	dmoj:coci14c3p2	COCI 2014/2015 #3 T2 · DOM · 对照原卷的轮次、题位和 3 组样例。
+luogu:P6287	ojuz:COCI16_mag	COCI 2016/2017 #1 T4 · Mag · 对照原卷的轮次、题位和 2 组样例。
+luogu:P6331	dmoj:coci07c1p2	COCI 2007/2008 #1 T2 · PEG · 对照原卷的轮次、题位和 2 组样例。
+luogu:P6371	dmoj:coci06c6p5	COCI 2006/2007 #6 T5 · V · 对照原卷的轮次、题位和 3 组样例。
+luogu:P6404	ojuz:COCI14_bob	COCI 2014/2015 #2 T4 · BOB · 对照原卷的轮次、题位和 2 组样例。
+luogu:P6408	dmoj:coci08c3p1	COCI 2008/2009 #3 T1 · PET · 对照原卷的轮次、题位和 2 组样例。
+luogu:P6412	dmoj:coci08c3p5	COCI 2008/2009 #3 T5 · BST · 对照原卷的轮次、题位和 3 组样例。
+luogu:P6429	dmoj:coci08c1p4	COCI 2008/2009 #1 T4 · JEZ · 对照原卷的轮次、题位和 3 组样例。
+luogu:P6440	dmoj:coci11c6p4	COCI 2011/2012 #6 T4 · REZ【征集SPJ】 · 对照原卷的轮次、题位和 3 组样例。
+luogu:P6450	dmoj:coci08c4p3	COCI 2008/2009 #4 T3 · ROT · 对照原卷的轮次、题位和 3 组样例。
+luogu:P6488	dmoj:coci10c6p1	COCI 2010/2011 #6 T1 · OKUPLJANJE · 对照原卷的轮次、题位和 2 组样例。
+luogu:P6494	ojuz:COCI16_go	COCI 2016/2017 #2 T1 · Go · 对照原卷的轮次、题位和 2 组样例。
+luogu:P6546	dmoj:coci10c2p1	COCI 2010/2011 #2 T1 · PUŽ · 对照原卷的轮次、题位和 3 组样例。
+luogu:P6675	ojuz:COCI19_acm	COCI 2019/2020 #2 T1 · ACM · 对照原卷的轮次、题位和 3 组样例。
+luogu:P6727	dmoj:coci15c5p5	COCI 2015/2016 #5 T5 · OOP · 对照原卷的轮次、题位和 2 组样例。
+luogu:P6876	dmoj:coci13c6p6	COCI 2013/2014 #6 T6 · GRAŠKRIŽJA（征集spj） · 对照原卷的轮次、题位和 3 组样例。
+luogu:P7207	ojuz:COCI19_sob	COCI 2019/2020 #3 T5 · Sob · 对照原卷的轮次、题位和 2 组样例。
+luogu:P7208	ojuz:COCI19_zoo	COCI 2019/2020 #1 T5 · Zoo · 对照原卷的轮次、题位和 3 组样例。
+luogu:P7226	ojuz:COCI15_pot	COCI 2015/2016 #3 T1 · POT · 对照原卷的轮次、题位和 3 组样例。
+luogu:P7260	dmoj:coci09c3p4	COCI 2009/2010 #3 T4 · RAZGOVOR · 对照原卷的轮次、题位和 3 组样例。
+luogu:P7282	ojuz:COCI21_hop	COCI 2020/2021 #4 T3 · Hop · 核对赛季、轮次与题册中的原名。
+luogu:P7316	ojuz:COCI18_nlo	COCI 2018/2019 #3 T4 · NLO · 对照原卷的轮次、题位和 3 组样例。
+luogu:P7379	ojuz:COCI19_lun	COCI 2018/2019 #6 T1 · Lun · 对照原卷的轮次、题位和 3 组样例。
+luogu:P7399	ojuz:COCI21_po	COCI 2020/2021 #5 T2 · Po · 核对赛季、轮次与题册中的原名。
+luogu:P7535	ojuz:COCI17_kas	COCI 2016/2017 #4 T3 · Kas · 对照原卷的轮次、题位和 2 组样例。
+luogu:P7583	dmoj:coci12c1p1	COCI 2012/2013 #1 T1 · DOM · 对照原卷的轮次、题位和 2 组样例。
+luogu:P7584	dmoj:coci12c1p2	COCI 2012/2013 #1 T2 · F7 · 对照原卷的轮次、题位和 2 组样例。
+luogu:P7627	dmoj:coci11c1p3	COCI 2011/2012 #1 T3 · X3 · 对照原卷的轮次、题位和 3 组样例。
+luogu:P7674	dmoj:coci13c5p3	COCI 2013/2014 #5 T3 · EKSPLOZIJA · 对照原卷的轮次、题位和 2 组样例。
+luogu:P7696	dmoj:coci09c4p3	COCI 2009/2010 #4 T3 · IKS · 对照原卷的轮次、题位和 3 组样例。
+luogu:P7767	dmoj:coci11c5p3	COCI 2011/2012 #5 T3 · DNA · 对照原卷的轮次、题位和 3 组样例。
+luogu:P7775	dmoj:coci09c2p4	COCI 2009/2010 #2 T4 · VUK · 对照原卷的轮次、题位和 2 组样例。
+luogu:P7793	dmoj:coci14c7p3	COCI 2014/2015 #7 T3 · ACM · 对照原卷的轮次、题位和 2 组样例。
+luogu:P7802	dmoj:coci15c6p6	COCI 2015/2016 #6 T6 · SAN · 对照原卷的轮次、题位和 3 组样例。
+luogu:P7930	ojuz:COCI21_set	COCI 2021/2022 #1 T4 · Set · 核对赛季、轮次与题册中的原名。
+luogu:P7958	dmoj:coci14c6p5	COCI 2014/2015 #6 T5 · NEO · 对照原卷的轮次、题位和 3 组样例。
+luogu:P7959	dmoj:coci14c6p6	COCI 2014/2015 #6 T6 · WTF · 对照原卷的轮次、题位和 2 组样例。
+luogu:P8013	dmoj:coci13c4p2	COCI 2013/2014 #4 T2 · GMO · 对照原卷的轮次、题位和 3 组样例。
+luogu:P8045	dmoj:coci15c4p2	COCI 2015/2016 #4 T2 · HAN · 对照原卷的轮次、题位和 3 组样例。
+luogu:P8342	ojuz:COCI22_med	COCI 2021/2022 #6 T1 · Med · 核对赛季、轮次与题册中的原名。
+luogu:P10884	ojuz:COCI17_san	COCI 2017/2018 #2 T4 · San · 对照原卷的轮次、题位和 3 组样例。
+luogu:P11649	loj:5718	COCI 2024/2025 #4 T1 · 棋 / Šah · 两份译本逐组样例相同。
+luogu:P11751	loj:5723	COCI 2024/2025 #5 T1 · 呜哇 / Wow · 两份译本逐组样例相同。
+luogu:P11752	loj:5724	COCI 2024/2025 #5 T2 · 挂画 / Zid · 两份译本逐组样例相同。
+luogu:P15350	ojuz:COCI26_zombie	COCI 2025/2026 #4 T1 · 僵尸启示录 / Zombie Apocalypse · 核对赛季、轮次与题册中的原名。
+luogu:P15351	ojuz:COCI26_tomahawk	COCI 2025/2026 #4 T2 · 战斧牛排 / Tomahawk · 核对赛季、轮次与题册中的原名。
+luogu:P15353	ojuz:COCI26_sladoled	COCI 2025/2026 #4 T4 · 冰激凌 / Sladoled · 核对赛季、轮次与题册中的原名。
+luogu:P15567	ojuz:COCI26_pet	COCI 2025/2026 #5 T3 · 五步 / Pet · 核对赛季、轮次与题册中的原名。
+spoj:PATULJCI	dmoj:coci09c3p5	COCI 2009/2010 #3 T5 · Snow White and the N dwarfs · 查询严格过半的颜色，给出 yes 与颜色编号或 no。

@@ -53,13 +53,15 @@ class Corpus(unittest.TestCase):
         self.assertEqual(self.lookup("CSP-S 2019 Day1 T2"), self.lookup("LG P5658"))
 
     def test_incomplete_sources(self):
-        for q in ("P1600", "261", "", "   ", "NOIP 1996 提高组 T4", "NOI 1995 D1 T4",
+        for q in ("P1600", "261", "", "   ", "NOIP 1996 提高组 T5", "NOI 1995 D1 T4",
                   "https://loj.ac.example.org/p/2359", "https://example.org/contest/4/problem/A",
                   "https://codeforces.com:abc/contest/4/problem/A", "https://[bad",
                   "https://usaco.org/index.php?cpid=834&cpid=837"):
             self.assertEqual(index.exact(self.db, q), [], q)
         old_paper = index.contest(self.db, "NOIP1996提高组")
-        self.assertEqual(sum(r["task"] == "-" for r in old_paper), 2)
+        self.assertEqual([r["task"] for r in old_paper], ["1", "2", "3", "4"])
+        self.assertEqual(self.lookup("NOIP 1996 提高组 T3"), self.lookup("洛谷 P2196"))
+        self.assertEqual(self.lookup("NOIP 1996 提高组 T4"), self.lookup("洛谷 P2347"))
         ambiguous = self.db.execute("SELECT url FROM site WHERE handle='noip:1995/senior/1'").fetchone()[0]
         self.assertGreater(len(index.exact(self.db, ambiguous)), 1)
 

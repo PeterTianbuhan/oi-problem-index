@@ -110,9 +110,9 @@ T3 | [Point Elimination](https://usaco.org/index.php?page=season26contest3result
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Arranging Cows](https://usaco.org/index.php?page=season26open) | [LOJ 5744](https://loj.ac/p/5744) · [USACO 1602](https://usaco.org/index.php?page=viewproblem2&cpid=1602)
-T2 | [Haybale Stacks](https://usaco.org/index.php?page=season26open) | [LOJ 5745](https://loj.ac/p/5745) · [USACO 1603](https://usaco.org/index.php?page=viewproblem2&cpid=1603)
-T3 | [Perfect Binary Trees](https://usaco.org/index.php?page=season26open) | [LOJ 5746](https://loj.ac/p/5746) · [USACO 1604](https://usaco.org/index.php?page=viewproblem2&cpid=1604)
+T1 | [Arranging Cows](https://usaco.org/index.php?page=season26open) | [洛谷 P16572](https://www.luogu.com.cn/problem/P16572) · [LOJ 5744](https://loj.ac/p/5744) · [USACO 1602](https://usaco.org/index.php?page=viewproblem2&cpid=1602)
+T2 | [Haybale Stacks](https://usaco.org/index.php?page=season26open) | [洛谷 P16573](https://www.luogu.com.cn/problem/P16573) · [LOJ 5745](https://loj.ac/p/5745) · [USACO 1603](https://usaco.org/index.php?page=viewproblem2&cpid=1603)
+T3 | [Perfect Binary Trees](https://usaco.org/index.php?page=season26open) | [洛谷 P16574](https://www.luogu.com.cn/problem/P16574) · [LOJ 5746](https://loj.ac/p/5746) · [USACO 1604](https://usaco.org/index.php?page=viewproblem2&cpid=1604)
 
 ## 2025
 
@@ -282,7 +282,7 @@ T3 | [Moorbles](https://usaco.org/index.php?page=feb24results) | [洛谷 P10192]
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Roundabout Rounding](https://usaco.org/index.php?page=dec24results) | [USACO 1443](https://usaco.org/index.php?page=viewproblem2&cpid=1443)
+T1 | [Roundabout Rounding](https://usaco.org/index.php?page=dec24results) | [洛谷 P11449](https://www.luogu.com.cn/problem/P11449) · [USACO 1443](https://usaco.org/index.php?page=viewproblem2&cpid=1443)
 T2 | [Farmer John's Cheese Block](https://usaco.org/index.php?page=dec24results) | [洛谷 P11450](https://www.luogu.com.cn/problem/P11450) · [USACO 1444](https://usaco.org/index.php?page=viewproblem2&cpid=1444)
 T3 | [It's Mooin' Time](https://usaco.org/index.php?page=dec24results) | [洛谷 P11451](https://www.luogu.com.cn/problem/P11451) · [USACO 1445](https://usaco.org/index.php?page=viewproblem2&cpid=1445)
 
@@ -308,7 +308,7 @@ T3 | [Maximize Minimum Difference](https://usaco.org/index.php?page=dec24results
 --- | --- | ---
 T1 | [Cake Game](https://usaco.org/index.php?page=dec24results) | [洛谷 P11452](https://www.luogu.com.cn/problem/P11452) · [USACO 1446](https://usaco.org/index.php?page=viewproblem2&cpid=1446)
 T2 | [Deforestation](https://usaco.org/index.php?page=dec24results) | [洛谷 P11453](https://www.luogu.com.cn/problem/P11453) · [USACO 1447](https://usaco.org/index.php?page=viewproblem2&cpid=1447)
-T3 | [2D Conveyor Belt](https://usaco.org/index.php?page=dec24results) | [USACO 1448](https://usaco.org/index.php?page=viewproblem2&cpid=1448)
+T3 | [2D Conveyor Belt](https://usaco.org/index.php?page=dec24results) | [洛谷 P11454](https://www.luogu.com.cn/problem/P11454) · [USACO 1448](https://usaco.org/index.php?page=viewproblem2&cpid=1448)
 
 ### USACO 2024-open Bronze
 
@@ -850,8 +850,8 @@ T3 | [Exercise](https://usaco.org/index.php?page=open20results) | [洛谷 P6280]
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Sprinklers 2: Return of the Alfalfa](https://usaco.org/index.php?page=open20results) | [洛谷 P6275](https://www.luogu.com.cn/problem/P6275) · [USACO 1044](https://usaco.org/index.php?page=viewproblem2&cpid=1044)
-T2 | [Exercise](https://usaco.org/index.php?page=open20results) | [洛谷 P6276](https://www.luogu.com.cn/problem/P6276) · [USACO 1045](https://usaco.org/index.php?page=viewproblem2&cpid=1045)
+T1 | [Sprinklers 2: Return of the Alfalfa](https://usaco.org/index.php?page=open20results) | [洛谷 P6275](https://www.luogu.com.cn/problem/P6275) · [LOJ 3283](https://loj.ac/p/3283) · [USACO 1044](https://usaco.org/index.php?page=viewproblem2&cpid=1044)
+T2 | [Exercise](https://usaco.org/index.php?page=open20results) | [洛谷 P6276](https://www.luogu.com.cn/problem/P6276) · [LOJ 3284](https://loj.ac/p/3284) · [USACO 1045](https://usaco.org/index.php?page=viewproblem2&cpid=1045)
 T3 | [Circus](https://usaco.org/index.php?page=open20results) | [洛谷 P6277](https://www.luogu.com.cn/problem/P6277) · [LOJ 3285](https://loj.ac/p/3285) · [USACO 1046](https://usaco.org/index.php?page=viewproblem2&cpid=1046)
 
 ### USACO 2020-open Silver
@@ -1008,15 +1008,15 @@ T3 | [Out of Place](https://usaco.org/index.php?page=jan18results) | [洛谷 P16
 --- | --- | ---
 T1 | [MooTube](https://usaco.org/index.php?page=jan18results) | [洛谷 P4185](https://www.luogu.com.cn/problem/P4185) · [USACO 789](https://usaco.org/index.php?page=viewproblem2&cpid=789)
 T2 | [Cow at Large](https://usaco.org/index.php?page=jan18results) | [洛谷 P4186](https://www.luogu.com.cn/problem/P4186) · [USACO 790](https://usaco.org/index.php?page=viewproblem2&cpid=790)
-T3 | [Stamp Painting](https://usaco.org/index.php?page=jan18results) | [洛谷 P4187](https://www.luogu.com.cn/problem/P4187) · [USACO 791](https://usaco.org/index.php?page=viewproblem2&cpid=791)
+T3 | [Stamp Painting](https://usaco.org/index.php?page=jan18results) | [洛谷 P4187](https://www.luogu.com.cn/problem/P4187) · [BZOJ 5190](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4231) · [USACO 791](https://usaco.org/index.php?page=viewproblem2&cpid=791)
 
 ### USACO 2018-01 Platinum
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Lifeguards](https://usaco.org/index.php?page=jan18results) | [洛谷 P4182](https://www.luogu.com.cn/problem/P4182) · [LOJ 2385](https://loj.ac/p/2385) · [USACO 792](https://usaco.org/index.php?page=viewproblem2&cpid=792)
-T2 | [Cow at Large](https://usaco.org/index.php?page=jan18results) | [洛谷 P4183](https://www.luogu.com.cn/problem/P4183) · [LOJ 2386](https://loj.ac/p/2386) · [USACO 793](https://usaco.org/index.php?page=viewproblem2&cpid=793)
-T3 | [Sprinklers](https://usaco.org/index.php?page=jan18results) | [洛谷 P4184](https://www.luogu.com.cn/problem/P4184) · [LOJ 2387](https://loj.ac/p/2387) · [USACO 794](https://usaco.org/index.php?page=viewproblem2&cpid=794)
+T1 | [Lifeguards](https://usaco.org/index.php?page=jan18results) | [洛谷 P4182](https://www.luogu.com.cn/problem/P4182) · [LOJ 2385](https://loj.ac/p/2385) · [BZOJ 5185](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4226) · [USACO 792](https://usaco.org/index.php?page=viewproblem2&cpid=792)
+T2 | [Cow at Large](https://usaco.org/index.php?page=jan18results) | [洛谷 P4183](https://www.luogu.com.cn/problem/P4183) · [LOJ 2386](https://loj.ac/p/2386) · [BZOJ 5186](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4227) · [USACO 793](https://usaco.org/index.php?page=viewproblem2&cpid=793)
+T3 | [Sprinklers](https://usaco.org/index.php?page=jan18results) | [洛谷 P4184](https://www.luogu.com.cn/problem/P4184) · [LOJ 2387](https://loj.ac/p/2387) · [BZOJ 5187](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4228) · [USACO 794](https://usaco.org/index.php?page=viewproblem2&cpid=794)
 
 ### USACO 2018-01 Silver
 
@@ -1038,17 +1038,17 @@ T3 | [Taming the Herd](https://usaco.org/index.php?page=feb18results) | [洛谷 
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Snow Boots](https://usaco.org/index.php?page=feb18results) | [洛谷 P4269](https://www.luogu.com.cn/problem/P4269) · [USACO 813](https://usaco.org/index.php?page=viewproblem2&cpid=813)
-T2 | [Directory Traversal](https://usaco.org/index.php?page=feb18results) | [洛谷 P4268](https://www.luogu.com.cn/problem/P4268) · [USACO 814](https://usaco.org/index.php?page=viewproblem2&cpid=814)
-T3 | [Taming the Herd](https://usaco.org/index.php?page=feb18results) | [洛谷 P4267](https://www.luogu.com.cn/problem/P4267) · [USACO 815](https://usaco.org/index.php?page=viewproblem2&cpid=815)
+T1 | [Snow Boots](https://usaco.org/index.php?page=feb18results) | [洛谷 P4269](https://www.luogu.com.cn/problem/P4269) · [BZOJ 5194](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4235) · [USACO 813](https://usaco.org/index.php?page=viewproblem2&cpid=813)
+T2 | [Directory Traversal](https://usaco.org/index.php?page=feb18results) | [洛谷 P4268](https://www.luogu.com.cn/problem/P4268) · [BZOJ 5195](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4236) · [USACO 814](https://usaco.org/index.php?page=viewproblem2&cpid=814)
+T3 | [Taming the Herd](https://usaco.org/index.php?page=feb18results) | [洛谷 P4267](https://www.luogu.com.cn/problem/P4267) · [BZOJ 5196](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4237) · [USACO 815](https://usaco.org/index.php?page=viewproblem2&cpid=815)
 
 ### USACO 2018-02 Platinum
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Slingshot](https://usaco.org/index.php?page=feb18results) | [洛谷 P4088](https://www.luogu.com.cn/problem/P4088) · [LOJ 3589](https://loj.ac/p/3589) · [USACO 816](https://usaco.org/index.php?page=viewproblem2&cpid=816)
-T2 | [New Barns](https://usaco.org/index.php?page=feb18results) | [洛谷 P4271](https://www.luogu.com.cn/problem/P4271) · [LOJ 3590](https://loj.ac/p/3590) · [USACO 817](https://usaco.org/index.php?page=viewproblem2&cpid=817)
-T3 | [Cow Gymnasts](https://usaco.org/index.php?page=feb18results) | [洛谷 P4270](https://www.luogu.com.cn/problem/P4270) · [LOJ 3591](https://loj.ac/p/3591) · [USACO 818](https://usaco.org/index.php?page=viewproblem2&cpid=818)
+T1 | [Slingshot](https://usaco.org/index.php?page=feb18results) | [洛谷 P4088](https://www.luogu.com.cn/problem/P4088) · [LOJ 3589](https://loj.ac/p/3589) · [BZOJ 5191](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4232) · [USACO 816](https://usaco.org/index.php?page=viewproblem2&cpid=816)
+T2 | [New Barns](https://usaco.org/index.php?page=feb18results) | [洛谷 P4271](https://www.luogu.com.cn/problem/P4271) · [LOJ 3590](https://loj.ac/p/3590) · [BZOJ 5192](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4233) · [USACO 817](https://usaco.org/index.php?page=viewproblem2&cpid=817)
+T3 | [Cow Gymnasts](https://usaco.org/index.php?page=feb18results) | [洛谷 P4270](https://www.luogu.com.cn/problem/P4270) · [LOJ 3591](https://loj.ac/p/3591) · [BZOJ 5193](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4234) · [USACO 818](https://usaco.org/index.php?page=viewproblem2&cpid=818)
 
 ### USACO 2018-02 Silver
 
@@ -1070,17 +1070,17 @@ T3 | [Back and Forth](https://usaco.org/index.php?page=dec18results) | [洛谷 P
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Fine Dining](https://usaco.org/index.php?page=dec18results) | [洛谷 P5122](https://www.luogu.com.cn/problem/P5122) · [USACO 861](https://usaco.org/index.php?page=viewproblem2&cpid=861)
-T2 | [Cowpatibility](https://usaco.org/index.php?page=dec18results) | [洛谷 P5123](https://www.luogu.com.cn/problem/P5123) · [USACO 862](https://usaco.org/index.php?page=viewproblem2&cpid=862)
-T3 | [Teamwork](https://usaco.org/index.php?page=dec18results) | [洛谷 P5124](https://www.luogu.com.cn/problem/P5124) · [USACO 863](https://usaco.org/index.php?page=viewproblem2&cpid=863)
+T1 | [Fine Dining](https://usaco.org/index.php?page=dec18results) | [洛谷 P5122](https://www.luogu.com.cn/problem/P5122) · [BZOJ 5486](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4527) · [USACO 861](https://usaco.org/index.php?page=viewproblem2&cpid=861)
+T2 | [Cowpatibility](https://usaco.org/index.php?page=dec18results) | [洛谷 P5123](https://www.luogu.com.cn/problem/P5123) · [BZOJ 5487](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4528) · [USACO 862](https://usaco.org/index.php?page=viewproblem2&cpid=862)
+T3 | [Teamwork](https://usaco.org/index.php?page=dec18results) | [洛谷 P5124](https://www.luogu.com.cn/problem/P5124) · [BZOJ 5488](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4529) · [USACO 863](https://usaco.org/index.php?page=viewproblem2&cpid=863)
 
 ### USACO 2018-12 Platinum
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Balance Beam](https://usaco.org/index.php?page=dec18results) | [洛谷 P5155](https://www.luogu.com.cn/problem/P5155) · [LOJ 2282](https://loj.ac/p/2282) · [USACO 864](https://usaco.org/index.php?page=viewproblem2&cpid=864)
-T2 | [Sort It Out](https://usaco.org/index.php?page=dec18results) | [洛谷 P5156](https://www.luogu.com.cn/problem/P5156) · [LOJ 2283](https://loj.ac/p/2283) · [USACO 865](https://usaco.org/index.php?page=viewproblem2&cpid=865)
-T3 | [The Cow Gathering](https://usaco.org/index.php?page=dec18results) | [洛谷 P5157](https://www.luogu.com.cn/problem/P5157) · [LOJ 2284](https://loj.ac/p/2284) · [USACO 866](https://usaco.org/index.php?page=viewproblem2&cpid=866)
+T1 | [Balance Beam](https://usaco.org/index.php?page=dec18results) | [洛谷 P5155](https://www.luogu.com.cn/problem/P5155) · [LOJ 2282](https://loj.ac/p/2282) · [BZOJ 5483](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4524) · [USACO 864](https://usaco.org/index.php?page=viewproblem2&cpid=864)
+T2 | [Sort It Out](https://usaco.org/index.php?page=dec18results) | [洛谷 P5156](https://www.luogu.com.cn/problem/P5156) · [LOJ 2283](https://loj.ac/p/2283) · [BZOJ 5484](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4525) · [USACO 865](https://usaco.org/index.php?page=viewproblem2&cpid=865)
+T3 | [The Cow Gathering](https://usaco.org/index.php?page=dec18results) | [洛谷 P5157](https://www.luogu.com.cn/problem/P5157) · [LOJ 2284](https://loj.ac/p/2284) · [BZOJ 5485](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4526) · [USACO 866](https://usaco.org/index.php?page=viewproblem2&cpid=866)
 
 ### USACO 2018-12 Silver
 
@@ -1102,17 +1102,17 @@ T3 | [Family Tree](https://usaco.org/index.php?page=open18results) | [洛谷 P10
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Out of Sorts](https://usaco.org/index.php?page=open18results) | [洛谷 P4375](https://www.luogu.com.cn/problem/P4375) · [USACO 837](https://usaco.org/index.php?page=viewproblem2&cpid=837)
-T2 | [Milking Order](https://usaco.org/index.php?page=open18results) | [洛谷 P4376](https://www.luogu.com.cn/problem/P4376) · [USACO 838](https://usaco.org/index.php?page=viewproblem2&cpid=838)
-T3 | [Talent Show](https://usaco.org/index.php?page=open18results) | [洛谷 P4377](https://www.luogu.com.cn/problem/P4377) · [USACO 839](https://usaco.org/index.php?page=viewproblem2&cpid=839)
+T1 | [Out of Sorts](https://usaco.org/index.php?page=open18results) | [洛谷 P4375](https://www.luogu.com.cn/problem/P4375) · [BZOJ 5278](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4319) · [USACO 837](https://usaco.org/index.php?page=viewproblem2&cpid=837)
+T2 | [Milking Order](https://usaco.org/index.php?page=open18results) | [洛谷 P4376](https://www.luogu.com.cn/problem/P4376) · [BZOJ 5280](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4321) · [USACO 838](https://usaco.org/index.php?page=viewproblem2&cpid=838)
+T3 | [Talent Show](https://usaco.org/index.php?page=open18results) | [洛谷 P4377](https://www.luogu.com.cn/problem/P4377) · [BZOJ 5281](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4322) · [USACO 839](https://usaco.org/index.php?page=viewproblem2&cpid=839)
 
 ### USACO 2018-open Platinum
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Out of Sorts](https://usaco.org/index.php?page=open18results) | [洛谷 P4372](https://www.luogu.com.cn/problem/P4372) · [LOJ 2869](https://loj.ac/p/2869) · [USACO 840](https://usaco.org/index.php?page=viewproblem2&cpid=840)
+T1 | [Out of Sorts](https://usaco.org/index.php?page=open18results) | [洛谷 P4372](https://www.luogu.com.cn/problem/P4372) · [LOJ 2869](https://loj.ac/p/2869) · [BZOJ 5277](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4318) · [USACO 840](https://usaco.org/index.php?page=viewproblem2&cpid=840)
 T2 | [Train Tracking](https://usaco.org/index.php?page=open18results) | [洛谷 P4373](https://www.luogu.com.cn/problem/P4373) · [LOJ 2870](https://loj.ac/p/2870) · [USACO 841](https://usaco.org/index.php?page=viewproblem2&cpid=841)
-T3 | [Disruption](https://usaco.org/index.php?page=open18results) | [洛谷 P4374](https://www.luogu.com.cn/problem/P4374) · [LOJ 2871](https://loj.ac/p/2871) · [USACO 842](https://usaco.org/index.php?page=viewproblem2&cpid=842)
+T3 | [Disruption](https://usaco.org/index.php?page=open18results) | [洛谷 P4374](https://www.luogu.com.cn/problem/P4374) · [LOJ 2871](https://loj.ac/p/2871) · [BZOJ 5279](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4320) · [USACO 842](https://usaco.org/index.php?page=viewproblem2&cpid=842)
 
 ### USACO 2018-open Silver
 
@@ -1136,24 +1136,24 @@ T3 | [Cow Tipping](https://usaco.org/index.php?page=jan17results) | [USACO 689](
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Balanced Photo](https://usaco.org/index.php?page=jan17results) | [洛谷 P3608](https://www.luogu.com.cn/problem/P3608) · [USACO 693](https://usaco.org/index.php?page=viewproblem2&cpid=693)
-T2 | [Hoof, Paper, Scissors](https://usaco.org/index.php?page=jan17results) | [USACO 694](https://usaco.org/index.php?page=viewproblem2&cpid=694)
-T3 | [Cow Navigation](https://usaco.org/index.php?page=jan17results) | [洛谷 P3610](https://www.luogu.com.cn/problem/P3610) · [USACO 695](https://usaco.org/index.php?page=viewproblem2&cpid=695)
+T1 | [Balanced Photo](https://usaco.org/index.php?page=jan17results) | [洛谷 P3608](https://www.luogu.com.cn/problem/P3608) · [BZOJ 4759](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3800) · [USACO 693](https://usaco.org/index.php?page=viewproblem2&cpid=693)
+T2 | [Hoof, Paper, Scissors](https://usaco.org/index.php?page=jan17results) | [洛谷 P3609](https://www.luogu.com.cn/problem/P3609) · [BZOJ 4760](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3801) · [USACO 694](https://usaco.org/index.php?page=viewproblem2&cpid=694)
+T3 | [Cow Navigation](https://usaco.org/index.php?page=jan17results) | [洛谷 P3610](https://www.luogu.com.cn/problem/P3610) · [BZOJ 4761](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3802) · [USACO 695](https://usaco.org/index.php?page=viewproblem2&cpid=695)
 
 ### USACO 2017-01 Platinum
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Promotion Counting](https://usaco.org/index.php?page=jan17results) | [洛谷 P3605](https://www.luogu.com.cn/problem/P3605) · [USACO 696](https://usaco.org/index.php?page=viewproblem2&cpid=696)
-T2 | [Building a Tall Barn](https://usaco.org/index.php?page=jan17results) | [洛谷 P3606](https://www.luogu.com.cn/problem/P3606) · [USACO 697](https://usaco.org/index.php?page=viewproblem2&cpid=697)
-T3 | [Subsequence Reversal](https://usaco.org/index.php?page=jan17results) | [洛谷 P3607](https://www.luogu.com.cn/problem/P3607) · [USACO 698](https://usaco.org/index.php?page=viewproblem2&cpid=698)
+T1 | [Promotion Counting](https://usaco.org/index.php?page=jan17results) | [洛谷 P3605](https://www.luogu.com.cn/problem/P3605) · [BZOJ 4756](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3797) · [USACO 696](https://usaco.org/index.php?page=viewproblem2&cpid=696)
+T2 | [Building a Tall Barn](https://usaco.org/index.php?page=jan17results) | [洛谷 P3606](https://www.luogu.com.cn/problem/P3606) · [BZOJ 4757](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3798) · [USACO 697](https://usaco.org/index.php?page=viewproblem2&cpid=697)
+T3 | [Subsequence Reversal](https://usaco.org/index.php?page=jan17results) | [洛谷 P3607](https://www.luogu.com.cn/problem/P3607) · [BZOJ 4758](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3799) · [USACO 698](https://usaco.org/index.php?page=viewproblem2&cpid=698)
 
 ### USACO 2017-01 Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
 T1 | [Cow Dance Show](https://usaco.org/index.php?page=jan17results) | [洛谷 P3611](https://www.luogu.com.cn/problem/P3611) · [USACO 690](https://usaco.org/index.php?page=viewproblem2&cpid=690)
-T2 | [Hoof, Paper, Scissors](https://usaco.org/index.php?page=jan17results) | [USACO 691](https://usaco.org/index.php?page=viewproblem2&cpid=691)
+T2 | [Hoof, Paper, Scissors](https://usaco.org/index.php?page=jan17results) | [洛谷 P6120](https://www.luogu.com.cn/problem/P6120) · [USACO 691](https://usaco.org/index.php?page=viewproblem2&cpid=691)
 T3 | [Secret Cow Code](https://usaco.org/index.php?page=jan17results) | [洛谷 P3612](https://www.luogu.com.cn/problem/P3612) · [USACO 692](https://usaco.org/index.php?page=viewproblem2&cpid=692)
 
 ### USACO 2017-02 Bronze
@@ -1168,25 +1168,25 @@ T3 | [Why Did the Cow Cross the Road III](https://usaco.org/index.php?page=feb17
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Why Did the Cow Cross the Road](https://usaco.org/index.php?page=feb17results) | [USACO 717](https://usaco.org/index.php?page=viewproblem2&cpid=717)
-T2 | [Why Did the Cow Cross the Road II](https://usaco.org/index.php?page=feb17results) | [洛谷 P6119](https://www.luogu.com.cn/problem/P6119) · [USACO 718](https://usaco.org/index.php?page=viewproblem2&cpid=718)
-T3 | [Why Did the Cow Cross the Road III](https://usaco.org/index.php?page=feb17results) | [洛谷 P3660](https://www.luogu.com.cn/problem/P3660) · [USACO 719](https://usaco.org/index.php?page=viewproblem2&cpid=719)
+T1 | [Why Did the Cow Cross the Road](https://usaco.org/index.php?page=feb17results) | [洛谷 P3659](https://www.luogu.com.cn/problem/P3659) · [BZOJ 4992](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4033) · [USACO 717](https://usaco.org/index.php?page=viewproblem2&cpid=717)
+T2 | [Why Did the Cow Cross the Road II](https://usaco.org/index.php?page=feb17results) | [洛谷 P6119](https://www.luogu.com.cn/problem/P6119) · [BZOJ 4993](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4034) · [USACO 718](https://usaco.org/index.php?page=viewproblem2&cpid=718)
+T3 | [Why Did the Cow Cross the Road III](https://usaco.org/index.php?page=feb17results) | [洛谷 P3660](https://www.luogu.com.cn/problem/P3660) · [BZOJ 4994](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4035) · [USACO 719](https://usaco.org/index.php?page=viewproblem2&cpid=719)
 
 ### USACO 2017-02 Platinum
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Why Did the Cow Cross the Road](https://usaco.org/index.php?page=feb17results) | [USACO 720](https://usaco.org/index.php?page=viewproblem2&cpid=720)
-T2 | [Why Did the Cow Cross the Road II](https://usaco.org/index.php?page=feb17results) | [洛谷 P3657](https://www.luogu.com.cn/problem/P3657) · [USACO 721](https://usaco.org/index.php?page=viewproblem2&cpid=721)
-T3 | [Why Did the Cow Cross the Road III](https://usaco.org/index.php?page=feb17results) | [洛谷 P3658](https://www.luogu.com.cn/problem/P3658) · [USACO 722](https://usaco.org/index.php?page=viewproblem2&cpid=722)
+T1 | [Why Did the Cow Cross the Road](https://usaco.org/index.php?page=feb17results) | [洛谷 P3656](https://www.luogu.com.cn/problem/P3656) · [BZOJ 4989](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4030) · [USACO 720](https://usaco.org/index.php?page=viewproblem2&cpid=720)
+T2 | [Why Did the Cow Cross the Road II](https://usaco.org/index.php?page=feb17results) | [洛谷 P3657](https://www.luogu.com.cn/problem/P3657) · [BZOJ 4990](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4031) · [USACO 721](https://usaco.org/index.php?page=viewproblem2&cpid=721)
+T3 | [Why Did the Cow Cross the Road III](https://usaco.org/index.php?page=feb17results) | [洛谷 P3658](https://www.luogu.com.cn/problem/P3658) · [BZOJ 4991](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4032) · [USACO 722](https://usaco.org/index.php?page=viewproblem2&cpid=722)
 
 ### USACO 2017-02 Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Why Did the Cow Cross the Road](https://usaco.org/index.php?page=feb17results) | [洛谷 P3661](https://www.luogu.com.cn/problem/P3661) · [USACO 714](https://usaco.org/index.php?page=viewproblem2&cpid=714)
-T2 | [Why Did the Cow Cross the Road II](https://usaco.org/index.php?page=feb17results) | [洛谷 P3662](https://www.luogu.com.cn/problem/P3662) · [USACO 715](https://usaco.org/index.php?page=viewproblem2&cpid=715)
-T3 | [Why Did the Cow Cross the Road III](https://usaco.org/index.php?page=feb17results) | [洛谷 P3663](https://www.luogu.com.cn/problem/P3663) · [USACO 716](https://usaco.org/index.php?page=viewproblem2&cpid=716)
+T1 | [Why Did the Cow Cross the Road](https://usaco.org/index.php?page=feb17results) | [洛谷 P3661](https://www.luogu.com.cn/problem/P3661) · [BZOJ 4995](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4036) · [USACO 714](https://usaco.org/index.php?page=viewproblem2&cpid=714)
+T2 | [Why Did the Cow Cross the Road II](https://usaco.org/index.php?page=feb17results) | [洛谷 P3662](https://www.luogu.com.cn/problem/P3662) · [BZOJ 4996](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4037) · [USACO 715](https://usaco.org/index.php?page=viewproblem2&cpid=715)
+T3 | [Why Did the Cow Cross the Road III](https://usaco.org/index.php?page=feb17results) | [洛谷 P3663](https://www.luogu.com.cn/problem/P3663) · [BZOJ 4997](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4038) · [USACO 716](https://usaco.org/index.php?page=viewproblem2&cpid=716)
 
 ### USACO 2017-12 Bronze
 
@@ -1200,17 +1200,17 @@ T3 | [Milk Measurement](https://usaco.org/index.php?page=dec17results) | [USACO 
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [A Pie for a Pie](https://usaco.org/index.php?page=dec17results) | [洛谷 P4083](https://www.luogu.com.cn/problem/P4083) · [USACO 765](https://usaco.org/index.php?page=viewproblem2&cpid=765)
-T2 | [Barn Painting](https://usaco.org/index.php?page=dec17results) | [洛谷 P4084](https://www.luogu.com.cn/problem/P4084) · [USACO 766](https://usaco.org/index.php?page=viewproblem2&cpid=766)
-T3 | [Haybale Feast](https://usaco.org/index.php?page=dec17results) | [洛谷 P4085](https://www.luogu.com.cn/problem/P4085) · [USACO 767](https://usaco.org/index.php?page=viewproblem2&cpid=767)
+T1 | [A Pie for a Pie](https://usaco.org/index.php?page=dec17results) | [洛谷 P4083](https://www.luogu.com.cn/problem/P4083) · [BZOJ 5140](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4181) · [USACO 765](https://usaco.org/index.php?page=viewproblem2&cpid=765)
+T2 | [Barn Painting](https://usaco.org/index.php?page=dec17results) | [洛谷 P4084](https://www.luogu.com.cn/problem/P4084) · [BZOJ 5141](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4182) · [USACO 766](https://usaco.org/index.php?page=viewproblem2&cpid=766)
+T3 | [Haybale Feast](https://usaco.org/index.php?page=dec17results) | [洛谷 P4085](https://www.luogu.com.cn/problem/P4085) · [BZOJ 5142](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4183) · [USACO 767](https://usaco.org/index.php?page=viewproblem2&cpid=767)
 
 ### USACO 2017-12 Platinum
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Standing Out from the Herd](https://usaco.org/index.php?page=dec17results) | [洛谷 P4081](https://www.luogu.com.cn/problem/P4081) · [LOJ 2388](https://loj.ac/p/2388) · [USACO 768](https://usaco.org/index.php?page=viewproblem2&cpid=768)
-T2 | [Push a Box](https://usaco.org/index.php?page=dec17results) | [洛谷 P4082](https://www.luogu.com.cn/problem/P4082) · [LOJ 2376](https://loj.ac/p/2376) · [USACO 769](https://usaco.org/index.php?page=viewproblem2&cpid=769)
-T3 | [Greedy Gift Takers](https://usaco.org/index.php?page=dec17results) | [洛谷 P4090](https://www.luogu.com.cn/problem/P4090) · [LOJ 2337](https://loj.ac/p/2337) · [USACO 770](https://usaco.org/index.php?page=viewproblem2&cpid=770)
+T1 | [Standing Out from the Herd](https://usaco.org/index.php?page=dec17results) | [洛谷 P4081](https://www.luogu.com.cn/problem/P4081) · [LOJ 2388](https://loj.ac/p/2388) · [BZOJ 5137](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4178) · [USACO 768](https://usaco.org/index.php?page=viewproblem2&cpid=768)
+T2 | [Push a Box](https://usaco.org/index.php?page=dec17results) | [洛谷 P4082](https://www.luogu.com.cn/problem/P4082) · [LOJ 2376](https://loj.ac/p/2376) · [BZOJ 5138](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4179) · [USACO 769](https://usaco.org/index.php?page=viewproblem2&cpid=769)
+T3 | [Greedy Gift Takers](https://usaco.org/index.php?page=dec17results) | [洛谷 P4090](https://www.luogu.com.cn/problem/P4090) · [LOJ 2337](https://loj.ac/p/2337) · [BZOJ 5139](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L4180) · [USACO 770](https://usaco.org/index.php?page=viewproblem2&cpid=770)
 
 ### USACO 2017-12 Silver
 
@@ -1232,24 +1232,24 @@ T3 | [Modern Art](https://usaco.org/index.php?page=open17results) | [USACO 737](
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Bovine Genomics](https://usaco.org/index.php?page=open17results) | [洛谷 P3667](https://www.luogu.com.cn/problem/P3667) · [USACO 741](https://usaco.org/index.php?page=viewproblem2&cpid=741)
-T2 | [Modern Art 2](https://usaco.org/index.php?page=open17results) | [洛谷 P3668](https://www.luogu.com.cn/problem/P3668) · [USACO 743](https://usaco.org/index.php?page=viewproblem2&cpid=743)
+T1 | [Bovine Genomics](https://usaco.org/index.php?page=open17results) | [洛谷 P3667](https://www.luogu.com.cn/problem/P3667) · [BZOJ 4779](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3820) · [USACO 741](https://usaco.org/index.php?page=viewproblem2&cpid=741)
+T2 | [Modern Art 2](https://usaco.org/index.php?page=open17results) | [洛谷 P3668](https://www.luogu.com.cn/problem/P3668) · [BZOJ 4780](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3821) · [USACO 743](https://usaco.org/index.php?page=viewproblem2&cpid=743)
 
 ### USACO 2017-open Platinum
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Modern Art](https://usaco.org/index.php?page=open17results) | [洛谷 P3664](https://www.luogu.com.cn/problem/P3664) · [USACO 744](https://usaco.org/index.php?page=viewproblem2&cpid=744)
-T2 | [Switch Grass](https://usaco.org/index.php?page=open17results) | [洛谷 P3665](https://www.luogu.com.cn/problem/P3665) · [USACO 745](https://usaco.org/index.php?page=viewproblem2&cpid=745)
-T3 | [COWBASIC](https://usaco.org/index.php?page=open17results) | [洛谷 P3666](https://www.luogu.com.cn/problem/P3666) · [USACO 746](https://usaco.org/index.php?page=viewproblem2&cpid=746)
+T1 | [Modern Art](https://usaco.org/index.php?page=open17results) | [洛谷 P3664](https://www.luogu.com.cn/problem/P3664) · [BZOJ 4776](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3817) · [USACO 744](https://usaco.org/index.php?page=viewproblem2&cpid=744)
+T2 | [Switch Grass](https://usaco.org/index.php?page=open17results) | [洛谷 P3665](https://www.luogu.com.cn/problem/P3665) · [BZOJ 4777](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3818) · [USACO 745](https://usaco.org/index.php?page=viewproblem2&cpid=745)
+T3 | [COWBASIC](https://usaco.org/index.php?page=open17results) | [洛谷 P3666](https://www.luogu.com.cn/problem/P3666) · [BZOJ 4778](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3819) · [USACO 746](https://usaco.org/index.php?page=viewproblem2&cpid=746)
 
 ### USACO 2017-open Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Paired Up](https://usaco.org/index.php?page=open17results) | [洛谷 P3669](https://www.luogu.com.cn/problem/P3669) · [USACO 738](https://usaco.org/index.php?page=viewproblem2&cpid=738)
-T2 | [Bovine Genomics](https://usaco.org/index.php?page=open17results) | [洛谷 P3670](https://www.luogu.com.cn/problem/P3670) · [USACO 739](https://usaco.org/index.php?page=viewproblem2&cpid=739)
-T3 | [Where's Bessie?](https://usaco.org/index.php?page=open17results) | [洛谷 P3671](https://www.luogu.com.cn/problem/P3671) · [USACO 740](https://usaco.org/index.php?page=viewproblem2&cpid=740)
+T1 | [Paired Up](https://usaco.org/index.php?page=open17results) | [洛谷 P3669](https://www.luogu.com.cn/problem/P3669) · [BZOJ 4781](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3822) · [USACO 738](https://usaco.org/index.php?page=viewproblem2&cpid=738)
+T2 | [Bovine Genomics](https://usaco.org/index.php?page=open17results) | [洛谷 P3670](https://www.luogu.com.cn/problem/P3670) · [BZOJ 4782](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3823) · [USACO 739](https://usaco.org/index.php?page=viewproblem2&cpid=739)
+T3 | [Where's Bessie?](https://usaco.org/index.php?page=open17results) | [洛谷 P3671](https://www.luogu.com.cn/problem/P3671) · [BZOJ 4783](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3824) · [USACO 740](https://usaco.org/index.php?page=viewproblem2&cpid=740)
 
 ## 2016
 
@@ -1265,25 +1265,25 @@ T3 | [Mowing the Field](https://usaco.org/index.php?page=jan16results) | [USACO 
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Angry Cows](https://usaco.org/index.php?page=jan16results) | [洛谷 P3132](https://www.luogu.com.cn/problem/P3132) · [USACO 597](https://usaco.org/index.php?page=viewproblem2&cpid=597)
-T2 | [Radio Contact](https://usaco.org/index.php?page=jan16results) | [洛谷 P3133](https://www.luogu.com.cn/problem/P3133) · [USACO 598](https://usaco.org/index.php?page=viewproblem2&cpid=598)
+T1 | [Angry Cows](https://usaco.org/index.php?page=jan16results) | [洛谷 P3132](https://www.luogu.com.cn/problem/P3132) · [BZOJ 4509](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3550) · [USACO 597](https://usaco.org/index.php?page=viewproblem2&cpid=597)
+T2 | [Radio Contact](https://usaco.org/index.php?page=jan16results) | [洛谷 P3133](https://www.luogu.com.cn/problem/P3133) · [BZOJ 4510](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3551) · [USACO 598](https://usaco.org/index.php?page=viewproblem2&cpid=598)
 T3 | [Lights Out](https://usaco.org/index.php?page=jan16results) | [洛谷 P3134](https://www.luogu.com.cn/problem/P3134) · [USACO 599](https://usaco.org/index.php?page=viewproblem2&cpid=599)
 
 ### USACO 2016-01 Platinum
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Fort Moo](https://usaco.org/index.php?page=jan16results) | [洛谷 P3135](https://www.luogu.com.cn/problem/P3135) · [USACO 600](https://usaco.org/index.php?page=viewproblem2&cpid=600)
-T2 | [Mowing the Field](https://usaco.org/index.php?page=jan16results) | [洛谷 P3136](https://www.luogu.com.cn/problem/P3136) · [USACO 601](https://usaco.org/index.php?page=viewproblem2&cpid=601)
-T3 | [Lights Out](https://usaco.org/index.php?page=jan16results) | [洛谷 P6176](https://www.luogu.com.cn/problem/P6176) · [USACO 602](https://usaco.org/index.php?page=viewproblem2&cpid=602)
+T1 | [Fort Moo](https://usaco.org/index.php?page=jan16results) | [洛谷 P3135](https://www.luogu.com.cn/problem/P3135) · [BZOJ 4506](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3547) · [USACO 600](https://usaco.org/index.php?page=viewproblem2&cpid=600)
+T2 | [Mowing the Field](https://usaco.org/index.php?page=jan16results) | [洛谷 P3136](https://www.luogu.com.cn/problem/P3136) · [BZOJ 4507](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3548) · [USACO 601](https://usaco.org/index.php?page=viewproblem2&cpid=601)
+T3 | [Lights Out](https://usaco.org/index.php?page=jan16results) | [洛谷 P6176](https://www.luogu.com.cn/problem/P6176) · [BZOJ 4508](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3549) · [USACO 602](https://usaco.org/index.php?page=viewproblem2&cpid=602)
 
 ### USACO 2016-01 Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Angry Cows](https://usaco.org/index.php?page=jan16results) | [洛谷 P6174](https://www.luogu.com.cn/problem/P6174) · [USACO 594](https://usaco.org/index.php?page=viewproblem2&cpid=594)
-T2 | [Subsequences Summing to Sevens](https://usaco.org/index.php?page=jan16results) | [洛谷 P3131](https://www.luogu.com.cn/problem/P3131) · [USACO 595](https://usaco.org/index.php?page=viewproblem2&cpid=595)
-T3 | [Build Gates](https://usaco.org/index.php?page=jan16results) | [洛谷 P2771](https://www.luogu.com.cn/problem/P2771) · [USACO 596](https://usaco.org/index.php?page=viewproblem2&cpid=596)
+T1 | [Angry Cows](https://usaco.org/index.php?page=jan16results) | [洛谷 P6174](https://www.luogu.com.cn/problem/P6174) · [BZOJ 4525](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3566) · [USACO 594](https://usaco.org/index.php?page=viewproblem2&cpid=594)
+T2 | [Subsequences Summing to Sevens](https://usaco.org/index.php?page=jan16results) | [洛谷 P3131](https://www.luogu.com.cn/problem/P3131) · [BZOJ 4511](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3552) · [USACO 595](https://usaco.org/index.php?page=viewproblem2&cpid=595)
+T3 | [Build Gates](https://usaco.org/index.php?page=jan16results) | [洛谷 P2771](https://www.luogu.com.cn/problem/P2771) · [BZOJ 4512](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3553) · [USACO 596](https://usaco.org/index.php?page=viewproblem2&cpid=596)
 
 ### USACO 2016-02 Bronze
 
@@ -1297,7 +1297,7 @@ T3 | [Load Balancing](https://usaco.org/index.php?page=feb16results) | [USACO 61
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Circular Barn](https://usaco.org/index.php?page=feb16results) | [洛谷 P6170](https://www.luogu.com.cn/problem/P6170) · [USACO 621](https://usaco.org/index.php?page=viewproblem2&cpid=621)
+T1 | [Circular Barn](https://usaco.org/index.php?page=feb16results) | [洛谷 P6170](https://www.luogu.com.cn/problem/P6170) · [BZOJ 4412](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3453) · [USACO 621](https://usaco.org/index.php?page=viewproblem2&cpid=621)
 T2 | [Circular Barn Revisited](https://usaco.org/index.php?page=feb16results) | [洛谷 P3140](https://www.luogu.com.cn/problem/P3140) · [USACO 622](https://usaco.org/index.php?page=viewproblem2&cpid=622)
 T3 | [Fenced In](https://usaco.org/index.php?page=feb16results) | [洛谷 P6171](https://www.luogu.com.cn/problem/P6171) · [USACO 623](https://usaco.org/index.php?page=viewproblem2&cpid=623)
 
@@ -1305,9 +1305,9 @@ T3 | [Fenced In](https://usaco.org/index.php?page=feb16results) | [洛谷 P6171]
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Load Balancing](https://usaco.org/index.php?page=feb16results) | [洛谷 P6172](https://www.luogu.com.cn/problem/P6172) · [USACO 624](https://usaco.org/index.php?page=viewproblem2&cpid=624)
-T2 | [Fenced In](https://usaco.org/index.php?page=feb16results) | [洛谷 P3141](https://www.luogu.com.cn/problem/P3141) · [USACO 625](https://usaco.org/index.php?page=viewproblem2&cpid=625)
-T3 | [Circular Barn](https://usaco.org/index.php?page=feb16results) | [洛谷 P6173](https://www.luogu.com.cn/problem/P6173) · [USACO 626](https://usaco.org/index.php?page=viewproblem2&cpid=626)
+T1 | [Load Balancing](https://usaco.org/index.php?page=feb16results) | [洛谷 P6172](https://www.luogu.com.cn/problem/P6172) · [BZOJ 4411](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3452) · [USACO 624](https://usaco.org/index.php?page=viewproblem2&cpid=624)
+T2 | [Fenced In](https://usaco.org/index.php?page=feb16results) | [洛谷 P3141](https://www.luogu.com.cn/problem/P3141) · [BZOJ 4410](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3451) · [USACO 625](https://usaco.org/index.php?page=viewproblem2&cpid=625)
+T3 | [Circular Barn](https://usaco.org/index.php?page=feb16results) | [洛谷 P6173](https://www.luogu.com.cn/problem/P6173) · [BZOJ 4409](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3450) · [USACO 626](https://usaco.org/index.php?page=viewproblem2&cpid=626)
 
 ### USACO 2016-02 Silver
 
@@ -1315,7 +1315,7 @@ T3 | [Circular Barn](https://usaco.org/index.php?page=feb16results) | [洛谷 P6
 --- | --- | ---
 T1 | [Circular Barn](https://usaco.org/index.php?page=feb16results) | [洛谷 P3137](https://www.luogu.com.cn/problem/P3137) · [USACO 618](https://usaco.org/index.php?page=viewproblem2&cpid=618)
 T2 | [Load Balancing](https://usaco.org/index.php?page=feb16results) | [洛谷 P3138](https://www.luogu.com.cn/problem/P3138) · [USACO 619](https://usaco.org/index.php?page=viewproblem2&cpid=619)
-T3 | [Milk Pails](https://usaco.org/index.php?page=feb16results) | [洛谷 P3139](https://www.luogu.com.cn/problem/P3139) · [USACO 620](https://usaco.org/index.php?page=viewproblem2&cpid=620)
+T3 | [Milk Pails](https://usaco.org/index.php?page=feb16results) | [洛谷 P3139](https://www.luogu.com.cn/problem/P3139) · [BZOJ 4413](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3454) · [USACO 620](https://usaco.org/index.php?page=viewproblem2&cpid=620)
 
 ### USACO 2016-12 Bronze
 
@@ -1329,25 +1329,25 @@ T3 | [The Cow-Signal](https://usaco.org/index.php?page=dec16results) | [USACO 66
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Moocast](https://usaco.org/index.php?page=dec16results) | [洛谷 P2847](https://www.luogu.com.cn/problem/P2847) · [USACO 669](https://usaco.org/index.php?page=viewproblem2&cpid=669)
-T2 | [Cow Checklist](https://usaco.org/index.php?page=dec16results) | [洛谷 P2848](https://www.luogu.com.cn/problem/P2848) · [USACO 670](https://usaco.org/index.php?page=viewproblem2&cpid=670)
-T3 | [Lasers and Mirrors](https://usaco.org/index.php?page=dec16results) | [洛谷 P3036](https://www.luogu.com.cn/problem/P3036) · [USACO 671](https://usaco.org/index.php?page=viewproblem2&cpid=671)
+T1 | [Moocast](https://usaco.org/index.php?page=dec16results) | [洛谷 P2847](https://www.luogu.com.cn/problem/P2847) · [BZOJ 4744](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3785) · [USACO 669](https://usaco.org/index.php?page=viewproblem2&cpid=669)
+T2 | [Cow Checklist](https://usaco.org/index.php?page=dec16results) | [洛谷 P2848](https://www.luogu.com.cn/problem/P2848) · [BZOJ 4745](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3786) · [USACO 670](https://usaco.org/index.php?page=viewproblem2&cpid=670)
+T3 | [Lasers and Mirrors](https://usaco.org/index.php?page=dec16results) | [洛谷 P3036](https://www.luogu.com.cn/problem/P3036) · [BZOJ 4746](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3787) · [USACO 671](https://usaco.org/index.php?page=viewproblem2&cpid=671)
 
 ### USACO 2016-12 Platinum
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Lots of Triangles](https://usaco.org/index.php?page=dec16results) | [洛谷 P1715](https://www.luogu.com.cn/problem/P1715) · [USACO 672](https://usaco.org/index.php?page=viewproblem2&cpid=672)
-T2 | [Team Building](https://usaco.org/index.php?page=dec16results) | [洛谷 P2098](https://www.luogu.com.cn/problem/P2098) · [USACO 673](https://usaco.org/index.php?page=viewproblem2&cpid=673)
-T3 | [Robotic Cow Herd](https://usaco.org/index.php?page=dec16results) | [洛谷 P2541](https://www.luogu.com.cn/problem/P2541) · [USACO 674](https://usaco.org/index.php?page=viewproblem2&cpid=674)
+T1 | [Lots of Triangles](https://usaco.org/index.php?page=dec16results) | [洛谷 P1715](https://www.luogu.com.cn/problem/P1715) · [BZOJ 4741](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3782) · [USACO 672](https://usaco.org/index.php?page=viewproblem2&cpid=672)
+T2 | [Team Building](https://usaco.org/index.php?page=dec16results) | [洛谷 P2098](https://www.luogu.com.cn/problem/P2098) · [BZOJ 4742](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3783) · [USACO 673](https://usaco.org/index.php?page=viewproblem2&cpid=673)
+T3 | [Robotic Cow Herd](https://usaco.org/index.php?page=dec16results) | [洛谷 P2541](https://www.luogu.com.cn/problem/P2541) · [BZOJ 4743](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3784) · [USACO 674](https://usaco.org/index.php?page=viewproblem2&cpid=674)
 
 ### USACO 2016-12 Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Counting Haybales](https://usaco.org/index.php?page=dec16results) | [洛谷 P3184](https://www.luogu.com.cn/problem/P3184) · [USACO 666](https://usaco.org/index.php?page=viewproblem2&cpid=666)
-T2 | [Cities and States](https://usaco.org/index.php?page=dec16results) | [洛谷 P3405](https://www.luogu.com.cn/problem/P3405) · [USACO 667](https://usaco.org/index.php?page=viewproblem2&cpid=667)
-T3 | [Moocast](https://usaco.org/index.php?page=dec16results) | [洛谷 P3416](https://www.luogu.com.cn/problem/P3416) · [USACO 668](https://usaco.org/index.php?page=viewproblem2&cpid=668)
+T1 | [Counting Haybales](https://usaco.org/index.php?page=dec16results) | [洛谷 P3184](https://www.luogu.com.cn/problem/P3184) · [BZOJ 4747](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3788) · [USACO 666](https://usaco.org/index.php?page=viewproblem2&cpid=666)
+T2 | [Cities and States](https://usaco.org/index.php?page=dec16results) | [洛谷 P3405](https://www.luogu.com.cn/problem/P3405) · [BZOJ 4748](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3789) · [USACO 667](https://usaco.org/index.php?page=viewproblem2&cpid=667)
+T3 | [Moocast](https://usaco.org/index.php?page=dec16results) | [洛谷 P3416](https://www.luogu.com.cn/problem/P3416) · [BZOJ 4749](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3790) · [USACO 668](https://usaco.org/index.php?page=viewproblem2&cpid=668)
 
 ### USACO 2016-open Bronze
 
@@ -1361,24 +1361,24 @@ T3 | [Field Reduction](https://usaco.org/index.php?page=open16results) | [USACO 
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Splitting the Field](https://usaco.org/index.php?page=open16results) | [洛谷 P3145](https://www.luogu.com.cn/problem/P3145) · [USACO 645](https://usaco.org/index.php?page=viewproblem2&cpid=645)
-T2 | [Closing the Farm](https://usaco.org/index.php?page=open16results) | [洛谷 P6121](https://www.luogu.com.cn/problem/P6121) · [USACO 646](https://usaco.org/index.php?page=viewproblem2&cpid=646)
-T3 | [248](https://usaco.org/index.php?page=open16results) | [洛谷 P3146](https://www.luogu.com.cn/problem/P3146) · [USACO 647](https://usaco.org/index.php?page=viewproblem2&cpid=647)
+T1 | [Splitting the Field](https://usaco.org/index.php?page=open16results) | [洛谷 P3145](https://www.luogu.com.cn/problem/P3145) · [BZOJ 4578](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3619) · [USACO 645](https://usaco.org/index.php?page=viewproblem2&cpid=645)
+T2 | [Closing the Farm](https://usaco.org/index.php?page=open16results) | [洛谷 P6121](https://www.luogu.com.cn/problem/P6121) · [BZOJ 4579](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3620) · [USACO 646](https://usaco.org/index.php?page=viewproblem2&cpid=646)
+T3 | [248](https://usaco.org/index.php?page=open16results) | [洛谷 P3146](https://www.luogu.com.cn/problem/P3146) · [BZOJ 4580](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3621) · [USACO 647](https://usaco.org/index.php?page=viewproblem2&cpid=647)
 
 ### USACO 2016-open Platinum
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [262144](https://usaco.org/index.php?page=open16results) | [洛谷 P3147](https://www.luogu.com.cn/problem/P3147) · [LOJ 2417](https://loj.ac/p/2417) · [USACO 648](https://usaco.org/index.php?page=viewproblem2&cpid=648)
-T2 | [Bull in a China Shop](https://usaco.org/index.php?page=open16results) | [洛谷 P3148](https://www.luogu.com.cn/problem/P3148) · [LOJ 2418](https://loj.ac/p/2418) · [USACO 649](https://usaco.org/index.php?page=viewproblem2&cpid=649)
-T3 | [Landscaping](https://usaco.org/index.php?page=open16results) | [洛谷 P2748](https://www.luogu.com.cn/problem/P2748) · [LOJ 2419](https://loj.ac/p/2419) · [USACO 650](https://usaco.org/index.php?page=viewproblem2&cpid=650)
+T1 | [262144](https://usaco.org/index.php?page=open16results) | [洛谷 P3147](https://www.luogu.com.cn/problem/P3147) · [LOJ 2417](https://loj.ac/p/2417) · [BZOJ 4576](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3617) · [USACO 648](https://usaco.org/index.php?page=viewproblem2&cpid=648)
+T2 | [Bull in a China Shop](https://usaco.org/index.php?page=open16results) | [洛谷 P3148](https://www.luogu.com.cn/problem/P3148) · [LOJ 2418](https://loj.ac/p/2418) · [BZOJ 4577](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3618) · [USACO 649](https://usaco.org/index.php?page=viewproblem2&cpid=649)
+T3 | [Landscaping](https://usaco.org/index.php?page=open16results) | [洛谷 P2748](https://www.luogu.com.cn/problem/P2748) · [LOJ 2419](https://loj.ac/p/2419) · [BZOJ 4586](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3627) · [USACO 650](https://usaco.org/index.php?page=viewproblem2&cpid=650)
 
 ### USACO 2016-open Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Field Reduction](https://usaco.org/index.php?page=open16results) | [洛谷 P3142](https://www.luogu.com.cn/problem/P3142) · [USACO 642](https://usaco.org/index.php?page=viewproblem2&cpid=642)
-T2 | [Diamond Collector](https://usaco.org/index.php?page=open16results) | [洛谷 P3143](https://www.luogu.com.cn/problem/P3143) · [USACO 643](https://usaco.org/index.php?page=viewproblem2&cpid=643)
+T1 | [Field Reduction](https://usaco.org/index.php?page=open16results) | [洛谷 P3142](https://www.luogu.com.cn/problem/P3142) · [BZOJ 4581](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3622) · [USACO 642](https://usaco.org/index.php?page=viewproblem2&cpid=642)
+T2 | [Diamond Collector](https://usaco.org/index.php?page=open16results) | [洛谷 P3143](https://www.luogu.com.cn/problem/P3143) · [BZOJ 4582](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3623) · [USACO 643](https://usaco.org/index.php?page=viewproblem2&cpid=643)
 T3 | [Closing the Farm](https://usaco.org/index.php?page=open16results) | [洛谷 P3144](https://www.luogu.com.cn/problem/P3144) · [USACO 644](https://usaco.org/index.php?page=viewproblem2&cpid=644)
 
 ## 2015
@@ -1396,17 +1396,17 @@ T4 | [Meeting Time](https://usaco.org/index.php?page=jan15results) | [USACO 510]
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Cow Rectangles](https://usaco.org/index.php?page=jan15results) | [洛谷 P3117](https://www.luogu.com.cn/problem/P3117) · [USACO 514](https://usaco.org/index.php?page=viewproblem2&cpid=514)
-T2 | [Moovie Mooving](https://usaco.org/index.php?page=jan15results) | [洛谷 P3118](https://www.luogu.com.cn/problem/P3118) · [USACO 515](https://usaco.org/index.php?page=viewproblem2&cpid=515)
-T3 | [Grass Cownoisseur](https://usaco.org/index.php?page=jan15results) | [洛谷 P3119](https://www.luogu.com.cn/problem/P3119) · [USACO 516](https://usaco.org/index.php?page=viewproblem2&cpid=516)
+T1 | [Cow Rectangles](https://usaco.org/index.php?page=jan15results) | [洛谷 P3117](https://www.luogu.com.cn/problem/P3117) · [BZOJ 3885](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2926) · [USACO 514](https://usaco.org/index.php?page=viewproblem2&cpid=514)
+T2 | [Moovie Mooving](https://usaco.org/index.php?page=jan15results) | [洛谷 P3118](https://www.luogu.com.cn/problem/P3118) · [BZOJ 3886](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2927) · [USACO 515](https://usaco.org/index.php?page=viewproblem2&cpid=515)
+T3 | [Grass Cownoisseur](https://usaco.org/index.php?page=jan15results) | [洛谷 P3119](https://www.luogu.com.cn/problem/P3119) · [BZOJ 3887](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2928) · [USACO 516](https://usaco.org/index.php?page=viewproblem2&cpid=516)
 
 ### USACO 2015-01 Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Stampede](https://usaco.org/index.php?page=jan15results) | [洛谷 P3114](https://www.luogu.com.cn/problem/P3114) · [USACO 511](https://usaco.org/index.php?page=viewproblem2&cpid=511)
-T2 | [Cow Routing](https://usaco.org/index.php?page=jan15results) | [洛谷 P3115](https://www.luogu.com.cn/problem/P3115) · [USACO 512](https://usaco.org/index.php?page=viewproblem2&cpid=512)
-T3 | [Meeting Time](https://usaco.org/index.php?page=jan15results) | [洛谷 P3116](https://www.luogu.com.cn/problem/P3116) · [USACO 513](https://usaco.org/index.php?page=viewproblem2&cpid=513)
+T1 | [Stampede](https://usaco.org/index.php?page=jan15results) | [洛谷 P3114](https://www.luogu.com.cn/problem/P3114) · [BZOJ 3888](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2929) · [USACO 511](https://usaco.org/index.php?page=viewproblem2&cpid=511)
+T2 | [Cow Routing](https://usaco.org/index.php?page=jan15results) | [洛谷 P3115](https://www.luogu.com.cn/problem/P3115) · [BZOJ 3889](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2930) · [USACO 512](https://usaco.org/index.php?page=viewproblem2&cpid=512)
+T3 | [Meeting Time](https://usaco.org/index.php?page=jan15results) | [洛谷 P3116](https://www.luogu.com.cn/problem/P3116) · [BZOJ 3890](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2931) · [USACO 513](https://usaco.org/index.php?page=viewproblem2&cpid=513)
 
 ### USACO 2015-02 Bronze
 
@@ -1420,17 +1420,17 @@ T3 | [Cow Hopscotch (Bronze)](https://usaco.org/index.php?page=feb15results) | [
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Cow Hopscotch (Gold)](https://usaco.org/index.php?page=feb15results) | [USACO 532](https://usaco.org/index.php?page=viewproblem2&cpid=532)
-T2 | [Censoring (Gold)](https://usaco.org/index.php?page=feb15results) | [洛谷 P3121](https://www.luogu.com.cn/problem/P3121) · [LOJ 10059](https://loj.ac/p/10059) · [USACO 533](https://usaco.org/index.php?page=viewproblem2&cpid=533)
-T3 | [Fencing the Herd](https://usaco.org/index.php?page=feb15results) | [洛谷 P3122](https://www.luogu.com.cn/problem/P3122) · [USACO 534](https://usaco.org/index.php?page=viewproblem2&cpid=534)
+T1 | [Cow Hopscotch (Gold)](https://usaco.org/index.php?page=feb15results) | [洛谷 P3120](https://www.luogu.com.cn/problem/P3120) · [BZOJ 3939](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2980) · [USACO 532](https://usaco.org/index.php?page=viewproblem2&cpid=532)
+T2 | [Censoring (Gold)](https://usaco.org/index.php?page=feb15results) | [洛谷 P3121](https://www.luogu.com.cn/problem/P3121) · [LOJ 10059](https://loj.ac/p/10059) · [BZOJ 3940](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2981) · [USACO 533](https://usaco.org/index.php?page=viewproblem2&cpid=533) · [一本通 1470](https://ybt.ssoier.cn/problem_show.php?pid=1470) · [一本通 1481](https://ybt.ssoier.cn/problem_show.php?pid=1481)
+T3 | [Fencing the Herd](https://usaco.org/index.php?page=feb15results) | [洛谷 P3122](https://www.luogu.com.cn/problem/P3122) · [BZOJ 3941](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2982) · [USACO 534](https://usaco.org/index.php?page=viewproblem2&cpid=534)
 
 ### USACO 2015-02 Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Censoring (Silver)](https://usaco.org/index.php?page=feb15results) | [洛谷 P4824](https://www.luogu.com.cn/problem/P4824) · [LOJ 10048](https://loj.ac/p/10048) · [USACO 529](https://usaco.org/index.php?page=viewproblem2&cpid=529)
-T2 | [Cow Hopscotch (Silver)](https://usaco.org/index.php?page=feb15results) | [USACO 530](https://usaco.org/index.php?page=viewproblem2&cpid=530)
-T3 | [Superbull](https://usaco.org/index.php?page=feb15results) | [洛谷 P4826](https://www.luogu.com.cn/problem/P4826) · [USACO 531](https://usaco.org/index.php?page=viewproblem2&cpid=531)
+T1 | [Censoring (Silver)](https://usaco.org/index.php?page=feb15results) | [洛谷 P4824](https://www.luogu.com.cn/problem/P4824) · [LOJ 10048](https://loj.ac/p/10048) · [BZOJ 3942](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2983) · [USACO 529](https://usaco.org/index.php?page=viewproblem2&cpid=529)
+T2 | [Cow Hopscotch (Silver)](https://usaco.org/index.php?page=feb15results) | [洛谷 P4825](https://www.luogu.com.cn/problem/P4825) · [USACO 530](https://usaco.org/index.php?page=viewproblem2&cpid=530)
+T3 | [Superbull](https://usaco.org/index.php?page=feb15results) | [洛谷 P4826](https://www.luogu.com.cn/problem/P4826) · [BZOJ 3943](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2984) · [USACO 531](https://usaco.org/index.php?page=viewproblem2&cpid=531)
 
 ### USACO 2015-12 Bronze
 
@@ -1444,25 +1444,25 @@ T3 | [Contaminated Milk](https://usaco.org/index.php?page=dec15results) | [USACO
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [High Card Low Card (Gold)](https://usaco.org/index.php?page=dec15results) | [USACO 573](https://usaco.org/index.php?page=viewproblem2&cpid=573)
-T2 | [Fruit Feast](https://usaco.org/index.php?page=dec15results) | [洛谷 P4817](https://www.luogu.com.cn/problem/P4817) · [USACO 574](https://usaco.org/index.php?page=viewproblem2&cpid=574)
-T3 | [Bessie's Dream](https://usaco.org/index.php?page=dec15results) | [洛谷 P4818](https://www.luogu.com.cn/problem/P4818) · [USACO 575](https://usaco.org/index.php?page=viewproblem2&cpid=575)
+T1 | [High Card Low Card (Gold)](https://usaco.org/index.php?page=dec15results) | [洛谷 P4816](https://www.luogu.com.cn/problem/P4816) · [USACO 573](https://usaco.org/index.php?page=viewproblem2&cpid=573)
+T2 | [Fruit Feast](https://usaco.org/index.php?page=dec15results) | [洛谷 P4817](https://www.luogu.com.cn/problem/P4817) · [BZOJ 4393](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3434) · [USACO 574](https://usaco.org/index.php?page=viewproblem2&cpid=574)
+T3 | [Bessie's Dream](https://usaco.org/index.php?page=dec15results) | [洛谷 P4818](https://www.luogu.com.cn/problem/P4818) · [BZOJ 4394](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3435) · [USACO 575](https://usaco.org/index.php?page=viewproblem2&cpid=575)
 
 ### USACO 2015-12 Platinum
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Max Flow](https://usaco.org/index.php?page=dec15results) | [洛谷 P3128](https://www.luogu.com.cn/problem/P3128) · [USACO 576](https://usaco.org/index.php?page=viewproblem2&cpid=576)
-T2 | [High Card Low Card (Platinum)](https://usaco.org/index.php?page=dec15results) | [USACO 577](https://usaco.org/index.php?page=viewproblem2&cpid=577)
-T3 | [Counting Haybales](https://usaco.org/index.php?page=dec15results) | [USACO 578](https://usaco.org/index.php?page=viewproblem2&cpid=578)
+T1 | [Max Flow](https://usaco.org/index.php?page=dec15results) | [洛谷 P3128](https://www.luogu.com.cn/problem/P3128) · [BZOJ 4390](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3431) · [USACO 576](https://usaco.org/index.php?page=viewproblem2&cpid=576)
+T2 | [High Card Low Card (Platinum)](https://usaco.org/index.php?page=dec15results) | [洛谷 P3129](https://www.luogu.com.cn/problem/P3129) · [BZOJ 4391](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3432) · [USACO 577](https://usaco.org/index.php?page=viewproblem2&cpid=577)
+T3 | [Counting Haybales](https://usaco.org/index.php?page=dec15results) | [洛谷 P3130](https://www.luogu.com.cn/problem/P3130) · [BZOJ 4392](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3433) · [USACO 578](https://usaco.org/index.php?page=viewproblem2&cpid=578)
 
 ### USACO 2015-12 Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Switching on the Lights](https://usaco.org/index.php?page=dec15results) | [洛谷 P2845](https://www.luogu.com.cn/problem/P2845) · [USACO 570](https://usaco.org/index.php?page=viewproblem2&cpid=570)
-T2 | [High Card Wins](https://usaco.org/index.php?page=dec15results) | [洛谷 P6179](https://www.luogu.com.cn/problem/P6179) · [USACO 571](https://usaco.org/index.php?page=viewproblem2&cpid=571)
-T3 | [Breed Counting](https://usaco.org/index.php?page=dec15results) | [洛谷 P6180](https://www.luogu.com.cn/problem/P6180) · [USACO 572](https://usaco.org/index.php?page=viewproblem2&cpid=572)
+T1 | [Switching on the Lights](https://usaco.org/index.php?page=dec15results) | [洛谷 P2845](https://www.luogu.com.cn/problem/P2845) · [BZOJ 4395](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3436) · [USACO 570](https://usaco.org/index.php?page=viewproblem2&cpid=570)
+T2 | [High Card Wins](https://usaco.org/index.php?page=dec15results) | [洛谷 P6179](https://www.luogu.com.cn/problem/P6179) · [BZOJ 4396](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3437) · [USACO 571](https://usaco.org/index.php?page=viewproblem2&cpid=571)
+T3 | [Breed Counting](https://usaco.org/index.php?page=dec15results) | [洛谷 P6180](https://www.luogu.com.cn/problem/P6180) · [BZOJ 4397](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3438) · [USACO 572](https://usaco.org/index.php?page=viewproblem2&cpid=572)
 
 ### USACO 2015-open Bronze
 
@@ -1478,16 +1478,16 @@ T4 | [Palindromic Paths (Bronze)](https://usaco.org/index.php?page=open15results
 位置 | 题目 | 题号
 --- | --- | ---
 T1 | [Googol](https://usaco.org/index.php?page=open15results) | [USACO 552](https://usaco.org/index.php?page=viewproblem2&cpid=552)
-T2 | [Palindromic Paths](https://usaco.org/index.php?page=open15results) | [洛谷 P3126](https://www.luogu.com.cn/problem/P3126) · [USACO 553](https://usaco.org/index.php?page=viewproblem2&cpid=553)
-T3 | [Trapped in the Haybales (Gold)](https://usaco.org/index.php?page=open15results) | [USACO 554](https://usaco.org/index.php?page=viewproblem2&cpid=554)
+T2 | [Palindromic Paths](https://usaco.org/index.php?page=open15results) | [洛谷 P3126](https://www.luogu.com.cn/problem/P3126) · [BZOJ 4098](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3139) · [USACO 553](https://usaco.org/index.php?page=viewproblem2&cpid=553)
+T3 | [Trapped in the Haybales (Gold)](https://usaco.org/index.php?page=open15results) | [洛谷 P3127](https://www.luogu.com.cn/problem/P3127) · [BZOJ 4099](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3140) · [USACO 554](https://usaco.org/index.php?page=viewproblem2&cpid=554)
 
 ### USACO 2015-open Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Bessie Goes Moo](https://usaco.org/index.php?page=open15results) | [洛谷 P3123](https://www.luogu.com.cn/problem/P3123) · [USACO 549](https://usaco.org/index.php?page=viewproblem2&cpid=549)
-T2 | [Trapped in the Haybales (Silver)](https://usaco.org/index.php?page=open15results) | [USACO 550](https://usaco.org/index.php?page=viewproblem2&cpid=550)
-T3 | [Bessie's Birthday Buffet](https://usaco.org/index.php?page=open15results) | [洛谷 P3125](https://www.luogu.com.cn/problem/P3125) · [USACO 551](https://usaco.org/index.php?page=viewproblem2&cpid=551)
+T1 | [Bessie Goes Moo](https://usaco.org/index.php?page=open15results) | [洛谷 P3123](https://www.luogu.com.cn/problem/P3123) · [BZOJ 4100](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3141) · [USACO 549](https://usaco.org/index.php?page=viewproblem2&cpid=549)
+T2 | [Trapped in the Haybales (Silver)](https://usaco.org/index.php?page=open15results) | [洛谷 P3124](https://www.luogu.com.cn/problem/P3124) · [BZOJ 4101](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3142) · [USACO 550](https://usaco.org/index.php?page=viewproblem2&cpid=550)
+T3 | [Bessie's Birthday Buffet](https://usaco.org/index.php?page=open15results) | [洛谷 P3125](https://www.luogu.com.cn/problem/P3125) · [BZOJ 4102](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3143) · [USACO 551](https://usaco.org/index.php?page=viewproblem2&cpid=551)
 
 ## 2014
 
@@ -1496,48 +1496,48 @@ T3 | [Bessie's Birthday Buffet](https://usaco.org/index.php?page=open15results) 
 位置 | 题目 | 题号
 --- | --- | ---
 T1 | [Ski Course Design](https://usaco.org/index.php?page=jan14problems) | [USACO 376](https://usaco.org/index.php?page=viewproblem2&cpid=376)
-T2 | [Bessie Slows Down](https://usaco.org/index.php?page=jan14problems) | [USACO 377](https://usaco.org/index.php?page=viewproblem2&cpid=377)
+T2 | [Bessie Slows Down](https://usaco.org/index.php?page=jan14problems) | [洛谷 P2338](https://www.luogu.com.cn/problem/P2338) · [BZOJ 3431](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2472) · [USACO 377](https://usaco.org/index.php?page=viewproblem2&cpid=377) · [USACO 379](https://usaco.org/index.php?page=viewproblem2&cpid=379)
 T3 | [Balanced Teams](https://usaco.org/index.php?page=jan14problems) | [USACO 378](https://usaco.org/index.php?page=viewproblem2&cpid=378)
 
 ### USACO 2014-01 Gold
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Cow Curling](https://usaco.org/index.php?page=jan14problems) | [洛谷 P3099](https://www.luogu.com.cn/problem/P3099) · [USACO 382](https://usaco.org/index.php?page=viewproblem2&cpid=382)
-T2 | [Building a Ski Course](https://usaco.org/index.php?page=jan14problems) | [洛谷 P3100](https://www.luogu.com.cn/problem/P3100) · [USACO 383](https://usaco.org/index.php?page=viewproblem2&cpid=383)
-T3 | [Ski Course Rating](https://usaco.org/index.php?page=jan14problems) | [洛谷 P3101](https://www.luogu.com.cn/problem/P3101) · [USACO 384](https://usaco.org/index.php?page=viewproblem2&cpid=384)
+T1 | [Cow Curling](https://usaco.org/index.php?page=jan14problems) | [洛谷 P3099](https://www.luogu.com.cn/problem/P3099) · [BZOJ 3428](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2469) · [USACO 382](https://usaco.org/index.php?page=viewproblem2&cpid=382)
+T2 | [Building a Ski Course](https://usaco.org/index.php?page=jan14problems) | [洛谷 P3100](https://www.luogu.com.cn/problem/P3100) · [BZOJ 3429](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2470) · [USACO 383](https://usaco.org/index.php?page=viewproblem2&cpid=383)
+T3 | [Ski Course Rating](https://usaco.org/index.php?page=jan14problems) | [洛谷 P3101](https://www.luogu.com.cn/problem/P3101) · [BZOJ 3430](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2471) · [USACO 384](https://usaco.org/index.php?page=viewproblem2&cpid=384)
 
 ### USACO 2014-01 Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Bessie Slows Down](https://usaco.org/index.php?page=jan14problems) | [洛谷 P2338](https://www.luogu.com.cn/problem/P2338) · [USACO 379](https://usaco.org/index.php?page=viewproblem2&cpid=379)
-T2 | [Cross Country Skiing](https://usaco.org/index.php?page=jan14problems) | [洛谷 P4955](https://www.luogu.com.cn/problem/P4955) · [USACO 380](https://usaco.org/index.php?page=viewproblem2&cpid=380)
-T3 | [Recording the Moolympics](https://usaco.org/index.php?page=jan14problems) | [洛谷 P2255](https://www.luogu.com.cn/problem/P2255) · [USACO 381](https://usaco.org/index.php?page=viewproblem2&cpid=381)
+T1 | [Bessie Slows Down](https://usaco.org/index.php?page=jan14problems) | [洛谷 P2338](https://www.luogu.com.cn/problem/P2338) · [BZOJ 3431](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2472) · [USACO 377](https://usaco.org/index.php?page=viewproblem2&cpid=377) · [USACO 379](https://usaco.org/index.php?page=viewproblem2&cpid=379)
+T2 | [Cross Country Skiing](https://usaco.org/index.php?page=jan14problems) | [洛谷 P4955](https://www.luogu.com.cn/problem/P4955) · [BZOJ 3432](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2473) · [USACO 380](https://usaco.org/index.php?page=viewproblem2&cpid=380)
+T3 | [Recording the Moolympics](https://usaco.org/index.php?page=jan14problems) | [洛谷 P2255](https://www.luogu.com.cn/problem/P2255) · [BZOJ 3433](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2474) · [USACO 381](https://usaco.org/index.php?page=viewproblem2&cpid=381)
 
 ### USACO 2014-02 Bronze
 
 位置 | 题目 | 题号
 --- | --- | ---
 T1 | [Mirror Field](https://usaco.org/index.php?page=feb14problems) | [USACO 394](https://usaco.org/index.php?page=viewproblem2&cpid=394)
-T2 | [Auto-Complete](https://usaco.org/index.php?page=feb14problems) | [USACO 395](https://usaco.org/index.php?page=viewproblem2&cpid=395)
+T2 | [Auto-Complete](https://usaco.org/index.php?page=feb14problems) | [洛谷 P2237](https://www.luogu.com.cn/problem/P2237) · [BZOJ 3448](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2489) · [USACO 395](https://usaco.org/index.php?page=viewproblem2&cpid=395) · [USACO 397](https://usaco.org/index.php?page=viewproblem2&cpid=397)
 T3 | [Secret Code](https://usaco.org/index.php?page=feb14problems) | [USACO 396](https://usaco.org/index.php?page=viewproblem2&cpid=396)
 
 ### USACO 2014-02 Gold
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Roadblock](https://usaco.org/index.php?page=feb14problems) | [USACO 400](https://usaco.org/index.php?page=viewproblem2&cpid=400)
-T2 | [Cow Decathlon](https://usaco.org/index.php?page=feb14problems) | [洛谷 P4877](https://www.luogu.com.cn/problem/P4877) · [USACO 401](https://usaco.org/index.php?page=viewproblem2&cpid=401)
-T3 | [Airplane Boarding](https://usaco.org/index.php?page=feb14problems) | [洛谷 P3103](https://www.luogu.com.cn/problem/P3103) · [USACO 402](https://usaco.org/index.php?page=viewproblem2&cpid=402)
+T1 | [Roadblock](https://usaco.org/index.php?page=feb14problems) | [USACO 398](https://usaco.org/index.php?page=viewproblem2&cpid=398) · [USACO 400](https://usaco.org/index.php?page=viewproblem2&cpid=400)
+T2 | [Cow Decathlon](https://usaco.org/index.php?page=feb14problems) | [洛谷 P4877](https://www.luogu.com.cn/problem/P4877) · [BZOJ 3446](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2487) · [USACO 401](https://usaco.org/index.php?page=viewproblem2&cpid=401)
+T3 | [Airplane Boarding](https://usaco.org/index.php?page=feb14problems) | [洛谷 P3103](https://www.luogu.com.cn/problem/P3103) · [BZOJ 3447](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2488) · [USACO 402](https://usaco.org/index.php?page=viewproblem2&cpid=402)
 
 ### USACO 2014-02 Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Auto-Complete](https://usaco.org/index.php?page=feb14problems) | [洛谷 P2237](https://www.luogu.com.cn/problem/P2237) · [USACO 397](https://usaco.org/index.php?page=viewproblem2&cpid=397)
-T2 | [Roadblock](https://usaco.org/index.php?page=feb14problems) | [USACO 398](https://usaco.org/index.php?page=viewproblem2&cpid=398)
-T3 | [Secret Code](https://usaco.org/index.php?page=feb14problems) | [洛谷 P3102](https://www.luogu.com.cn/problem/P3102) · [USACO 399](https://usaco.org/index.php?page=viewproblem2&cpid=399)
+T1 | [Auto-Complete](https://usaco.org/index.php?page=feb14problems) | [洛谷 P2237](https://www.luogu.com.cn/problem/P2237) · [BZOJ 3448](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2489) · [USACO 395](https://usaco.org/index.php?page=viewproblem2&cpid=395) · [USACO 397](https://usaco.org/index.php?page=viewproblem2&cpid=397)
+T2 | [Roadblock](https://usaco.org/index.php?page=feb14problems) | [USACO 398](https://usaco.org/index.php?page=viewproblem2&cpid=398) · [USACO 400](https://usaco.org/index.php?page=viewproblem2&cpid=400)
+T3 | [Secret Code](https://usaco.org/index.php?page=feb14problems) | [洛谷 P3102](https://www.luogu.com.cn/problem/P3102) · [BZOJ 3449](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2490) · [USACO 399](https://usaco.org/index.php?page=viewproblem2&cpid=399)
 
 ### USACO 2014-03 Bronze
 
@@ -1551,17 +1551,17 @@ T3 | [Cow Art](https://usaco.org/index.php?page=mar14problems) | [USACO 414](htt
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [The Lazy Cow](https://usaco.org/index.php?page=mar14problems) | [洛谷 P4876](https://www.luogu.com.cn/problem/P4876) · [USACO 418](https://usaco.org/index.php?page=viewproblem2&cpid=418)
-T2 | [Sabotage](https://usaco.org/index.php?page=mar14problems) | [洛谷 P2115](https://www.luogu.com.cn/problem/P2115) · [USACO 419](https://usaco.org/index.php?page=viewproblem2&cpid=419)
-T3 | [Counting Friends](https://usaco.org/index.php?page=mar14problems) | [洛谷 P3104](https://www.luogu.com.cn/problem/P3104) · [USACO 420](https://usaco.org/index.php?page=viewproblem2&cpid=420)
+T1 | [The Lazy Cow](https://usaco.org/index.php?page=mar14problems) | [洛谷 P4876](https://www.luogu.com.cn/problem/P4876) · [BZOJ 3476](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2517) · [USACO 418](https://usaco.org/index.php?page=viewproblem2&cpid=418)
+T2 | [Sabotage](https://usaco.org/index.php?page=mar14problems) | [洛谷 P2115](https://www.luogu.com.cn/problem/P2115) · [BZOJ 3477](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2518) · [USACO 419](https://usaco.org/index.php?page=viewproblem2&cpid=419)
+T3 | [Counting Friends](https://usaco.org/index.php?page=mar14problems) | [洛谷 P3104](https://www.luogu.com.cn/problem/P3104) · [BZOJ 3478](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2519) · [USACO 420](https://usaco.org/index.php?page=viewproblem2&cpid=420)
 
 ### USACO 2014-03 Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Watering the Fields](https://usaco.org/index.php?page=mar14problems) | [洛谷 P2212](https://www.luogu.com.cn/problem/P2212) · [USACO 415](https://usaco.org/index.php?page=viewproblem2&cpid=415)
+T1 | [Watering the Fields](https://usaco.org/index.php?page=mar14problems) | [洛谷 P2212](https://www.luogu.com.cn/problem/P2212) · [BZOJ 3479](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2520) · [USACO 415](https://usaco.org/index.php?page=viewproblem2&cpid=415)
 T2 | [The Lazy Cow](https://usaco.org/index.php?page=mar14problems) | [洛谷 P2213](https://www.luogu.com.cn/problem/P2213) · [USACO 416](https://usaco.org/index.php?page=viewproblem2&cpid=416)
-T3 | [Mooo Moo](https://usaco.org/index.php?page=mar14problems) | [洛谷 P2214](https://www.luogu.com.cn/problem/P2214) · [USACO 417](https://usaco.org/index.php?page=viewproblem2&cpid=417)
+T3 | [Mooo Moo](https://usaco.org/index.php?page=mar14problems) | [洛谷 P2214](https://www.luogu.com.cn/problem/P2214) · [BZOJ 3480](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2521) · [USACO 417](https://usaco.org/index.php?page=viewproblem2&cpid=417)
 
 ### USACO 2014-12 Bronze
 
@@ -1576,17 +1576,17 @@ T4 | [Learning by Example](https://usaco.org/index.php?page=dec14results) | [USA
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Guard Mark](https://usaco.org/index.php?page=dec14results) | [洛谷 P3112](https://www.luogu.com.cn/problem/P3112) · [USACO 494](https://usaco.org/index.php?page=viewproblem2&cpid=494)
-T2 | [Marathon](https://usaco.org/index.php?page=dec14results) | [洛谷 P3113](https://www.luogu.com.cn/problem/P3113) · [USACO 495](https://usaco.org/index.php?page=viewproblem2&cpid=495)
-T3 | [Cow Jog](https://usaco.org/index.php?page=dec14results) | [洛谷 P4873](https://www.luogu.com.cn/problem/P4873) · [USACO 496](https://usaco.org/index.php?page=viewproblem2&cpid=496)
+T1 | [Guard Mark](https://usaco.org/index.php?page=dec14results) | [洛谷 P3112](https://www.luogu.com.cn/problem/P3112) · [BZOJ 3824](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2865) · [USACO 494](https://usaco.org/index.php?page=viewproblem2&cpid=494)
+T2 | [Marathon](https://usaco.org/index.php?page=dec14results) | [洛谷 P3113](https://www.luogu.com.cn/problem/P3113) · [BZOJ 3825](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2866) · [USACO 495](https://usaco.org/index.php?page=viewproblem2&cpid=495)
+T3 | [Cow Jog](https://usaco.org/index.php?page=dec14results) | [洛谷 P4873](https://www.luogu.com.cn/problem/P4873) · [BZOJ 3826](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2867) · [USACO 496](https://usaco.org/index.php?page=viewproblem2&cpid=496)
 
 ### USACO 2014-12 Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Piggyback](https://usaco.org/index.php?page=dec14results) | [洛谷 P3110](https://www.luogu.com.cn/problem/P3110) · [USACO 491](https://usaco.org/index.php?page=viewproblem2&cpid=491)
-T2 | [Marathon](https://usaco.org/index.php?page=dec14results) | [洛谷 P2849](https://www.luogu.com.cn/problem/P2849) · [USACO 492](https://usaco.org/index.php?page=viewproblem2&cpid=492)
-T3 | [Cow Jog](https://usaco.org/index.php?page=dec14results) | [洛谷 P3111](https://www.luogu.com.cn/problem/P3111) · [USACO 493](https://usaco.org/index.php?page=viewproblem2&cpid=493)
+T1 | [Piggyback](https://usaco.org/index.php?page=dec14results) | [洛谷 P3110](https://www.luogu.com.cn/problem/P3110) · [BZOJ 3891](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2932) · [USACO 491](https://usaco.org/index.php?page=viewproblem2&cpid=491)
+T2 | [Marathon](https://usaco.org/index.php?page=dec14results) | [洛谷 P2849](https://www.luogu.com.cn/problem/P2849) · [BZOJ 3892](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2933) · [USACO 492](https://usaco.org/index.php?page=viewproblem2&cpid=492)
+T3 | [Cow Jog](https://usaco.org/index.php?page=dec14results) | [洛谷 P3111](https://www.luogu.com.cn/problem/P3111) · [BZOJ 3893](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2934) · [USACO 493](https://usaco.org/index.php?page=viewproblem2&cpid=493)
 
 ### USACO 2014-open Bronze
 
@@ -1600,17 +1600,17 @@ T3 | [Decorating the Pastures](https://usaco.org/index.php?page=open14problems) 
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Fair Photography](https://usaco.org/index.php?page=open14problems) | [洛谷 P4875](https://www.luogu.com.cn/problem/P4875) · [USACO 436](https://usaco.org/index.php?page=viewproblem2&cpid=436)
-T2 | [Cow Optics](https://usaco.org/index.php?page=open14problems) | [洛谷 P3108](https://www.luogu.com.cn/problem/P3108) · [USACO 437](https://usaco.org/index.php?page=viewproblem2&cpid=437)
-T3 | [Code Breaking](https://usaco.org/index.php?page=open14problems) | [洛谷 P3109](https://www.luogu.com.cn/problem/P3109) · [USACO 438](https://usaco.org/index.php?page=viewproblem2&cpid=438)
+T1 | [Fair Photography](https://usaco.org/index.php?page=open14problems) | [洛谷 P4875](https://www.luogu.com.cn/problem/P4875) · [BZOJ 3535](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2576) · [USACO 436](https://usaco.org/index.php?page=viewproblem2&cpid=436)
+T2 | [Cow Optics](https://usaco.org/index.php?page=open14problems) | [洛谷 P3108](https://www.luogu.com.cn/problem/P3108) · [BZOJ 3536](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2577) · [USACO 437](https://usaco.org/index.php?page=viewproblem2&cpid=437)
+T3 | [Code Breaking](https://usaco.org/index.php?page=open14problems) | [洛谷 P3109](https://www.luogu.com.cn/problem/P3109) · [BZOJ 3537](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2578) · [USACO 438](https://usaco.org/index.php?page=viewproblem2&cpid=438)
 
 ### USACO 2014-open Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Fair Photography](https://usaco.org/index.php?page=open14problems) | [洛谷 P3105](https://www.luogu.com.cn/problem/P3105) · [USACO 433](https://usaco.org/index.php?page=viewproblem2&cpid=433)
-T2 | [Dueling GPSs](https://usaco.org/index.php?page=open14problems) | [洛谷 P3106](https://www.luogu.com.cn/problem/P3106) · [USACO 434](https://usaco.org/index.php?page=viewproblem2&cpid=434)
-T3 | [Odometer](https://usaco.org/index.php?page=open14problems) | [洛谷 P3107](https://www.luogu.com.cn/problem/P3107) · [USACO 435](https://usaco.org/index.php?page=viewproblem2&cpid=435)
+T1 | [Fair Photography](https://usaco.org/index.php?page=open14problems) | [洛谷 P3105](https://www.luogu.com.cn/problem/P3105) · [BZOJ 3540](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2581) · [USACO 433](https://usaco.org/index.php?page=viewproblem2&cpid=433)
+T2 | [Dueling GPSs](https://usaco.org/index.php?page=open14problems) | [洛谷 P3106](https://www.luogu.com.cn/problem/P3106) · [BZOJ 3538](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2579) · [USACO 434](https://usaco.org/index.php?page=viewproblem2&cpid=434)
+T3 | [Odometer](https://usaco.org/index.php?page=open14problems) | [洛谷 P3107](https://www.luogu.com.cn/problem/P3107) · [BZOJ 3539](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2580) · [USACO 435](https://usaco.org/index.php?page=viewproblem2&cpid=435)
 
 ## 2013
 
@@ -1626,9 +1626,9 @@ T3 | [Liars and Truth Tellers](https://usaco.org/index.php?page=jan13problems) |
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Cow Lineup](https://usaco.org/index.php?page=jan13problems) | [洛谷 P3069](https://www.luogu.com.cn/problem/P3069) · [USACO 229](https://usaco.org/index.php?page=viewproblem2&cpid=229)
-T2 | [Island Travels](https://usaco.org/index.php?page=jan13problems) | [洛谷 P3070](https://www.luogu.com.cn/problem/P3070) · [USACO 230](https://usaco.org/index.php?page=viewproblem2&cpid=230)
-T3 | [Seating](https://usaco.org/index.php?page=jan13problems) | [洛谷 P3071](https://www.luogu.com.cn/problem/P3071) · [USACO 231](https://usaco.org/index.php?page=viewproblem2&cpid=231)
+T1 | [Cow Lineup](https://usaco.org/index.php?page=jan13problems) | [洛谷 P3069](https://www.luogu.com.cn/problem/P3069) · [BZOJ 3048](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2089) · [USACO 229](https://usaco.org/index.php?page=viewproblem2&cpid=229)
+T2 | [Island Travels](https://usaco.org/index.php?page=jan13problems) | [洛谷 P3070](https://www.luogu.com.cn/problem/P3070) · [BZOJ 3049](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2090) · [USACO 230](https://usaco.org/index.php?page=viewproblem2&cpid=230)
+T3 | [Seating](https://usaco.org/index.php?page=jan13problems) | [洛谷 P3071](https://www.luogu.com.cn/problem/P3071) · [BZOJ 3050](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2091) · [USACO 231](https://usaco.org/index.php?page=viewproblem2&cpid=231)
 
 ### USACO 2013-01 Silver
 
@@ -1650,9 +1650,9 @@ T3 | [Perimeter](https://usaco.org/index.php?page=feb13problems) | [USACO 243](h
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Partitioning the Farm](https://usaco.org/index.php?page=feb13problems) | [洛谷 P3075](https://www.luogu.com.cn/problem/P3075) · [USACO 247](https://usaco.org/index.php?page=viewproblem2&cpid=247)
-T2 | [Taxi](https://usaco.org/index.php?page=feb13problems) | [洛谷 P3076](https://www.luogu.com.cn/problem/P3076) · [USACO 248](https://usaco.org/index.php?page=viewproblem2&cpid=248)
-T3 | [Route Design](https://usaco.org/index.php?page=feb13problems) | [洛谷 P3077](https://www.luogu.com.cn/problem/P3077) · [USACO 249](https://usaco.org/index.php?page=viewproblem2&cpid=249)
+T1 | [Partitioning the Farm](https://usaco.org/index.php?page=feb13problems) | [洛谷 P3075](https://www.luogu.com.cn/problem/P3075) · [BZOJ 3061](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2102) · [USACO 247](https://usaco.org/index.php?page=viewproblem2&cpid=247)
+T2 | [Taxi](https://usaco.org/index.php?page=feb13problems) | [洛谷 P3076](https://www.luogu.com.cn/problem/P3076) · [BZOJ 3062](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2103) · [USACO 248](https://usaco.org/index.php?page=viewproblem2&cpid=248)
+T3 | [Route Design](https://usaco.org/index.php?page=feb13problems) | [洛谷 P3077](https://www.luogu.com.cn/problem/P3077) · [BZOJ 3063](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2104) · [USACO 249](https://usaco.org/index.php?page=viewproblem2&cpid=249)
 
 ### USACO 2013-02 Silver
 
@@ -1674,9 +1674,9 @@ T3 | [Breed Assignment](https://usaco.org/index.php?page=mar13problems) | [USACO
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [The Cow Run](https://usaco.org/index.php?page=mar13problems) | [USACO 265](https://usaco.org/index.php?page=viewproblem2&cpid=265)
-T2 | [Hill Walk](https://usaco.org/index.php?page=mar13problems) | [洛谷 P3081](https://www.luogu.com.cn/problem/P3081) · [USACO 266](https://usaco.org/index.php?page=viewproblem2&cpid=266)
-T3 | [Necklace](https://usaco.org/index.php?page=mar13problems) | [洛谷 P3082](https://www.luogu.com.cn/problem/P3082) · [USACO 267](https://usaco.org/index.php?page=viewproblem2&cpid=267)
+T1 | [The Cow Run](https://usaco.org/index.php?page=mar13problems) | [洛谷 P3080](https://www.luogu.com.cn/problem/P3080) · [BZOJ 3074](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2115) · [USACO 264](https://usaco.org/index.php?page=viewproblem2&cpid=264) · [USACO 265](https://usaco.org/index.php?page=viewproblem2&cpid=265)
+T2 | [Hill Walk](https://usaco.org/index.php?page=mar13problems) | [洛谷 P3081](https://www.luogu.com.cn/problem/P3081) · [BZOJ 3076](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2117) · [USACO 266](https://usaco.org/index.php?page=viewproblem2&cpid=266)
+T3 | [Necklace](https://usaco.org/index.php?page=mar13problems) | [洛谷 P3082](https://www.luogu.com.cn/problem/P3082) · [BZOJ 3075](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2116) · [USACO 267](https://usaco.org/index.php?page=viewproblem2&cpid=267)
 
 ### USACO 2013-03 Silver
 
@@ -1684,7 +1684,7 @@ T3 | [Necklace](https://usaco.org/index.php?page=mar13problems) | [洛谷 P3082]
 --- | --- | ---
 T1 | [Poker Hands](https://usaco.org/index.php?page=mar13problems) | [洛谷 P3078](https://www.luogu.com.cn/problem/P3078) · [USACO 262](https://usaco.org/index.php?page=viewproblem2&cpid=262)
 T2 | [Farm Painting](https://usaco.org/index.php?page=mar13problems) | [洛谷 P3079](https://www.luogu.com.cn/problem/P3079) · [USACO 263](https://usaco.org/index.php?page=viewproblem2&cpid=263)
-T3 | [The Cow Run](https://usaco.org/index.php?page=mar13problems) | [USACO 264](https://usaco.org/index.php?page=viewproblem2&cpid=264)
+T3 | [The Cow Run](https://usaco.org/index.php?page=mar13problems) | [洛谷 P3080](https://www.luogu.com.cn/problem/P3080) · [BZOJ 3074](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2115) · [USACO 264](https://usaco.org/index.php?page=viewproblem2&cpid=264) · [USACO 265](https://usaco.org/index.php?page=viewproblem2&cpid=265)
 
 ### USACO 2013-11 Bronze
 
@@ -1692,23 +1692,23 @@ T3 | [The Cow Run](https://usaco.org/index.php?page=mar13problems) | [USACO 264]
 --- | --- | ---
 T1 | [Combination Lock](https://usaco.org/index.php?page=nov13problems) | [USACO 340](https://usaco.org/index.php?page=viewproblem2&cpid=340)
 T2 | [Goldilocks and the N Cows](https://usaco.org/index.php?page=nov13problems) | [USACO 341](https://usaco.org/index.php?page=viewproblem2&cpid=341)
-T3 | [Farmer John has no Large Brown Cow](https://usaco.org/index.php?page=nov13problems) | [USACO 342](https://usaco.org/index.php?page=viewproblem2&cpid=342)
+T3 | [Farmer John has no Large Brown Cow](https://usaco.org/index.php?page=nov13problems) | [洛谷 P3087](https://www.luogu.com.cn/problem/P3087) · [BZOJ 3313](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2354) · [USACO 342](https://usaco.org/index.php?page=viewproblem2&cpid=342) · [USACO 343](https://usaco.org/index.php?page=viewproblem2&cpid=343)
 
 ### USACO 2013-11 Gold
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Empty Stalls](https://usaco.org/index.php?page=nov13problems) | [洛谷 P3090](https://www.luogu.com.cn/problem/P3090) · [USACO 346](https://usaco.org/index.php?page=viewproblem2&cpid=346)
-T2 | [Line of Sight](https://usaco.org/index.php?page=nov13problems) | [洛谷 P3091](https://www.luogu.com.cn/problem/P3091) · [USACO 347](https://usaco.org/index.php?page=viewproblem2&cpid=347)
-T3 | [No Change](https://usaco.org/index.php?page=nov13problems) | [洛谷 P3092](https://www.luogu.com.cn/problem/P3092) · [USACO 348](https://usaco.org/index.php?page=viewproblem2&cpid=348)
+T1 | [Empty Stalls](https://usaco.org/index.php?page=nov13problems) | [洛谷 P3090](https://www.luogu.com.cn/problem/P3090) · [BZOJ 3310](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2351) · [USACO 346](https://usaco.org/index.php?page=viewproblem2&cpid=346)
+T2 | [Line of Sight](https://usaco.org/index.php?page=nov13problems) | [洛谷 P3091](https://www.luogu.com.cn/problem/P3091) · [BZOJ 3311](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2352) · [USACO 347](https://usaco.org/index.php?page=viewproblem2&cpid=347)
+T3 | [No Change](https://usaco.org/index.php?page=nov13problems) | [洛谷 P3092](https://www.luogu.com.cn/problem/P3092) · [BZOJ 3312](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2353) · [USACO 348](https://usaco.org/index.php?page=viewproblem2&cpid=348)
 
 ### USACO 2013-11 Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Farmer John has no Large Brown Cow](https://usaco.org/index.php?page=nov13problems) | [洛谷 P3087](https://www.luogu.com.cn/problem/P3087) · [USACO 343](https://usaco.org/index.php?page=viewproblem2&cpid=343)
-T2 | [Crowded Cows](https://usaco.org/index.php?page=nov13problems) | [洛谷 P3088](https://www.luogu.com.cn/problem/P3088) · [USACO 344](https://usaco.org/index.php?page=viewproblem2&cpid=344)
-T3 | [Pogo-Cow](https://usaco.org/index.php?page=nov13problems) | [洛谷 P3089](https://www.luogu.com.cn/problem/P3089) · [USACO 345](https://usaco.org/index.php?page=viewproblem2&cpid=345)
+T1 | [Farmer John has no Large Brown Cow](https://usaco.org/index.php?page=nov13problems) | [洛谷 P3087](https://www.luogu.com.cn/problem/P3087) · [BZOJ 3313](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2354) · [USACO 342](https://usaco.org/index.php?page=viewproblem2&cpid=342) · [USACO 343](https://usaco.org/index.php?page=viewproblem2&cpid=343)
+T2 | [Crowded Cows](https://usaco.org/index.php?page=nov13problems) | [洛谷 P3088](https://www.luogu.com.cn/problem/P3088) · [BZOJ 3314](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2355) · [USACO 344](https://usaco.org/index.php?page=viewproblem2&cpid=344)
+T3 | [Pogo-Cow](https://usaco.org/index.php?page=nov13problems) | [洛谷 P3089](https://www.luogu.com.cn/problem/P3089) · [BZOJ 3315](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2356) · [USACO 345](https://usaco.org/index.php?page=viewproblem2&cpid=345)
 
 ### USACO 2013-12 Bronze
 
@@ -1722,16 +1722,16 @@ T3 | [Wormholes](https://usaco.org/index.php?page=dec13problems) | [USACO 360](h
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Vacation Planning (gold)](https://usaco.org/index.php?page=dec13problems) | [USACO 364](https://usaco.org/index.php?page=viewproblem2&cpid=364)
-T2 | [Optimal Milking](https://usaco.org/index.php?page=dec13problems) | [洛谷 P3097](https://www.luogu.com.cn/problem/P3097) · [USACO 365](https://usaco.org/index.php?page=viewproblem2&cpid=365)
-T3 | [The Bessie Shuffle (gold)](https://usaco.org/index.php?page=dec13problems) | [USACO 366](https://usaco.org/index.php?page=viewproblem2&cpid=366)
+T1 | [Vacation Planning (gold)](https://usaco.org/index.php?page=dec13problems) | [洛谷 P3096](https://www.luogu.com.cn/problem/P3096) · [BZOJ 4093](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3134) · [USACO 364](https://usaco.org/index.php?page=viewproblem2&cpid=364)
+T2 | [Optimal Milking](https://usaco.org/index.php?page=dec13problems) | [洛谷 P3097](https://www.luogu.com.cn/problem/P3097) · [BZOJ 4094](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3135) · [USACO 365](https://usaco.org/index.php?page=viewproblem2&cpid=365)
+T3 | [The Bessie Shuffle (gold)](https://usaco.org/index.php?page=dec13problems) | [洛谷 P3098](https://www.luogu.com.cn/problem/P3098) · [BZOJ 4095](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3136) · [USACO 366](https://usaco.org/index.php?page=viewproblem2&cpid=366)
 
 ### USACO 2013-12 Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Milk Scheduling](https://usaco.org/index.php?page=dec13problems) | [洛谷 P3093](https://www.luogu.com.cn/problem/P3093) · [USACO 361](https://usaco.org/index.php?page=viewproblem2&cpid=361)
-T2 | [Vacation Planning](https://usaco.org/index.php?page=dec13problems) | [洛谷 P3094](https://www.luogu.com.cn/problem/P3094) · [USACO 362](https://usaco.org/index.php?page=viewproblem2&cpid=362)
+T1 | [Milk Scheduling](https://usaco.org/index.php?page=dec13problems) | [洛谷 P3093](https://www.luogu.com.cn/problem/P3093) · [BZOJ 4096](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3137) · [USACO 361](https://usaco.org/index.php?page=viewproblem2&cpid=361)
+T2 | [Vacation Planning](https://usaco.org/index.php?page=dec13problems) | [洛谷 P3094](https://www.luogu.com.cn/problem/P3094) · [BZOJ 4097](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L3138) · [USACO 362](https://usaco.org/index.php?page=viewproblem2&cpid=362)
 T3 | [The Bessie Shuffle](https://usaco.org/index.php?page=dec13problems) | [洛谷 P3095](https://www.luogu.com.cn/problem/P3095) · [USACO 363](https://usaco.org/index.php?page=viewproblem2&cpid=363)
 
 ### USACO 2013-open Bronze
@@ -1747,9 +1747,9 @@ T4 | [Haywire](https://usaco.org/index.php?page=open13problems) | [洛谷 P2210]
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Photo](https://usaco.org/index.php?page=open13problems) | [洛谷 P3084](https://www.luogu.com.cn/problem/P3084) · [USACO 285](https://usaco.org/index.php?page=viewproblem2&cpid=285)
-T2 | [Yin and Yang](https://usaco.org/index.php?page=open13problems) | [洛谷 P3085](https://www.luogu.com.cn/problem/P3085) · [USACO 286](https://usaco.org/index.php?page=viewproblem2&cpid=286)
-T3 | [Figure Eight](https://usaco.org/index.php?page=open13problems) | [洛谷 P3086](https://www.luogu.com.cn/problem/P3086) · [USACO 287](https://usaco.org/index.php?page=viewproblem2&cpid=287)
+T1 | [Photo](https://usaco.org/index.php?page=open13problems) | [洛谷 P3084](https://www.luogu.com.cn/problem/P3084) · [BZOJ 3126](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2167) · [USACO 285](https://usaco.org/index.php?page=viewproblem2&cpid=285)
+T2 | [Yin and Yang](https://usaco.org/index.php?page=open13problems) | [洛谷 P3085](https://www.luogu.com.cn/problem/P3085) · [BZOJ 3127](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2168) · [BZOJ 3697](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2738) · [USACO 286](https://usaco.org/index.php?page=viewproblem2&cpid=286)
+T3 | [Figure Eight](https://usaco.org/index.php?page=open13problems) | [洛谷 P3086](https://www.luogu.com.cn/problem/P3086) · [BZOJ 3128](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2169) · [USACO 287](https://usaco.org/index.php?page=viewproblem2&cpid=287)
 
 ### USACO 2013-open Silver
 
@@ -1773,9 +1773,9 @@ T3 | [Grazing Patterns](https://usaco.org/index.php?page=jan12problems) | [USACO
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Video Game](https://usaco.org/index.php?page=jan12problems) | [洛谷 P3041](https://www.luogu.com.cn/problem/P3041) · [USACO 109](https://usaco.org/index.php?page=viewproblem2&cpid=109)
-T2 | [Cow Run](https://usaco.org/index.php?page=jan12problems) | [洛谷 P3042](https://www.luogu.com.cn/problem/P3042) · [USACO 110](https://usaco.org/index.php?page=viewproblem2&cpid=110)
-T3 | [Bovine Alliance](https://usaco.org/index.php?page=jan12problems) | [洛谷 P3043](https://www.luogu.com.cn/problem/P3043) · [USACO 111](https://usaco.org/index.php?page=viewproblem2&cpid=111)
+T1 | [Video Game](https://usaco.org/index.php?page=jan12problems) | [洛谷 P3041](https://www.luogu.com.cn/problem/P3041) · [BZOJ 2580](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1621) · [USACO 109](https://usaco.org/index.php?page=viewproblem2&cpid=109)
+T2 | [Cow Run](https://usaco.org/index.php?page=jan12problems) | [洛谷 P3042](https://www.luogu.com.cn/problem/P3042) · [BZOJ 2581](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1622) · [USACO 110](https://usaco.org/index.php?page=viewproblem2&cpid=110)
+T3 | [Bovine Alliance](https://usaco.org/index.php?page=jan12problems) | [洛谷 P3043](https://www.luogu.com.cn/problem/P3043) · [BZOJ 2582](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1623) · [USACO 111](https://usaco.org/index.php?page=viewproblem2&cpid=111)
 
 ### USACO 2012-01 Silver
 
@@ -1789,7 +1789,7 @@ T3 | [Mountain Climbing](https://usaco.org/index.php?page=jan12problems) | [洛�
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Rope Folding](https://usaco.org/index.php?page=feb12problems) | [USACO 112](https://usaco.org/index.php?page=viewproblem2&cpid=112)
+T1 | [Rope Folding](https://usaco.org/index.php?page=feb12problems) | [洛谷 P1881](https://www.luogu.com.cn/problem/P1881) · [USACO 112](https://usaco.org/index.php?page=viewproblem2&cpid=112)
 T2 | [Overplanting (Bronze)](https://usaco.org/index.php?page=feb12problems) | [USACO 113](https://usaco.org/index.php?page=viewproblem2&cpid=113)
 T3 | [Moo](https://usaco.org/index.php?page=feb12problems) | [洛谷 P1885](https://www.luogu.com.cn/problem/P1885) · [USACO 114](https://usaco.org/index.php?page=viewproblem2&cpid=114)
 
@@ -1797,15 +1797,15 @@ T3 | [Moo](https://usaco.org/index.php?page=feb12problems) | [洛谷 P1885](http
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Cow Coupons](https://usaco.org/index.php?page=feb12problems) | [洛谷 P3045](https://www.luogu.com.cn/problem/P3045) · [USACO 118](https://usaco.org/index.php?page=viewproblem2&cpid=118)
-T2 | [Symmetry](https://usaco.org/index.php?page=feb12problems) | [洛谷 P3046](https://www.luogu.com.cn/problem/P3046) · [USACO 119](https://usaco.org/index.php?page=viewproblem2&cpid=119)
-T3 | [Nearby Cows](https://usaco.org/index.php?page=feb12problems) | [洛谷 P3047](https://www.luogu.com.cn/problem/P3047) · [USACO 120](https://usaco.org/index.php?page=viewproblem2&cpid=120)
+T1 | [Cow Coupons](https://usaco.org/index.php?page=feb12problems) | [洛谷 P3045](https://www.luogu.com.cn/problem/P3045) · [BZOJ 2590](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1631) · [USACO 118](https://usaco.org/index.php?page=viewproblem2&cpid=118)
+T2 | [Symmetry](https://usaco.org/index.php?page=feb12problems) | [洛谷 P3046](https://www.luogu.com.cn/problem/P3046) · [BZOJ 2592](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1633) · [USACO 119](https://usaco.org/index.php?page=viewproblem2&cpid=119)
+T3 | [Nearby Cows](https://usaco.org/index.php?page=feb12problems) | [洛谷 P3047](https://www.luogu.com.cn/problem/P3047) · [BZOJ 2591](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1632) · [USACO 120](https://usaco.org/index.php?page=viewproblem2&cpid=120)
 
 ### USACO 2012-02 Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Overplanting (Silver)](https://usaco.org/index.php?page=feb12problems) | [USACO 115](https://usaco.org/index.php?page=viewproblem2&cpid=115)
+T1 | [Overplanting (Silver)](https://usaco.org/index.php?page=feb12problems) | [洛谷 P1884](https://www.luogu.com.cn/problem/P1884) · [USACO 115](https://usaco.org/index.php?page=viewproblem2&cpid=115)
 T2 | [Cow IDs](https://usaco.org/index.php?page=feb12problems) | [洛谷 P3048](https://www.luogu.com.cn/problem/P3048) · [USACO 116](https://usaco.org/index.php?page=viewproblem2&cpid=116)
 T3 | [Relocation](https://usaco.org/index.php?page=feb12problems) | [洛谷 P3044](https://www.luogu.com.cn/problem/P3044) · [USACO 117](https://usaco.org/index.php?page=viewproblem2&cpid=117)
 
@@ -1821,9 +1821,9 @@ T3 | [Wrong Directions](https://usaco.org/index.php?page=mar12problems) | [USACO
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Large Banner](https://usaco.org/index.php?page=mar12problems) | [洛谷 P3050](https://www.luogu.com.cn/problem/P3050) · [USACO 127](https://usaco.org/index.php?page=viewproblem2&cpid=127)
-T2 | [Haybale Restacking](https://usaco.org/index.php?page=mar12problems) | [洛谷 P3051](https://www.luogu.com.cn/problem/P3051) · [USACO 128](https://usaco.org/index.php?page=viewproblem2&cpid=128)
-T3 | [Cows in a Skyscraper](https://usaco.org/index.php?page=mar12problems) | [洛谷 P3052](https://www.luogu.com.cn/problem/P3052) · [USACO 129](https://usaco.org/index.php?page=viewproblem2&cpid=129)
+T1 | [Large Banner](https://usaco.org/index.php?page=mar12problems) | [洛谷 P3050](https://www.luogu.com.cn/problem/P3050) · [BZOJ 2619](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1660) · [USACO 127](https://usaco.org/index.php?page=viewproblem2&cpid=127)
+T2 | [Haybale Restacking](https://usaco.org/index.php?page=mar12problems) | [洛谷 P3051](https://www.luogu.com.cn/problem/P3051) · [BZOJ 2620](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1661) · [USACO 128](https://usaco.org/index.php?page=viewproblem2&cpid=128)
+T3 | [Cows in a Skyscraper](https://usaco.org/index.php?page=mar12problems) | [USACO 129](https://usaco.org/index.php?page=viewproblem2&cpid=129)
 
 ### USACO 2012-03 Silver
 
@@ -1845,17 +1845,17 @@ T3 | [Horseshoes](https://usaco.org/index.php?page=nov12problems) | [USACO 189](
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Balanced Cow Breeds](https://usaco.org/index.php?page=nov12problems) | [USACO 193](https://usaco.org/index.php?page=viewproblem2&cpid=193)
-T2 | [Concurrently Balanced Strings](https://usaco.org/index.php?page=nov12problems) | [洛谷 P3059](https://www.luogu.com.cn/problem/P3059) · [USACO 194](https://usaco.org/index.php?page=viewproblem2&cpid=194)
-T3 | [Balanced Trees](https://usaco.org/index.php?page=nov12problems) | [洛谷 P3060](https://www.luogu.com.cn/problem/P3060) · [USACO 195](https://usaco.org/index.php?page=viewproblem2&cpid=195)
+T1 | [Balanced Cow Breeds](https://usaco.org/index.php?page=nov12problems) | [洛谷 P3058](https://www.luogu.com.cn/problem/P3058) · [BZOJ 3013](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2054) · [BZOJ 3017](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2058) · [USACO 192](https://usaco.org/index.php?page=viewproblem2&cpid=192) · [USACO 193](https://usaco.org/index.php?page=viewproblem2&cpid=193)
+T2 | [Concurrently Balanced Strings](https://usaco.org/index.php?page=nov12problems) | [洛谷 P3059](https://www.luogu.com.cn/problem/P3059) · [BZOJ 3015](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2056) · [USACO 194](https://usaco.org/index.php?page=viewproblem2&cpid=194)
+T3 | [Balanced Trees](https://usaco.org/index.php?page=nov12problems) | [洛谷 P3060](https://www.luogu.com.cn/problem/P3060) · [BZOJ 3014](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2055) · [USACO 195](https://usaco.org/index.php?page=viewproblem2&cpid=195)
 
 ### USACO 2012-11 Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Clumsy Cows](https://usaco.org/index.php?page=nov12problems) | [洛谷 P3056](https://www.luogu.com.cn/problem/P3056) · [USACO 190](https://usaco.org/index.php?page=viewproblem2&cpid=190)
-T2 | [Distant Pastures](https://usaco.org/index.php?page=nov12problems) | [洛谷 P3057](https://www.luogu.com.cn/problem/P3057) · [USACO 191](https://usaco.org/index.php?page=viewproblem2&cpid=191)
-T3 | [Balanced Cow Breeds](https://usaco.org/index.php?page=nov12problems) | [USACO 192](https://usaco.org/index.php?page=viewproblem2&cpid=192)
+T1 | [Clumsy Cows](https://usaco.org/index.php?page=nov12problems) | [洛谷 P3056](https://www.luogu.com.cn/problem/P3056) · [BZOJ 3016](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2057) · [USACO 190](https://usaco.org/index.php?page=viewproblem2&cpid=190)
+T2 | [Distant Pastures](https://usaco.org/index.php?page=nov12problems) | [洛谷 P3057](https://www.luogu.com.cn/problem/P3057) · [BZOJ 3018](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2059) · [USACO 191](https://usaco.org/index.php?page=viewproblem2&cpid=191)
+T3 | [Balanced Cow Breeds](https://usaco.org/index.php?page=nov12problems) | [洛谷 P3058](https://www.luogu.com.cn/problem/P3058) · [BZOJ 3013](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2054) · [BZOJ 3017](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2058) · [USACO 192](https://usaco.org/index.php?page=viewproblem2&cpid=192) · [USACO 193](https://usaco.org/index.php?page=viewproblem2&cpid=193)
 
 ### USACO 2012-12 Bronze
 
@@ -1869,9 +1869,9 @@ T3 | [Crazy Fences](https://usaco.org/index.php?page=dec12problems) | [USACO 207
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Gangs of Instanbull/Cowstantinople](https://usaco.org/index.php?page=dec12problems) | [USACO 211](https://usaco.org/index.php?page=viewproblem2&cpid=211)
-T2 | [First!](https://usaco.org/index.php?page=dec12problems) | [洛谷 P3065](https://www.luogu.com.cn/problem/P3065) · [USACO 212](https://usaco.org/index.php?page=viewproblem2&cpid=212)
-T3 | [Running Away From the Barn](https://usaco.org/index.php?page=dec12problems) | [洛谷 P3066](https://www.luogu.com.cn/problem/P3066) · [USACO 213](https://usaco.org/index.php?page=viewproblem2&cpid=213)
+T1 | [Gangs of Instanbull/Cowstantinople](https://usaco.org/index.php?page=dec12problems) | [洛谷 P3064](https://www.luogu.com.cn/problem/P3064) · [BZOJ 3010](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2051) · [USACO 211](https://usaco.org/index.php?page=viewproblem2&cpid=211)
+T2 | [First!](https://usaco.org/index.php?page=dec12problems) | [洛谷 P3065](https://www.luogu.com.cn/problem/P3065) · [BZOJ 3012](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2053) · [USACO 212](https://usaco.org/index.php?page=viewproblem2&cpid=212)
+T3 | [Running Away From the Barn](https://usaco.org/index.php?page=dec12problems) | [洛谷 P3066](https://www.luogu.com.cn/problem/P3066) · [BZOJ 3011](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2052) · [USACO 213](https://usaco.org/index.php?page=viewproblem2&cpid=213)
 
 ### USACO 2012-12 Silver
 
@@ -1894,16 +1894,16 @@ T4 | [Unlocking Blocks](https://usaco.org/index.php?page=open12problems) | [USAC
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Tied Down](https://usaco.org/index.php?page=open12problems) | [洛谷 P3055](https://www.luogu.com.cn/problem/P3055) · [USACO 137](https://usaco.org/index.php?page=viewproblem2&cpid=137)
-T2 | [Bookshelf](https://usaco.org/index.php?page=open12problems) | [洛谷 P1848](https://www.luogu.com.cn/problem/P1848) · [USACO 138](https://usaco.org/index.php?page=viewproblem2&cpid=138)
-T3 | [Balanced Cow Subsets](https://usaco.org/index.php?page=open12problems) | [洛谷 P3067](https://www.luogu.com.cn/problem/P3067) · [USACO 139](https://usaco.org/index.php?page=viewproblem2&cpid=139)
+T1 | [Tied Down](https://usaco.org/index.php?page=open12problems) | [洛谷 P3055](https://www.luogu.com.cn/problem/P3055) · [BZOJ 2677](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1718) · [USACO 137](https://usaco.org/index.php?page=viewproblem2&cpid=137)
+T2 | [Bookshelf](https://usaco.org/index.php?page=open12problems) | [洛谷 P1848](https://www.luogu.com.cn/problem/P1848) · [BZOJ 2678](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1719) · [USACO 138](https://usaco.org/index.php?page=viewproblem2&cpid=138)
+T3 | [Balanced Cow Subsets](https://usaco.org/index.php?page=open12problems) | [洛谷 P3067](https://www.luogu.com.cn/problem/P3067) · [BZOJ 2679](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1720) · [USACO 139](https://usaco.org/index.php?page=viewproblem2&cpid=139)
 
 ### USACO 2012-open Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Unlocking Blocks (Silver)](https://usaco.org/index.php?page=open12problems) | [USACO 134](https://usaco.org/index.php?page=viewproblem2&cpid=134)
-T2 | [Bookshelf (Silver)](https://usaco.org/index.php?page=open12problems) | [USACO 135](https://usaco.org/index.php?page=viewproblem2&cpid=135)
+T1 | [Unlocking Blocks (Silver)](https://usaco.org/index.php?page=open12problems) | [洛谷 P3053](https://www.luogu.com.cn/problem/P3053) · [USACO 134](https://usaco.org/index.php?page=viewproblem2&cpid=134)
+T2 | [Bookshelf (Silver)](https://usaco.org/index.php?page=open12problems) | [洛谷 P5095](https://www.luogu.com.cn/problem/P5095) · [USACO 135](https://usaco.org/index.php?page=viewproblem2&cpid=135)
 T3 | [Running Laps](https://usaco.org/index.php?page=open12problems) | [洛谷 P3054](https://www.luogu.com.cn/problem/P3054) · [USACO 136](https://usaco.org/index.php?page=viewproblem2&cpid=136)
 
 ## 2011
@@ -1929,7 +1929,7 @@ T3 | [Cow Steeplechase](https://usaco.org/index.php?page=nov11problems) | [洛�
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Cow Beauty Pageant (Silver Level)](https://usaco.org/index.php?page=nov11problems) | [USACO 88](https://usaco.org/index.php?page=viewproblem2&cpid=88)
+T1 | [Cow Beauty Pageant (Silver Level)](https://usaco.org/index.php?page=nov11problems) | [洛谷 P6131](https://www.luogu.com.cn/problem/P6131) · [USACO 88](https://usaco.org/index.php?page=viewproblem2&cpid=88)
 T2 | [Cow Lineup](https://usaco.org/index.php?page=nov11problems) | [洛谷 P3029](https://www.luogu.com.cn/problem/P3029) · [USACO 89](https://usaco.org/index.php?page=viewproblem2&cpid=89)
 T3 | [Tile Exchanging](https://usaco.org/index.php?page=nov11problems) | [洛谷 P3030](https://www.luogu.com.cn/problem/P3030) · [USACO 90](https://usaco.org/index.php?page=viewproblem2&cpid=90)
 
@@ -1945,7 +1945,7 @@ T3 | [Escaping the Farm](https://usaco.org/index.php?page=dec11problems) | [USAC
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Cow Photography](https://usaco.org/index.php?page=dec11problems) | [USACO 100](https://usaco.org/index.php?page=viewproblem2&cpid=100)
+T1 | [Cow Photography](https://usaco.org/index.php?page=dec11problems) | [洛谷 P3034](https://www.luogu.com.cn/problem/P3034) · [USACO 100](https://usaco.org/index.php?page=viewproblem2&cpid=100) · [USACO 97](https://usaco.org/index.php?page=viewproblem2&cpid=97)
 T2 | [Simplifying the Farm](https://usaco.org/index.php?page=dec11problems) | [洛谷 P3037](https://www.luogu.com.cn/problem/P3037) · [USACO 101](https://usaco.org/index.php?page=viewproblem2&cpid=101)
 T3 | [Grass Planting](https://usaco.org/index.php?page=dec11problems) | [洛谷 P3038](https://www.luogu.com.cn/problem/P3038) · [USACO 102](https://usaco.org/index.php?page=viewproblem2&cpid=102)
 
@@ -1953,6 +1953,6 @@ T3 | [Grass Planting](https://usaco.org/index.php?page=dec11problems) | [洛谷 
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Cow Photography](https://usaco.org/index.php?page=dec11problems) | [USACO 97](https://usaco.org/index.php?page=viewproblem2&cpid=97)
+T1 | [Cow Photography](https://usaco.org/index.php?page=dec11problems) | [洛谷 P3034](https://www.luogu.com.cn/problem/P3034) · [USACO 100](https://usaco.org/index.php?page=viewproblem2&cpid=100) · [USACO 97](https://usaco.org/index.php?page=viewproblem2&cpid=97)
 T2 | [Roadblock](https://usaco.org/index.php?page=dec11problems) | [USACO 98](https://usaco.org/index.php?page=viewproblem2&cpid=98)
 T3 | [Umbrellas for Cows](https://usaco.org/index.php?page=dec11problems) | [洛谷 P3035](https://www.luogu.com.cn/problem/P3035) · [USACO 99](https://usaco.org/index.php?page=viewproblem2&cpid=99)

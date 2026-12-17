@@ -29,12 +29,22 @@ AHOI 2014	D1	3	luogu:P4042	https://www.a-learner.com/blog/oi/provincial_oi
 AHOI 2014	D2	1	luogu:P4043	https://www.a-learner.com/blog/oi/provincial_oi
 AHOI 2014	D2	2	luogu:P4044	https://www.a-learner.com/blog/oi/provincial_oi
 AHOI 2014	D2	3	luogu:P4041	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2017	D1	1	loj:2018	https://loj.ac/p/2018
+AHOI 2017	D1	2	loj:2019	https://loj.ac/p/2019
+AHOI 2017	D1	3	loj:2020	https://loj.ac/p/2020
+AHOI 2017	D2	1	loj:2021	https://loj.ac/p/2021
+AHOI 2017	D2	2	loj:2022	https://loj.ac/p/2022
+AHOI 2017	D2	3	loj:2023	https://loj.ac/p/2023
 AHOI 2018	D1	1	luogu:P4424	https://wzoi.cn/s/28/2939
 AHOI 2018	D1	2	luogu:P4425	https://wzoi.cn/s/28/2940
 AHOI 2018	D1	3	luogu:P4426	https://wzoi.cn/s/28/2941
 AHOI 2018	D2	1	luogu:P4436	https://wzoi.cn/s/28/2942
 AHOI 2018	D2	2	luogu:P4437	https://wzoi.cn/s/28/2943
 AHOI 2018	D2	3	luogu:P4438	https://wzoi.cn/s/28/2944
+AHOI 2018 初中组	-	1	luogu:P4445	https://www.luogu.com.cn/problem/P4445
+AHOI 2018 初中组	-	2	luogu:P4446	https://www.luogu.com.cn/problem/P4446
+AHOI 2018 初中组	-	3	luogu:P4447	https://www.luogu.com.cn/problem/P4447
+AHOI 2018 初中组	-	4	luogu:P4448	https://www.luogu.com.cn/problem/P4448
 CQOI 2014	-	1	luogu:P3164	https://www.a-learner.com/blog/oi/provincial_oi
 CQOI 2014	-	2	luogu:P3163	https://www.a-learner.com/blog/oi/provincial_oi
 CQOI 2014	-	3	luogu:P3166	https://www.a-learner.com/blog/oi/provincial_oi
@@ -147,6 +157,8 @@ HNOI 2017	D1	1	luogu:P3721	https://wzoi.cn/s/28/1690
 HNOI 2017	D1	2	luogu:P3722	https://wzoi.cn/s/28/1691
 HNOI 2017	D1	3	luogu:P3723	https://wzoi.cn/s/28/1692
 HNOI 2017	D2	1	luogu:P3724	https://wzoi.cn/s/28/1693
+HNOI 2017	D2	2	luogu:P3725	https://www.mina.moe/archives/1129
+HNOI 2017	D2	3	luogu:P3726	https://www.mina.moe/archives/1129
 HNOI 2018	D1	1	uoj:384	https://www.cnblogs.com/xzyxzy/p/10656805.html
 HNOI 2018	D1	2	bzoj:5286	https://www.cnblogs.com/xzyxzy/p/10656805.html
 HNOI 2018	D1	3	bzoj:5287	https://www.cnblogs.com/xzyxzy/p/10656805.html
@@ -260,6 +272,13 @@ SDOI 2011 R2	D1	3	luogu:P2492	https://www.a-learner.com/blog/oi/provincial_oi
 SDOI 2011 R2	D2	1	luogu:P2493	https://www.a-learner.com/blog/oi/provincial_oi
 SDOI 2011 R2	D2	2	luogu:P2494	https://www.a-learner.com/blog/oi/provincial_oi
 SDOI 2011 R2	D2	3	loj:3789	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2012 R1	D1	1	qoj:4136	https://qoj.ac/problem/4136
+SDOI 2012 R1	D1	2	qoj:4137	https://qoj.ac/problem/4137
+SDOI 2012 R1	D1	3	qoj:4138	https://qoj.ac/problem/4138
+SDOI 2012 R1	D2	1	qoj:4139	https://qoj.ac/problem/4139
+SDOI 2012 R1	D2	2	qoj:4140	https://qoj.ac/problem/4140
+SDOI 2012 R1	D2	3	qoj:4141	https://qoj.ac/problem/4141
+SDOI 2012 R2	D1	1	loj:3823	https://qoj.ac/problem/4142
 SDOI 2012 R2	D1	2	luogu:P2496	https://www.a-learner.com/blog/oi/provincial_oi
 SDOI 2012 R2	D1	3	luogu:P2497	https://www.a-learner.com/blog/oi/provincial_oi
 SDOI 2012 R2	D2	1	luogu:P2498	https://www.a-learner.com/blog/oi/provincial_oi
@@ -284,7 +303,9 @@ SDOI 2014 R1	D2	1	luogu:P3308	https://wzoi.cn/s/28/2973
 SDOI 2014 R1	D2	2	luogu:P3309	https://wzoi.cn/s/28/2975
 SDOI 2014 R1	D2	3	luogu:P3317	https://wzoi.cn/s/28/2974
 SDOI 2014 R2	D1	1	luogu:P3315	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2014 R2	D1	2	qoj:293	https://www.a-learner.com/blog/oi/provincial_oi
 SDOI 2014 R2	D1	3	luogu:P3314	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2014 R2	D2	1	qoj:295	https://www.a-learner.com/blog/oi/provincial_oi
 SDOI 2014 R2	D2	2	luogu:P3310	https://www.a-learner.com/blog/oi/provincial_oi
 SDOI 2014 R2	D2	3	luogu:P3316	https://www.a-learner.com/blog/oi/provincial_oi
 SDOI 2015 R1	D1	1	luogu:P3322	https://wzoi.cn/s/28/2951
@@ -305,7 +326,9 @@ SDOI 2016 R1	D1	3	luogu:P4069	https://www.a-learner.com/blog/oi/provincial_oi
 SDOI 2016 R1	D2	1	luogu:P4070	https://wzoi.cn/s/28/1764
 SDOI 2016 R1	D2	2	luogu:P4071	https://wzoi.cn/s/28/1765
 SDOI 2016 R1	D2	3	luogu:P4072	https://wzoi.cn/s/28/1766
+SDOI 2016 R2	D1	1	loj:2067	https://www.a-learner.com/blog/oi/provincial_oi
 SDOI 2016 R2	D1	2	luogu:P4076	https://wzoi.cn/s/28/1768
+SDOI 2016 R2	D1	3	loj:2065	https://www.a-learner.com/blog/oi/provincial_oi
 SDOI 2016 R2	D2	1	luogu:P4078	https://wzoi.cn/s/28/1770
 SDOI 2016 R2	D2	2	luogu:P4079	https://wzoi.cn/s/28/1771
 SDOI 2016 R2	D2	3	luogu:P4080	https://wzoi.cn/s/28/1772
@@ -321,12 +344,30 @@ SDOI 2017 R2	D1	3	luogu:P3781	https://wzoi.cn/s/28/1757
 SDOI 2017 R2	D2	1	luogu:P3783	https://wzoi.cn/s/28/1758
 SDOI 2017 R2	D2	2	luogu:P3784	https://wzoi.cn/s/28/1759
 SDOI 2017 R2	D2	3	luogu:P3785	https://wzoi.cn/s/28/1760
+SDOI 2018 R1	D1	1	loj:2471	https://www.cnblogs.com/LadyLex/p/8792894.html
+SDOI 2018 R1	D1	2	loj:2472	https://www.cnblogs.com/LadyLex/p/8792894.html
+SDOI 2018 R1	D1	3	loj:2473	https://www.cnblogs.com/LadyLex/p/8792894.html
+SDOI 2018 R1	D2	1	loj:2477	https://www.cnblogs.com/LadyLex/p/8792894.html
+SDOI 2018 R1	D2	2	loj:2478	https://www.cnblogs.com/LadyLex/p/8792894.html
+SDOI 2018 R1	D2	3	loj:2479	https://www.cnblogs.com/LadyLex/p/8792894.html
 SDOI 2018 R2	D1	1	luogu:P4605	https://wzoi.cn/s/28/2945
 SDOI 2018 R2	D1	2	luogu:P4606	https://wzoi.cn/s/28/2946
 SDOI 2018 R2	D1	3	luogu:P4607	https://wzoi.cn/s/28/2947
 SDOI 2018 R2	D2	1	luogu:P4618	https://wzoi.cn/s/28/2948
 SDOI 2018 R2	D2	2	luogu:P4619	https://wzoi.cn/s/28/2949
 SDOI 2018 R2	D2	3	luogu:P4620	https://wzoi.cn/s/28/2950
+SDOI 2019 R1	D1	1	loj:3048	https://www.cnblogs.com/yifusuyi/p/10671542.html
+SDOI 2019 R1	D1	2	loj:3049	https://www.cnblogs.com/yifusuyi/p/10671542.html
+SDOI 2019 R1	D1	3	loj:3050	https://www.cnblogs.com/yifusuyi/p/10671542.html
+SDOI 2019 R1	D2	1	loj:3051	https://www.cnblogs.com/yifusuyi/p/10671542.html
+SDOI 2019 R1	D2	2	loj:3052	https://www.cnblogs.com/yifusuyi/p/10671542.html
+SDOI 2019 R1	D2	3	loj:3053	https://www.cnblogs.com/yifusuyi/p/10671542.html
+SDOI 2019 R2	D1	1	loj:3110	https://www.vijos.org/contest/5cb88f1af413627f6f93f326
+SDOI 2019 R2	D1	2	loj:3111	https://www.vijos.org/contest/5cb88f1af413627f6f93f326
+SDOI 2019 R2	D1	3	loj:3112	https://www.vijos.org/contest/5cb88f1af413627f6f93f326
+SDOI 2019 R2	D2	1	loj:3113	https://vijos.org/contest/5cb88fadf413627f7693f244
+SDOI 2019 R2	D2	2	loj:3114	https://vijos.org/contest/5cb88fadf413627f7693f244
+SDOI 2019 R2	D2	3	loj:3115	https://vijos.org/contest/5cb88fadf413627f7693f244
 SDOI 2022 R1	-	1	loj:3721	https://www.a-learner.com/blog/oi/provincial_oi
 SDOI 2022 R1	-	2	loj:3722	https://www.a-learner.com/blog/oi/provincial_oi
 SDOI 2022 R1	-	3	loj:3723	https://www.a-learner.com/blog/oi/provincial_oi
@@ -400,7 +441,9 @@ ZJOI 2008	D2	3	luogu:P2603	https://wzoi.cn/s/28/1672
 ZJOI 2008	D2	4	luogu:P2607	https://wzoi.cn/s/28/1673
 ZJOI 2009	D1	1	luogu:P2591	https://wzoi.cn/s/28/1658
 ZJOI 2009	D1	2	luogu:P2055	https://wzoi.cn/s/28/1659
+ZJOI 2009	D1	3	luogu:P2594	https://www.cnblogs.com/BobHuang/p/14477863.html
 ZJOI 2009	D1	4	luogu:P2595	https://wzoi.cn/s/28/1661
+ZJOI 2009	D2	1	luogu:P4405	https://www.cnblogs.com/BobHuang/p/14477863.html
 ZJOI 2009	D2	2	luogu:P2598	https://wzoi.cn/s/28/1663
 ZJOI 2009	D2	3	luogu:P2599	https://wzoi.cn/s/28/1664
 ZJOI 2009	D2	4	luogu:P2601	https://wzoi.cn/s/28/1665
@@ -431,6 +474,7 @@ ZJOI 2013	D2	3	luogu:P3336	https://wzoi.cn/s/28/1457
 ZJOI 2014	D1	1	luogu:P3341	https://wzoi.cn/s/28/1446
 ZJOI 2014	D1	2	luogu:P3338	https://wzoi.cn/s/28/1447
 ZJOI 2014	D1	3	luogu:P3340	https://wzoi.cn/s/28/1448
+ZJOI 2014	D2	1	luogu:P16188	https://qoj.ac/problem/7298
 ZJOI 2014	D2	2	luogu:P3339	https://wzoi.cn/s/28/1450
 ZJOI 2014	D2	3	luogu:P3342	https://wzoi.cn/s/28/1451
 ZJOI 2015	D1	1	luogu:P3345	https://wzoi.cn/s/28/1440
@@ -457,3 +501,15 @@ ZJOI 2018	D1	3	luogu:P4339	https://wzoi.cn/s/28/2518
 ZJOI 2018	D2	1	luogu:P4500	https://wzoi.cn/s/28/2742
 ZJOI 2018	D2	2	luogu:P4501	https://wzoi.cn/s/28/2743
 ZJOI 2018	D2	3	luogu:P4502	https://wzoi.cn/s/28/2744
+ZJOI 2019	D1	1	loj:3042	https://www.cnblogs.com/zhoushuyu/p/10687696.html
+ZJOI 2019	D1	2	loj:3043	https://www.cnblogs.com/zhoushuyu/p/10687696.html
+ZJOI 2019	D1	3	loj:3044	https://www.cnblogs.com/zhoushuyu/p/10687696.html
+ZJOI 2019	D2	1	loj:3045	https://www.cnblogs.com/zhoushuyu/p/10687696.html
+ZJOI 2019	D2	2	loj:3046	https://www.cnblogs.com/zhoushuyu/p/10687696.html
+ZJOI 2019	D2	3	loj:3047	https://www.cnblogs.com/zhoushuyu/p/10687696.html
+ZJOI 2020	D1	1	loj:3311	https://vjudge.net/article/2874
+ZJOI 2020	D1	2	loj:3312	https://vjudge.net/article/2874
+ZJOI 2020	D1	3	loj:3313	https://vjudge.net/article/2874
+ZJOI 2020	D2	1	loj:3314	https://vjudge.net/article/2874
+ZJOI 2020	D2	2	loj:3315	https://vjudge.net/article/2874
+ZJOI 2020	D2	3	loj:3316	https://vjudge.net/article/2874

@@ -1,14 +1,4 @@
 event	day	task	handle	source
-CCO 2015	D1	1	loj:2792	https://loj.ac/p/2792
-CCO 2015	D1	2	loj:2793	https://loj.ac/p/2793
-CCO 2015	D1	3	loj:2794	https://loj.ac/p/2794
-CCO 2015	D2	1	loj:2795	https://loj.ac/p/2795
-CCO 2015	D2	2	loj:2796	https://loj.ac/p/2796
-CCO 2015	D2	3	loj:2797	https://loj.ac/p/2797
-CCO 2017	D1	1	loj:2750	https://loj.ac/p/2750
-CCO 2017	D1	2	loj:2751	https://loj.ac/p/2751
-CCO 2017	D2	1	loj:2753	https://loj.ac/p/2753
-CCO 2017	D2	2	loj:2754	https://loj.ac/p/2754
 COCI 2024/2025 #1	-	3	loj:5695	https://loj.ac/p/5695
 COCI 2024/2025 #1	-	4	loj:5696	https://loj.ac/p/5696
 COCI 2024/2025 #1	-	5	loj:5697	https://loj.ac/p/5697
@@ -46,11 +36,11 @@ JOI 2026 Semifinal	-	3	loj:5603	https://loj.ac/p/5603
 JOI 2026 Semifinal	-	4	loj:5604	https://loj.ac/p/5604
 JOI 2026 Semifinal	-	5	loj:5605	https://loj.ac/p/5605
 JOI 2026 Semifinal	-	6	loj:5606	https://loj.ac/p/5606
-NOISG 2021 Final	-	1	loj:5247	https://loj.ac/p/5247
-NOISG 2021 Final	-	3	loj:5249	https://loj.ac/p/5249
-NOISG 2021 Final	-	4	loj:5250	https://loj.ac/p/5250
-NOISG 2021 Final	-	5	loj:5251	https://loj.ac/p/5251
-NOISG 2026 Final	-	1	loj:5728	https://loj.ac/p/5728
-NOISG 2026 Final	-	2	loj:5729	https://loj.ac/p/5729
-NOISG 2026 Final	-	3	loj:5730	https://loj.ac/p/5730
-NOISG 2026 Final	-	4	loj:5731	https://loj.ac/p/5731
+NOISG 2021 Final	-	1	noisg:2021/final/1	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2021_finals/tasks/fraud/statement/fraud.pdf#page=1
+NOISG 2021 Final	-	3	noisg:2021/final/3	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2021_finals/tasks/password/statement/password.pdf#page=1
+NOISG 2021 Final	-	4	noisg:2021/final/4	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2021_finals/tasks/tiles/statement/tiles.pdf#page=1
+NOISG 2021 Final	-	5	noisg:2021/final/5	https://github.com/noisg/sg_noi_archive/blob/d44b1d5964f609ccc13ac76f935e700fb9b794fb/2021_finals/tasks/pond/statement/pond.pdf#page=1
+NOISG 2026 Final	-	1	noisg:2026/final/1	https://github.com/noisg/noi-2026-finals/blob/38328114a5c3a5a77b82b1a5d00851aa854c6348/finals/statements.pdf#page=2
+NOISG 2026 Final	-	2	noisg:2026/final/2	https://github.com/noisg/noi-2026-finals/blob/38328114a5c3a5a77b82b1a5d00851aa854c6348/finals/statements.pdf#page=7
+NOISG 2026 Final	-	3	noisg:2026/final/3	https://github.com/noisg/noi-2026-finals/blob/38328114a5c3a5a77b82b1a5d00851aa854c6348/finals/statements.pdf#page=11
+NOISG 2026 Final	-	4	noisg:2026/final/4	https://github.com/noisg/noi-2026-finals/blob/38328114a5c3a5a77b82b1a5d00851aa854c6348/finals/statements.pdf#page=14

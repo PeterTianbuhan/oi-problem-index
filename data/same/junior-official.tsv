@@ -1,0 +1,105 @@
+handle	same_as	basis
+ejoi:2017/D1/1	loj:3853	eJOI 2017 D1 T1 · Magic。
+ejoi:2017/D1/2	loj:3854	eJOI 2017 D1 T2 · Particles。
+ejoi:2017/D1/3	loj:3855	eJOI 2017 D1 T3 · Six。
+ejoi:2017/D2/1	loj:3856	eJOI 2017 D2 T1 · Camel。
+ejoi:2017/D2/2	loj:3857	eJOI 2017 D2 T2 · Experience。
+ejoi:2017/D2/3	loj:3858	eJOI 2017 D2 T3 · Game。
+ejoi:2018/D1/1	luogu:P6304	eJOI 2018 D1 T1 · Hills。按题面所印字母排序。
+ejoi:2018/D1/2	luogu:P6313	eJOI 2018 D1 T2 · Passports。按题面所印字母排序。
+ejoi:2018/D1/3	luogu:P6303	eJOI 2018 D1 T3 · AB-Strings。按题面所印字母排序。
+ejoi:2018/D2/1	luogu:P5089	eJOI 2018 D2 T1 · Chemical Table。按题面所印字母排序。
+ejoi:2018/D2/2	luogu:P5090	eJOI 2018 D2 T2 · Prime Tree。按题面所印字母排序。
+ejoi:2018/D2/3	luogu:P6305	eJOI 2018 D2 T3 · Cycle sort。按题面所印字母排序。
+ejoi:2019/D1/1	ojuz:eJOI19_xoranges	eJOI 2019 D1 T1 · XORanges。
+ejoi:2019/D1/2	ojuz:eJOI19_rack	eJOI 2019 D1 T2 · Hanging Rack。
+ejoi:2019/D1/3	ojuz:eJOI19_covering	eJOI 2019 D1 T3 · T-Covering。
+ejoi:2019/D2/1	luogu:P6241	eJOI 2019 D2 T1 · Tower。
+ejoi:2019/D2/2	ojuz:eJOI19_adventure	eJOI 2019 D2 T2 · Awesome Arrowland Adventure。
+ejoi:2019/D2/3	ojuz:eJOI19_colouring	eJOI 2019 D2 T3 · Coloring a rectangle。
+ejoi:2020/D1/1	ojuz:eJOI20_fountain	eJOI 2020 D1 T1 · Fountain。
+ejoi:2020/D1/2	loj:3374	eJOI 2020 D1 T2 · Triangulation。
+ejoi:2020/D1/3	ojuz:eJOI20_exam	eJOI 2020 D1 T3 · Exam。
+ejoi:2020/D2/1	ojuz:eJOI20_xorsort	eJOI 2020 D2 T1 · XOR Sort。
+ejoi:2020/D2/3	ojuz:eJOI20_game	eJOI 2020 D2 T3 · Dots and Boxes。
+ejoi:2021/D1/1	ojuz:eJOI21_addk	eJOI 2021 D1 T1 · Addk。
+ejoi:2021/D1/2	ojuz:eJOI21_kpart	eJOI 2021 D1 T2 · Kpart。
+ejoi:2021/D1/3	loj:3585	eJOI 2021 D1 T3 · Xcopy。
+ejoi:2021/D2/1	loj:3586	eJOI 2021 D2 T1 · Binsearch。
+ejoi:2021/D2/2	loj:3587	eJOI 2021 D2 T2 · Dungeons。
+ejoi:2021/D2/3	loj:3588	eJOI 2021 D2 T3 · Waterfront。
+ejoi:2022/D1/1	luogu:P13781	eJOI 2022 D1 T1 · Adjacent Pairs。
+ejoi:2022/D1/2	luogu:P13782	eJOI 2022 D1 T2 · Where Is the Root?。
+ejoi:2022/D1/3	luogu:P13783	eJOI 2022 D1 T3 · Bounded Spanning Tree。
+ejoi:2022/D2/1	luogu:P13784	eJOI 2022 D2 T1 · Game With Numbers。
+ejoi:2022/D2/2	luogu:P13785	eJOI 2022 D2 T2 · Longest Unfriendly Subsequence。
+ejoi:2022/D2/3	luogu:P13786	eJOI 2022 D2 T3 · LCS of Permutations。
+ejoi:2023/D1/1	luogu:P11354	eJOI 2023 D1 T1 · Tree Search。
+ejoi:2023/D1/2	luogu:P11355	eJOI 2023 D1 T2 · Teleporters。
+ejoi:2023/D1/3	luogu:P11356	eJOI 2023 D1 T3 · Opening Offices。
+ejoi:2023/D2/1	luogu:P11357	eJOI 2023 D2 T1 · Square Grid Puzzle。
+ejoi:2023/D2/2	luogu:P11358	eJOI 2023 D2 T2 · Tree Infection。
+ejoi:2023/D2/3	luogu:P11359	eJOI 2023 D2 T3 · Team Building。
+ejoi:2024/D1/1	ojuz:eJOI24_manypairs	eJOI 2024 D1 T1 · Many Pairs。
+ejoi:2024/D1/2	ojuz:eJOI24_cheese	eJOI 2024 D1 T2 · Cheese。
+ejoi:2024/D1/3	ojuz:eJOI24_orhei	eJOI 2024 D1 T3 · Old Orhei。
+ejoi:2024/D2/1	ojuz:eJOI24_cfduels	eJOI 2024 D2 T1 · CF Duels。
+ejoi:2024/D2/2	ojuz:eJOI24_sweets	eJOI 2024 D2 T2 · Sweets。
+ejoi:2024/D2/3	ojuz:eJOI24_hora	eJOI 2024 D2 T3 · Hora。
+ejoi:2025/D1/1	loj:5463	eJOI 2025 D1 T1 · Collecting Diamonds。
+ejoi:2025/D1/2	loj:5464	eJOI 2025 D1 T2 · Grid。
+ejoi:2025/D1/3	luogu:P14001	eJOI 2025 D1 T3 · Prison。
+ejoi:2025/D2/1	luogu:P14002	eJOI 2025 D2 T1 · Navigation。
+ejoi:2025/D2/2	loj:5467	eJOI 2025 D2 T2 · Reactions。
+ejoi:2025/D2/3	loj:5468	eJOI 2025 D2 T3 · Vacation。
+ejoi:2026/D1/1	loj:5794	eJOI 2026 D1 T1 · Increasing Split。
+ejoi:2026/D1/2	loj:5795	eJOI 2026 D1 T2 · Reconstruct。
+ejoi:2026/D1/3	loj:5796	eJOI 2026 D1 T3 · Xorting。
+ejoi:2026/D2/1	loj:5797	eJOI 2026 D2 T1 · Automata。
+ejoi:2026/D2/2	luogu:P17274	eJOI 2026 D2 T2 · Elevator。
+ejoi:2026/D2/3	loj:5799	eJOI 2026 D2 T3 · Teamfulness。
+noisg:2018/final/1	ojuz:NOI18_collectmushrooms	NOISG 2018 决赛第 1 题 · CollectingMushrooms。
+noisg:2018/final/2	ojuz:NOI18_journey	NOISG 2018 决赛第 2 题 · Journey。
+noisg:2018/final/3	ojuz:NOI18_lightningrod	NOISG 2018 决赛第 3 题 · LightningRod。
+noisg:2018/final/4	ojuz:NOI18_citymapping	NOISG 2018 决赛第 4 题 · CityMapping。
+noisg:2018/final/5	ojuz:NOI18_safety	NOISG 2018 决赛第 5 题 · Safety。
+noisg:2019/final/1	ojuz:NOI19_pilot	NOISG 2019 决赛第 1 题 · Pilot。
+noisg:2019/final/2	ojuz:NOI19_lasers	NOISG 2019 决赛第 2 题 · Lasers。
+noisg:2019/final/3	ojuz:NOI19_feast	NOISG 2019 决赛第 3 题 · Feast。
+noisg:2019/final/4	ojuz:NOI19_riggedroads	NOISG 2019 决赛第 4 题 · Rigged Roads。
+noisg:2019/final/5	ojuz:NOI19_shuffle	NOISG 2019 决赛第 5 题 · Shuffle。
+noisg:2020/final/1	ojuz:NOI20_labels	NOISG 2020 决赛第 1 题 · Labels。
+noisg:2020/final/2	ojuz:NOI20_discharging	NOISG 2020 决赛第 2 题 · Discharging。
+noisg:2020/final/3	ojuz:NOI20_progression	NOISG 2020 决赛第 3 题 · Progression。
+noisg:2020/final/4	ojuz:NOI20_arcade	NOISG 2020 决赛第 4 题 · Arcade。
+noisg:2020/final/5	ojuz:NOI20_aesthetic	NOISG 2020 决赛第 5 题 · Aesthetic。
+noisg:2021/final/1	loj:5247	NOISG 2021 决赛第 1 题 · Fraud。
+noisg:2021/final/2	luogu:P11300	NOISG 2021 决赛第 2 题 · Archaeologist。
+noisg:2021/final/3	loj:5249	NOISG 2021 决赛第 3 题 · Password。
+noisg:2021/final/4	loj:5250	NOISG 2021 决赛第 4 题 · Tiles。
+noisg:2021/final/5	loj:5251	NOISG 2021 决赛第 5 题 · Pond。
+noisg:2022/final/1	ojuz:NOI22_votingcity	NOISG 2022 决赛第 1 题 · Voting Cities。
+noisg:2022/final/2	ojuz:NOI22_gymbadges	NOISG 2022 决赛第 2 题 · Gym Badges。
+noisg:2022/final/3	ojuz:NOI22_towers	NOISG 2022 决赛第 3 题 · Towers。
+noisg:2022/final/4	ojuz:NOI22_grapevine	NOISG 2022 决赛第 4 题 · Grapevine。
+noisg:2022/final/5	ojuz:NOI22_fruits	NOISG 2022 决赛第 5 题 · Fruits。
+noisg:2023/final/1	ojuz:NOI23_topical	NOISG 2023 决赛第 1 题 · Topical。
+noisg:2023/final/2	ojuz:NOI23_inspections	NOISG 2023 决赛第 2 题 · Inspections。
+noisg:2023/final/3	ojuz:NOI23_airplane	NOISG 2023 决赛第 3 题 · Airplane。
+noisg:2023/final/4	ojuz:NOI23_curtains	NOISG 2023 决赛第 4 题 · Curtains。
+noisg:2023/final/5	ojuz:NOI23_toxic	NOISG 2023 决赛第 5 题 · Toxic Gene。
+noisg:2024/final/1	ojuz:NOI24_problemsetter	NOISG 2024 决赛第 1 题 · Problem Setter。
+noisg:2024/final/2	ojuz:NOI24_shops	NOISG 2024 决赛第 2 题 · Shops。
+noisg:2024/final/3	ojuz:NOI24_toxic	NOISG 2024 决赛第 3 题 · Toxic Gene 2。
+noisg:2024/final/4	ojuz:NOI24_coin	NOISG 2024 决赛第 4 题 · Coins。
+noisg:2024/final/5	ojuz:NOI24_field	NOISG 2024 决赛第 5 题 · Field。
+noisg:2025/final/1	ojuz:NOI25_monsters	NOISG 2025 决赛第 1 题 · Monsters。
+noisg:2025/final/2	ojuz:NOI25_thumper	NOISG 2025 决赛第 2 题 · Thumper。
+noisg:2025/final/3	ojuz:NOI25_reachability	NOISG 2025 决赛第 3 题 · Reachability。
+noisg:2025/final/4	ojuz:NOI25_robots	NOISG 2025 决赛第 4 题 · Robots。
+noisg:2025/final/5	ojuz:NOI25_flooding	NOISG 2025 决赛第 5 题 · Flooding。
+noisg:2026/final/1	loj:5728	NOISG 2026 决赛第 1 题 · Monkeys。
+noisg:2026/final/2	loj:5729	NOISG 2026 决赛第 2 题 · Famished Cats。
+noisg:2026/final/3	loj:5730	NOISG 2026 决赛第 3 题 · 3 Raptors。
+noisg:2026/final/4	loj:5731	NOISG 2026 决赛第 4 题 · Gemstones。
+noisg:2026/final/5	luogu:P15851	NOISG 2026 决赛第 5 题 · Lemon。

@@ -1,0 +1,33 @@
+handle	same_as	basis
+bzoj:3535	usaco:436	USACO 2014-open Gold T1 · 多种牛，要求至少 K 个品种等量
+bzoj:3540	usaco:433	USACO 2014-open Silver T1 · 两种牛，允许部分白牛改色
+bzoj:3825	usaco:495	USACO 2014-12 Gold T2 · 动态更新检查点，并查询区间的最短路程
+bzoj:3826	usaco:496	USACO 2014-12 Gold T3 · 求避免追赶所需的最少车道数
+bzoj:3892	usaco:492	USACO 2014-12 Silver T2 · 一次行程至多跳过 K 个检查点
+bzoj:3893	usaco:493	USACO 2014-12 Silver T3 · 求规定时间后的牛群数
+bzoj:3940	usaco:533	USACO 2015-02 Gold T2 · 同时删除多个模式串，总长上限十万
+bzoj:3942	usaco:529	USACO 2015-02 Silver T1 · 单模式串，长度上限与主串相同，未限制为一百
+bzoj:4093	usaco:364	USACO 2013-12 Gold T1 · 允许两万座农场，航线经过给定枢纽
+bzoj:4097	usaco:362	USACO 2013-12 Silver T2 · 至多二百座农场，前 K 个为枢纽
+bzoj:4099	usaco:554	USACO 2015-open Gold T3 · 计算所有不能逃出的区间总长
+bzoj:4101	usaco:550	USACO 2015-open Silver T2 · 给定起点，求阻止逃脱需要增补的最小大小
+bzoj:4409	usaco:626	USACO 2016-02 Platinum T3 · 最多七个入口，距离线性计费，房间上限一千
+bzoj:4412	usaco:621	USACO 2016-02 Gold T1 · 每格最终一头牛，平方代价，房间上限十万
+bzoj:4509	usaco:597	USACO 2016-01 Gold T1 · 一次连锁爆炸，求最小初始半径
+bzoj:4525	usaco:594	USACO 2016-01 Silver T1 · 指定 K 头牛同时攻击，求最小半径
+bzoj:4744	usaco:669	USACO 2016-12 Gold T1 · 统一发射功率，求全体连通的最小代价
+bzoj:4749	usaco:668	USACO 2016-12 Silver T3 · 给定各自功率，求单点可到达的最多牛数
+bzoj:4779	usaco:741	USACO 2017-open Gold T1 · 求能区分两个群体的最短连续片段
+bzoj:4782	usaco:739	USACO 2017-open Silver T2 · 求能区分两个群体的位置三元组数量
+bzoj:4989	usaco:720	USACO 2017-02 Platinum T1 · 环形移动排列以减少交叉，规模十万
+bzoj:4990	usaco:721	USACO 2017-02 Platinum T2 · 不交叉匹配，长度上限十万
+bzoj:4991	usaco:722	USACO 2017-02 Platinum T3 · 统计不友好的交叉对，带编号差限制
+bzoj:4992	usaco:717	USACO 2017-02 Gold T1 · 网格行走，每三步额外付费
+bzoj:4993	usaco:718	USACO 2017-02 Gold T2 · 不交叉匹配，长度上限一千
+bzoj:4994	usaco:719	USACO 2017-02 Gold T3 · 每个编号出现两次，统计交错对
+bzoj:4995	usaco:714	USACO 2017-02 Silver T1 · 按到达时间安排过路，题面存档的输入输出与该组第一题吻合
+bzoj:4996	usaco:715	USACO 2017-02 Silver T2 · 连续信号灯修复，题面存档的输入输出与该组第二题吻合
+bzoj:4997	usaco:716	USACO 2017-02 Silver T3 · 围栏阻断的牧场，统计无法互通的牛对
+bzoj:5186	usaco:793	USACO 2018-01 Platinum T2 · 对所有起点分别求最少农夫数
+bzoj:5277	usaco:840	USACO 2018-open Platinum T1 · 模拟双向排序的工作量计数器
+bzoj:5278	luogu:P4375	USACO 2018-open Gold T1 · 求双向冒泡的轮数

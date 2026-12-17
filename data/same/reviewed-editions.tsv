@@ -1,0 +1,431 @@
+handle	same_as	basis
+bzoj:1339	bzoj:1163	Baltic 2008 · Mafia · 都只求最少费用，车站和费用样例相同
+bzoj:1356	dmoj:btoi09p4	Baltic2009 · Rectangle · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:1357	dmoj:btoi09p5	Baltic2009 · Triangulation · 两组带颜色的三角剖分样例与分割数逐组相符
+bzoj:1358	dmoj:btoi09p1	Baltic2009 · Beetle · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:1360	dmoj:btoi09p3	Baltic2009 · Subway · 原附件为 subway.pdf，与 BZOJ 1763 同一组列车位置和碰撞时间
+bzoj:1449	luogu:P4307	JSOI2009 · 球队收益 · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:1498	bzoj:1416	NOI2006 · 神奇的口袋 · 分数概率的首组样例与 1416 的输入和答案相同
+bzoj:1760	dmoj:btoi09p5	Baltic2009 · Triangulation · 两组样例输入和最大分割数的要求一致，存档未保留数字输出
+bzoj:1761	dmoj:btoi09p1	Baltic2009 · Beetle · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:1763	dmoj:btoi09p3	Baltic2009 · Subway · 双轨列车、方向和首次碰撞时间，与 BalticOI 2009 Day 1 Task 3 相符
+bzoj:1765	dmoj:btoi09p4	Baltic2009 · Rectangle · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:1794	ioi:2008/lin	Ioi2008 · Linear Garden · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:1806	ioi:2007/miners	Ioi2007 · Miners 矿工配餐 · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:1808	ioi:2007/training	Ioi2007 · training 训练路径 · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:1809	ioi:2005/mou	Ioi2005 · mou · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:1810	ioi:2005/gar	Ioi2005 · gar · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:1811	ioi:2005/mea	Ioi2005 · mea · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:1813	ioi:2005/bir	Ioi2005 · bir · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:1866	luogu:P10601	Nwerc2006 · Ticket to Ride · 同届题目说明的主体内容一致，核对原任务与译题
+bzoj:2066	luogu:P8382	Poi2004 · Gra · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:2067	luogu:P8384	Poi2004 · SZN · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:2068	luogu:P1543	Poi2004 · SZP · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:2070	luogu:P8383	POI2004 · Bra · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:2071	luogu:P5912	POI2004 · JAS · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:2072	luogu:P5914	POI2004 · MOS · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:2073	luogu:P5911	POI2004 · PRZ · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:2075	luogu:P5913	POI2004 · KAG · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:2076	luogu:P5919	POI2004 · MAK · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:2078	luogu:P4633	POI2004 · WYS · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:2587	ojuz:CEOI11_tea	Ceoi2011 · Team · 补回组队方案的版本，完整输出与原任务 Teams 的样例相同
+bzoj:2673	uva:1104	Wf2011 · Chips Challenge · 总决赛 D 题，芯片布局约束、样例和 Case 编号相符
+bzoj:2783	luogu:P3252	JLOI2012 · 树 · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:3353	ioi:2009/archery	ioi2009 · Archery · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:3927	luogu:P6993	Neerc2014 · Improvements · 核对排列约束与两组分段标记的样例
+bzoj:3928	kattis:spaceinvaders	Cerc2014 · Outer space invaders · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:3961	uva:1104	Wf2011 · Chips Challenge · 总决赛 D 题，前两组芯片布局与 BZOJ 2673 的输入输出一致
+bzoj:4041	luogu:P6996	Neerc2013 · ASCII Puzzle · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4042	kattis:parades	Cerc2014 · parades · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4043	kattis:vocabulary	Cerc2014 · Vocabulary · 三串通配符严格递增计数，模数与三组答案吻合，存档少一个字母
+bzoj:4044	kattis:virussynthesis	Cerc2014 · Virus synthesis · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4045	kattis:brickpartition	Cerc2014 · bricks · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4047	kattis:theimp	Cerc2014 · The Imp · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4048	kattis:spaceinvaders	Cerc2014 · Outer space invaders · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4049	kattis:mountainouslandscape	Cerc2014 · Mountainous landscape · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4050	kattis:wheels	Cerc2014 · Wheels · 同届题目说明的主体内容一致，核对原任务与译题
+bzoj:4051	luogu:P7013	Cerc2013 · History course · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4052	kattis:magicalgcd	Cerc2013 · Magical GCD · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4053	kattis:subway3	Cerc2013 · Subway · 站名和最短路样例吻合，英文撇号排版有差异
+bzoj:4054	kattis:escape	Cerc2013 · Escape · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4057	kattis:kingdoms	Cerc2012 · Kingdoms · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4058	kattis:whowantstoliveforever	Cerc2012 · Who wants to live forever? · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4059	kattis:nonboringsequences	Cerc2012 · Non-boring sequences · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4060	kattis:wordequations	Cerc2012 · Word equations · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4061	luogu:P15481	Cerc2012 · Farm and factory · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4062	kattis:jewelheist	Cerc2012 · Jewel heist · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4063	kattis:dartscores	Cerc2012 · Darts · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4064	kattis:thedragonandtheknights	Cerc2012 · The Dragon and the knights · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4065	kattis:graphicmadness	Cerc2012 · Graphic Madness · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4404	luogu:P6124	Neerc2015 · Binary vs Decimal · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4421	kattis:digitdivision	Cerc2015 · Digit Division · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4422	luogu:P4348	Cerc2015 · Cow Confinement · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4423	luogu:P10665	AMPPZ2013 · Bytehattan · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4432	luogu:P4352	Cerc2015 · Greenhouse Growth · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4433	luogu:P4353	Cerc2015 · Hovering Hornet · 正方形底面与期望点数，两组浮点样例分别对应
+bzoj:4434	luogu:P4354	Cerc2015 · Ice Igloos · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4435	luogu:P4214	Cerc2015 · Juice Junctions · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4436	luogu:P4355	Cerc2015 · Kernel Knights · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4437	luogu:P4356	Cerc2015 · Looping Labyrinth · 周期迷宫查询，样例网格使用全角字符，五个回答一致
+bzoj:4449	luogu:P6976	Neerc2015 · Distance on Triangulation · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4451	luogu:P4351	Cerc2015 · Frightful Formula · 矩阵递推与模数相同，两组样例标号分列
+bzoj:4452	luogu:P4350	Cerc2015 · Export Estimate · 按阈值输出图的点数和边数，样例分组相符
+bzoj:4492	ojuz:CEOI14_007	Ceoi2014 · 007 · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4558	luogu:P3271	JLoi2016 · 方 · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:4898	ojuz:APIO17_merchant	Apio2017 · 商旅 · 相同市场与道路样例，存档在答案之后附加解释
+bzoj:4970	ioi:2004/empodia	ioi2004 · empodia 障碍段 · 同届题目说明的主体内容一致，核对原任务与译题
+bzoj:5020	luogu:P4546	THUWC 2017 · 在美妙的数学王国中畅游 · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:5053	ioi:2004/phidias	ioi2004 · Phidias 菲迪亚斯神 · 同届题目说明的主体内容一致，核对原任务与译题
+bzoj:5197	luogu:P4745	CERC2017 · Gambling Guide · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:5201	luogu:P6954	NEERC2017 · Connections · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:5202	luogu:P6955	NEERC2017 · Designing the Toy · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:5204	loj:6297	CodePlus 2018 3 月赛 · 投票统计 · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:5205	loj:6301	CodePlus 2018 3 月赛 · 白金元首与莫斯科 · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:5255	luogu:P4678	Fjwc2018 · 全排列 · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:5283	loj:6300	CodePlus 2018 3 月赛 · 博弈论与概率统计 · 样例输入和数值答案相符，存档将解释附在输出后
+bzoj:5367	ojuz:APIO17_merchant	Apio2017 · 商旅 · 原题名与附件 merchant (zh_CN).pdf 对应 APIO17_merchant
+bzoj:5368	luogu:P5368	Pkusc2018 · 真实排名 · 样例输入和三个计数相同，存档附有样例解释
+bzoj:5369	luogu:P5369	Pkusc2018 · 最大前缀和 · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:5371	luogu:P5465	Pkusc2018 · 星际穿越 · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:5372	luogu:P5466	Pkusc2018 · 神仙的游戏 · 含问号的字符串与答案相同，存档将解释列在答案之后
+bzoj:5373	luogu:P5467	Pkusc2018 · PKUSC · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:5461	luogu:P5298	PKUWC2018 · Minimax · 核对赛事、题名和 1 组相同的样例输入输出
+bzoj:5467	luogu:P5299	PKUWC2018 · Slay the Spire · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2288	luogu:P6849	THUWC 2017 · 大葱的神力 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2289	luogu:P4546	THUWC 2017 · 在美妙的数学王国中畅游 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2290	luogu:P4547	THUWC 2017 · 随机二分图 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:2291	luogu:P5335	THUSC 2016 · 补退选 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2292	luogu:P5336	THUSC 2016 · 成绩单 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2293	luogu:P7449	THUSC 2016 · 星露谷物语 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:2320	luogu:P4002	清华集训 2017 · 生成树计数 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2321	luogu:P4003	清华集训 2017 · 无限之环 · 核对赛事、题名和 3 组相同的样例输入输出
+loj:2322	luogu:P4004	清华集训 2017 · Hello world! · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2323	luogu:P4005	清华集训 2017 · 小 Y 和地铁 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2324	luogu:P4006	清华集训 2017 · 小 Y 和二叉树 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2325	luogu:P4007	清华集训 2017 · 小 Y 和恐怖的奴隶主 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2326	luogu:P4224	清华集训 2017 · 简单数据结构 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2327	luogu:P4225	清华集训 2017 · 福若格斯 · 核对赛事、题名和 3 组相同的样例输入输出
+loj:2328	luogu:P4226	清华集训 2017 · 避难所 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2329	luogu:P4227	清华集训 2017 · 我的生命已如风中残烛 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2330	luogu:P4228	清华集训 2017 · 榕树之心 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2331	luogu:P4229	清华集训 2017 · 某位歌姬的故事 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:2472	luogu:P4364	九省联考 2018 · IIIDX · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2537	luogu:P5298	PKUWC2018 · Minimax · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2538	luogu:P5299	PKUWC2018 · Slay the Spire · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2539	luogu:P5645	PKUWC2018 · 斗地主 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2540	luogu:P5492	PKUWC2018 · 随机算法 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2541	luogu:P5644	PKUWC2018 · 猎人杀 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2542	luogu:P5643	PKUWC2018 · 随机游走 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:2813	luogu:P6304	eJOI2018 · 山 · 核对赛事、题名和 3 组相同的样例输入输出
+loj:2814	luogu:P6313	eJOI2018 · 护照 · 核对赛事、题名和 4 组相同的样例输入输出
+loj:2856	luogu:P15508	CEOI2012 · 网络 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3048	luogu:P5283	十二省联考 2019 · 异或粽子 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3049	luogu:P5284	十二省联考 2019 · 字符串问题 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3050	luogu:P5285	十二省联考 2019 · 骗分过样例 · 同届题目说明的主体内容一致，核对原任务与译题
+loj:3051	luogu:P5289	十二省联考 2019 · 皮配 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3052	luogu:P5290	十二省联考 2019 · 春节十二响 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3053	luogu:P5291	十二省联考 2019 · 希望 · 核对赛事、题名和 3 组相同的样例输入输出
+loj:3061	luogu:P14206	ROI 2016 Day1 · 机器人实验 · 核对赛事、题名和 3 组相同的样例输入输出
+loj:3063	luogu:P14208	ROI 2016 Day1 · 人烟之山 · 核对赛事、题名和 4 组相同的样例输入输出
+loj:3065	luogu:P14210	ROI 2016 Day2 · DNA 解码 · 两份题面的交互命令、Ready!、样例对话和五组询问上限一致
+loj:3141	luogu:P4486	BJWC2018 · Kakuro · 核对赛事、题名和 2 组相同的样例输入输出
+loj:3142	luogu:P4487	BJWC2018 · Cross sum · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3143	luogu:P4488	BJWC2018 · Kreuzsummen · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3196	luogu:P6232	eJOI2019 · 挂架 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:3198	luogu:P6241	eJOI2019 · 塔 · 区间求和的构造样例相同，末尾有不可见排版字符
+loj:3406	luogu:P7353	2020-2021 集训队作业 · Tom & Jerry · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3670	luogu:P8984	北大集训 2021 · 末日魔法少女计划 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3671	luogu:P8985	北大集训 2021 · 魔塔 OL · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3672	luogu:P8986	北大集训 2021 · 基因编辑 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3673	luogu:P8987	北大集训 2021 · 简单数据结构 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3674	luogu:P8988	北大集训 2021 · Datalab · 同届题目说明的主体内容一致，核对原任务与译题
+loj:3675	luogu:P8989	北大集训 2021 · 随机游走 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3676	luogu:P8990	北大集训 2021 · 小明的树 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:3677	luogu:P8991	北大集训 2021 · 出题高手 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3678	luogu:P8992	北大集训 2021 · 扑克比大小 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3679	luogu:P8993	北大集训 2021 · 算术 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3680	luogu:P8994	北大集训 2021 · 经典游戏 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:3681	luogu:P8995	北大集训 2021 · 随机数据 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:3706	luogu:P8329	ZJOI2022 · 树 · 省选第一试第一题，核对树的生成规则和共同样例
+loj:3737	luogu:P8365	LNOI2022 · 吃 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3738	luogu:P8366	LNOI2022 · 题 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3739	luogu:P8367	LNOI2022 · 盒 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:3740	luogu:P8368	LNOI2022 · 串 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:4885	luogu:P12501	ROI 2025 Day1 · 奥林匹克楼梯 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:4886	luogu:P12502	ROI 2025 Day1 · 天狼星的换班 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:4887	luogu:P12503	ROI 2025 Day1 · 索契游乐园 · 核对赛事、题名和 3 组相同的样例输入输出
+loj:4888	luogu:P12504	ROI 2025 Day1 · 树上的青蛙 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:4889	luogu:P12505	ROI 2025 Day2 · 充实的假期 · 核对赛事、题名和 3 组相同的样例输入输出
+loj:4890	luogu:P12506	ROI 2025 Day2 · 沼泽里的青蛙 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:4891	luogu:P12507	ROI 2025 Day2 · 最小化逆序对 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:4892	luogu:P12508	ROI 2025 Day2 · 程序员的日常 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:5146	luogu:P14263	ROI 2015 Day 1 · 纪念碑 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5147	luogu:P14264	ROI 2015 Day 1 · 珍珠刺绣 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5148	luogu:P14265	ROI 2015 Day 1 · 企鹅研究 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5149	luogu:P14266	ROI 2015 Day 2 · 保护野生动物 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5150	luogu:P14267	ROI 2015 Day 2 · 潜水艇 · 核对赛事、题名和 4 组相同的样例输入输出
+loj:5151	luogu:P14268	ROI 2015 Day 2 · 路灯 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5152	luogu:P14269	ROI 2015 Day 2 · 警报系统 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5310	luogu:P8259	CTS2022 · 回 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5313	luogu:P8262	CTS2022 · 隆 · 同届题目说明的主体内容一致，核对原任务与译题
+loj:5328	luogu:P11420	清华集训 2024 · 乘积的期望 · 核对赛事、题名和 3 组相同的样例输入输出
+loj:5329	luogu:P11421	清华集训 2024 · 最大匹配 2 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:5330	luogu:P11422	清华集训 2024 · 平原 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5331	luogu:P11423	清华集训 2024 · 阿尔塔尔 2 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5332	luogu:P11424	清华集训 2024 · 颠倒歌 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:5333	luogu:P11425	清华集训 2024 · 路南柯 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5334	luogu:P11426	清华集训 2024 · 比赛 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:5335	luogu:P11427	清华集训 2024 · 绝顶之战 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5336	luogu:P11428	清华集训 2024 · 前往何方 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5393	luogu:P14272	ROI 2014 Day 1 · 玩具自动售货机 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:5394	luogu:P14273	ROI 2014 Day 1 · 鲁滨逊与鳄鱼 · 核对赛事、题名和 3 组相同的样例输入输出
+loj:5396	luogu:P14275	ROI 2014 Day 1 · 对撞机 2.0 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:5397	luogu:P14276	ROI 2014 Day 2 · 电影学院 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5398	luogu:P14277	ROI 2014 Day 2 · 电影明星大会 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5399	luogu:P14278	ROI 2014 Day 2 · 健康饮食 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:5400	luogu:P14279	ROI 2014 Day 2 · 乌拉尔高速公路 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5444	luogu:P14558	ROI 2013 Day 2 · 大规模预测 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:5445	luogu:P14557	ROI 2013 Day 2 · 海战 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5578	luogu:P14925	北大集训 2025 · 异形工厂 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5579	luogu:P14926	北大集训 2025 · 字符串问题 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5580	luogu:P14927	北大集训 2025 · 三选二 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:5581	luogu:P14928	北大集训 2025 · 深红 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:5582	luogu:P14929	北大集训 2025 · 小丑大师的荣耀 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:5583	luogu:P14930	北大集训 2025 · 奇迹 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5584	luogu:P14931	北大集训 2025 · 无题 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5585	luogu:P14932	北大集训 2025 · 复读机 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5586	luogu:P14933	北大集训 2025 · 解开尘封的序列 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:5753	luogu:P17018	ROI 2026 Day1 · 分布式系统 · 核对赛事、题名和 3 组相同的样例输入输出
+loj:5756	luogu:P17021	ROI 2026 Day1 · 体育训练 · 核对赛事、题名和 4 组相同的样例输入输出
+loj:5757	luogu:P17022	ROI 2026 Day2 · 广义象棋 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:5759	luogu:P17024	ROI 2026 Day2 · 火星背包 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:6432	luogu:P5368	Pkusc2018 · 真实排名 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:6433	luogu:P5369	Pkusc2018 · 最大前缀和 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:6434	luogu:P5370	Pkusc2018 · 主斗地 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:6435	luogu:P5465	Pkusc2018 · 星际穿越 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:6436	luogu:P5466	Pkusc2018 · 神仙的游戏 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:6437	luogu:P5467	Pkusc2018 · PKUSC · 核对赛事、题名和 1 组相同的样例输入输出
+loj:6689	luogu:P5514	MtOI2019 · 永夜的报应 · 核对赛事、题名和 2 组相同的样例输入输出
+loj:6690	luogu:P5515	MtOI2019 · 灵梦的计算器 · 核对赛事、题名和 5 组相同的样例输入输出
+loj:6691	luogu:P5516	MtOI2019 · 小铃的烦恼 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:6692	luogu:P5517	MtOI2019 · 幻想乡数学竞赛 · 核对赛事、题名和 3 组相同的样例输入输出
+loj:6693	luogu:P5518	MtOI2019 · 幽灵乐团 · 核对赛事、题名和 1 组相同的样例输入输出
+loj:6694	luogu:P5519	MtOI2019 · 埋骨于弘川 · 核对赛事、题名和 3 组相同的样例输入输出
+luogu:P3581	poi:22/cza	POI2015 R1 · 圆桌巫师 Sorcerers of the Round Table · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P3582	poi:22/kin	POI2015 R1 · 影迷 Movie-goer · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P3583	poi:22/kwa	POI2015 R1 · 平方和 Squares · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P3584	poi:22/las	POI2015 R1 · 贪吃鬼 Gluttons · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P3585	poi:22/pie	POI2015 R1 · 印章 Seal · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P3586	poi:22/log	POI2015 R2 · 物流 Logistics · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P3587	poi:22/pod	POI2015 R2 · 项链分割 Necklace partition · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P3588	poi:22/pus	POI2015 R2 · 沙漠 Desert · 核对赛事、题名和 3 组相同的样例输入输出
+luogu:P3589	poi:22/kur	POI2015 R2 · 快速阅读课程 Speed reading course · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P3590	poi:22/trz	POI2015 R2 · 三座塔 Three towers · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P3591	poi:22/odw	POI2015 R3 · 访问 Visits · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P3592	poi:22/myj	POI2015 R3 · 洗车 Car washes · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P3594	poi:22/wil	POI2015 R3 · 狼坑 Trous de loup · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P3596	poi:22/mod	POI2015 R3 · 高速公路现代化 Highway modernization · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P3597	poi:22/wyc	POI2015 R3 · 旅行 Trips · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P4446	loj:2993	AHOI2018 初中组 · 根式化简 · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P4796	ojuz:BOI18_paths	BalticOI 2018 · 路径 · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P5186	dmoj:coci09c4p4	COCI 2009/2010 #4 · OGRADA · 核对赛事、题名和 3 组相同的样例输入输出
+luogu:P5300	loj:3083	GXOI / GZOI2019 · 与或和 · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P5301	loj:3084	GXOI / GZOI2019 · 宝牌一大堆 · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P5302	loj:3085	GXOI / GZOI2019 · 特技飞行 · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P5303	loj:3086	GXOI / GZOI2019 · 逼死强迫症 · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P5304	loj:3087	GXOI / GZOI2019 · 旅行者 · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P5305	loj:3088	GXOI / GZOI2019 · 旧词 · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P5476	loj:2797	CCO 2015 · 挖掘 · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P6543	ojuz:CEOI14_007	Ceoi2014 · 007 · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P6758	ojuz:BOI13_vim	BalticOI 2013 · Vim · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P6802	ojuz:CEOI20_roads	CEOI2020 · 道路 · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P7697	dmoj:coci09c4p4	COCI 2009/2010 #4 · OGRADA · 核对赛事、题名和 3 组相同的样例输入输出
+luogu:P8349	loj:3721	SDOI / SXOI2022 · 整数序列 · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P8350	loj:3722	SDOI / SXOI2022 · 进制转换 · 核对赛事、题名和 3 组相同的样例输入输出
+luogu:P8351	loj:3723	SDOI / SXOI2022 · 子串统计 · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P8352	loj:3724	SDOI / SXOI2022 · 小 N 的独立集 · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P8353	loj:3725	SDOI / SXOI2022 · 无处存储 · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P8354	loj:3726	SDOI / SXOI2022 · 多边形 · 核对赛事、题名和 3 组相同的样例输入输出
+luogu:P10646	loj:4235	NordicOI 2023 · ChatNOI · 核对赛事、题名和 3 组相同的样例输入输出
+luogu:P10647	loj:4236	NordicOI 2023 · Ice Cream Machines · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P10648	loj:4237	NordicOI 2023 · Island Alliances · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P10801	ojuz:CEOI24_battle	CEOI2024 · 海战 · 原卷 D1T1，双方第二组输出为同一组可无序排列的编号
+luogu:P11479	loj:4253	NordicOI 2017 · Subway · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P11480	loj:4254	NordicOI 2017 · Yule Lads · 核对赛事、题名和 3 组相同的样例输入输出
+luogu:P11482	loj:4241	NordicOI 2021 · Pearls · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P11483	loj:4242	NordicOI 2021 · The Elk · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P11484	loj:4243	NordicOI 2021 · Amazing Whispers · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P11503	loj:4250	NordicOI 2018 · Nordic Camping · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P11504	loj:4251	NordicOI 2018 · French Fries · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P11505	loj:4252	NordicOI 2018 · Mysterious Array · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P11591	loj:4232	NordicOI 2024 · Anime Shops · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P11592	loj:4233	NordicOI 2024 · Chair Game · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P11593	loj:4234	NordicOI 2024 · Thin Ice · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P11651	loj:5720	COCI 2024/2025 #4 · Xor · 核对赛事、题名和 3 组相同的样例输入输出
+luogu:P11705	loj:4288	KTSC 2020 R1 · 字符串查找 · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P11706	loj:4289	KTSC 2020 R1 · 穿越 · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P11707	loj:4290	KTSC 2020 R1 · 捷径 · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P11708	loj:4291	KTSC 2020 R1 · 涂色 · 核对赛事、题名和 4 组相同的样例输入输出
+luogu:P11709	loj:4292	KTSC 2020 R2 · 魔法转盘 · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P11710	loj:4293	KTSC 2020 R2 · 一二三 · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P11711	loj:4295	KTSC 2020 R2 · 列车的移动 · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P11712	loj:4294	KTSC 2020 R2 · 冰战 · 核对赛事、题名和 5 组相同的样例输入输出
+luogu:P12582	loj:4738	KTSC 2019 R1 · 树 · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12584	loj:4740	KTSC 2019 R1 · 产油国 · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12585	loj:4741	KTSC 2019 R1 · 广播站 · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P12586	loj:4742	KTSC 2019 R2 · 嫩芽 · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P12587	loj:4743	KTSC 2019 R2 · 外星仙人掌 · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12588	loj:4744	KTSC 2019 R2 · 多边形 · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P12589	loj:4745	KTSC 2019 R2 · 大平原 · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P12736	poi:23/swi	POI2016 R2 · 圣诞灯链 Christmas chain · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P12737	poi:23/dro	POI2016 R2 · 可变方向道路 Vari-directional Streets · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12738	poi:23/zaj	POI2016 R2 · 口吃 Stutter · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12739	poi:23/ark	POI2016 R2 · 快打砖块 Arkanoid · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12740	poi:23/wca	POI2016 R2 · 不是 Nim 游戏 Not Nim · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12741	poi:23/row	POI2016 R3 · 等价程序 Equivalent programs · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P12742	poi:23/pos	POI2016 R3 · 信使 Messenger · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12743	poi:23/pra	POI2016 R3 · 勤奋的约翰尼 Diligent Johny · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12744	poi:23/zyw	POI2016 R3 · 树篱 Hedge · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12745	poi:23/klu	POI2016 R3 · 俱乐部成员 Club members · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12746	poi:23/nie	POI2016 R3 · 非凡旅行 Amusing journeys · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P12748	poi:24/zaw	POI2017 R2 · 体育比赛 Sports competition · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P12749	poi:24/str	POI2017 R2 · 罢工 Strikes · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12750	poi:24/sum	POI2017 R2 · 数字之和 Sum of digits · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12751	poi:24/kon	POI2017 R2 · 集装箱 Shipping containers · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12752	poi:24/zam	POI2017 R2 · 城堡 Castle · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12753	poi:24/piz	POI2017 R3 · 披萨配送员 Pizza delivery · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12754	poi:24/mid	POI2017 R3 · 米达斯 Midas · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12755	poi:24/oce	POI2017 R3 · 评分 Grades · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12756	poi:24/zap	POI2017 R3 · 烤三明治 Panini · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12758	poi:24/roz	POI2017 R3 · 奇偶路口 Crossroads of parity · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12759	poi:25/prz	POI2018 R2 · 转账 Transfers · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12760	poi:25/dro	POI2018 R2 · 自行车道 Bike paths · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12761	poi:25/kon	POI2018 R2 · 列车员 Conductor · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12762	poi:25/tel	POI2018 R2 · 电信中继站 Transceivers · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12763	poi:25/tom	POI2018 R2 · 诗集 Book of poetry · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12764	poi:25/dwa	POI2018 R3 · 两个棋子 Two stones · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12765	poi:25/trz	POI2018 R3 · 三座塔 2 Three towers 2 · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P12766	poi:25/kom	POI2018 R3 · 完备数 Complete numbers · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12767	poi:25/ogr	POI2018 R3 · 围栏 Fence · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12768	poi:25/tur	POI2018 R3 · 三人编程锦标赛 Triinformathlon · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12769	poi:25/ddl	POI2018 R3 · 两根长棒 Two long candy sticks · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12770	poi:25/tak	POI2018 R3 · 出租车 Taxis · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P12771	poi:25/wie	POI2018 R3 · 多项式 Polynomial · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P13345	ojuz:EGOI25_imo	EGOI2025 · IMO · 核对赛事、题名和 4 组相同的样例输入输出
+luogu:P14055	poi:22/tab	POI2015 R3 · 路标 Direction signs · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P14534	ojuz:RMI18_w	RMI 2018 · W · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P14995	loj:4244	NordicOI 2020 · Apple Delivery · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P14996	loj:4245	NordicOI 2020 · Bricks · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P14997	loj:4246	NordicOI 2020 · Christmas Gifts · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P14999	loj:4248	NordicOI 2019 · Thieves and Prisons · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P15000	loj:4249	NordicOI 2019 · Graph Ordering · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P15451	loj:5601	JOI 2026 Semifinal · 座位 3 · 核对赛事、题名和 3 组相同的样例输入输出
+luogu:P15452	loj:5602	JOI 2026 Semifinal · 宝石商 · 核对赛事、题名和 3 组相同的样例输入输出
+luogu:P15453	loj:5603	JOI 2026 Semifinal · 衣服 · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P15456	loj:5606	JOI 2026 Semifinal · 奇妙的机器 · 核对赛事、题名和 2 组相同的样例输入输出
+luogu:P17164	ojuz:CEOI26_dfs	CEOI2026 · DFS · 核对赛事、题名和 1 组相同的样例输入输出
+luogu:P17168	ojuz:CEOI26_vim	CEOI2026 · Vim · 核对赛事、题名和 1 组相同的样例输入输出
+tioj:1956	ioi:2016/molecules	IOI 2016 · molecules · 题页链接至 IOI 2016 官方 problem1.pdf
+tioj:1957	ioi:2016/railroad	IOI 2016 · railroad · 题页链接至 IOI 2016 官方 problem2.pdf
+tioj:1958	ioi:2016/shortcut	IOI 2016 · shortcut · 题页链接至 IOI 2016 官方 problem3.pdf
+tioj:1959	ioi:2016/paint	IOI 2016 · Paint · 题页链接至 IOI 2016 官方 problem4.pdf
+tioj:1960	ioi:2016/messy	IOI 2016 · Messy · 题页链接至 IOI 2016 官方 problem5.pdf
+tioj:1961	ioi:2016/aliens	IOI 2016 · aliens · 题页链接至 IOI 2016 官方 problem6.pdf
+uoj:36	luogu:P11713	清华集训 2014 · 玛里苟斯 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:37	luogu:P11714	清华集训 2014 · 主旋律 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:38	luogu:P4140	清华集训 2014 · 奇数国 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:39	luogu:P11715	清华集训 2014 · 简单回路 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:40	luogu:P11716	清华集训 2014 · 卡常数 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:41	luogu:P11717	清华集训 2014 · 矩阵变换 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:42	luogu:P5172	清华集训 2014 · Sum · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:43	luogu:P11718	清华集训 2014 · Router · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:44	luogu:P11719	清华集训 2014 · Breaking Bomber · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:45	luogu:P11720	清华集训 2014 · 虫逢 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:46	luogu:P11721	清华集训 2014 · 玄学 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:47	luogu:P5928	清华集训 2014 · 文学 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:88	luogu:P11728	集训队互测 2015 · Robot · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:89	luogu:P11729	集训队互测 2015 · Marketing network · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:90	luogu:P11730	集训队互测 2015 · Sone2 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:91	luogu:P11731	集训队互测 2015 · 最大异或和 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:93	luogu:P11733	集训队互测 2015 · 上帝之手 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:94	luogu:P11734	集训队互测 2015 · 胡策的统计 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:95	luogu:P11735	集训队互测 2015 · 胡策的数列 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:96	luogu:P11736	集训队互测 2015 · 胡策的小树 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:97	luogu:P11737	集训队互测 2015 · 最优决策 · 核对赛事、题名和 3 组相同的样例输入输出
+uoj:98	luogu:P11738	集训队互测 2015 · 未来程序·改 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:99	luogu:P11739	集训队互测 2015 · 普罗达科特 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:101	luogu:P11740	集训队互测 2015 · ydc 的字符串 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:156	bzoj:5112	清华集训2015 · 恐怖的奴隶主 · BZOJ 存档直接链接 UOJ 156
+uoj:158	bzoj:5113	清华集训2015 · 静态仙人掌 · BZOJ 存档直接链接 UOJ 158
+uoj:159	bzoj:5114	清华集训2015 · 多边形下海 · BZOJ 存档直接链接 UOJ 159
+uoj:161	bzoj:5115	清华集训2015 · 园子里 · BZOJ 存档直接链接 UOJ 161
+uoj:162	bzoj:5116	清华集训2015 · 灯泡测试 · BZOJ 存档直接链接 UOJ 162
+uoj:164	bzoj:5117	清华集训2015 · V · BZOJ 存档直接链接 UOJ 164
+uoj:190	luogu:P5246	集训队互测 2016 · 消失的源代码 · 同届题目说明的主体内容一致，核对原任务与译题
+uoj:266	luogu:P6665	清华集训 2016 · Alice 和 Bob 又在玩游戏 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:268	luogu:P6666	清华集训 2016 · 数据交互 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:269	luogu:P6667	清华集训 2016 · 如何优雅地求和 · 同届题目说明的主体内容一致，核对原任务与译题
+uoj:271	luogu:P6668	清华集训 2016 · 连通子树 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:272	luogu:P6673	清华集训 2016 · 石家庄的工人阶级队伍比较坚强 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:273	luogu:P6672	清华集训 2016 · 你的生命已如风中残烛 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:274	luogu:P6664	清华集训 2016 · 温暖会指引我们前行 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:275	luogu:P6669	清华集训 2016 · 组合数问题 · 核对赛事、题名和 3 组相同的样例输入输出
+uoj:276	luogu:P6670	清华集训 2016 · 汽水 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:277	luogu:P6671	清华集训 2016 · 定向越野 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:335	luogu:P4002	清华集训 2017 · 生成树计数 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:336	luogu:P4003	清华集训 2017 · 无限之环 · 核对赛事、题名和 3 组相同的样例输入输出
+uoj:337	luogu:P4004	清华集训 2017 · Hello world! · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:338	luogu:P4005	清华集训 2017 · 小 Y 和地铁 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:339	luogu:P4006	清华集训 2017 · 小 Y 和二叉树 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:340	luogu:P4007	清华集训 2017 · 小 Y 和恐怖的奴隶主 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:341	luogu:P4224	清华集训 2017 · 简单数据结构 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:342	luogu:P4225	清华集训 2017 · 福若格斯 · 核对赛事、题名和 3 组相同的样例输入输出
+uoj:343	luogu:P4226	清华集训 2017 · 避难所 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:344	luogu:P4227	清华集训 2017 · 我的生命已如风中残烛 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:345	luogu:P4228	清华集训 2017 · 榕树之心 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:346	luogu:P4229	清华集训 2017 · 某位歌姬的故事 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:709	luogu:P8984	北大集训 2021 · 末日魔法少女计划 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:710	luogu:P8985	北大集训 2021 · 魔塔 OL · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:711	luogu:P8986	北大集训 2021 · 基因编辑 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:712	luogu:P8987	北大集训 2021 · 简单数据结构 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:713	luogu:P8988	北大集训 2021 · Datalab · 同届题目说明的主体内容一致，核对原任务与译题
+uoj:714	luogu:P8989	北大集训 2021 · 随机游走 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:715	luogu:P8990	北大集训 2021 · 小明的树 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:716	luogu:P8991	北大集训 2021 · 出题高手 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:717	luogu:P8992	北大集训 2021 · 扑克比大小 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:718	luogu:P8993	北大集训 2021 · 算术 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:719	luogu:P8994	北大集训 2021 · 经典游戏 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:720	luogu:P8995	北大集训 2021 · 随机数据 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:740	luogu:P8329	ZJOI2022 · 树 · 省选第一试第一题，核对树的生成规则和共同样例
+uoj:910	luogu:P8259	CTS2022 · 回 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:913	luogu:P8262	CTS2022 · 隆 · 同届题目说明的主体内容一致，核对原任务与译题
+uoj:925	luogu:P11420	清华集训 2024 · 乘积的期望 · 核对赛事、题名和 3 组相同的样例输入输出
+uoj:926	luogu:P11421	清华集训 2024 · 最大匹配 2 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:927	luogu:P11422	清华集训 2024 · 平原 · 同届题目说明的主体内容一致，核对原任务与译题
+uoj:928	luogu:P11423	清华集训 2024 · 阿尔塔尔 2 · 同届题目说明的主体内容一致，核对原任务与译题
+uoj:929	luogu:P11424	清华集训 2024 · 颠倒歌 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:930	luogu:P11425	清华集训 2024 · 路南柯 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:931	luogu:P11426	清华集训 2024 · 比赛 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:932	luogu:P11427	清华集训 2024 · 绝顶之战 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:933	luogu:P11428	清华集训 2024 · 前往何方 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:1018	luogu:P14250	集训队互测 2025 · 携春同行 · 对应 haru 交互题接口、直径定义和各档评分参数
+uoj:1019	luogu:P14251	集训队互测 2025 · Everlasting Friends? · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:1020	luogu:P14252	集训队互测 2025 · 集你太美 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:1021	luogu:P14354	集训队互测 2025 · 怦然心动 · 核对交互函数、服装选择规则与各子任务限制
+uoj:1022	luogu:P14355	集训队互测 2025 · 封印 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:1023	luogu:P14356	集训队互测 2025 · 第二基地 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:1024	luogu:P14471	集训队互测 2025 · 火花 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:1025	luogu:P14472	集训队互测 2025 · Misaka Network · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:1026	luogu:P14473	集训队互测 2025 · 少年汹涌 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:1028	luogu:P14652	集训队互测 2025 · 这里是，终末停滞委员会。 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:1029	luogu:P14653	集训队互测 2025 · 你的互相追逐的头 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:1038	luogu:P14925	北大集训 2025 · 异形工厂 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:1039	luogu:P14926	北大集训 2025 · 字符串问题 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:1040	luogu:P14927	北大集训 2025 · 三选二 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:1041	luogu:P14928	北大集训 2025 · 深红 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:1042	luogu:P14929	北大集训 2025 · 小丑大师的荣耀 · 核对赛事、题名和 2 组相同的样例输入输出
+uoj:1043	luogu:P14930	北大集训 2025 · 奇迹 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:1044	luogu:P14931	北大集训 2025 · 无题 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:1045	luogu:P14932	北大集训 2025 · 复读机 · 核对赛事、题名和 1 组相同的样例输入输出
+uoj:1046	luogu:P14933	北大集训 2025 · 解开尘封的序列 · 核对赛事、题名和 1 组相同的样例输入输出
+wzoi:1699	luogu:P3246	HNOI 2016 D2T1 · 序列 · 湖南省选第二天第一题，序列原版，另有多种加强版

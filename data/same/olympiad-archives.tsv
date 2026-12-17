@@ -1,0 +1,42 @@
+handle	same_as	basis
+bzoj:1149	dmoj:apio07p1	CTSC / APIO 2007 · 风铃 · 最少交换数与无解输出一致，核对样例。
+bzoj:1706	poj:3613	USACO 2007 年 11 月 Cow Relays · 恰好经过指定条数的路径、编号范围及总费用，核对样例。
+bzoj:2346	dmoj:btoi11p3	BalticOI 2011 Lamp · 单个电路板和最少旋转数，边长五百以内，核对样例。
+bzoj:3041	ch:2912	Flood-it! · 从左上角开始的连通块染色，多组输入、边长至多八、零结束，核对样例。
+bzoj:3133	ojuz:BOI13_ballmachine	BalticOI 2013 Ball Machine · 两种操作和输出，节点与操作数各十万，核对样例。
+bzoj:3135	ojuz:BOI13_pipes	BalticOI 2013 Pipes · 仅有唯一解时依次给出边权，否则输出零。存档将第二组输入并入输出块，核对样例。
+bzoj:3136	ojuz:BOI13_brunhilda	BalticOI 2013 Brunhilda · 多次询问、最少次数与无解时的 oo，核对样例。
+bzoj:3137	ojuz:BOI13_tracks	BalticOI 2013 Tracks · 兔子和狐狸留下的轨迹，求最少经过的动物数，核对样例。
+bzoj:3485	dmoj:btoi12p3	BalticOI 2012 Peaks · 二千以内的高程图、山顶与关键鞍部输出，核对样例。
+bzoj:3486	dmoj:btoi12p2	BalticOI 2012 Mobile · 基站数百万、高速公路长十亿，求最大最近距离，核对样例。
+bzoj:3915	ojuz:BOI14_demarcation	BalticOI 2014 Demarcation · 输出切割线两端坐标或 NO，核对样例。
+bzoj:3917	ojuz:BOI14_sequence	BalticOI 2014 Sequence · 最小起始整数，匹配给定十进制数位，核对样例。
+bzoj:3919	ojuz:BOI14_portals	BalticOI 2014 Portals · 网格传送，边长至多一千。存档把下一组输入放到首组答案下方，核对样例。
+bzoj:4119	ojuz:BOI15_bow	BalticOI 2015 Bowling · 保留局数、击球记录与总分条件，核对样例。
+bzoj:4120	ojuz:BOI15_edi	BalticOI 2015 Editor · 逐步编辑，对撤销操作也可撤销，核对样例。
+bzoj:4121	ojuz:BOI15_net	BalticOI 2015 Network · 树上增边，使删除任意原有边后仍可连通，核对样例。
+bzoj:4122	ojuz:BOI15_fil	BalticOI 2015 File Paths · 路径限制和每个文件的可行性输出，核对样例。
+bzoj:4123	ojuz:BOI15_hac	BalticOI 2015 Hacker · 环上两人最优选择后先手的得分，核对样例。
+bzoj:4124	ojuz:BOI15_tug	BalticOI 2015 Tug of War · 按力量差约束输出 YES 或 NO，核对样例。
+bzoj:4238	ojuz:JOI14_voltage	JOISC 2014 电压 · 电路维护规则和可选边数，核对样例。
+bzoj:4239	ojuz:JOI14_bus	JOISC 2014 巴士走读 · 按时到达的交通安排与出发时间，核对样例。
+bzoj:4240	ojuz:JOI14_growing	JOISC 2014 有趣的家庭菜园 · 相邻交换和最少次数，核对样例。
+bzoj:4243	ojuz:JOI14_friends	JOISC 2014 交朋友 · 加边规则与最多可得到的边数，核对样例。
+bzoj:4244	ojuz:JOI14_stamps	JOISC 2014 邮戳拉力赛 · 走访与盖章规则、最短完成时间，核对样例。
+bzoj:4247	ojuz:JOI14_straps	JOISC 2014 挂饰 · 连接数量限制和最大价值总和，核对样例。
+bzoj:4387	ojuz:JOI14_scarecrows	JOISC 2014 Scarecrows · 矩形计数和坐标范围，核对样例。
+bzoj:4658	ojuz:JOI13_koala	JOISC 2013 Koala · 拯救问题的对象改名，距离、容量和最大可救数量相符，核对样例。
+bzoj:5180	ojuz:BOI16_cities	BalticOI 2016 Cities · 重要城市、无向道路和最低连接费用，核对样例。
+bzoj:5182	ojuz:BOI16_bosses	BalticOI 2016 Bosses · 员工的偏好关系、最小薪水和、有解保证，核对样例。
+bzoj:5183	ojuz:BOI16_park	BalticOI 2016 Park · 访客半径、入口和按编号输出可达出口，核对样例。
+bzoj:5184	ojuz:BOI16_spiral	BalticOI 2016 Spiral · 螺旋方阵的矩形求和与坐标范围，核对样例。
+loj:2797	dmoj:cco15p6	CCO 2015 D2 T3 · 译题列出原名 Eggscavation 和比赛日，DMOJ 的 P6 是跨日连续编号。
+luogu:P4801	dmoj:cco15p1	CCO 2015 D1 T1 · 译题列出原名 Hungry Fox 和比赛日，DMOJ 的 P1 是跨日连续编号。
+luogu:P4802	dmoj:cco15p2	CCO 2015 D1 T2 · 译题列出原名 Artskjid 和比赛日，DMOJ 的 P2 是跨日连续编号。
+luogu:P4803	dmoj:cco15p3	CCO 2015 D1 T3 · 译题列出原名 Solar Flight 和比赛日，DMOJ 的 P3 是跨日连续编号。
+luogu:P5474	dmoj:cco15p4	CCO 2015 D2 T1 · 译题列出原名 Cars on Ice 和比赛日，DMOJ 的 P4 是跨日连续编号。
+luogu:P5475	dmoj:cco15p5	CCO 2015 D2 T2 · Timpanist · 译题标为 Tiampist，核对题位和首组样例，答案为 5.00。
+luogu:P6342	dmoj:cco17p1	CCO 2017 D1 T1 · 译题列出原名 Vera and Trail Building 和比赛日，DMOJ 的 P1 是跨日连续编号。
+luogu:P6343	dmoj:cco17p2	CCO 2017 D1 T2 · 译题列出原名 Cartesian Conquest 和比赛日，DMOJ 的 P2 是跨日连续编号。
+luogu:P6345	dmoj:cco17p4	CCO 2017 D2 T1 · Rainfall Storage · 译题标为 Rainfall Capture，核对题位和首组样例，答案为 0 1 2 3 4 5 6 8。
+luogu:P6346	dmoj:cco17p5	CCO 2017 D2 T2 · 译题列出原名 Professional Network 和比赛日，DMOJ 的 P5 是跨日连续编号。
