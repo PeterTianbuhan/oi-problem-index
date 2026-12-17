@@ -1,0 +1,216 @@
+handle	title	url
+ioi:1989/boxes1	Boxes: Subproblem 1	https://stats.ioinformatics.org/tasks/1989/boxes1
+ioi:1989/boxes2	Boxes: Subproblem 2	https://stats.ioinformatics.org/tasks/1989/boxes2
+ioi:1989/boxes3	Boxes: Subproblem 3	https://stats.ioinformatics.org/tasks/1989/boxes3
+ioi:1990/robots	Robots	https://stats.ioinformatics.org/tasks/1990/robots
+ioi:1990/schedule	Schedule	https://stats.ioinformatics.org/tasks/1990/schedule
+ioi:1991/s-terms	S-terms Problem	https://stats.ioinformatics.org/tasks/1991/s-terms
+ioi:1991/square	Square Problem	https://stats.ioinformatics.org/tasks/1991/square
+ioi:1992/islands	Islands in the Sea	https://stats.ioinformatics.org/tasks/1992/islands
+ioi:1992/mountain	Climbing a Mountain	https://stats.ioinformatics.org/tasks/1992/mountain
+ioi:1993/company	Company	https://stats.ioinformatics.org/tasks/1993/company
+ioi:1993/itin	Canadian Airlines	https://stats.ioinformatics.org/tasks/1993/itin
+ioi:1993/necklace	Necklace	https://stats.ioinformatics.org/tasks/1993/necklace
+ioi:1993/rectang	Rectangles	https://stats.ioinformatics.org/tasks/1993/rectang
+ioi:1994/buses	The Buses	https://stats.ioinformatics.org/tasks/1994/buses
+ioi:1994/castle	The Castle	https://stats.ioinformatics.org/tasks/1994/castle
+ioi:1994/circle	The Circle	https://stats.ioinformatics.org/tasks/1994/circle
+ioi:1994/clocks	The Clocks	https://stats.ioinformatics.org/tasks/1994/clocks
+ioi:1994/primes	The Primes	https://stats.ioinformatics.org/tasks/1994/primes
+ioi:1994/triangle	The Triangle	https://stats.ioinformatics.org/tasks/1994/triangle
+ioi:1995/letter	Letter Game	https://stats.ioinformatics.org/tasks/1995/letter
+ioi:1995/packing	Packing Rectangles	https://stats.ioinformatics.org/tasks/1995/packing
+ioi:1995/printing	Printing	https://stats.ioinformatics.org/tasks/1995/printing
+ioi:1995/race	Street Race	https://stats.ioinformatics.org/tasks/1995/race
+ioi:1995/shopping	Shopping Offers	https://stats.ioinformatics.org/tasks/1995/shopping
+ioi:1995/wires	Wires and Switches	https://stats.ioinformatics.org/tasks/1995/wires
+ioi:1996/game	A Game	https://stats.ioinformatics.org/tasks/1996/game
+ioi:1996/job	Job Processing	https://stats.ioinformatics.org/tasks/1996/job
+ioi:1996/magic	Magic Squares	https://stats.ioinformatics.org/tasks/1996/magic
+ioi:1996/network	Network of Schools	https://stats.ioinformatics.org/tasks/1996/network
+ioi:1996/prefix	Longest Prefix	https://stats.ioinformatics.org/tasks/1996/prefix
+ioi:1996/sorting	Sorting a Three-Valued Sequence	https://stats.ioinformatics.org/tasks/1996/sorting
+ioi:1997/font	Character Recognition	https://stats.ioinformatics.org/tasks/1997/font
+ioi:1997/hex	Game of Hex	https://stats.ioinformatics.org/tasks/1997/hex
+ioi:1997/maps	Map Labelling	https://stats.ioinformatics.org/tasks/1997/maps
+ioi:1997/mars	Mars Explorer	https://stats.ioinformatics.org/tasks/1997/mars
+ioi:1997/stacking	Stacking Containers	https://stats.ioinformatics.org/tasks/1997/stacking
+ioi:1997/toxic	Toxic iShongololo	https://stats.ioinformatics.org/tasks/1997/toxic
+ioi:1998/camelot	Camelot	https://stats.ioinformatics.org/tasks/1998/camelot
+ioi:1998/contact	Contact	https://stats.ioinformatics.org/tasks/1998/contact
+ioi:1998/party	Party Lamps	https://stats.ioinformatics.org/tasks/1998/party
+ioi:1998/picture	Picture	https://stats.ioinformatics.org/tasks/1998/picture
+ioi:1998/polygon	Polygon	https://stats.ioinformatics.org/tasks/1998/polygon
+ioi:1998/starry	Starry Night	https://stats.ioinformatics.org/tasks/1998/starry
+ioi:1999/codes	Hidden Codes	https://stats.ioinformatics.org/tasks/1999/codes
+ioi:1999/flat	Flatten	https://stats.ioinformatics.org/tasks/1999/flat
+ioi:1999/flower	Little Shop of Flowers	https://stats.ioinformatics.org/tasks/1999/flower
+ioi:1999/land	A Strip of Land	https://stats.ioinformatics.org/tasks/1999/land
+ioi:1999/lights	Traffic Lights	https://stats.ioinformatics.org/tasks/1999/lights
+ioi:1999/under	Underground City	https://stats.ioinformatics.org/tasks/1999/under
+ioi:2000/block	Building with Blocks	https://stats.ioinformatics.org/tasks/2000/block
+ioi:2000/car	Car Parking	https://stats.ioinformatics.org/tasks/2000/car
+ioi:2000/median	Median Strength	https://stats.ioinformatics.org/tasks/2000/median
+ioi:2000/palin	Palindrome	https://stats.ioinformatics.org/tasks/2000/palin
+ioi:2000/post	Post Office	https://stats.ioinformatics.org/tasks/2000/post
+ioi:2000/walls	Walls	https://stats.ioinformatics.org/tasks/2000/walls
+ioi:2001/depot	Depot	https://stats.ioinformatics.org/tasks/2001/depot
+ioi:2001/double	Double Crypt	https://stats.ioinformatics.org/tasks/2001/double
+ioi:2001/ioiwari	Ioiwari Game	https://stats.ioinformatics.org/tasks/2001/ioiwari
+ioi:2001/mobiles	Mobile Phones	https://stats.ioinformatics.org/tasks/2001/mobiles
+ioi:2001/score	Score	https://stats.ioinformatics.org/tasks/2001/score
+ioi:2001/twofive	Twofive	https://stats.ioinformatics.org/tasks/2001/twofive
+ioi:2002/batch	Batch Scheduling	https://stats.ioinformatics.org/tasks/2002/batch
+ioi:2002/bus	Bus Terminals	https://stats.ioinformatics.org/tasks/2002/bus
+ioi:2002/frog	The Troublesome Frog	https://stats.ioinformatics.org/tasks/2002/frog
+ioi:2002/rods	Two Rods	https://stats.ioinformatics.org/tasks/2002/rods
+ioi:2002/utopia	Utopia Divided	https://stats.ioinformatics.org/tasks/2002/utopia
+ioi:2002/xor	XOR	https://stats.ioinformatics.org/tasks/2002/xor
+ioi:2003/boundary	Seeing the Boundary	https://stats.ioinformatics.org/tasks/2003/boundary
+ioi:2003/code	Comparing Code	https://stats.ioinformatics.org/tasks/2003/code
+ioi:2003/guess	Guess Which Cow	https://stats.ioinformatics.org/tasks/2003/guess
+ioi:2003/maintain	Trail Maintenance	https://stats.ioinformatics.org/tasks/2003/maintain
+ioi:2003/reverse	Reverse	https://stats.ioinformatics.org/tasks/2003/reverse
+ioi:2003/robots	Amazing Robots	https://stats.ioinformatics.org/tasks/2003/robots
+ioi:2004/artemis	Artemis	https://stats.ioinformatics.org/tasks/2004/artemis
+ioi:2004/empodia	Empodia	https://stats.ioinformatics.org/tasks/2004/empodia
+ioi:2004/farmer	Farmer	https://stats.ioinformatics.org/tasks/2004/farmer
+ioi:2004/hermes	Hermes	https://stats.ioinformatics.org/tasks/2004/hermes
+ioi:2004/phidias	Phidias	https://stats.ioinformatics.org/tasks/2004/phidias
+ioi:2004/polygon	Polygon	https://stats.ioinformatics.org/tasks/2004/polygon
+ioi:2005/bir	Birthday	https://stats.ioinformatics.org/tasks/2005/bir
+ioi:2005/gar	Garden	https://stats.ioinformatics.org/tasks/2005/gar
+ioi:2005/mea	Mean Sequence	https://stats.ioinformatics.org/tasks/2005/mea
+ioi:2005/mou	Mountain	https://stats.ioinformatics.org/tasks/2005/mou
+ioi:2005/rec	Rectangle Game	https://stats.ioinformatics.org/tasks/2005/rec
+ioi:2005/riv	Rivers	https://stats.ioinformatics.org/tasks/2005/riv
+ioi:2006/blackbox	A Black Box Game	https://stats.ioinformatics.org/tasks/2006/blackbox
+ioi:2006/forbidden	Forbidden Subgraph	https://stats.ioinformatics.org/tasks/2006/forbidden
+ioi:2006/mexico	The Valley of Mexico	https://stats.ioinformatics.org/tasks/2006/mexico
+ioi:2006/points	Joining Points	https://stats.ioinformatics.org/tasks/2006/points
+ioi:2006/pyramid	Pyramid	https://stats.ioinformatics.org/tasks/2006/pyramid
+ioi:2006/writing	Deciphering the Mayan Writing	https://stats.ioinformatics.org/tasks/2006/writing
+ioi:2007/aliens	Aliens	https://stats.ioinformatics.org/tasks/2007/aliens
+ioi:2007/flood	Flood	https://stats.ioinformatics.org/tasks/2007/flood
+ioi:2007/miners	Miners	https://stats.ioinformatics.org/tasks/2007/miners
+ioi:2007/pairs	Pairs	https://stats.ioinformatics.org/tasks/2007/pairs
+ioi:2007/sails	Sails	https://stats.ioinformatics.org/tasks/2007/sails
+ioi:2007/training	Training	https://stats.ioinformatics.org/tasks/2007/training
+ioi:2008/fsh	Fish	https://stats.ioinformatics.org/tasks/2008/fsh
+ioi:2008/isl	Islands	https://stats.ioinformatics.org/tasks/2008/isl
+ioi:2008/lin	Linear Garden	https://stats.ioinformatics.org/tasks/2008/lin
+ioi:2008/pbs	Pyramid Base	https://stats.ioinformatics.org/tasks/2008/pbs
+ioi:2008/tel	Teleporters	https://stats.ioinformatics.org/tasks/2008/tel
+ioi:2008/typ	Type Printer	https://stats.ioinformatics.org/tasks/2008/typ
+ioi:2009/archery	Archery	https://stats.ioinformatics.org/tasks/2009/archery
+ioi:2009/garage	Garage	https://stats.ioinformatics.org/tasks/2009/garage
+ioi:2009/hiring	Hiring	https://stats.ioinformatics.org/tasks/2009/hiring
+ioi:2009/mecho	Mecho	https://stats.ioinformatics.org/tasks/2009/mecho
+ioi:2009/poi	Poi	https://stats.ioinformatics.org/tasks/2009/poi
+ioi:2009/raisins	Raisins	https://stats.ioinformatics.org/tasks/2009/raisins
+ioi:2009/regions	Regions	https://stats.ioinformatics.org/tasks/2009/regions
+ioi:2009/salesman	Salesman	https://stats.ioinformatics.org/tasks/2009/salesman
+ioi:2010/cluedo	Cluedo	https://stats.ioinformatics.org/tasks/2010/cluedo
+ioi:2010/hottercolder	Hotter Colder	https://stats.ioinformatics.org/tasks/2010/hottercolder
+ioi:2010/language	Languages	https://stats.ioinformatics.org/tasks/2010/language
+ioi:2010/maze	Maze	https://stats.ioinformatics.org/tasks/2010/maze
+ioi:2010/memory	Memory	https://stats.ioinformatics.org/tasks/2010/memory
+ioi:2010/quality	Quality of Living	https://stats.ioinformatics.org/tasks/2010/quality
+ioi:2010/saveit	Saveit	https://stats.ioinformatics.org/tasks/2010/saveit
+ioi:2010/traffic	Traffic Congestion	https://stats.ioinformatics.org/tasks/2010/traffic
+ioi:2011/crocodile	Crocodile	https://stats.ioinformatics.org/tasks/2011/crocodile
+ioi:2011/elephants	Elephants	https://stats.ioinformatics.org/tasks/2011/elephants
+ioi:2011/garden	Tropical Garden	https://stats.ioinformatics.org/tasks/2011/garden
+ioi:2011/parrots	Parrots	https://stats.ioinformatics.org/tasks/2011/parrots
+ioi:2011/race	Race	https://stats.ioinformatics.org/tasks/2011/race
+ioi:2011/ricehub	Ricehub	https://stats.ioinformatics.org/tasks/2011/ricehub
+ioi:2012/city	Ideal City	https://stats.ioinformatics.org/tasks/2012/city
+ioi:2012/odometer	Pebbling Odometer	https://stats.ioinformatics.org/tasks/2012/odometer
+ioi:2012/rings	Parachute Rings	https://stats.ioinformatics.org/tasks/2012/rings
+ioi:2012/scrivener	Crayfish Scrivener	https://stats.ioinformatics.org/tasks/2012/scrivener
+ioi:2012/supper	Last Supper	https://stats.ioinformatics.org/tasks/2012/supper
+ioi:2012/tournament	Jousting Tournament	https://stats.ioinformatics.org/tasks/2012/tournament
+ioi:2013/artclass	Art Class	https://stats.ioinformatics.org/tasks/2013/artclass
+ioi:2013/cave	Cave	https://stats.ioinformatics.org/tasks/2013/cave
+ioi:2013/dreaming	Dreaming	https://stats.ioinformatics.org/tasks/2013/dreaming
+ioi:2013/game	Game	https://stats.ioinformatics.org/tasks/2013/game
+ioi:2013/robots	Robots	https://stats.ioinformatics.org/tasks/2013/robots
+ioi:2013/wombats	Wombats	https://stats.ioinformatics.org/tasks/2013/wombats
+ioi:2014/friend	Friend	https://stats.ioinformatics.org/tasks/2014/friend
+ioi:2014/game	Game	https://stats.ioinformatics.org/tasks/2014/game
+ioi:2014/gondola	Gondola	https://stats.ioinformatics.org/tasks/2014/gondola
+ioi:2014/holiday	Holiday	https://stats.ioinformatics.org/tasks/2014/holiday
+ioi:2014/rail	Rail	https://stats.ioinformatics.org/tasks/2014/rail
+ioi:2014/wall	Wall	https://stats.ioinformatics.org/tasks/2014/wall
+ioi:2015/boxes	Boxes with Souvenirs	https://stats.ioinformatics.org/tasks/2015/boxes
+ioi:2015/horses	Horses	https://stats.ioinformatics.org/tasks/2015/horses
+ioi:2015/scales	Scales	https://stats.ioinformatics.org/tasks/2015/scales
+ioi:2015/sorting	Sorting	https://stats.ioinformatics.org/tasks/2015/sorting
+ioi:2015/teams	Teams	https://stats.ioinformatics.org/tasks/2015/teams
+ioi:2015/towns	Towns	https://stats.ioinformatics.org/tasks/2015/towns
+ioi:2016/aliens	Aliens	https://stats.ioinformatics.org/tasks/2016/aliens
+ioi:2016/messy	Unscrambling a Messy Bug	https://stats.ioinformatics.org/tasks/2016/messy
+ioi:2016/molecules	Detecting Molecules	https://stats.ioinformatics.org/tasks/2016/molecules
+ioi:2016/paint	Paint by Number	https://stats.ioinformatics.org/tasks/2016/paint
+ioi:2016/railroad	Roller Coaster Railroad	https://stats.ioinformatics.org/tasks/2016/railroad
+ioi:2016/shortcut	Shortcut	https://stats.ioinformatics.org/tasks/2016/shortcut
+ioi:2017/books	Ancient Books	https://stats.ioinformatics.org/tasks/2017/books
+ioi:2017/nowruz	Nowruz	https://stats.ioinformatics.org/tasks/2017/nowruz
+ioi:2017/prize	The Big Prize	https://stats.ioinformatics.org/tasks/2017/prize
+ioi:2017/simurgh	Simurgh	https://stats.ioinformatics.org/tasks/2017/simurgh
+ioi:2017/train	Toy Train	https://stats.ioinformatics.org/tasks/2017/train
+ioi:2017/wiring	Wiring	https://stats.ioinformatics.org/tasks/2017/wiring
+ioi:2018/combo	Combo	https://stats.ioinformatics.org/tasks/2018/combo
+ioi:2018/doll	Mechanical Doll	https://stats.ioinformatics.org/tasks/2018/doll
+ioi:2018/highway	Highway Tolls	https://stats.ioinformatics.org/tasks/2018/highway
+ioi:2018/meetings	Meetings	https://stats.ioinformatics.org/tasks/2018/meetings
+ioi:2018/seats	Seats	https://stats.ioinformatics.org/tasks/2018/seats
+ioi:2018/werewolf	Werewolf	https://stats.ioinformatics.org/tasks/2018/werewolf
+ioi:2019/line	Broken Line	https://stats.ioinformatics.org/tasks/2019/line
+ioi:2019/rect	Rectangles	https://stats.ioinformatics.org/tasks/2019/rect
+ioi:2019/shoes	Arranging Shoes	https://stats.ioinformatics.org/tasks/2019/shoes
+ioi:2019/split	Split the Attractions	https://stats.ioinformatics.org/tasks/2019/split
+ioi:2019/vision	Vision Program	https://stats.ioinformatics.org/tasks/2019/vision
+ioi:2019/walk	Sky Walking	https://stats.ioinformatics.org/tasks/2019/walk
+ioi:2020/biscuits	Packing Biscuits	https://stats.ioinformatics.org/tasks/2020/biscuits
+ioi:2020/mushrooms	Counting Mushrooms	https://stats.ioinformatics.org/tasks/2020/mushrooms
+ioi:2020/plants	Comparing Plants	https://stats.ioinformatics.org/tasks/2020/plants
+ioi:2020/stations	Stations	https://stats.ioinformatics.org/tasks/2020/stations
+ioi:2020/supertrees	Connecting Supertrees	https://stats.ioinformatics.org/tasks/2020/supertrees
+ioi:2020/tickets	Carnival Tickets	https://stats.ioinformatics.org/tasks/2020/tickets
+ioi:2021/candies	Distributing Candies	https://stats.ioinformatics.org/tasks/2021/candies
+ioi:2021/dna	Mutating DNA	https://stats.ioinformatics.org/tasks/2021/dna
+ioi:2021/dungeons	Dungeons Game	https://stats.ioinformatics.org/tasks/2021/dungeons
+ioi:2021/keys	Keys	https://stats.ioinformatics.org/tasks/2021/keys
+ioi:2021/parks	Fountain Parks	https://stats.ioinformatics.org/tasks/2021/parks
+ioi:2021/registers	Bit Shift Registers	https://stats.ioinformatics.org/tasks/2021/registers
+ioi:2022/circuit	Digital Circuit	https://stats.ioinformatics.org/tasks/2022/circuit
+ioi:2022/fish	Catfish Farm	https://stats.ioinformatics.org/tasks/2022/fish
+ioi:2022/insects	Rarest Insects	https://stats.ioinformatics.org/tasks/2022/insects
+ioi:2022/islands	Thousands Islands	https://stats.ioinformatics.org/tasks/2022/islands
+ioi:2022/prison	Prisoner Challenge	https://stats.ioinformatics.org/tasks/2022/prison
+ioi:2022/towers	Radio Towers	https://stats.ioinformatics.org/tasks/2022/towers
+ioi:2023/beechtree	Beech Tree	https://stats.ioinformatics.org/tasks/2023/beechtree
+ioi:2023/closing	Closing Time	https://stats.ioinformatics.org/tasks/2023/closing
+ioi:2023/longesttrip	Longest Trip	https://stats.ioinformatics.org/tasks/2023/longesttrip
+ioi:2023/overtaking	Overtaking	https://stats.ioinformatics.org/tasks/2023/overtaking
+ioi:2023/robot	Robot Contest	https://stats.ioinformatics.org/tasks/2023/robot
+ioi:2023/soccer	Soccer Stadium	https://stats.ioinformatics.org/tasks/2023/soccer
+ioi:2024/hieroglyphs	Hieroglyphs	https://stats.ioinformatics.org/tasks/2024/hieroglyphs
+ioi:2024/message	Message	https://stats.ioinformatics.org/tasks/2024/message
+ioi:2024/mosaic	Mosaic	https://stats.ioinformatics.org/tasks/2024/mosaic
+ioi:2024/nile	Nile	https://stats.ioinformatics.org/tasks/2024/nile
+ioi:2024/sphinx	Sphinx's Riddle	https://stats.ioinformatics.org/tasks/2024/sphinx
+ioi:2024/tree	Tree	https://stats.ioinformatics.org/tasks/2024/tree
+ioi:2025/festival	Festival	https://stats.ioinformatics.org/tasks/2025/festival
+ioi:2025/migrations	Migrations	https://stats.ioinformatics.org/tasks/2025/migrations
+ioi:2025/obstacles	Obstacles for a Llama	https://stats.ioinformatics.org/tasks/2025/obstacles
+ioi:2025/souvenirs	Souvenirs	https://stats.ioinformatics.org/tasks/2025/souvenirs
+ioi:2025/triples	Triple Peaks	https://stats.ioinformatics.org/tasks/2025/triples
+ioi:2025/worldmap	World Map	https://stats.ioinformatics.org/tasks/2025/worldmap
+ioi:2026/ballmachine	Ball Machine	https://stats.ioinformatics.org/tasks/2026/ballmachine
+ioi:2026/classroom	Classroom Game	https://stats.ioinformatics.org/tasks/2026/classroom
+ioi:2026/magiccity	Magic City	https://stats.ioinformatics.org/tasks/2026/magiccity
+ioi:2026/monuments	Monuments	https://stats.ioinformatics.org/tasks/2026/monuments
+ioi:2026/partition	Partition	https://stats.ioinformatics.org/tasks/2026/partition
+ioi:2026/tiling	Tiling Game	https://stats.ioinformatics.org/tasks/2026/tiling

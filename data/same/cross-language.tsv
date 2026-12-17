@@ -1,0 +1,80 @@
+handle	same_as	basis
+coci:2020-2021/r6/alias	ojuz:COCI21_alias	COCI 2020/2021 #6 2 · COCI '20 Contest 6 #2 Alias
+coci:2020-2021/r6/bold	ojuz:COCI21_bold	COCI 2020/2021 #6 1 · COCI '20 Contest 6 #1 Bold
+loj:2335	ojuz:JOI17_soccer	JOI 2017 Final 4 · Soccer
+loj:2336	ojuz:JOI17_rope	JOI 2017 Final 5 · Rope
+loj:2343	ojuz:JOI16_ho_t2	JOI 2016 Final 2 · 스탬프 수집
+loj:2345	ojuz:JOI16_ho_t4	JOI 2016 Final 4 · 영역
+loj:2346	ojuz:JOI16_ho_t5	JOI 2016 Final 5 · 단층
+loj:2759	ojuz:JOI14_ho_t4	JOI 2014 Final 4 · 날다람쥐
+loj:3011	ojuz:JOI19_ho_t2	JOI 2019 Final 2 · Exhibition
+loj:3254	ojuz:JOI20_ho_t3	JOI 2020 Final 3 · JOI '19 Final P3 - Collecting Stamps 3
+loj:3256	ojuz:JOI20_ho_t5	JOI 2020 Final 5 · Fire
+loj:3317	ojuz:CCO20_day1problem1	CCO 2020 D1 1 · A Game with Grundy
+loj:3318	ojuz:CCO20_day1problem2	CCO 2020 D1 2 · Exercise Deadlines
+loj:3319	ojuz:CCO20_day1problem3	CCO 2020 D1 3 · Mountains and Valleys
+loj:3320	ojuz:CCO20_day2problem1	CCO 2020 D2 1 · Travelling Salesperson
+loj:3321	ojuz:CCO20_day2problem2	CCO 2020 D2 2 · Interval Collection
+loj:3322	ojuz:CCO20_day2problem3	CCO 2020 D2 3 · Shopping Plans
+loj:3467	ojuz:COCI21_sjeckanje	COCI 2020/2021 #5 5 · COCI '20 Contest 5 #5 Sjeckanje
+loj:3469	ojuz:JOI21_ho_t2	JOI 2021 Final 2 · Snowball
+loj:3484	ojuz:COCI21_anagramistica	COCI 2020/2021 #6 3 · COCI '20 Contest 6 #3 Anagramistica
+loj:3485	ojuz:COCI21_geometrija	COCI 2020/2021 #6 4 · COCI '20 Contest 6 #4 Geometrija
+loj:3486	ojuz:COCI21_index	COCI 2020/2021 #6 5 · COCI '20 Contest 6 #5 Index
+loj:3577	ojuz:CCO21_day1problem1	CCO 2021 D1 1 · Swap Swap Sort
+loj:3578	ojuz:CCO21_day1problem2	CCO 2021 D1 2 · Weird Numeral System
+loj:3579	ojuz:CCO21_day1problem3	CCO 2021 D1 3 · Through Another Maze Darkly
+loj:3580	ojuz:CCO21_day2problem1	CCO 2021 D2 1 · Travelling Merchant
+loj:3581	ojuz:CCO21_day2problem2	CCO 2021 D2 2 · Bread First Search
+loj:3582	ojuz:CCO21_day2problem3	CCO 2021 D2 3 · Loop Town
+loj:3662	ojuz:JOI22_ho_t1	JOI 2022 Final 1 · Intercastellar
+loj:3663	ojuz:JOI22_ho_t2	JOI 2022 Final 2 · Self Study
+loj:3664	ojuz:JOI22_ho_t3	JOI 2022 Final 3 · Let's Win the Election
+loj:3939	dmoj:coci22c4p5	COCI 2022/2023 #4 5 · COCI '22 Contest 4 #5 Vrsta
+loj:3942	ojuz:JOI23_ho_t3	JOI 2023 Final 3 · Maze
+loj:3943	ojuz:JOI23_ho_t4	JOI 2023 Final 4 · Cat Exercise
+loj:3968	ojuz:JOI23_passport	JOISC 2023 D1 3 · Passport
+loj:3972	ojuz:JOI23_chorus	JOISC 2023 D3 1 · Chorus
+loj:3973	ojuz:JOI23_cookies	JOISC 2023 D3 2 · Cookies
+loj:3974	ojuz:JOI23_tourism	JOISC 2023 D3 3 · Tourism
+loj:4089	ojuz:JOI24_ho_t1	JOI 2024 Final 1 · Room Temperature
+loj:4746	ojuz:eJOI24_manypairs	eJOI 2024 D1 1 · Many Pairs
+loj:4748	ojuz:eJOI24_orhei	eJOI 2024 D1 3 · Old Orhei
+loj:4749	ojuz:eJOI24_cfduels	eJOI 2024 D2 1 · CF Duels
+loj:4750	ojuz:eJOI24_sweets	eJOI 2024 · Sweets · 糖果
+loj:4773	ojuz:JOI25_ho_t1	JOI 2025 Final 1 · Grid Coloring
+loj:4775	ojuz:JOI25_ho_t3	JOI 2025 Final 3 · Mi Teleférico
+loj:4776	ojuz:JOI25_ho_t4	JOI 2025 Final 4 · Just Long Neckties 2
+loj:4777	ojuz:JOI25_ho_t5	JOI 2025 Final 5 · Post Office
+loj:4923	ojuz:BOI25_boi	BalticOI 2025 D1 1 · BOI Acronym
+loj:4924	ojuz:BOI25_tou	BalticOI 2025 D1 2 · Tour
+loj:4926	ojuz:BOI25_dev	BalticOI 2025 D2 1 · Developer
+loj:4927	ojuz:BOI25_exp	BalticOI 2025 D2 2 · Exponents
+loj:4928	ojuz:BOI25_gcd	BalticOI 2025 D2 3 · Gingerbread
+loj:5265	ojuz:NOI24_coin	NOISG 2024 Final 4 · Coin
+loj:5325	ojuz:EGOI25_currents	EGOI 2025 D2 2 · Currents
+loj:5326	ojuz:EGOI25_imo	EGOI 2025 D2 3 · IMO
+loj:5712	ojuz:BOI26_blocks	BalticOI 2026 D1 1 · Blocks
+loj:5713	ojuz:BOI26_island	BalticOI 2026 D1 2 · Island
+loj:5714	ojuz:BOI26_journey	BalticOI 2026 D1 3 · Tourist's Journey
+loj:5715	ojuz:BOI26_distances	BalticOI 2026 D2 1 · Distances
+loj:5717	ojuz:BOI26_sort	BalticOI 2026 D2 3 · Sort
+loj:5767	ojuz:CEOI26_birdwatchers	CEOI 2026 D1 1 · Birdwatchers
+loj:5768	ojuz:CEOI26_dfs	CEOI 2026 D1 2 · DFS
+loj:5775	ojuz:EGOI26_biscuits	EGOI 2026 D1 3 · Biscuits
+loj:5778	ojuz:EGOI26_cakes	EGOI 2026 D2 2 · Cakes
+luogu:P6116	ojuz:JOI19_ho_t3	JOI 2019 Final 3 · Growing Vegetable is Fun 3
+luogu:P6344	ojuz:CCO17_art	CCO 2017 D1 3 · Vera and Modern Art
+luogu:P6347	ojuz:CCO17_shifty	CCO 2017 D2 3 · Shifty Grid
+luogu:P10804	ojuz:CEOI24_toy	CEOI 2024 D2 1 · Toy
+luogu:P10805	ojuz:CEOI24_stations	CEOI 2024 D2 2 · Petrol stations
+luogu:P10806	ojuz:CEOI24_sprinklers	CEOI 2024 D2 3 · Sprinklers
+luogu:P11792	ojuz:JOI17_joioi	JOI 2017 Final 3 · The Kingdom of JOIOI
+luogu:P11793	ojuz:JOI16_ho_t1	JOI 2016 Final 1 · 오렌지 출하
+luogu:P11795	ojuz:JOI16_ho_t3	JOI 2016 Final 3 · 철도 요금
+luogu:P15811	ojuz:JOI14_ho_t1	JOI 2014 Final 1 · JOI 문장
+luogu:P15812	ojuz:JOI14_ho_t2	JOI 2014 Final 2 · 만두
+luogu:P15813	ojuz:JOI14_ho_t3	JOI 2014 Final 3 · 도넛
+luogu:P15815	ojuz:JOI14_ho_t5	JOI 2014 Final 5 · 절취선
+uoj:846	ojuz:JOI23_currencies	JOISC 2023 D1 1 · Two Currencies
+uoj:847	ojuz:JOI23_festival2	JOISC 2023 D1 2 · Festivals in JOI Kingdom 2

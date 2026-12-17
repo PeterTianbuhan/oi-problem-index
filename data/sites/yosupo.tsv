@@ -1,0 +1,257 @@
+handle	title	url
+yosupo:addition_of_big_integers	Addition of Big Integers	https://judge.yosupo.jp/problem/addition_of_big_integers
+yosupo:addition_of_hex_big_integers	Addition of Hex Big Integers	https://judge.yosupo.jp/problem/addition_of_hex_big_integers
+yosupo:adjugate_matrix	Adjugate Matrix	https://judge.yosupo.jp/problem/adjugate_matrix
+yosupo:aho_corasick	Aho Corasick	https://judge.yosupo.jp/problem/aho_corasick
+yosupo:all_furthest_neighbors	All Furthest Neighbors of a Convex Polygon	https://judge.yosupo.jp/problem/all_furthest_neighbors
+yosupo:aplusb	A + B	https://judge.yosupo.jp/problem/aplusb
+yosupo:area_of_union_of_rectangles	Area of Union of Rectangles	https://judge.yosupo.jp/problem/area_of_union_of_rectangles
+yosupo:assignment	Assignment Problem	https://judge.yosupo.jp/problem/assignment
+yosupo:associative_array	Associative Array	https://judge.yosupo.jp/problem/associative_array
+yosupo:bell_number	Bell Number	https://judge.yosupo.jp/problem/bell_number
+yosupo:bernoulli_number	Bernoulli Number	https://judge.yosupo.jp/problem/bernoulli_number
+yosupo:biconnected_components	Biconnected Components	https://judge.yosupo.jp/problem/biconnected_components
+yosupo:binomial_coefficient	Binomial Coefficient	https://judge.yosupo.jp/problem/binomial_coefficient
+yosupo:binomial_coefficient_prime_mod	Binomial Coefficient (Prime Mod)	https://judge.yosupo.jp/problem/binomial_coefficient_prime_mod
+yosupo:bipartite_edge_coloring	Edge Coloring of Bipartite Graph	https://judge.yosupo.jp/problem/bipartite_edge_coloring
+yosupo:bipartite_independent_set	Maximum Independent Set in a Bipartite Graph	https://judge.yosupo.jp/problem/bipartite_independent_set
+yosupo:bipartitematching	Matching on Bipartite Graph	https://judge.yosupo.jp/problem/bipartitematching
+yosupo:bitwise_and_convolution	Bitwise And Convolution	https://judge.yosupo.jp/problem/bitwise_and_convolution
+yosupo:bitwise_xor_convolution	Bitwise Xor Convolution	https://judge.yosupo.jp/problem/bitwise_xor_convolution
+yosupo:cartesian_tree	Cartesian Tree	https://judge.yosupo.jp/problem/cartesian_tree
+yosupo:characteristic_polynomial	Characteristic Polynomial	https://judge.yosupo.jp/problem/characteristic_polynomial
+yosupo:chordal_graph_recognition	Chordal Graph Recognition	https://judge.yosupo.jp/problem/chordal_graph_recognition
+yosupo:chromatic_number	Chromatic Number	https://judge.yosupo.jp/problem/chromatic_number
+yosupo:chromatic_polynomial	Chromatic Polynomial	https://judge.yosupo.jp/problem/chromatic_polynomial
+yosupo:closest_pair	Closest Pair of Points	https://judge.yosupo.jp/problem/closest_pair
+yosupo:common_interval_decomposition_tree	Common Interval Decomposition Tree	https://judge.yosupo.jp/problem/common_interval_decomposition_tree
+yosupo:composition_of_formal_power_series	Composition of Formal Power Series	https://judge.yosupo.jp/problem/composition_of_formal_power_series
+yosupo:composition_of_formal_power_series_large	Composition of Formal Power Series (Large)	https://judge.yosupo.jp/problem/composition_of_formal_power_series_large
+yosupo:compositional_inverse_of_formal_power_series	Compositional Inverse of Formal Power Series	https://judge.yosupo.jp/problem/compositional_inverse_of_formal_power_series
+yosupo:compositional_inverse_of_formal_power_series_large	Compositional Inverse of Formal Power Series (Large)	https://judge.yosupo.jp/problem/compositional_inverse_of_formal_power_series_large
+yosupo:connected_components_of_complement_graph	Connected Components of Complement Graph	https://judge.yosupo.jp/problem/connected_components_of_complement_graph
+yosupo:consecutive_terms_of_linear_recurrent_sequence	Consecutive Terms of Linear Recurrent Sequence	https://judge.yosupo.jp/problem/consecutive_terms_of_linear_recurrent_sequence
+yosupo:conversion_from_monomial_basis_to_newton_basis	Conversion from Monomial Basis to Newton Basis	https://judge.yosupo.jp/problem/conversion_from_monomial_basis_to_newton_basis
+yosupo:convex_layers	Convex Layers	https://judge.yosupo.jp/problem/convex_layers
+yosupo:convolution_F_2_64	Convolution ($\mathbb{F}_{2^{64}}$)	https://judge.yosupo.jp/problem/convolution_F_2_64
+yosupo:convolution_mod	Convolution	https://judge.yosupo.jp/problem/convolution_mod
+yosupo:convolution_mod_2_64	Convolution (Mod 2^64)	https://judge.yosupo.jp/problem/convolution_mod_2_64
+yosupo:convolution_mod_1000000007	Convolution (Mod 1,000,000,007)	https://judge.yosupo.jp/problem/convolution_mod_1000000007
+yosupo:convolution_mod_large	Convolution (Large)	https://judge.yosupo.jp/problem/convolution_mod_large
+yosupo:count_points_in_triangle	Count Points in Triangles	https://judge.yosupo.jp/problem/count_points_in_triangle
+yosupo:counting_c4	Counting $C _ 4$'s	https://judge.yosupo.jp/problem/counting_c4
+yosupo:counting_eulerian_circuits	Counting Eulerian Circuits	https://judge.yosupo.jp/problem/counting_eulerian_circuits
+yosupo:counting_primes	Counting Primes	https://judge.yosupo.jp/problem/counting_primes
+yosupo:counting_spanning_tree_directed	Counting Spanning Trees (Directed)	https://judge.yosupo.jp/problem/counting_spanning_tree_directed
+yosupo:counting_spanning_tree_undirected	Counting Spanning Trees (Undirected)	https://judge.yosupo.jp/problem/counting_spanning_tree_undirected
+yosupo:counting_squarefrees	Counting Square-free Integers	https://judge.yosupo.jp/problem/counting_squarefrees
+yosupo:cycle_detection	Cycle Detection (Directed)	https://judge.yosupo.jp/problem/cycle_detection
+yosupo:cycle_detection_undirected	Cycle Detection (Undirected)	https://judge.yosupo.jp/problem/cycle_detection_undirected
+yosupo:deque	Deque	https://judge.yosupo.jp/problem/deque
+yosupo:deque_operate_all_composite	Deque Operate All Composite	https://judge.yosupo.jp/problem/deque_operate_all_composite
+yosupo:directedmst	Directed MST	https://judge.yosupo.jp/problem/directedmst
+yosupo:dirichlet_convolution_and_prefix_sums	Dirichlet Convolution and Prefix Sums	https://judge.yosupo.jp/problem/dirichlet_convolution_and_prefix_sums
+yosupo:dirichlet_inverse_and_prefix_sums	Dirichlet Inverse and Prefix Sums	https://judge.yosupo.jp/problem/dirichlet_inverse_and_prefix_sums
+yosupo:discrete_logarithm_fixed_mod	Discrete Logarithm (Fixed Mod)	https://judge.yosupo.jp/problem/discrete_logarithm_fixed_mod
+yosupo:discrete_logarithm_mod	Discrete Logarithm	https://judge.yosupo.jp/problem/discrete_logarithm_mod
+yosupo:division_of_big_integers	Division of Big Integers	https://judge.yosupo.jp/problem/division_of_big_integers
+yosupo:division_of_hex_big_integers	Division of Hex Big Integers	https://judge.yosupo.jp/problem/division_of_hex_big_integers
+yosupo:division_of_polynomials	Division of Polynomials	https://judge.yosupo.jp/problem/division_of_polynomials
+yosupo:dominatortree	Dominator Tree	https://judge.yosupo.jp/problem/dominatortree
+yosupo:double_ended_priority_queue	Double-Ended Priority Queue	https://judge.yosupo.jp/problem/double_ended_priority_queue
+yosupo:dynamic_graph_vertex_add_component_sum	Dynamic Graph Vertex Add Component Sum	https://judge.yosupo.jp/problem/dynamic_graph_vertex_add_component_sum
+yosupo:dynamic_point_set_rectangle_affine_rectangle_sum	Dynamic Point Rectangle Affine Rectangle Sum	https://judge.yosupo.jp/problem/dynamic_point_set_rectangle_affine_rectangle_sum
+yosupo:dynamic_sequence_range_affine_range_sum	Dynamic Sequence Range Affine Range Sum	https://judge.yosupo.jp/problem/dynamic_sequence_range_affine_range_sum
+yosupo:dynamic_tree_subtree_add_subtree_sum	Dynamic Tree Subtree Add Subtree Sum	https://judge.yosupo.jp/problem/dynamic_tree_subtree_add_subtree_sum
+yosupo:dynamic_tree_vertex_add_path_sum	Dynamic Tree Vertex Add Path Sum	https://judge.yosupo.jp/problem/dynamic_tree_vertex_add_path_sum
+yosupo:dynamic_tree_vertex_add_subtree_sum	Dynamic Tree Vertex Add Subtree Sum	https://judge.yosupo.jp/problem/dynamic_tree_vertex_add_subtree_sum
+yosupo:dynamic_tree_vertex_set_path_composite	Dynamic Tree Vertex Set Path Composite	https://judge.yosupo.jp/problem/dynamic_tree_vertex_set_path_composite
+yosupo:eertree	Eertree	https://judge.yosupo.jp/problem/eertree
+yosupo:enumerate_cliques	Enumerate Cliques	https://judge.yosupo.jp/problem/enumerate_cliques
+yosupo:enumerate_palindromes	Enumerate Palindromes	https://judge.yosupo.jp/problem/enumerate_palindromes
+yosupo:enumerate_primes	Enumerate Primes	https://judge.yosupo.jp/problem/enumerate_primes
+yosupo:enumerate_quotients	Enumerate Quotients	https://judge.yosupo.jp/problem/enumerate_quotients
+yosupo:enumerate_triangles	Enumerate Triangles	https://judge.yosupo.jp/problem/enumerate_triangles
+yosupo:euclidean_mst	Euclidean MST	https://judge.yosupo.jp/problem/euclidean_mst
+yosupo:eulerian_trail_directed	Eulerian Trail (Directed)	https://judge.yosupo.jp/problem/eulerian_trail_directed
+yosupo:eulerian_trail_undirected	Eulerian Trail (Undirected)	https://judge.yosupo.jp/problem/eulerian_trail_undirected
+yosupo:exp_of_formal_power_series	Exp of Formal Power Series	https://judge.yosupo.jp/problem/exp_of_formal_power_series
+yosupo:exp_of_formal_power_series_sparse	Exp of Formal Power Series (Sparse)	https://judge.yosupo.jp/problem/exp_of_formal_power_series_sparse
+yosupo:exp_of_set_power_series	Exp of Set Power Series	https://judge.yosupo.jp/problem/exp_of_set_power_series
+yosupo:factorial	Factorial	https://judge.yosupo.jp/problem/factorial
+yosupo:factorization_of_polynomials	Factorization of Polynomial (Mod)	https://judge.yosupo.jp/problem/factorization_of_polynomials
+yosupo:factorize	Factorize	https://judge.yosupo.jp/problem/factorize
+yosupo:find_linear_recurrence	Find Linear Recurrence	https://judge.yosupo.jp/problem/find_linear_recurrence
+yosupo:frequency_table_of_tree_distance	Frequency Table of Tree Distance	https://judge.yosupo.jp/problem/frequency_table_of_tree_distance
+yosupo:furthest_pair	Furthest Pair of Points	https://judge.yosupo.jp/problem/furthest_pair
+yosupo:gcd_convolution	Gcd Convolution	https://judge.yosupo.jp/problem/gcd_convolution
+yosupo:gcd_of_gaussian_integers	Gcd of Gaussian Integers	https://judge.yosupo.jp/problem/gcd_of_gaussian_integers
+yosupo:general_matching	Matching on General Graph	https://judge.yosupo.jp/problem/general_matching
+yosupo:general_weighted_matching	General Weighted Matching	https://judge.yosupo.jp/problem/general_weighted_matching
+yosupo:global_minimum_cut_of_dynamic_star_augmented_graph	Global Minimum Cut of Dynamic Star Augmented Graph	https://judge.yosupo.jp/problem/global_minimum_cut_of_dynamic_star_augmented_graph
+yosupo:hafnian_of_matrix	Hafnian of Matrix	https://judge.yosupo.jp/problem/hafnian_of_matrix
+yosupo:incremental_minimum_spanning_forest	Incremental Minimum Spanning Forest	https://judge.yosupo.jp/problem/incremental_minimum_spanning_forest
+yosupo:incremental_scc	Strongly Connected Components (Incremental)	https://judge.yosupo.jp/problem/incremental_scc
+yosupo:intersection_of_f2_vector_spaces	Intersection of $\mathbb{F}_{2}$ vector spaces	https://judge.yosupo.jp/problem/intersection_of_f2_vector_spaces
+yosupo:inv_of_formal_power_series	Inv of Formal Power Series	https://judge.yosupo.jp/problem/inv_of_formal_power_series
+yosupo:inv_of_formal_power_series_2d	Inv of Bivariate Formal Power Series	https://judge.yosupo.jp/problem/inv_of_formal_power_series_2d
+yosupo:inv_of_formal_power_series_sparse	Inv of Formal Power Series (Sparse)	https://judge.yosupo.jp/problem/inv_of_formal_power_series_sparse
+yosupo:inv_of_polynomials	Inv of Polynomials	https://judge.yosupo.jp/problem/inv_of_polynomials
+yosupo:inverse_matrix	Inverse Matrix	https://judge.yosupo.jp/problem/inverse_matrix
+yosupo:inverse_matrix_mod_2	Inverse Matrix (Mod 2)	https://judge.yosupo.jp/problem/inverse_matrix_mod_2
+yosupo:jump_on_tree	Jump on Tree	https://judge.yosupo.jp/problem/jump_on_tree
+yosupo:k_shortest_walk	K-Shortest Walk	https://judge.yosupo.jp/problem/k_shortest_walk
+yosupo:kth_root_integer	Kth Root (Integer)	https://judge.yosupo.jp/problem/kth_root_integer
+yosupo:kth_root_mod	Kth Root (Mod)	https://judge.yosupo.jp/problem/kth_root_mod
+yosupo:kth_term_of_linearly_recurrent_sequence	Kth term of Linearly Recurrent Sequence	https://judge.yosupo.jp/problem/kth_term_of_linearly_recurrent_sequence
+yosupo:lca	Lowest Common Ancestor	https://judge.yosupo.jp/problem/lca
+yosupo:lcm_convolution	Lcm Convolution	https://judge.yosupo.jp/problem/lcm_convolution
+yosupo:line_add_get_min	Line Add Get Min	https://judge.yosupo.jp/problem/line_add_get_min
+yosupo:log_of_formal_power_series	Log of Formal Power Series	https://judge.yosupo.jp/problem/log_of_formal_power_series
+yosupo:log_of_formal_power_series_sparse	Log of Formal Power Series (Sparse)	https://judge.yosupo.jp/problem/log_of_formal_power_series_sparse
+yosupo:log_of_set_power_series	Log of Set Power Series	https://judge.yosupo.jp/problem/log_of_set_power_series
+yosupo:longest_common_substring	Longest Common Substring	https://judge.yosupo.jp/problem/longest_common_substring
+yosupo:longest_increasing_subsequence	Longest Increasing Subsequence	https://judge.yosupo.jp/problem/longest_increasing_subsequence
+yosupo:lyndon_factorization	Lyndon Factorization	https://judge.yosupo.jp/problem/lyndon_factorization
+yosupo:majority_voting	Majority Voting	https://judge.yosupo.jp/problem/majority_voting
+yosupo:manhattanmst	Manhattan MST	https://judge.yosupo.jp/problem/manhattanmst
+yosupo:many_aplusb	Many A + B	https://judge.yosupo.jp/problem/many_aplusb
+yosupo:many_aplusb_128bit	Many A + B (128 bit)	https://judge.yosupo.jp/problem/many_aplusb_128bit
+yosupo:many_factorials	Many Factorials	https://judge.yosupo.jp/problem/many_factorials
+yosupo:matrix_det	Determinant of Matrix	https://judge.yosupo.jp/problem/matrix_det
+yosupo:matrix_det_arbitrary_mod	Determinant of Matrix (Arbitrary Mod)	https://judge.yosupo.jp/problem/matrix_det_arbitrary_mod
+yosupo:matrix_det_mod_2	Determinant of Matrix (Mod 2)	https://judge.yosupo.jp/problem/matrix_det_mod_2
+yosupo:matrix_product	Matrix Product	https://judge.yosupo.jp/problem/matrix_product
+yosupo:matrix_product_mod_2	Matrix Product (Mod 2)	https://judge.yosupo.jp/problem/matrix_product_mod_2
+yosupo:matrix_rank	Rank of Matrix	https://judge.yosupo.jp/problem/matrix_rank
+yosupo:matrix_rank_mod_2	Rank of Matrix (Mod 2)	https://judge.yosupo.jp/problem/matrix_rank_mod_2
+yosupo:maximum_independent_set	Maximum Independent Set	https://judge.yosupo.jp/problem/maximum_independent_set
+yosupo:min_cost_b_flow	Minimum Cost b-flow	https://judge.yosupo.jp/problem/min_cost_b_flow
+yosupo:min_of_mod_of_linear	Min of Mod of Linear	https://judge.yosupo.jp/problem/min_of_mod_of_linear
+yosupo:min_plus_convolution_concave_arbitrary	Min Plus Convolution (Concave and Arbitrary)	https://judge.yosupo.jp/problem/min_plus_convolution_concave_arbitrary
+yosupo:min_plus_convolution_convex_arbitrary	Min Plus Convolution (Convex and Arbitrary)	https://judge.yosupo.jp/problem/min_plus_convolution_convex_arbitrary
+yosupo:min_plus_convolution_convex_convex	Min Plus Convolution (Convex and Convex)	https://judge.yosupo.jp/problem/min_plus_convolution_convex_convex
+yosupo:minimum_diameter_spanning_tree	Minimum Diameter Spanning Tree	https://judge.yosupo.jp/problem/minimum_diameter_spanning_tree
+yosupo:minimum_enclosing_circle	Minimum Enclosing Circle	https://judge.yosupo.jp/problem/minimum_enclosing_circle
+yosupo:minimum_spanning_tree	Minimum Spanning Tree	https://judge.yosupo.jp/problem/minimum_spanning_tree
+yosupo:minimum_steiner_tree	Minimum Steiner Tree	https://judge.yosupo.jp/problem/minimum_steiner_tree
+yosupo:montmort_number_mod	Montmort Number	https://judge.yosupo.jp/problem/montmort_number_mod
+yosupo:mul_mod2n_convolution	Convolution on the Multiplicative Monoid of $\mathbb{Z} / 2^N\mathbb{Z}$	https://judge.yosupo.jp/problem/mul_mod2n_convolution
+yosupo:mul_modp_convolution	Convolution on the Multiplicative Monoid of $\mathbb{Z} / P\mathbb{Z}$	https://judge.yosupo.jp/problem/mul_modp_convolution
+yosupo:multiplication_of_big_integers	Multiplication of Big Integers	https://judge.yosupo.jp/problem/multiplication_of_big_integers
+yosupo:multiplication_of_hex_big_integers	Multiplication of Hex Big Integers	https://judge.yosupo.jp/problem/multiplication_of_hex_big_integers
+yosupo:multipoint_evaluation	Multipoint Evaluation	https://judge.yosupo.jp/problem/multipoint_evaluation
+yosupo:multipoint_evaluation_on_geometric_sequence	Multipoint Evaluation (Geometric Sequence)	https://judge.yosupo.jp/problem/multipoint_evaluation_on_geometric_sequence
+yosupo:multivariate_convolution	Multidimensional Convolution (Truncated)	https://judge.yosupo.jp/problem/multivariate_convolution
+yosupo:multivariate_convolution_cyclic	Multidimensional Convolution (Circular)	https://judge.yosupo.jp/problem/multivariate_convolution_cyclic
+yosupo:nim_product_64	Nim Product ($\mathbb{F}_{2^{64}}$)	https://judge.yosupo.jp/problem/nim_product_64
+yosupo:number_of_increasing_sequences_between_two_sequences	Number of Increasing Sequences Between Two Sequences	https://judge.yosupo.jp/problem/number_of_increasing_sequences_between_two_sequences
+yosupo:number_of_subsequences	Number of Subsequences	https://judge.yosupo.jp/problem/number_of_subsequences
+yosupo:number_of_substrings	Number of Substrings	https://judge.yosupo.jp/problem/number_of_substrings
+yosupo:ordered_set	Ordered Set	https://judge.yosupo.jp/problem/ordered_set
+yosupo:palindromes_in_deque	Palindromes in Deque	https://judge.yosupo.jp/problem/palindromes_in_deque
+yosupo:partition_function	Partition Function	https://judge.yosupo.jp/problem/partition_function
+yosupo:permutation_group_order	Permutation Group Order	https://judge.yosupo.jp/problem/permutation_group_order
+yosupo:persistent_queue	Persistent Queue	https://judge.yosupo.jp/problem/persistent_queue
+yosupo:persistent_range_affine_range_sum	Persistent Range Affine Range Sum	https://judge.yosupo.jp/problem/persistent_range_affine_range_sum
+yosupo:persistent_unionfind	Persistent Unionfind	https://judge.yosupo.jp/problem/persistent_unionfind
+yosupo:pfaffian_of_matrix	Pfaffian of Matrix	https://judge.yosupo.jp/problem/pfaffian_of_matrix
+yosupo:point_add_range_sum	Point Add Range Sum	https://judge.yosupo.jp/problem/point_add_range_sum
+yosupo:point_add_rectangle_sum	Point Add Rectangle Sum	https://judge.yosupo.jp/problem/point_add_rectangle_sum
+yosupo:point_set_range_composite	Point Set Range Composite	https://judge.yosupo.jp/problem/point_set_range_composite
+yosupo:point_set_range_composite_large_array	Point Set Range Composite (Large Array)	https://judge.yosupo.jp/problem/point_set_range_composite_large_array
+yosupo:point_set_range_frequency	Point Set Range Frequency	https://judge.yosupo.jp/problem/point_set_range_frequency
+yosupo:point_set_range_sort_range_composite	Point Set Range Sort Range Composite	https://judge.yosupo.jp/problem/point_set_range_sort_range_composite
+yosupo:point_set_tree_path_composite_sum	Point Set Tree Path Composite Sum	https://judge.yosupo.jp/problem/point_set_tree_path_composite_sum
+yosupo:point_set_tree_path_composite_sum_fixed_root	Point Set Tree Path Composite Sum (Fixed Root)	https://judge.yosupo.jp/problem/point_set_tree_path_composite_sum_fixed_root
+yosupo:polynomial_composite_set_power_series	Polynomial Composite Set Power Series	https://judge.yosupo.jp/problem/polynomial_composite_set_power_series
+yosupo:polynomial_interpolation	Polynomial Interpolation	https://judge.yosupo.jp/problem/polynomial_interpolation
+yosupo:polynomial_interpolation_on_geometric_sequence	Polynomial Interpolation (Geometric Sequence)	https://judge.yosupo.jp/problem/polynomial_interpolation_on_geometric_sequence
+yosupo:polynomial_root_finding	Polynomial Root Finding (Mod 998244353)	https://judge.yosupo.jp/problem/polynomial_root_finding
+yosupo:polynomial_taylor_shift	Polynomial Taylor Shift	https://judge.yosupo.jp/problem/polynomial_taylor_shift
+yosupo:pow_of_formal_power_series	Pow of Formal Power Series	https://judge.yosupo.jp/problem/pow_of_formal_power_series
+yosupo:pow_of_formal_power_series_sparse	Pow of Formal Power Series (Sparse)	https://judge.yosupo.jp/problem/pow_of_formal_power_series_sparse
+yosupo:pow_of_matrix	Pow of Matrix	https://judge.yosupo.jp/problem/pow_of_matrix
+yosupo:power_projection_of_set_power_series	Power Projection of Set Power Series	https://judge.yosupo.jp/problem/power_projection_of_set_power_series
+yosupo:predecessor_problem	Predecessor Problem	https://judge.yosupo.jp/problem/predecessor_problem
+yosupo:prefix_substring_lcs	Prefix-Substring LCS	https://judge.yosupo.jp/problem/prefix_substring_lcs
+yosupo:prefix_sum_of_binomial_coefficient	Prefix Sum of Binomial Coefficient	https://judge.yosupo.jp/problem/prefix_sum_of_binomial_coefficient
+yosupo:prefix_sum_of_polynomial	Prefix Sum of Polynomial	https://judge.yosupo.jp/problem/prefix_sum_of_polynomial
+yosupo:primality_test	Primality Test	https://judge.yosupo.jp/problem/primality_test
+yosupo:primitive_root	Primitive Root	https://judge.yosupo.jp/problem/primitive_root
+yosupo:product_of_polynomial_sequence	Product of Polynomial Sequence	https://judge.yosupo.jp/problem/product_of_polynomial_sequence
+yosupo:q_binomial_coefficient_prime_mod	$q$-Binomial Coefficient (Prime Mod)	https://judge.yosupo.jp/problem/q_binomial_coefficient_prime_mod
+yosupo:queue_operate_all_composite	Queue Operate All Composite	https://judge.yosupo.jp/problem/queue_operate_all_composite
+yosupo:range_add_range_min	Range Add Range Min	https://judge.yosupo.jp/problem/range_add_range_min
+yosupo:range_affine_point_get	Range Affine Point Get	https://judge.yosupo.jp/problem/range_affine_point_get
+yosupo:range_affine_range_sum	Range Affine Range Sum	https://judge.yosupo.jp/problem/range_affine_range_sum
+yosupo:range_affine_range_sum_large_array	Range Affine Range Sum (Large Array)	https://judge.yosupo.jp/problem/range_affine_range_sum_large_array
+yosupo:range_chmin_chmax_add_range_sum	Range Chmin Chmax Add Range Sum	https://judge.yosupo.jp/problem/range_chmin_chmax_add_range_sum
+yosupo:range_kth_smallest	Range Kth Smallest	https://judge.yosupo.jp/problem/range_kth_smallest
+yosupo:range_linear_add_range_min	Range Linear Add Range Min	https://judge.yosupo.jp/problem/range_linear_add_range_min
+yosupo:range_parallel_unionfind	Range Parallel Unionfind	https://judge.yosupo.jp/problem/range_parallel_unionfind
+yosupo:range_reverse_range_sum	Range Reverse Range Sum	https://judge.yosupo.jp/problem/range_reverse_range_sum
+yosupo:range_set_range_composite	Range Set Range Composite	https://judge.yosupo.jp/problem/range_set_range_composite
+yosupo:rational_approximation	Rational Approximation	https://judge.yosupo.jp/problem/rational_approximation
+yosupo:rectangle_add_point_get	Rectangle Add Point Get	https://judge.yosupo.jp/problem/rectangle_add_point_get
+yosupo:rectangle_sum	Rectangle Sum	https://judge.yosupo.jp/problem/rectangle_sum
+yosupo:rooted_tree_isomorphism_classification	Rooted Tree Isomorphism Classification	https://judge.yosupo.jp/problem/rooted_tree_isomorphism_classification
+yosupo:rooted_tree_topological_order_with_minimum_inversions	Rooted Tree Topological Order with Minimum Inversions	https://judge.yosupo.jp/problem/rooted_tree_topological_order_with_minimum_inversions
+yosupo:runenumerate	Run Enumerate	https://judge.yosupo.jp/problem/runenumerate
+yosupo:scc	Strongly Connected Components	https://judge.yosupo.jp/problem/scc
+yosupo:segment_add_get_min	Segment Add Get Min	https://judge.yosupo.jp/problem/segment_add_get_min
+yosupo:set_xor_min	Set Xor-Min	https://judge.yosupo.jp/problem/set_xor_min
+yosupo:sharp_p_subset_sum	$\#_p$ Subset Sum	https://judge.yosupo.jp/problem/sharp_p_subset_sum
+yosupo:shift_of_sampling_points_of_polynomial	Shift of Sampling Points of Polynomial	https://judge.yosupo.jp/problem/shift_of_sampling_points_of_polynomial
+yosupo:shortest_path	Shortest Path	https://judge.yosupo.jp/problem/shortest_path
+yosupo:sort_points_by_argument	Sort Points by Argument	https://judge.yosupo.jp/problem/sort_points_by_argument
+yosupo:sparse_matrix_det	Determinant of Sparse Matrix	https://judge.yosupo.jp/problem/sparse_matrix_det
+yosupo:sqrt_mod	Sqrt Mod	https://judge.yosupo.jp/problem/sqrt_mod
+yosupo:sqrt_of_formal_power_series	Sqrt of Formal Power Series	https://judge.yosupo.jp/problem/sqrt_of_formal_power_series
+yosupo:sqrt_of_formal_power_series_sparse	Sqrt of Formal Power Series (Sparse)	https://judge.yosupo.jp/problem/sqrt_of_formal_power_series_sparse
+yosupo:st_numbering	st-Numbering	https://judge.yosupo.jp/problem/st_numbering
+yosupo:static_convex_hull	Static Convex Hull	https://judge.yosupo.jp/problem/static_convex_hull
+yosupo:static_range_count_distinct	Static Range Count Distinct	https://judge.yosupo.jp/problem/static_range_count_distinct
+yosupo:static_range_frequency	Static Range Frequency	https://judge.yosupo.jp/problem/static_range_frequency
+yosupo:static_range_inversions_query	Static Range Inversions Query	https://judge.yosupo.jp/problem/static_range_inversions_query
+yosupo:static_range_lis_query	Static Range LIS Query	https://judge.yosupo.jp/problem/static_range_lis_query
+yosupo:static_range_mode_query	Static Range Mode Query	https://judge.yosupo.jp/problem/static_range_mode_query
+yosupo:static_range_sum	Static Range Sum	https://judge.yosupo.jp/problem/static_range_sum
+yosupo:static_range_sum_with_upper_bound	Static Range Sum with Upper Bound	https://judge.yosupo.jp/problem/static_range_sum_with_upper_bound
+yosupo:static_rectangle_add_rectangle_sum	Static Rectangle Add Rectangle Sum	https://judge.yosupo.jp/problem/static_rectangle_add_rectangle_sum
+yosupo:staticrmq	Static RMQ	https://judge.yosupo.jp/problem/staticrmq
+yosupo:stern_brocot_tree	Stern–Brocot Tree	https://judge.yosupo.jp/problem/stern_brocot_tree
+yosupo:stirling_number_of_the_first_kind	Stirling Number of the First Kind	https://judge.yosupo.jp/problem/stirling_number_of_the_first_kind
+yosupo:stirling_number_of_the_first_kind_fixed_k	Stirling Number of the First Kind (Fixed K)	https://judge.yosupo.jp/problem/stirling_number_of_the_first_kind_fixed_k
+yosupo:stirling_number_of_the_first_kind_small_p_large_n	Stirling Number of the First Kind (Small p, Large n)	https://judge.yosupo.jp/problem/stirling_number_of_the_first_kind_small_p_large_n
+yosupo:stirling_number_of_the_second_kind	Stirling Number of the Second Kind	https://judge.yosupo.jp/problem/stirling_number_of_the_second_kind
+yosupo:stirling_number_of_the_second_kind_fixed_k	Stirling Number of the Second Kind (Fixed K)	https://judge.yosupo.jp/problem/stirling_number_of_the_second_kind_fixed_k
+yosupo:stirling_number_of_the_second_kind_small_p_large_n	Stirling Number of the Second Kind (Small p, Large n)	https://judge.yosupo.jp/problem/stirling_number_of_the_second_kind_small_p_large_n
+yosupo:subset_convolution	Subset Convolution	https://judge.yosupo.jp/problem/subset_convolution
+yosupo:suffixarray	Suffix Array	https://judge.yosupo.jp/problem/suffixarray
+yosupo:sum_of_exponential_times_polynomial	$\sum_{i=0}^{n-1} r^i i^d$	https://judge.yosupo.jp/problem/sum_of_exponential_times_polynomial
+yosupo:sum_of_exponential_times_polynomial_limit	$\sum_{i=0}^{\infty} r^i i^d$	https://judge.yosupo.jp/problem/sum_of_exponential_times_polynomial_limit
+yosupo:sum_of_floor_of_linear	Sum of Floor of Linear	https://judge.yosupo.jp/problem/sum_of_floor_of_linear
+yosupo:sum_of_multiplicative_function	Sum of Multiplicative Function	https://judge.yosupo.jp/problem/sum_of_multiplicative_function
+yosupo:sum_of_multiplicative_function_large	Sum of Multiplicative Function(Large)	https://judge.yosupo.jp/problem/sum_of_multiplicative_function_large
+yosupo:sum_of_totient_function	Sum of Totient Function	https://judge.yosupo.jp/problem/sum_of_totient_function
+yosupo:system_of_linear_equations	System of Linear Equations	https://judge.yosupo.jp/problem/system_of_linear_equations
+yosupo:system_of_linear_equations_mod_2	System of Linear Equations (Mod 2)	https://judge.yosupo.jp/problem/system_of_linear_equations_mod_2
+yosupo:tetration_mod	Tetration Mod	https://judge.yosupo.jp/problem/tetration_mod
+yosupo:three_edge_connected_components	Three-Edge-Connected Components	https://judge.yosupo.jp/problem/three_edge_connected_components
+yosupo:tree_decomposition_width_2	Tree Decomposition (Width 2)	https://judge.yosupo.jp/problem/tree_decomposition_width_2
+yosupo:tree_diameter	Tree Diameter	https://judge.yosupo.jp/problem/tree_diameter
+yosupo:tree_path_composite_sum	Tree Path Composite Sum	https://judge.yosupo.jp/problem/tree_path_composite_sum
+yosupo:two_edge_connected_components	Two-Edge-Connected Components	https://judge.yosupo.jp/problem/two_edge_connected_components
+yosupo:two_sat	2 Sat	https://judge.yosupo.jp/problem/two_sat
+yosupo:two_square_sum	Represent A Number As Two Square Sum	https://judge.yosupo.jp/problem/two_square_sum
+yosupo:unionfind	Unionfind	https://judge.yosupo.jp/problem/unionfind
+yosupo:unionfind_with_potential	Unionfind with Potential	https://judge.yosupo.jp/problem/unionfind_with_potential
+yosupo:unionfind_with_potential_non_commutative_group	Unionfind with Potential (Non-Commutative Group)	https://judge.yosupo.jp/problem/unionfind_with_potential_non_commutative_group
+yosupo:vertex_add_path_sum	Vertex Add Path Sum	https://judge.yosupo.jp/problem/vertex_add_path_sum
+yosupo:vertex_add_range_contour_sum_on_tree	Vertex Add Range Contour Sum on Tree	https://judge.yosupo.jp/problem/vertex_add_range_contour_sum_on_tree
+yosupo:vertex_add_subtree_sum	Vertex Add Subtree Sum	https://judge.yosupo.jp/problem/vertex_add_subtree_sum
+yosupo:vertex_get_range_contour_add_on_tree	Vertex Get Range Contour Add on Tree	https://judge.yosupo.jp/problem/vertex_get_range_contour_add_on_tree
+yosupo:vertex_set_path_composite	Vertex Set Path Composite	https://judge.yosupo.jp/problem/vertex_set_path_composite
+yosupo:wildcard_pattern_matching	Wildcard Pattern Matching	https://judge.yosupo.jp/problem/wildcard_pattern_matching
+yosupo:zalgorithm	Z Algorithm	https://judge.yosupo.jp/problem/zalgorithm

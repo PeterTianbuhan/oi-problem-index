@@ -1,0 +1,2126 @@
+handle	same_as	basis
+bzoj:1108	luogu:P5925	POI 2007 · 天然气管道Gaz
+bzoj:1109	luogu:P6564	POI 2007 · 堆积木Klo
+bzoj:1130	luogu:P3475	POI 2008 · POD Subdivision of Kingdom
+bzoj:1309	luogu:P3433	POI 2005 · Pra-Dextrogyrate camel
+bzoj:1390	luogu:P5977	CEOI 2008 · Fence
+bzoj:1391	luogu:P4177	CEOI 2008 · order
+bzoj:1392	luogu:P5976	CEOI 2008 · Dominance
+bzoj:1510	luogu:P3434	POI 2006 · Kra-The Disks
+bzoj:1511	luogu:P3435	POI 2006 · OKR-Periods of Words
+bzoj:1512	luogu:P3436	POI 2006 · Pro-Professor Szu
+bzoj:1513	luogu:P3437	POI 2006 · Tet-Tetris 3D
+bzoj:1514	luogu:P3438	POI 2006 · ZAB-Frogs
+bzoj:1515	luogu:P3443	POI 2006 · Lis-The Postman
+bzoj:1516	luogu:P3439	POI 2006 · Mag-Warehouse
+bzoj:1518	luogu:P3442	POI 2006 · Naj-The Invasion
+bzoj:1519	luogu:P3444	POI 2006 · Ork-Ploughing
+bzoj:1520	luogu:P3440	POI 2006 · Szk-Schools
+bzoj:1528	luogu:P3419	POI 2005 · sam-Toy Cars
+bzoj:1532	luogu:P3425	POI 2005 · Kos-Dicing
+bzoj:1533	luogu:P3422	POI 2005 · Lot-A Journey to Mars
+bzoj:1534	luogu:P3424	POI 2005 · Sum- Fibonacci sums
+bzoj:1535	luogu:P3426	POI 2005 · Sza-Template
+bzoj:1536	luogu:P3428	POI 2005 · Akc- Special Forces Manoeuvres
+bzoj:1537	luogu:P3431	POI 2005 · Aut- The Bus
+bzoj:1539	luogu:P3430	POI 2005 · Dwu-Double-row
+bzoj:1540	luogu:P3427	POI 2005 · Dzi-Hollows
+bzoj:1541	luogu:P3432	POI 2005 · Lus- Mirror trap
+bzoj:1766	luogu:P5975	CEOI 2009 · photo
+bzoj:1767	luogu:P10602	CEOI 2009 · harbingers
+bzoj:1911	luogu:P3628	APIO 2010 · 特别行动队
+bzoj:1946	luogu:P5974	CEOI 2006 · ANTENNA
+bzoj:1947	luogu:P6887	CEOI 2006 · Queue
+bzoj:1948	luogu:P6889	CEOI 2006 · Connect
+bzoj:1949	luogu:P6888	CEOI 2006 · Walk
+bzoj:1950	luogu:P6890	CEOI 2006 · Link
+bzoj:2011	ojuz:CEOI10_mp3player	CEOI 2010 · Mp3 Player
+bzoj:2013	ojuz:CEOI10_tower	CEOI 2010 · A huge tower
+bzoj:2089	luogu:P3541	POI 2010 · Monotonicity
+bzoj:2216	luogu:P3515	POI 2011 · Lightning Conductor
+bzoj:2303	luogu:P3631	APIO 2011 · 方格染色
+bzoj:2305	luogu:P3633	APIO 2011 · 猜单词
+bzoj:2385	loj:2514	CEOI 2011 · Hotel
+bzoj:2387	loj:2516	CEOI 2011 · Traffic
+bzoj:2395	luogu:P5540	BalkanOI 2011 · Timeismoney
+bzoj:2403	luogu:P6719	BalkanOI 2011 · 2circles
+bzoj:2404	luogu:P6744	BalkanOI 2011 · trapezoid
+bzoj:2604	poi:10/mas	POI 2003 · Mastermind II
+bzoj:2607	luogu:P8385	POI 2003 · Smugglers
+bzoj:2610	luogu:P8059	POI 2003 · Monkeys
+bzoj:2612	luogu:P8060	POI 2003 · Sums
+bzoj:2809	dmoj:apio12p1	APIO 2012 · dispatching
+bzoj:2810	dmoj:apio12p3	APIO 2012 · kunai
+bzoj:2811	dmoj:apio12p2	APIO 2012 · Guard
+bzoj:2856	luogu:P6237	CEOI 2012 · Printed Circuit Board
+bzoj:2858	luogu:P15508	CEOI 2012 · network
+bzoj:2859	luogu:P15505	CEOI 2012 · Sailing Race
+bzoj:2914	poi:4/add	POI 1997 · ADDON
+bzoj:2983	luogu:P6841	BalkanOI 2009 · reading
+bzoj:2984	luogu:P6842	BalkanOI 2009 · strip
+bzoj:3019	luogu:P8062	BalkanOI 2012 · handsome
+bzoj:3020	luogu:P8063	BalkanOI 2012 · Shortest paths
+bzoj:3021	luogu:P8064	BalkanOI 2012 · Spiral
+bzoj:3022	luogu:P8065	BalkanOI 2012 · The Best Teams
+bzoj:3023	luogu:P8066	BalkanOI 2012 · Fan Groups
+bzoj:3024	luogu:P8067	BalkanOI 2012 · balls
+bzoj:3205	luogu:P3638	APIO 2013 · 机器人
+bzoj:3206	luogu:P3639	APIO 2013 · 道路费用
+bzoj:3340	luogu:P9270	CEOI 2013 · Tram
+bzoj:3341	ojuz:CEOI13_adriatic	CEOI 2013 · adriatic
+bzoj:3342	luogu:P5513	CEOI 2013 · board
+bzoj:3624	luogu:P3623	APIO 2008 · 免费道路
+bzoj:3642	luogu:P6544	CEOI 2014 · Cake
+bzoj:3675	luogu:P3648	APIO 2014 · 序列分割
+bzoj:3676	luogu:P3649	APIO 2014 · 回文串
+bzoj:3677	luogu:P3647	APIO 2014 · 连珠线
+bzoj:3746	poi:22/cza	POI 2015 · Czarnoksiężnicy okrągłego stołu
+bzoj:3747	poi:22/kin	POI 2015 · Kinoman
+bzoj:3748	poi:22/kwa	POI 2015 · Kwadraty
+bzoj:3749	poi:22/las	POI 2015 · Łasuchy
+bzoj:3750	poi:22/pie	POI 2015 · Pieczęć
+bzoj:4069	loj:2886	APIO 2015 · 巴厘岛的雕塑
+bzoj:4070	loj:2887	APIO 2015 · 雅加达的摩天楼
+bzoj:4071	loj:2888	APIO 2015 · 巴邻旁之桥
+bzoj:4344	luogu:P5966	POI 2016 · Hydrorozgrywka
+bzoj:4345	luogu:P5967	POI 2016 · Korale
+bzoj:4346	luogu:P5969	POI 2016 · Nadajniki
+bzoj:4347	luogu:P5970	POI 2016 · Nim z utrudnieniem
+bzoj:4348	luogu:P5964	POI 2016 · Park wodny
+bzoj:4377	poi:22/kur	POI 2015 · Kurs szybkiego czytania
+bzoj:4378	poi:22/log	POI 2015 · Logistyka
+bzoj:4379	poi:22/mod	POI 2015 · Modernizacja autostrady
+bzoj:4380	poi:22/myj	POI 2015 · Myjnie
+bzoj:4381	poi:22/odw	POI 2015 · Odwiedziny
+bzoj:4382	poi:22/pod	POI 2015 · Podział naszyjnika
+bzoj:4383	poi:22/pus	POI 2015 · Pustynia
+bzoj:4384	poi:22/trz	POI 2015 · Trzy wieże
+bzoj:4385	poi:22/wil	POI 2015 · Wilcze doły
+bzoj:4386	poi:22/wyc	POI 2015 · Wycieczki
+bzoj:4723	luogu:P5957	POI 2017 · Flappy Bird
+bzoj:4724	luogu:P5956	POI 2017 · Podzielno
+bzoj:4725	luogu:P5968	POI 2017 · Reprezentacje ró?nicowe
+bzoj:4727	luogu:P3561	POI 2017 · Turysta
+bzoj:4797	ojuz:CEOI15_indcyc	CEOI 2015 · Potemkin cycle
+bzoj:4798	ojuz:CEOI15_teams	CEOI 2015 · Calvinball championship
+bzoj:4799	ojuz:CEOI15_pipes	CEOI 2015 · Pipes
+bzoj:4800	ojuz:CEOI15_bobek	CEOI 2015 · Ice Hockey World Championship
+bzoj:4934	luogu:P5999	CEOI 2016 · kangaroo
+bzoj:4936	luogu:P6000	CEOI 2016 · match
+bzoj:4937	loj:3151	CEOI 2016 · popeala
+bzoj:4938	ojuz:CEOI16_router	CEOI 2016 · router
+bzoj:5099	luogu:P5955	POI 2018 · Pionek
+bzoj:5100	luogu:P5959	POI 2018 · Plan metra
+bzoj:5101	poi:25/pow	POI 2018 · Powódź
+bzoj:5102	luogu:P6044	POI 2018 · Prawnicy
+bzoj:5103	luogu:P5953	POI 2018 · Różnorodność
+bzoj:5441	luogu:P6359	CEOI 2018 · Cloud computing
+bzoj:5442	luogu:P5978	CEOI 2018 · Global warming
+bzoj:5443	luogu:P6360	CEOI 2018 · Lottery
+bzoj:5444	luogu:P6361	CEOI 2018 · Fibonacci representations
+bzoj:5445	ojuz:CEOI18_toy	CEOI 2018 · Toys
+bzoj:5463	loj:2587	APIO 2018 · 铁人两项
+bzoj:5465	loj:2586	APIO 2018 · 选圆圈
+dmoj:apio13p1	ojuz:APIO13_robots	APIO 2013 · Robots
+dmoj:apio13p2	ojuz:APIO13_toll	APIO 2013 · Toll
+dmoj:apio14p1	ojuz:APIO14_palindrome	APIO 2014 · Palindromes
+dmoj:apio14p2	ojuz:APIO14_sequence	APIO 2014 · Split the sequence
+dmoj:apio14p3	ojuz:APIO14_beads	APIO 2014 · Beads and wires
+dmoj:apio15p1	ojuz:APIO15_sculpture	APIO 2015 · Bali Sculptures
+dmoj:apio15p2	ojuz:APIO15_skyscraper	APIO 2015 · Jakarta Skyscrapers
+dmoj:apio15p3	ojuz:APIO15_bridge	APIO 2015 · Palembang Bridges
+dmoj:apio16p1	ojuz:APIO16_boat	APIO 2016 · Boat
+dmoj:apio16p2	ojuz:APIO16_fireworks	APIO 2016 · Fireworks
+dmoj:apio17p1	ojuz:APIO17_rainbow	APIO 2017 · Land of the Rainbow Gold
+dmoj:apio17p2	ojuz:APIO17_merchant	APIO 2017 · Travelling Merchant
+dmoj:apio18p1	ojuz:APIO18_new_home	APIO 2018 · New Home
+dmoj:apio18p2	ojuz:APIO18_circle_selection	APIO 2018 · Circle selection
+dmoj:apio18p3	ojuz:APIO18_duathlon	APIO 2018 · Duathlon
+dmoj:apio19p1	ojuz:APIO19_strange_device	APIO 2019 · Strange Device
+dmoj:apio19p2	ojuz:APIO19_bridges	APIO 2019 · Bridges
+dmoj:apio19p3	ojuz:APIO19_street_lamps	APIO 2019 · Street Lamps
+dmoj:apio22p2	ojuz:APIO22_game	APIO 2022 · Game
+dmoj:apio22p3	ojuz:APIO22_perm	APIO 2022 · Permutation
+dmoj:apio23p1	ojuz:APIO23_cyberland	APIO 2023 · Cyberland
+dmoj:apio23p2	ojuz:APIO23_sequence	APIO 2023 · Sequence
+dmoj:apio23p3	ojuz:APIO23_abc	APIO 2023 · Alice, Bob, and Circuit
+dmoj:btoi06p6	ojuz:BOI06_jump	BalticOI 2006 · Jump
+dmoj:btoi11p1	ojuz:BOI11_grow	BalticOI 2011 · Growing Trees
+dmoj:btoi13p1	ojuz:BOI13_ballmachine	BalticOI 2013 · Ball Machine
+dmoj:btoi13p2	ojuz:BOI13_numbers	BalticOI 2013 · Palindrome-Free Numbers
+dmoj:btoi13p3	ojuz:BOI13_pipes	BalticOI 2013 · Pipes
+dmoj:btoi13p4	ojuz:BOI13_brunhilda	BalticOI 2013 · Brunhilda’s Birthday
+dmoj:btoi13p5	ojuz:BOI13_tracks	BalticOI 2013 · Tracks in the Snow
+dmoj:btoi13p6	ojuz:BOI13_vim	BalticOI 2013 · Vim
+dmoj:btoi14p2	ojuz:BOI14_friends	BalticOI 2014 · Three Friends
+dmoj:btoi14p3	ojuz:BOI14_sequence	BalticOI 2014 · Sequence
+dmoj:btoi14p4	ojuz:BOI14_demarcation	BalticOI 2014 · Demarcation
+dmoj:btoi14p5	ojuz:BOI14_portals	BalticOI 2014 · Portals
+dmoj:btoi14p6	ojuz:BOI14_postmen	BalticOI 2014 · Senior Postmen
+dmoj:btoi15p1	ojuz:BOI15_bow	BalticOI 2015 · Bowling
+dmoj:btoi15p2	ojuz:BOI15_edi	BalticOI 2015 · Editor
+dmoj:btoi15p3	ojuz:BOI15_net	BalticOI 2015 · Network
+dmoj:btoi15p4	ojuz:BOI15_fil	BalticOI 2015 · File Paths
+dmoj:btoi15p5	ojuz:BOI15_hac	BalticOI 2015 · Hacker
+dmoj:btoi15p6	ojuz:BOI15_tug	BalticOI 2015 · Tug of War
+dmoj:btoi16p1	ojuz:BOI16_bosses	BalticOI 2016 · Bosses
+dmoj:btoi16p2	ojuz:BOI16_park	BalticOI 2016 · Park
+dmoj:btoi16p3	ojuz:BOI16_spiral	BalticOI 2016 · Spiral
+dmoj:btoi16p4	ojuz:BOI16_cities	BalticOI 2016 · Cities
+dmoj:btoi16p6	ojuz:BOI16_swap	BalticOI 2016 · Swap
+dmoj:btoi17p1	ojuz:BOI17_politicaldevelopment	BalticOI 2017 · Political Development
+dmoj:btoi17p2	ojuz:BOI17_toll	BalticOI 2017 · Toll
+dmoj:btoi17p3	ojuz:BOI17_railway	BalticOI 2017 · Railway
+dmoj:btoi17p4	ojuz:BOI17_friends	BalticOI 2017 · Friends
+dmoj:btoi17p5	ojuz:BOI17_plusminus	BalticOI 2017 · Plus Minus
+dmoj:btoi17p6	ojuz:BOI17_catinatree	BalticOI 2017 · Cat in a tree
+dmoj:btoi18p1	ojuz:BOI18_polygon	BalticOI 2018 · Love Polygon
+dmoj:btoi18p2	ojuz:BOI18_dna	BalticOI 2018 · Martian DNA
+dmoj:btoi18p3	ojuz:BOI18_worm	BalticOI 2018 · Worm Worries
+dmoj:btoi18p4	ojuz:BOI18_alternating	BalticOI 2018 · Alternating Current
+dmoj:btoi18p5	ojuz:BOI18_genetics	BalticOI 2018 · Genetics
+dmoj:btoi18p6	ojuz:BOI18_paths	BalticOI 2018 · Paths
+dmoj:btoi19p2	ojuz:BOI19_nautilus	BalticOI 2019 · Nautilus
+dmoj:btoi19p6	ojuz:BOI19_olympiads	BalticOI 2019 · Olympiads
+dmoj:btoi20p3	ojuz:BOI20_joker	BalticOI 2020 · Joker
+dmoj:cco17p3	ojuz:CCO17_art	CCO 2017 · Vera and Modern Art
+dmoj:cco17p6	ojuz:CCO17_shifty	CCO 2017 · Shifty Grid
+dmoj:cco18p3	ojuz:CCO18_fun	CCO 2018 · Fun Palace
+dmoj:cco19p1	ojuz:CCO19_day1problem1	CCO 2019 · Human Error
+dmoj:cco19p2	ojuz:CCO19_day1problem2	CCO 2019 · Sirtet
+dmoj:cco19p3	ojuz:CCO19_day1problem3	CCO 2019 · Winter Driving
+dmoj:cco19p4	ojuz:CCO19_day2problem1	CCO 2019 · Card Scoring
+dmoj:cco19p5	ojuz:CCO19_day2problem2	CCO 2019 · Marshmallow Molecules
+dmoj:cco19p6	ojuz:CCO19_day2problem3	CCO 2019 · Bad Codes
+dmoj:cco20p1	ojuz:CCO20_day1problem1	CCO 2020 · A Game with Grundy
+dmoj:cco20p2	ojuz:CCO20_day1problem2	CCO 2020 · Exercise Deadlines
+dmoj:cco20p3	ojuz:CCO20_day1problem3	CCO 2020 · Mountains and Valleys
+dmoj:cco20p4	ojuz:CCO20_day2problem1	CCO 2020 · Travelling Salesperson
+dmoj:cco20p5	ojuz:CCO20_day2problem2	CCO 2020 · Interval Collection
+dmoj:cco20p6	ojuz:CCO20_day2problem3	CCO 2020 · Shopping Plans
+dmoj:cco21p1	ojuz:CCO21_day1problem1	CCO 2021 · Swap Swap Sort
+dmoj:cco21p2	ojuz:CCO21_day1problem2	CCO 2021 · Weird Numeral System
+dmoj:cco21p3	ojuz:CCO21_day1problem3	CCO 2021 · Through Another Maze Darkly
+dmoj:cco21p4	ojuz:CCO21_day2problem1	CCO 2021 · Travelling Merchant
+dmoj:cco21p5	ojuz:CCO21_day2problem2	CCO 2021 · Bread First Search
+dmoj:cco21p6	ojuz:CCO21_day2problem3	CCO 2021 · Loop Town
+dmoj:cco22p1	ojuz:CCO22_day1problem1	CCO 2022 · Alternating Heights
+dmoj:cco22p2	ojuz:CCO22_day1problem2	CCO 2022 · Rainy Markets
+dmoj:cco22p3	ojuz:CCO22_day1problem3	CCO 2022 · Double Attendance
+dmoj:cco22p4	ojuz:CCO22_day2problem1	CCO 2022 · Bi-ing Lottery Treekets
+dmoj:cco22p5	ojuz:CCO22_day2problem2	CCO 2022 · Phone Plans
+dmoj:cco22p6	ojuz:CCO22_day2problem3	CCO 2022 · Good Game
+dmoj:cco23p1	ojuz:CCO23_day1problem1	CCO 2023 · Binaria
+dmoj:cco23p2	ojuz:CCO23_day1problem2	CCO 2023 · Real Mountains
+dmoj:cco23p3	ojuz:CCO23_day1problem3	CCO 2023 · Line Town
+dmoj:cco23p4	ojuz:CCO23_day2problem1	CCO 2023 · Flip it and Stick it
+dmoj:cco23p5	ojuz:CCO23_day2problem2	CCO 2023 · Travelling Trader
+dmoj:cco23p6	ojuz:CCO23_day2problem3	CCO 2023 · Triangle Collection
+dmoj:cco24p1	ojuz:CCO24_day1problem1	CCO 2024 · Treasure Hunt
+dmoj:cco24p2	ojuz:CCO24_day1problem2	CCO 2024 · Pizza Party
+dmoj:cco24p3	ojuz:CCO24_day1problem3	CCO 2024 · Summer Driving
+dmoj:cco24p4	ojuz:CCO24_day2problem1	CCO 2024 · Infiltration
+dmoj:cco24p5	ojuz:CCO24_day2problem2	CCO 2024 · Heavy Light Decomposition
+dmoj:cco24p6	ojuz:CCO24_day2problem3	CCO 2024 · Telephone Plans
+dmoj:cco25p1	ojuz:CCO25_day1problem1	CCO 2025 · Asteroid Mining
+dmoj:cco25p2	ojuz:CCO25_day1problem2	CCO 2025 · Tree Decorations
+dmoj:cco25p3	ojuz:CCO25_day1problem3	CCO 2025 · Balanced Integer
+dmoj:cco25p4	ojuz:CCO25_day2problem1	CCO 2025 · Restaurant Recommendation Rescue
+dmoj:cco25p5	ojuz:CCO25_day2problem2	CCO 2025 · Patrol Robot
+dmoj:cco25p6	ojuz:CCO25_day2problem3	CCO 2025 · Shopping Deals
+dmoj:cco26p1	luogu:P16901	CCO 2026 · Waterloo Tag
+dmoj:cco26p2	luogu:P16902	CCO 2026 · Melborp
+dmoj:cco26p3	luogu:P16903	CCO 2026 · Beyond Counting
+dmoj:cco26p4	luogu:P16904	CCO 2026 · Asymmetry
+dmoj:cco26p5	luogu:P16905	CCO 2026 · Tree Traversals
+dmoj:cco26p6	luogu:P16906	CCO 2026 · Walking on a Graph
+dmoj:ceoi09p2	ojuz:CEOI09_harbingers	CEOI 2009 · Harbingers
+dmoj:ceoi16p2	ojuz:CEOI16_kangaroo	CEOI 2016 · Kangaroo
+dmoj:ceoi16p4	ojuz:CEOI16_match	CEOI 2016 · Match
+dmoj:ceoi16p5	ojuz:CEOI16_popeala	CEOI 2016 · Popeala
+dmoj:ceoi17p1	ojuz:CEOI17_oneway	CEOI 2017 · One-Way Streets
+dmoj:ceoi17p2	ojuz:CEOI17_sure	CEOI 2017 · Sure Bet
+dmoj:ceoi17p3	ojuz:CEOI17_mousetrap	CEOI 2017 · Mousetrap
+dmoj:ceoi17p4	ojuz:CEOI17_building	CEOI 2017 · Building Bridges
+dmoj:ceoi17p5	ojuz:CEOI17_palindromic	CEOI 2017 · Palindromic Partitions
+dmoj:ceoi17p6	ojuz:CEOI17_chase	CEOI 2017 · Chase
+dmoj:ceoi18p1	ojuz:CEOI18_clo	CEOI 2018 · Cloud Computing
+dmoj:ceoi18p2	ojuz:CEOI18_glo	CEOI 2018 · Global Warming
+dmoj:ceoi18p3	ojuz:CEOI18_lot	CEOI 2018 · Lottery
+dmoj:ceoi18p4	ojuz:CEOI18_fib	CEOI 2018 · Fibonacci representations
+dmoj:ceoi18p5	ojuz:CEOI18_toy	CEOI 2018 · Toys
+dmoj:ceoi19p1	ojuz:CEOI19_skyscrapers	CEOI 2019 · Building Skyscrapers
+dmoj:ceoi19p2	ojuz:CEOI19_diameter	CEOI 2019 · Dynamic Diameter
+dmoj:ceoi19p3	ojuz:CEOI19_cubeword	CEOI 2019 · Cubeword
+dmoj:ceoi19p4	ojuz:CEOI19_amusementpark	CEOI 2019 · Amusement Park
+dmoj:ceoi19p5	ojuz:CEOI19_magictree	CEOI 2019 · Magic Tree
+dmoj:ceoi19p6	ojuz:CEOI19_scissors	CEOI 2019 · Scissors and Tape
+dmoj:ceoi22p1	ojuz:CEOI22_abracadabra	CEOI 2022 · Abracadabra
+dmoj:ceoi22p2	ojuz:CEOI22_homework	CEOI 2022 · Homework
+dmoj:ceoi22p3	ojuz:CEOI22_prize	CEOI 2022 · Prize
+dmoj:ceoi22p4	ojuz:CEOI22_drawing	CEOI 2022 · Drawing
+dmoj:ceoi22p5	ojuz:CEOI22_measures	CEOI 2022 · Measures
+dmoj:ceoi22p6	ojuz:CEOI22_parking	CEOI 2022 · Parking
+dmoj:coci14c1p1	ojuz:COCI14_prosjek	COCI 2014/2015 #1 · Prosjek
+dmoj:coci14c2p1	ojuz:COCI14_mobitel	COCI 2014/2015 #2 · Mobitel
+dmoj:coci14c2p2	ojuz:COCI14_utrka	COCI 2014/2015 #2 · Utrka
+dmoj:coci14c2p3	ojuz:COCI14_studentsko	COCI 2014/2015 #2 · Studentsko
+dmoj:coci14c2p4	ojuz:COCI14_bob	COCI 2014/2015 #2 · Bob
+dmoj:coci15c1p1	ojuz:COCI15_karte	COCI 2015/2016 #1 · Karte
+dmoj:coci15c1p2	ojuz:COCI15_akcija	COCI 2015/2016 #1 · Akcija
+dmoj:coci15c1p3	ojuz:COCI15_baloni	COCI 2015/2016 #1 · Baloni
+dmoj:coci15c1p4	ojuz:COCI15_topovi	COCI 2015/2016 #1 · Topovi
+dmoj:coci15c1p5	ojuz:COCI15_relativnost	COCI 2015/2016 #1 · Relativnost
+dmoj:coci15c1p6	ojuz:COCI15_uzastopni	COCI 2015/2016 #1 · Uzastopni
+dmoj:coci15c2p1	ojuz:COCI15_marko	COCI 2015/2016 #2 · Marko
+dmoj:coci15c2p2	ojuz:COCI15_geppetto	COCI 2015/2016 #2 · Geppetto
+dmoj:coci15c2p4	ojuz:COCI15_savez	COCI 2015/2016 #2 · Savez
+dmoj:coci15c2p5	ojuz:COCI15_vudu	COCI 2015/2016 #2 · Vudu
+dmoj:coci15c2p6	ojuz:COCI15_drzava	COCI 2015/2016 #2 · Drzava
+dmoj:coci15c3p1	ojuz:COCI15_pot	COCI 2015/2016 #3 · Pot
+dmoj:coci15c3p2	ojuz:COCI15_esej	COCI 2015/2016 #3 · Esej
+dmoj:coci15c3p4	ojuz:COCI15_slon	COCI 2015/2016 #3 · Slon
+dmoj:coci15c3p5	ojuz:COCI15_nekameleoni	COCI 2015/2016 #3 · Nekameleoni
+dmoj:coci15c3p6	ojuz:COCI15_domino	COCI 2015/2016 #3 · Domino
+dmoj:coci16c1p1	ojuz:COCI16_tarifa	COCI 2016/2017 #1 · Tarifa
+dmoj:coci16c1p2	ojuz:COCI16_jetpack	COCI 2016/2017 #1 · Jetpack
+dmoj:coci16c1p3	ojuz:COCI16_cezar	COCI 2016/2017 #1 · Cezar
+dmoj:coci16c1p4	ojuz:COCI16_mag	COCI 2016/2017 #1 · Mag
+dmoj:coci16c1p5	ojuz:COCI16_kralj	COCI 2016/2017 #1 · Kralj
+dmoj:coci16c1p6	ojuz:COCI16_vjestica	COCI 2016/2017 #1 · Vještica
+dmoj:coci16c2p1	ojuz:COCI16_go	COCI 2016/2017 #2 · Go
+dmoj:coci16c2p2	ojuz:COCI16_tavan	COCI 2016/2017 #2 · Tavan
+dmoj:coci16c2p3	ojuz:COCI16_nizin	COCI 2016/2017 #2 · Nizin
+dmoj:coci16c2p4	ojuz:COCI16_prosjecni	COCI 2016/2017 #2 · Prosjecni
+dmoj:coci16c2p5	ojuz:COCI16_zamjene	COCI 2016/2017 #2 · Zamjene
+dmoj:coci16c2p6	ojuz:COCI16_burza	COCI 2016/2017 #2 · Burza
+dmoj:coci16c3p1	ojuz:COCI16_imena	COCI 2016/2017 #3 · Imena
+dmoj:coci16c3p2	ojuz:COCI16_pohlepko	COCI 2016/2017 #3 · Pohlepko
+dmoj:coci16c3p3	ojuz:COCI16_kronican	COCI 2016/2017 #3 · Kronican
+dmoj:coci16c3p4	ojuz:COCI16_kvalitetni	COCI 2016/2017 #3 · Kvalitetni
+dmoj:coci16c3p5	ojuz:COCI16_zoltan	COCI 2016/2017 #3 · Zoltan
+dmoj:coci16c3p6	ojuz:COCI16_meksikanac	COCI 2016/2017 #3 · Meksikanac
+dmoj:coci16c4p1	ojuz:COCI17_bridz	COCI 2016/2017 #4 · Bridž
+dmoj:coci16c4p2	ojuz:COCI17_kartomat	COCI 2016/2017 #4 · Kartomat
+dmoj:coci16c4p3	ojuz:COCI17_kas	COCI 2016/2017 #4 · Kas
+dmoj:coci16c4p5	ojuz:COCI17_rima	COCI 2016/2017 #4 · Rima
+dmoj:coci16c4p6	ojuz:COCI17_osmosmjerka	COCI 2016/2017 #4 · Osmosmjerka
+dmoj:coci16c5p1	ojuz:COCI17_tuna	COCI 2016/2017 #5 · Tuna
+dmoj:coci16c5p2	ojuz:COCI17_pareto	COCI 2016/2017 #5 · Pareto
+dmoj:coci16c5p3	ojuz:COCI17_unija	COCI 2016/2017 #5 · Unija
+dmoj:coci16c5p4	ojuz:COCI17_ronald	COCI 2016/2017 #5 · Ronald
+dmoj:coci16c5p5	ojuz:COCI17_poklon	COCI 2016/2017 #5 · Poklon
+dmoj:coci16c6p1	ojuz:COCI17_hindeks	COCI 2016/2017 #6 · Hindeks
+dmoj:coci16c6p2	ojuz:COCI17_telefoni	COCI 2016/2017 #6 · Telefoni
+dmoj:coci16c6p3	ojuz:COCI17_turnir	COCI 2016/2017 #6 · Turnir
+dmoj:coci16c6p4	ojuz:COCI17_savrsen	COCI 2016/2017 #6 · Savrsen
+dmoj:coci16c6p5	ojuz:COCI17_sirni	COCI 2016/2017 #6 · Sirni
+dmoj:coci16c6p6	ojuz:COCI17_gauss	COCI 2016/2017 #6 · Gauss
+dmoj:coci16c7p1	ojuz:COCI17_baza	COCI 2016/2017 #7 · Baza
+dmoj:coci16c7p2	ojuz:COCI17_uzastopni	COCI 2016/2017 #7 · Uzastopni
+dmoj:coci16c7p3	ojuz:COCI17_igra	COCI 2016/2017 #7 · Igra
+dmoj:coci16c7p4	ojuz:COCI17_poklon7	COCI 2016/2017 #7 · Poklon
+dmoj:coci16c7p5	ojuz:COCI17_paralelogrami	COCI 2016/2017 #7 · Paralelogrami
+dmoj:coci16c7p6	ojuz:COCI17_klavir	COCI 2016/2017 #7 · Klavir
+dmoj:coci17c1p1	ojuz:COCI17_cezar	COCI 2017/2018 #1 · COCI17_cezar
+dmoj:coci17c1p2	ojuz:COCI17_tetris	COCI 2017/2018 #1 · Tetris
+dmoj:coci17c1p3	ojuz:COCI17_lozinke	COCI 2017/2018 #1 · Lozinke
+dmoj:coci17c1p4	ojuz:COCI17_hokej	COCI 2017/2018 #1 · Hokej
+dmoj:coci17c1p5	ojuz:COCI17_deda	COCI 2017/2018 #1 · Deda
+dmoj:coci17c1p6	ojuz:COCI17_plahte	COCI 2017/2018 #1 · Plahte
+dmoj:coci17c2p1	ojuz:COCI17_kosnja	COCI 2017/2018 #2 · Košnja
+dmoj:coci17c2p2	ojuz:COCI17_zigzag	COCI 2017/2018 #2 · ZigZag
+dmoj:coci17c2p3	ojuz:COCI17_doktor	COCI 2017/2018 #2 · Doktor
+dmoj:coci17c2p4	ojuz:COCI17_san	COCI 2017/2018 #2 · San
+dmoj:coci17c2p5	ojuz:COCI17_usmjeri	COCI 2017/2018 #2 · Usmjeri
+dmoj:coci17c2p6	ojuz:COCI17_garaza	COCI 2017/2018 #2 · Garaža
+dmoj:coci17c3p1	ojuz:COCI17_aron	COCI 2017/2018 #3 · Aron
+dmoj:coci17c3p2	ojuz:COCI17_programiranje	COCI 2017/2018 #3 · Programiranje
+dmoj:coci17c3p3	ojuz:COCI17_retro	COCI 2017/2018 #3 · Retro
+dmoj:coci17c3p4	ojuz:COCI17_portal	COCI 2017/2018 #3 · Portal
+dmoj:coci17c3p5	ojuz:COCI17_dojave	COCI 2017/2018 #3 · Dojave
+dmoj:coci17c3p6	ojuz:COCI17_sazetak	COCI 2017/2018 #3 · Sažetak
+dmoj:coci17c4p1	ojuz:COCI17_rasvjeta	COCI 2017/2018 #4 · Rasvjeta
+dmoj:coci17c4p2	ojuz:COCI17_izbori	COCI 2017/2018 #4 · Izbori
+dmoj:coci17c4p3	ojuz:COCI17_automobil	COCI 2017/2018 #4 · Automobil
+dmoj:coci17c4p4	ojuz:COCI17_vode	COCI 2017/2018 #4 · Vođe
+dmoj:coci17c4p5	ojuz:COCI17_krov	COCI 2017/2018 #4 · Krov
+dmoj:coci17c4p6	ojuz:COCI17_ceste	COCI 2017/2018 #4 · Ceste
+dmoj:coci17c5p1	ojuz:COCI18_olivander	COCI 2017/2018 #5 · Olivander
+dmoj:coci17c5p2	ojuz:COCI18_spirale	COCI 2017/2018 #5 · Spirale
+dmoj:coci17c5p3	ojuz:COCI18_birokracija	COCI 2017/2018 #5 · Birokracija
+dmoj:coci17c5p4	ojuz:COCI18_karte	COCI 2017/2018 #5 · Karte
+dmoj:coci17c5p5	ojuz:COCI18_pictionary	COCI 2017/2018 #5 · Pictionary
+dmoj:coci17c5p6	ojuz:COCI18_planinarenje	COCI 2017/2018 #5 · Planinarenje
+dmoj:coci17c6p2	ojuz:COCI18_alkemija	COCI 2017/2018 #6 · Alkemija
+dmoj:coci17c6p3	ojuz:COCI18_mate	COCI 2017/2018 #6 · Mate
+dmoj:coci17c6p4	ojuz:COCI18_cover	COCI 2017/2018 #6 · Cover
+dmoj:coci17c6p5	ojuz:COCI18_kotrljanje	COCI 2017/2018 #6 · Kotrljanje
+dmoj:coci17c6p6	ojuz:COCI18_vrtic	COCI 2017/2018 #6 · Vrtić
+dmoj:coci17c7p1	ojuz:COCI18_prosjek	COCI 2017/2018 #7 · Prosjek
+dmoj:coci17c7p2	ojuz:COCI18_timovi	COCI 2017/2018 #7 · Timovi
+dmoj:coci17c7p3	ojuz:COCI18_go	COCI 2017/2018 #7 · Go
+dmoj:coci17c7p4	ojuz:COCI18_clickbait	COCI 2017/2018 #7 · Clickbait
+dmoj:coci17c7p5	ojuz:COCI18_dostavljac	COCI 2017/2018 #7 · Dostavljač
+dmoj:coci17c7p6	ojuz:COCI18_priglavci	COCI 2017/2018 #7 · Priglavci
+dmoj:coci18c1p1	ojuz:COCI18_nadan	COCI 2018/2019 #1 · Nadan
+dmoj:coci18c1p2	ojuz:COCI18_zamjena	COCI 2018/2019 #1 · Zamjena
+dmoj:coci18c1p3	ojuz:COCI18_cipele	COCI 2018/2019 #1 · Cipele
+dmoj:coci18c1p4	ojuz:COCI18_strah	COCI 2018/2019 #1 · Strah
+dmoj:coci18c1p5	ojuz:COCI18_teoreticar	COCI 2018/2019 #1 · Teoretičar
+dmoj:coci18c2p1	ojuz:COCI18_preokret	COCI 2018/2019 #2 · Preokret
+dmoj:coci18c2p2	ojuz:COCI18_kocka	COCI 2018/2019 #2 · Kocka
+dmoj:coci18c2p3	ojuz:COCI18_deblo	COCI 2018/2019 #2 · Deblo
+dmoj:coci18c2p4	ojuz:COCI18_maja	COCI 2018/2019 #2 · Maja
+dmoj:coci18c2p5	ojuz:COCI18_suncanje	COCI 2018/2019 #2 · Sunčanje
+dmoj:coci18c3p1	ojuz:COCI18_magnus	COCI 2018/2019 #3 · Magnus
+dmoj:coci18c3p2	ojuz:COCI18_pismo	COCI 2018/2019 #3 · Pismo
+dmoj:coci18c3p3	ojuz:COCI18_sajam	COCI 2018/2019 #3 · Sajam
+dmoj:coci18c3p4	ojuz:COCI18_nlo	COCI 2018/2019 #3 · NLO
+dmoj:coci18c3p5	ojuz:COCI18_prakticni	COCI 2018/2019 #3 · Praktični
+dmoj:coci18c4p1	ojuz:COCI19_elder	COCI 2018/2019 #4 · Elder
+dmoj:coci18c4p2	ojuz:COCI19_wand	COCI 2018/2019 #4 · Wand
+dmoj:coci18c4p3	ojuz:COCI19_kisik	COCI 2018/2019 #4 · Kisik
+dmoj:coci18c4p4	ojuz:COCI19_slagalica	COCI 2018/2019 #4 · Slagalica
+dmoj:coci18c4p5	ojuz:COCI19_akvizna	COCI 2018/2019 #4 · 새로운 문제
+dmoj:coci18c5p1	ojuz:COCI19_titlovi	COCI 2018/2019 #5 · Titlovi
+dmoj:coci18c5p2	ojuz:COCI19_jarvis	COCI 2018/2019 #5 · Jarvis
+dmoj:coci18c5p3	ojuz:COCI19_ispit	COCI 2018/2019 #5 · Ispit
+dmoj:coci18c5p4	ojuz:COCI19_parametriziran	COCI 2018/2019 #5 · Parametriziran
+dmoj:coci18c5p5	ojuz:COCI19_transport	COCI 2018/2019 #5 · Transport
+dmoj:coci18c6p1	ojuz:COCI19_lun	COCI 2018/2019 #6 · Lun
+dmoj:coci18c6p2	ojuz:COCI19_konj	COCI 2018/2019 #6 · Konj
+dmoj:coci18c6p3	ojuz:COCI19_slicice	COCI 2018/2019 #6 · Sličice
+dmoj:coci18c6p4	ojuz:COCI19_simfonija	COCI 2018/2019 #6 · Simfonija
+dmoj:coci18c6p5	ojuz:COCI19_mobitel	COCI 2018/2019 #6 · Mobitel
+dmoj:coci19c1p1	ojuz:COCI19_trol	COCI 2019/2020 #1 · Trol
+dmoj:coci19c1p2	ojuz:COCI19_lutrija	COCI 2019/2020 #1 · Lutrija
+dmoj:coci19c1p3	ojuz:COCI19_dzumbus	COCI 2019/2020 #1 · Džumbus
+dmoj:coci19c1p4	ojuz:COCI19_trobojnica	COCI 2019/2020 #1 · Trobojnica
+dmoj:coci19c1p5	ojuz:COCI19_zoo	COCI 2019/2020 #1 · Zoo
+dmoj:coci19c2p1	ojuz:COCI19_acm	COCI 2019/2020 #2 · ACM
+dmoj:coci19c2p2	ojuz:COCI19_slagalica2	COCI 2019/2020 #2 · Slagalica
+dmoj:coci19c2p3	ojuz:COCI19_checker	COCI 2019/2020 #2 · Checker
+dmoj:coci19c2p4	ojuz:COCI19_popcount	COCI 2019/2020 #2 · Popcount
+dmoj:coci19c2p5	ojuz:COCI19_zvijezda	COCI 2019/2020 #2 · Zvijezda
+dmoj:coci19c3p1	ojuz:COCI19_preokret	COCI 2019/2020 #3 · Preokret
+dmoj:coci19c3p2	ojuz:COCI19_grudanje	COCI 2019/2020 #3 · Grudanje
+dmoj:coci19c3p3	ojuz:COCI19_drvca	COCI 2019/2020 #3 · Drvca
+dmoj:coci19c3p4	ojuz:COCI19_lampice	COCI 2019/2020 #3 · Lampice
+dmoj:coci19c3p5	ojuz:COCI19_sob	COCI 2019/2020 #3 · Sob
+dmoj:coci19c4p1	ojuz:COCI20_psk	COCI 2019/2020 #4 · Pod starim krovovima
+dmoj:coci19c4p2	ojuz:COCI20_spiderman	COCI 2019/2020 #4 · Spiderman
+dmoj:coci19c4p3	ojuz:COCI20_holding	COCI 2019/2020 #4 · Holding
+dmoj:coci19c4p4	ojuz:COCI20_klasika	COCI 2019/2020 #4 · Klasika
+dmoj:coci19c4p5	ojuz:COCI20_nivelle	COCI 2019/2020 #4 · Nivelle
+dmoj:coci19c5p1	ojuz:COCI20_emacs	COCI 2019/2020 #5 · Emacs
+dmoj:coci19c5p2	ojuz:COCI20_politicari	COCI 2019/2020 #5 · Političari
+dmoj:coci19c5p3	ojuz:COCI20_matching	COCI 2019/2020 #5 · Matching
+dmoj:coci19c5p4	ojuz:COCI20_putovanje	COCI 2019/2020 #5 · Putovanje
+dmoj:coci19c5p5	ojuz:COCI20_zapina	COCI 2019/2020 #5 · Zapina
+dmoj:coci19c6p1	ojuz:COCI20_datum	COCI 2019/2020 #6 · Datum
+dmoj:coci19c6p2	ojuz:COCI20_birmingham	COCI 2019/2020 #6 · Birmingham
+dmoj:coci19c6p3	ojuz:COCI20_konstrukcija	COCI 2019/2020 #6 · Konstrukcija
+dmoj:coci19c6p4	ojuz:COCI20_skandi	COCI 2019/2020 #6 · Skandi
+dmoj:coci19c6p5	ojuz:COCI20_trener	COCI 2019/2020 #6 · Trener
+dmoj:coci20c1p1	ojuz:COCI20_patkice	COCI 2020/2021 #1 · Patkice
+dmoj:coci20c1p2	ojuz:COCI20_bajka	COCI 2020/2021 #1 · Bajka
+dmoj:coci20c1p3	ojuz:COCI20_histogram	COCI 2020/2021 #1 · 3D Histogram
+dmoj:coci20c1p4	ojuz:COCI20_papricice	COCI 2020/2021 #1 · Papričice
+dmoj:coci20c1p5	ojuz:COCI20_tenis	COCI 2020/2021 #1 · Tenis
+dmoj:coci20c2p1	ojuz:COCI20_crtanje	COCI 2020/2021 #2 · Crtanje
+dmoj:coci20c2p2	ojuz:COCI20_odasiljaci	COCI 2020/2021 #2 · Odašiljači
+dmoj:coci20c2p3	ojuz:COCI20_euklid	COCI 2020/2021 #2 · Euklid
+dmoj:coci20c2p4	ojuz:COCI20_sjekira	COCI 2020/2021 #2 · Sjekira
+dmoj:coci20c2p5	ojuz:COCI20_svjetlo	COCI 2020/2021 #2 · Svjetlo
+dmoj:coci20c3p1	ojuz:COCI20_knjige	COCI 2020/2021 #3 · Knjige
+dmoj:coci20c3p2	ojuz:COCI20_vlak	COCI 2020/2021 #3 · Vlak
+dmoj:coci20c3p3	ojuz:COCI20_satellti	COCI 2020/2021 #3 · Sateliti
+dmoj:coci20c3p4	ojuz:COCI20_selotejp	COCI 2020/2021 #3 · Selotejp
+dmoj:coci20c3p5	ojuz:COCI20_specijacija	COCI 2020/2021 #3 · Specijacija
+dmoj:coci20c4p1	ojuz:COCI21_pizza	COCI 2020/2021 #4 · Pizza
+dmoj:coci20c4p2	ojuz:COCI21_vepar	COCI 2020/2021 #4 · Vepar
+dmoj:coci20c4p3	ojuz:COCI21_hop	COCI 2020/2021 #4 · Hop
+dmoj:coci20c4p4	ojuz:COCI21_janjetina	COCI 2020/2021 #4 · Janjetina
+dmoj:coci20c4p5	ojuz:COCI21_patkice2	COCI 2020/2021 #4 · Patkice II
+dmoj:coci20c5p1	ojuz:COCI21_sifra	COCI 2020/2021 #5 · Sifra
+dmoj:coci20c5p2	ojuz:COCI21_po	COCI 2020/2021 #5 · Po
+dmoj:coci20c5p3	ojuz:COCI21_magenta	COCI 2020/2021 #5 · Magenta
+dmoj:coci20c5p4	ojuz:COCI21_planine	COCI 2020/2021 #5 · Planine
+dmoj:coci20c5p5	ojuz:COCI21_sjeckanje	COCI 2020/2021 #5 · Sjeckanje
+dmoj:coci20c6p1	ojuz:COCI21_bold	COCI 2020/2021 #6 · Bold
+dmoj:coci20c6p2	ojuz:COCI21_alias	COCI 2020/2021 #6 · Alias
+dmoj:coci20c6p3	ojuz:COCI21_anagramistica	COCI 2020/2021 #6 · Anagramistica
+dmoj:coci20c6p4	ojuz:COCI21_geometrija	COCI 2020/2021 #6 · Geometrija
+dmoj:coci20c6p5	ojuz:COCI21_index	COCI 2020/2021 #6 · Index
+dmoj:coci21c1p1	ojuz:COCI21_ljeto	COCI 2021/2022 #1 · Ljeto
+dmoj:coci21c1p2	ojuz:COCI21_kamencici	COCI 2021/2022 #1 · Kamenčići
+dmoj:coci21c1p3	ojuz:COCI21_logicari	COCI 2021/2022 #1 · Logičari
+dmoj:coci21c1p4	ojuz:COCI21_set	COCI 2021/2022 #1 · Set
+dmoj:coci21c1p5	ojuz:COCI21_volontiranje	COCI 2021/2022 #1 · Volontiranje
+dmoj:coci21c2p1	ojuz:COCI21_kaucuk	COCI 2021/2022 #2 · Kaučuk
+dmoj:coci21c2p2	ojuz:COCI21_kutije	COCI 2021/2022 #2 · Kutije
+dmoj:coci21c2p3	ojuz:COCI21_hiperkocka	COCI 2021/2022 #2 · Hiperkocka
+dmoj:coci21c2p4	ojuz:COCI21_magneti	COCI 2021/2022 #2 · Magneti
+dmoj:coci21c2p5	ojuz:COCI21_osumnjiceni	COCI 2021/2022 #2 · Osumnjičeni
+dmoj:coci21c3p1	ojuz:COCI21_lampice	COCI 2021/2022 #3 · Lampice
+dmoj:coci21c3p2	ojuz:COCI21_cijanobakterije	COCI 2021/2022 #3 · Cijanobakterije
+dmoj:coci21c3p3	ojuz:COCI21_akcija	COCI 2021/2022 #3 · Akcija
+dmoj:coci21c3p4	ojuz:COCI21_ekoeko	COCI 2021/2022 #3 · Ekoeko
+dmoj:coci21c3p5	ojuz:COCI21_kucice	COCI 2021/2022 #3 · Kućice
+dmoj:coci21c4p1	ojuz:COCI22_autici	COCI 2021/2022 #4 · Autići
+dmoj:coci21c4p2	ojuz:COCI22_autobus	COCI 2021/2022 #4 · Autobus
+dmoj:coci21c4p3	ojuz:COCI22_izbori	COCI 2021/2022 #4 · Izbori
+dmoj:coci21c4p4	ojuz:COCI22_parkovi	COCI 2021/2022 #4 · Parkovi
+dmoj:coci21c4p5	ojuz:COCI22_sarenlist	COCI 2021/2022 #4 · Šarenlist
+dmoj:coci21c5p1	ojuz:COCI22_kemija	COCI 2021/2022 #5 · Kemija
+dmoj:coci21c5p2	ojuz:COCI22_dijamant	COCI 2021/2022 #5 · Dijamant
+dmoj:coci21c5p3	ojuz:COCI22_fliper	COCI 2021/2022 #5 · Fliper
+dmoj:coci21c5p4	ojuz:COCI22_radio	COCI 2021/2022 #5 · Radio
+dmoj:coci21c5p5	ojuz:COCI22_usmjeravanje	COCI 2021/2022 #5 · Usmjeravanje
+dmoj:coci21c6p1	ojuz:COCI22_med	COCI 2021/2022 #6 · Med
+dmoj:coci21c6p2	ojuz:COCI22_zemljiste	COCI 2021/2022 #6 · Zemljište
+dmoj:coci21c6p3	ojuz:COCI22_naboj	COCI 2021/2022 #6 · Naboj
+dmoj:coci21c6p4	ojuz:COCI22_palindromi	COCI 2021/2022 #6 · Palindromi
+dmoj:coci21c6p5	ojuz:COCI22_superpozicija	COCI 2021/2022 #6 · Superpozicija
+dmoj:coci24c1p1	luogu:P11387	COCI 2024/2025 #1 · Osobna
+dmoj:coci24c1p2	luogu:P11388	COCI 2024/2025 #1 · Skokovi
+dmoj:coci25c1p1	ojuz:COCI25_rima	COCI 2025/2026 #1 · Rima
+dmoj:coci25c1p2	ojuz:COCI25_krugomet	COCI 2025/2026 #1 · Krugomet
+dmoj:coci25c1p3	ojuz:COCI25_harmonija	COCI 2025/2026 #1 · Harmonija
+dmoj:coci25c1p4	ojuz:COCI25_kraljica	COCI 2025/2026 #1 · Kraljica
+dmoj:coci25c1p5	ojuz:COCI25_zagi	COCI 2025/2026 #1 · Zagi
+dmoj:coci25c5p1	ojuz:COCI26_skare	COCI 2025/2026 #5 · Skare
+dmoj:coci25c5p2	ojuz:COCI26_tezina	COCI 2025/2026 #5 · Tezina
+dmoj:coci25c5p3	ojuz:COCI26_pet	COCI 2025/2026 #5 · Pet
+dmoj:coci25c5p4	ojuz:COCI26_slaganje	COCI 2025/2026 #5 · Slaganje
+dmoj:coci25c5p5	ojuz:COCI26_struktura	COCI 2025/2026 #5 · Struktura
+dmoj:coi09p1	luogu:P14213	COI 2010 · HRASTOVI
+dmoj:coi09p2	luogu:P14214	COI 2010 · KOLO
+dmoj:coi09p4	luogu:P14216	COI 2010 · ROBOTI
+dmoj:coi15p1	ojuz:COI16_dijament	COI 2016 · Dijamant
+dmoj:coi15p2	ojuz:COI16_palinilap	COI 2016 · Palinilap
+dmoj:coi15p3	ojuz:COI16_relay	COI 2016 · Relay
+dmoj:coi15p4	ojuz:COI16_torrent	COI 2016 · Torrent
+dmoj:coi16p1	ojuz:COI17_ili	COI 2017 · Ili
+dmoj:coi16p2	ojuz:COI17_raspad	COI 2017 · Raspad
+dmoj:coi16p3	ojuz:COI17_trapezi	COI 2017 · Trapezi
+dmoj:coi16p4	ojuz:COI17_zagrade	COI 2017 · Zagrade
+dmoj:coi17p1	ojuz:COI18_paprike	COI 2018 · Paprike
+dmoj:coi17p2	ojuz:COI18_pick	COI 2018 · Pick
+dmoj:coi17p3	ojuz:COI18_svjetlost	COI 2018 · Svjetlost
+dmoj:coi17p4	ojuz:COI18_zagonetka	COI 2018 · Zagonetka
+dmoj:coi18p1	ojuz:COI19_izlet	COI 2019 · Izlet
+dmoj:coi18p2	ojuz:COI19_ljetopica	COI 2019 · Ljetopica
+dmoj:coi18p3	ojuz:COI19_segway	COI 2019 · Segway
+dmoj:coi18p4	ojuz:COI19_tenis	COI 2019 · Tenis
+dmoj:coi19p1	ojuz:COI20_paint	COI 2020 · Paint
+dmoj:coi19p2	ojuz:COI20_pastiri	COI 2020 · Pastiri
+dmoj:coi19p3	ojuz:COI20_semafor	COI 2020 · Semafor
+dmoj:coi19p4	ojuz:COI20_zagrade	COI 2020 · Zagrade
+dmoj:coi20p1	ojuz:COI21_autobahn	COI 2021 · Autobahn
+dmoj:coi20p2	ojuz:COI21_cigle	COI 2021 · Cigle
+dmoj:coi20p3	ojuz:COI21_izvanzemaljci	COI 2021 · Izvanzemaljci
+dmoj:coi20p4	ojuz:COI21_malnarisc	COI 2021 · MalnaRISC
+dmoj:joi13op2	ojuz:JOI13_synchronization	JOI 2013 Open · Synchronization
+dmoj:joi13op3	ojuz:JOI13_watching	JOI 2013 Open · Watching
+dmoj:joi14op1	ojuz:JOI14_factories	JOI 2014 Open · Factories
+dmoj:joi14op2	ojuz:JOI14_fortune_telling2	JOI 2014 Open · Fortune Telling 2
+dmoj:joi14op3	ojuz:JOI14_space_pirate	JOI 2014 Open · Space Pirate
+dmoj:joi14op5	ojuz:JOI14_pinball	JOI 2014 Open · Pinball
+dmoj:joi14op6	ojuz:JOI14_secret	JOI 2014 Open · Secret
+dmoj:joi16fp1	ojuz:JOI17_foehn_phenomena	JOI 2017 Final · Foehn Phenomena
+dmoj:joi16fp2	ojuz:JOI17_semiexpress	JOI 2017 Final · Semiexpress
+dmoj:joi16op2	ojuz:JOI16_selling_rna	JOI 2016 Open · Selling RNA Strands
+dmoj:joi16op3	ojuz:JOI16_skyscraper	JOI 2016 Open · Skyscraper
+dmoj:joi17fp4	ojuz:JOI18_commuter_pass	JOI 2018 Final · Commuter Pass
+dmoj:joi17fp5	ojuz:JOI18_snake_escaping	JOI 2018 Final · Snake Escaping
+dmoj:joi18op1	ojuz:JOI18_bubblesort2	JOI 2018 Open · Bubble Sort 2
+dmoj:joi19fp3	ojuz:JOI20_ho_t3	JOI 2020 Final · Collecting Stamps 3
+dmoj:joi19op1	ojuz:JOI19_jumps	JOI 2019 Open · Triple Jump
+dmoj:joi19op2	ojuz:JOI19_remittance	JOI 2019 Open · Remittance
+dmoj:joi19op3	ojuz:JOI19_virus	JOI 2019 Open · Virus Experiment
+dmoj:joi20op1	ojuz:JOI20_furniture	JOI 2020 Open · Furniture
+dmoj:joi20op2	ojuz:JOI20_monochrome	JOI 2020 Open · Monochrome Points
+dmoj:joi20op3	ojuz:JOI20_power	JOI 2020 Open · Power Plant
+dmoj:joi21op1	ojuz:JOI21_crossing	JOI 2021 Open · Crossing
+dmoj:joi21op2	ojuz:JOI21_financial	JOI 2021 Open · Financial Report
+dmoj:joi22fp1	ojuz:JOI22_ho_t1	JOI 2022 Final · Intercastellar
+dmoj:joi22fp2	ojuz:JOI22_ho_t2	JOI 2022 Final · Self Study
+dmoj:joi22op1	ojuz:JOI22_seesaw	JOI 2022 Open · Seesaw
+dmoj:joi22op2	ojuz:JOI22_giraffes	JOI 2022 Open · Giraffes
+dmoj:joi23op1	ojuz:JOI23_ancient2	JOI 2023 Open · Ancient Machine 2
+dmoj:joi23op2	ojuz:JOI23_cell	JOI 2023 Open · Cell Automaton
+dmoj:joi23op3	ojuz:JOI23_garden	JOI 2023 Open · Garden
+loj:2309	luogu:P3777	APIO 2017 · 考拉的游戏
+loj:2310	luogu:P3776	APIO 2017 · 斑斓之地
+loj:2332	luogu:P11790	JOI 2017 Final · 焚风现象
+loj:2333	luogu:P11791	JOI 2017 Final · 准高速电车
+loj:2334	luogu:P11792	JOI 2017 Final · JOIOI 王国
+loj:2342	luogu:P11793	JOI 2016 Final · 橙子装箱
+loj:2344	luogu:P11795	JOI 2016 Final · 铁路票价
+loj:2347	luogu:P7666	JOI 2018 Final · 寒冬暖炉
+loj:2348	luogu:P7667	JOI 2018 Final · 美术展览
+loj:2349	luogu:P7668	JOI 2018 Final · 团子制作
+loj:2350	luogu:P7669	JOI 2018 Final · 月票购买
+loj:2351	luogu:P7670	JOI 2018 Final · 毒蛇越狱
+loj:2390	luogu:P14382	JOISC 2017 · 开荒者
+loj:2391	luogu:P14383	JOISC 2017 · 港口设施
+loj:2392	luogu:P14384	JOISC 2017 · 烟花棒
+loj:2393	luogu:P14385	JOISC 2017 · 门票安排
+loj:2395	luogu:P14387	JOISC 2017 · 火车旅行
+loj:2396	luogu:P14388	JOISC 2017 · 长途巴士
+loj:2397	luogu:P14389	JOISC 2017 · 幽深府邸
+loj:2398	luogu:P14390	JOISC 2017 · 自然公园
+loj:2399	luogu:P14391	JOISC 2017 · 绑架 2
+loj:2401	luogu:P14393	JOISC 2017 · Dragon 2
+loj:2480	luogu:P4652	CEOI 2017 · One-Way Streets
+loj:2481	luogu:P4653	CEOI 2017 · Sure Bet
+loj:2482	luogu:P4654	CEOI 2017 · Mousetrap
+loj:2483	luogu:P4655	CEOI 2017 · Building Bridges
+loj:2484	luogu:P4656	CEOI 2017 · Palindromic Partitions
+loj:2485	luogu:P4657	CEOI 2017 · Chase
+loj:2486	luogu:P7543	CEOI 2011 · Treasure Hunt
+loj:2487	luogu:P4697	CEOI 2011 · Balloons
+loj:2507	luogu:P4696	CEOI 2011 · Matching
+loj:2514	luogu:P4698	CEOI 2011 · Hotel
+loj:2515	luogu:P4699	CEOI 2011 · Teams
+loj:2516	luogu:P4700	CEOI 2011 · Traffic
+loj:2568	luogu:P3642	APIO 2016 · 烟花表演
+loj:2569	luogu:P3641	APIO 2016 · 最大差分
+loj:2586	luogu:P4631	APIO 2018 · 选圆圈
+loj:2587	luogu:P4630	APIO 2018 · 铁人两项
+loj:2676	dmoj:btoi10p1	BalticOI 2010 · BEARs
+loj:2681	dmoj:btoi10p6	BalticOI 2010 · Mines
+loj:2682	ojuz:BOI13_ballmachine	BalticOI 2013 · Ball Machine
+loj:2724	luogu:P15816	JOI 2015 Final · 铁路旅行
+loj:2725	luogu:P15817	JOI 2015 Final · 分蛋糕 2
+loj:2726	luogu:P15818	JOI 2015 Final · JOI 公园
+loj:2729	luogu:P14394	JOISC 2016 · 俄罗斯套娃
+loj:2730	luogu:P14395	JOISC 2016 · 神经衰弱
+loj:2731	luogu:P14396	JOISC 2016 · 棋盘游戏
+loj:2732	luogu:P14397	JOISC 2016 · 雇佣计划
+loj:2733	luogu:P14398	JOISC 2016 · 三明治
+loj:2735	luogu:P14399	JOISC 2016 · 地牢 2
+loj:2736	luogu:P14400	JOISC 2016 · 回转寿司
+loj:2738	luogu:P14402	JOISC 2016 · 危险的滑冰
+loj:2750	luogu:P6342	CCO 2017 · Vera 与道路建设
+loj:2751	luogu:P6343	CCO 2017 · 矩形帝国的霸业
+loj:2752	luogu:P6344	CCO 2017 · Vera 与现代艺术
+loj:2753	luogu:P6345	CCO 2017 · 接雨滴
+loj:2754	luogu:P6346	CCO 2017 · 专业网络
+loj:2755	luogu:P6347	CCO 2017 · 移动数组
+loj:2756	luogu:P15811	JOI 2014 Final · JOI 徽章
+loj:2757	luogu:P15812	JOI 2014 Final · IOI 馒头
+loj:2758	luogu:P15813	JOI 2014 Final · 年轮蛋糕
+loj:2760	luogu:P15815	JOI 2014 Final · 裁剪线
+loj:2762	luogu:P15807	JOI 2013 Final · 搭乘 IOI 火车
+loj:2763	luogu:P15808	JOI 2013 Final · 现代豪宅
+loj:2764	luogu:P15809	JOI 2013 Final · JOIOI 塔
+loj:2765	luogu:P15810	JOI 2013 Final · 冒泡排序
+loj:2774	luogu:P4790	BalticOI 2018 · 多角恋
+loj:2775	luogu:P4792	BalticOI 2018 · 火星人的 DNA
+loj:2776	luogu:P4791	BalticOI 2018 · 蠕虫之忧
+loj:2777	luogu:P4794	BalticOI 2018 · 交流电
+loj:2778	luogu:P4795	BalticOI 2018 · 基因工程
+loj:2792	luogu:P4801	CCO 2015 · 饥饿的狐狸
+loj:2793	luogu:P4802	CCO 2015 · 路短最
+loj:2794	luogu:P4803	CCO 2015 · 太阳能飞行
+loj:2795	luogu:P5474	CCO 2015 · 冰上车
+loj:2796	luogu:P5475	CCO 2015 · 定音鼓手
+loj:2798	luogu:P4805	CCC 2016 · 合并饭团
+loj:2800	luogu:P4806	CCC 2017 · 最小费用流
+loj:2801	luogu:P4807	CCC 2017 · 地铁交通
+loj:2802	luogu:P4808	CCC 2018 · 平衡树
+loj:2803	luogu:P4809	CCC 2018 · 最大战略储备
+loj:2815	luogu:P6303	eJOI 2018 · AB 串
+loj:2816	luogu:P5089	eJOI 2018 · 元素周期表
+loj:2817	luogu:P5090	eJOI 2018 · 互素树
+loj:2818	luogu:P6305	eJOI 2018 · 循环排序
+loj:2835	luogu:P14369	JOISC 2018 · 路网服务
+loj:2838	luogu:P14372	JOISC 2018 · 比太郎的聚会
+loj:2839	luogu:P14373	JOISC 2018 · 安全门
+loj:2841	luogu:P14375	JOISC 2018 · 图书馆
+loj:2851	luogu:P6092	CEOI 2012 · 工作规划
+loj:2853	ojuz:CEOI12_race	CEOI 2012 · 帆船比赛
+loj:2854	luogu:P15506	CEOI 2012 · 公路设计
+loj:2855	luogu:P15507	CEOI 2012 · 废物回收
+loj:2872	luogu:P14418	JOISC 2014 · 巴士走读
+loj:2873	luogu:P14419	JOISC 2014 · 有趣的家庭菜园
+loj:2875	luogu:P14421	JOISC 2014 · 拉面比较
+loj:2879	luogu:P14425	JOISC 2014 · JOIOJI
+loj:2880	luogu:P14426	JOISC 2014 · 稻草人
+loj:2886	luogu:P3646	APIO 2015 · 巴厘岛的雕塑
+loj:2887	luogu:P3645	APIO 2015 · 雅加达的摩天楼
+loj:2888	luogu:P3644	APIO 2015 · 巴邻旁之桥
+loj:2973	dmoj:coi09p1	COI 2010 · HRASTOVI
+loj:2974	dmoj:coi09p2	COI 2010 · KOLO
+loj:2975	dmoj:coi09p3	COI 2010 · LOZA
+loj:2976	dmoj:coi09p4	COI 2010 · ROBOTI
+loj:2994	luogu:P14405	JOISC 2015 · 复制粘贴 2
+loj:2995	luogu:P14406	JOISC 2015 · 愉快的标志设计
+loj:2996	luogu:P14407	JOISC 2015 · 有趣的家庭菜园 2
+loj:2998	luogu:P14409	JOISC 2015 · Building 3
+loj:2999	luogu:P14410	JOISC 2015 · Keys
+loj:3000	luogu:P14411	JOISC 2015 · Road Development
+loj:3001	luogu:P14412	JOISC 2015 · AAQQZ
+loj:3002	luogu:P14413	JOISC 2015 · Card Game Is Great Fun
+loj:3004	luogu:P14415	JOISC 2015 · Inheritance
+loj:3005	luogu:P14416	JOISC 2015 · Limited Memory
+loj:3010	luogu:P11788	JOI 2019 Final · 勇者比太郎
+loj:3012	luogu:P6116	JOI 2019 Final · 有趣的家庭菜园 3
+loj:3013	luogu:P6117	JOI 2019 Final · 硬币收藏
+loj:3014	luogu:P6118	JOI 2019 Final · 独特的城市
+loj:3033	luogu:P14343	JOISC 2019 · 两个天线
+loj:3034	luogu:P14344	JOISC 2019 · 两道料理
+loj:3036	luogu:P14346	JOISC 2019 · 指定城市
+loj:3038	luogu:P14348	JOISC 2019 · 穿越时空 Bitaro
+loj:3137	luogu:P11337	COI 2019 · IZLET
+loj:3138	luogu:P11338	COI 2019 · LJEPOTICA
+loj:3139	luogu:P11339	COI 2019 · SEGWAY
+loj:3140	luogu:P11340	COI 2019 · TENIS
+loj:3144	luogu:P5444	APIO 2019 · 奇怪装置
+loj:3151	luogu:P6001	CEOI 2016 · popeala
+loj:3164	luogu:P6090	CEOI 2019 · 立方填词
+loj:3195	luogu:P6225	eJOI 2019 · 异或橙子
+loj:3197	luogu:P6234	eJOI 2019 · T 形覆盖
+loj:3252	luogu:P6877	JOI 2020 Final · 只不过是长的领带
+loj:3253	luogu:P6878	JOI 2020 Final · JJOOII 2
+loj:3255	luogu:P6880	JOI 2020 Final · 奥运公交
+loj:3271	uoj:501	JOISC 2020 · 建筑装饰 4
+loj:3272	uoj:502	JOISC 2020 · 汉堡肉
+loj:3275	uoj:505	JOISC 2020 · 有趣的 Joitter 交友
+loj:3277	luogu:P7219	JOISC 2020 · 星座 3
+loj:3286	luogu:P15509	CEOI 2014 · 狂欢节
+loj:3287	luogu:P15510	CEOI 2014 · 法贡森林
+loj:3345	luogu:P6764	APIO 2020 · 粉刷墙壁
+loj:3346	luogu:P6765	APIO 2020 · 交换城市
+loj:3347	luogu:P6766	APIO 2020 · 有趣的旅途
+loj:3348	luogu:P6801	CEOI 2020 · 花式围栏
+loj:3350	luogu:P6803	CEOI 2020 · 星际迷航
+loj:3351	luogu:P6804	CEOI 2020 · 权力药水
+loj:3352	luogu:P6805	CEOI 2020 · 春季大扫除
+loj:3353	luogu:P6806	CEOI 2020 · 象棋世界
+loj:3468	luogu:P7404	JOI 2021 Final · 有趣的家庭菜园 4
+loj:3470	luogu:P7406	JOI 2021 Final · 集体照
+loj:3471	luogu:P7407	JOI 2021 Final · 机器人
+loj:3472	luogu:P7408	JOI 2021 Final · 地牢 3
+loj:3487	uoj:610	JOISC 2021 · 特技飞行
+loj:3488	uoj:611	JOISC 2021 · IOI 热病
+loj:3489	uoj:612	JOISC 2021 · 饮食区
+loj:3491	uoj:614	JOISC 2021 · 道路建设
+loj:3495	uoj:618	JOISC 2021 · 聚会 2
+loj:3496	uoj:619	JOISC 2021 · 活动参观 2
+loj:3498	uoj:621	JOISC 2021 · 最差记者 4
+loj:3529	luogu:P7598	APIO 2021 · 六边形领域
+loj:3530	luogu:P7599	APIO 2021 · 雨林跳跃
+loj:3531	luogu:P7600	APIO 2021 · 封闭道路
+loj:3549	luogu:P8427	COI 2020 · Paint
+loj:3550	luogu:P8428	COI 2020 · Pastiri
+loj:3551	luogu:P8429	COI 2020 · Semafor
+loj:3552	luogu:P8430	COI 2020 · Zagrade
+loj:3553	luogu:P8387	COI 2021 · Autobahn
+loj:3554	luogu:P8388	COI 2021 · Cigle
+loj:3555	luogu:P8389	COI 2021 · Izvanzemaljci
+loj:3556	luogu:P8390	COI 2021 · MalnaRISC
+loj:3665	luogu:P8163	JOI 2022 Final · 铁路旅行 2
+loj:3666	luogu:P8164	JOI 2022 Final · 沙堡 2
+loj:3686	uoj:723	JOISC 2022 · 京都观光
+loj:3687	uoj:724	JOISC 2022 · 错误拼写
+loj:3688	uoj:725	JOISC 2022 · 复制粘贴 3
+loj:3690	uoj:727	JOISC 2022 · 团队竞技
+loj:3692	uoj:729	JOISC 2022 · 洒水器
+loj:3693	uoj:730	JOISC 2022 · 蚂蚁与方糖
+loj:3696	uoj:733	JOISC 2022 · 复兴计划
+loj:3813	luogu:P8996	CEOI 2022 · Abracadabra
+loj:3814	luogu:P8997	CEOI 2022 · Homework
+loj:3815	ojuz:CEOI22_prize	CEOI 2022 · Prize
+loj:3816	luogu:P8999	CEOI 2022 · Drawing
+loj:3817	luogu:P9000	CEOI 2022 · Measures
+loj:3818	luogu:P9001	CEOI 2022 · Parking
+loj:3859	luogu:P9294	POI 2021 · Cukiernia
+loj:3860	luogu:P9295	POI 2021 · Gang Biciaków
+loj:3861	luogu:P9296	POI 2021 · Gra platformowa
+loj:3862	luogu:P9297	POI 2021 · Licznik długu
+loj:3863	luogu:P9298	POI 2021 · Tablica binarna
+loj:3883	luogu:P13781	eJOI 2022 · Adjacent Pairs
+loj:3884	luogu:P13782	eJOI 2022 · 寻找树根 / Where Is the Root?
+loj:3885	luogu:P13783	eJOI 2022 · Bounded Spanning Tree
+loj:3886	luogu:P13784	eJOI 2022 · Game With Numbers
+loj:3887	luogu:P13785	eJOI 2022 · Longest Unfriendly Subsequence
+loj:3888	luogu:P13786	eJOI 2022 · LCS of Permutations
+loj:3940	luogu:P9349	JOI 2023 Final · 石子排列 2
+loj:3941	luogu:P9350	JOI 2023 Final · 宣传 2
+loj:3944	luogu:P9353	JOI 2023 Final · 现代机器
+loj:3964	luogu:P9370	APIO 2023 · 赛博乐园
+loj:3966	uoj:846	JOISC 2023 · 两种货币
+loj:3967	uoj:847	JOISC 2023 · JOI 国的节日 2
+loj:3969	uoj:849	JOISC 2023 · 传送带
+loj:3971	uoj:851	JOISC 2023 · 水羊羹 2
+loj:3977	uoj:857	JOISC 2023 · Bitaro 之旅
+loj:4011	luogu:P11354	eJOI 2023 · Tree Search
+loj:4012	luogu:P11355	eJOI 2023 · Teleporters
+loj:4013	luogu:P11356	eJOI 2023 · Opening Offices
+loj:4014	luogu:P11357	eJOI 2023 · Square Grid Puzzle
+loj:4015	luogu:P11358	eJOI 2023 · Tree Infection
+loj:4016	luogu:P11359	eJOI 2023 · Team Building
+loj:4017	ojuz:CEOI23_light	CEOI 2023 · A Light Inconvenience
+loj:4019	ojuz:CEOI23_balance	CEOI 2023 · Brought Down the Grading Server?
+loj:4020	ojuz:CEOI23_trade	CEOI 2023 · Tricks of the Trade
+loj:4022	luogu:P15517	CEOI 2023 · How to Avoid Disqualification in 75 Easy Steps
+loj:4023	luogu:P10050	CCO 2022 · Alternating Heights
+loj:4024	luogu:P10051	CCO 2022 · Rainy Markets
+loj:4025	luogu:P10052	CCO 2022 · Double Attendance
+loj:4026	luogu:P10053	CCO 2022 · Bi-ing Lottery Treekets
+loj:4027	luogu:P10054	CCO 2022 · Phone Plans
+loj:4028	luogu:P10055	CCO 2022 · Good Game
+loj:4032	luogu:P10066	CCO 2023 · Binaria
+loj:4033	luogu:P10067	CCO 2023 · Real Mountains
+loj:4034	luogu:P10068	CCO 2023 · Line Town
+loj:4035	luogu:P10069	CCO 2023 · Flip it and Stick it
+loj:4036	luogu:P10070	CCO 2023 · Travelling Trader
+loj:4037	luogu:P10071	CCO 2023 · Triangle Collection
+loj:4047	luogu:P9921	POI 2024 · Budowa lotniska
+loj:4048	luogu:P9922	POI 2024 · CzatBBB
+loj:4049	luogu:P9923	POI 2024 · Przyciski
+loj:4050	luogu:P9924	POI 2024 · Satelity
+loj:4051	luogu:P9925	POI 2024 · Zapobiegliwy student
+loj:4073	poi:30/kol	POI 2023 · Kolorowy wąż
+loj:4074	poi:30/ply	POI 2023 · Płytkie nawiasowania
+loj:4075	poi:30/poc	POI 2023 · Pociąg towarowy
+loj:4076	poi:30/wyp	POI 2023 · Wyprzedzanie
+loj:4077	poi:30/zbo	POI 2023 · Zboże
+loj:4090	luogu:P10206	JOI 2024 Final · 建设工程 2
+loj:4091	luogu:P10207	JOI 2024 Final · 马拉松比赛 2
+loj:4092	luogu:P10208	JOI 2024 Final · 礼物交换
+loj:4093	luogu:P10209	JOI 2024 Final · 路网服务 2
+loj:4100	luogu:P9416	POI 2022 · Domino
+loj:4101	luogu:P9417	POI 2022 · Druk
+loj:4102	luogu:P9418	POI 2022 · Impreza krasnali
+loj:4103	luogu:P12916	POI 2022 · Montażysta
+loj:4104	luogu:P9419	POI 2022 · Układanie kart
+loj:4142	luogu:P5531	CCO 2019 · Human Error
+loj:4143	luogu:P5532	CCO 2019 · Sirtet
+loj:4144	luogu:P5533	CCO 2019 · Winter Driving
+loj:4145	luogu:P6674	CCO 2019 · Card Scoring
+loj:4146	luogu:P6680	CCO 2019 · Marshmallow Molecules
+loj:4147	luogu:P6681	CCO 2019 · Bad Codes
+loj:4149	uoj:873	JOISC 2024 · 滑雪 2
+loj:4153	uoj:876	JOISC 2024 · 有趣的家庭菜园 5
+loj:4154	uoj:877	JOISC 2024 · 卡牌收集
+loj:4155	uoj:878	JOISC 2024 · JOI 之旅
+loj:4158	uoj:881	JOISC 2024 · 环岛旅行
+loj:4161	luogu:P10538	APIO 2024 · 星际列车
+loj:4166	luogu:P11514	CCO 2024 · Treasure Hunt
+loj:4167	luogu:P11515	CCO 2024 · Pizza Party
+loj:4168	luogu:P11516	CCO 2024 · Summer Driving
+loj:4169	luogu:P11517	CCO 2024 · Infiltration
+loj:4170	luogu:P11518	CCO 2024 · Heavy Light Decomposition
+loj:4171	luogu:P11519	CCO 2024 · Telephone Plans
+loj:4173	luogu:P10802	CEOI 2024 · 核酸检测
+loj:4174	luogu:P10803	CEOI 2024 · 文本编辑器
+loj:4175	luogu:P10804	CEOI 2024 · 玩具谜题
+loj:4176	luogu:P10805	CEOI 2024 · 加油站
+loj:4177	luogu:P10806	CEOI 2024 · 洒水器
+loj:4186	luogu:P11489	BalticOI 2023 · Astronomer
+loj:4187	luogu:P11490	BalticOI 2023 · Staring Contest
+loj:4188	luogu:P11491	BalticOI 2023 · Tycho
+loj:4189	luogu:P11492	BalticOI 2023 · Minequake
+loj:4190	luogu:P11493	BalticOI 2023 · Mineral deposits
+loj:4191	luogu:P11494	BalticOI 2023 · Sequence
+loj:4192	luogu:P10759	BalticOI 2024 · Jobs
+loj:4193	luogu:P10760	BalticOI 2024 · Portal
+loj:4194	luogu:P10761	BalticOI 2024 · Trains
+loj:4195	luogu:P10762	BalticOI 2024 · Fire
+loj:4196	luogu:P10763	BalticOI 2024 · Tiles
+loj:4197	ojuz:BOI24_wall	BalticOI 2024 · Flooding Wall
+loj:4212	dmoj:cco16p1	CCO 2016 · Field Trip
+loj:4213	dmoj:cco16p2	CCO 2016 · Splitting Hares
+loj:4214	dmoj:cco16p3	CCO 2016 · Legends
+loj:4215	dmoj:cco16p4	CCO 2016 · O Canada
+loj:4216	dmoj:cco16p5	CCO 2016 · Zombie Apocalypse
+loj:4217	dmoj:cco16p6	CCO 2016 · Pirates
+loj:4747	luogu:P12358	eJOI 2024 · 奶酪交易
+loj:4751	luogu:P12362	eJOI 2024 · 霍拉舞
+loj:4752	luogu:P11381	POI 2025 · Bitada
+loj:4754	luogu:P11383	POI 2025 · Sprawiedliwy podział
+loj:4755	luogu:P11384	POI 2025 · Usuwanie
+loj:4756	luogu:P11385	POI 2025 · Walki robotów
+loj:4757	luogu:P11386	POI 2025 · Zamek cykliczny
+loj:4774	luogu:P11663	JOI 2025 Final · 勇者比太郎 2
+loj:4781	luogu:P12086	RMI 2019 · Devil's Share
+loj:4782	ojuz:RMI19_restore	RMI 2019 · Restore Array
+loj:4783	luogu:P12087	RMI 2019 · Lucky Numbers
+loj:4784	luogu:P12089	RMI 2019 · Fishing Game
+loj:4785	luogu:P12090	RMI 2019 · Secret Permutation
+loj:4786	luogu:P12091	RMI 2019 · Santa Claus
+loj:4788	luogu:P11404	RMI 2020 · Brperm
+loj:4789	luogu:P11405	RMI 2020 · Peru
+loj:4790	luogu:P11407	RMI 2020 · Nice Lines
+loj:4791	luogu:P11406	RMI 2020 · Sum Zero
+loj:4792	luogu:P11408	RMI 2020 · Arboras
+loj:4793	luogu:P11313	RMI 2021 · Gardening
+loj:4794	luogu:P11314	RMI 2021 · Present
+loj:4797	luogu:P11317	RMI 2021 · Paths
+loj:4798	luogu:P11318	RMI 2021 · Weirdtree
+loj:4799	luogu:P12614	RMI 2023 · AA Tree
+loj:4800	luogu:P12615	RMI 2023 · Heroes
+loj:4801	luogu:P12616	RMI 2023 · Pinball
+loj:4802	luogu:P12617	RMI 2023 · Circles
+loj:4803	luogu:P12618	RMI 2023 · Statues
+loj:4804	luogu:P12619	RMI 2023 · To be, xor not to be
+loj:4805	luogu:P11880	RMI 2024 · Choose Interval
+loj:4806	luogu:P11881	RMI 2024 · Octagon
+loj:4807	luogu:P11882	RMI 2024 · Skittlez
+loj:4808	luogu:P11883	RMI 2024 · Signals
+loj:4809	luogu:P11884	RMI 2024 · Ramen
+loj:4810	luogu:P11885	RMI 2024 · Jump Civilization
+loj:4828	luogu:P12911	POI 2021 · Projekt planszy
+loj:4829	luogu:P12912	POI 2021 · Pakowanie plecaka
+loj:4831	luogu:P12913	POI 2021 · Zdjęcia krasnali
+loj:4832	luogu:P12914	POI 2021 · Plażowicze
+loj:4833	luogu:P12915	POI 2021 · Szablon Bajtogrodu
+loj:4834	luogu:P9401	POI 2021 · Kolekcjoner Bajtemonów 2
+loj:4835	luogu:P9402	POI 2021 · Droga do domu
+loj:4836	luogu:P9403	POI 2021 · Les Bitérables
+loj:4837	luogu:P9404	POI 2021 · Surowa zima
+loj:4838	poi:28/kom	POI 2021 · Komunikacja międzyplanetarna
+loj:4839	luogu:P9406	POI 2021 · Nawiasowania
+loj:4840	luogu:P9407	POI 2021 · Suma liczb pierwszych
+loj:4849	poi:29/arm	POI 2022 · Armia klonów
+loj:4850	poi:29/age	POI 2022 · Agenci
+loj:4851	poi:29/lic	POI 2022 · Liczby względnie pierwsze
+loj:4852	poi:29/bom	POI 2022 · Bomberman
+loj:4853	poi:29/kon	POI 2022 · Konkurs tańca towarzyskiego
+loj:4854	luogu:P12917	POI 2022 · Impreza krasnali 2
+loj:4855	poi:29/zer	POI 2022 · Zera i jedynki
+loj:4856	poi:29/glo	POI 2022 · Głosowanie
+loj:4857	luogu:P12920	POI 2022 · Rzeki
+loj:4858	luogu:P12921	POI 2022 · Wybredny Bajtazar
+loj:4859	luogu:P12922	POI 2022 · Meteory
+loj:4860	luogu:P12923	POI 2022 · Szablon 2
+loj:4861	poi:29/wag	POI 2022 · Waga
+loj:4934	luogu:P9309	EGOI 2021 · 零的个数
+loj:4935	luogu:P9310	EGOI 2021 · 卢娜爱磕 cp
+loj:4936	luogu:P9311	EGOI 2021 · 姐妹分饼干
+loj:4938	luogu:P9313	EGOI 2021 · 购物热
+loj:4939	luogu:P9314	EGOI 2021 · 瑞士铁路
+loj:4941	luogu:P9316	EGOI 2021 · 二选一游戏
+loj:4942	luogu:P9317	EGOI 2022 · 子集 mex
+loj:4943	luogu:P9318	EGOI 2022 · 乐高墙
+loj:4945	luogu:P9320	EGOI 2022 · 乌托邦旅行团
+loj:4946	luogu:P9321	EGOI 2022 · 数据中心
+loj:4947	luogu:P9322	EGOI 2022 · 超级棋子
+loj:4948	luogu:P9323	EGOI 2022 · 玩具设计
+loj:4950	luogu:P9463	EGOI 2023 · 通货膨胀
+loj:4951	luogu:P9464	EGOI 2023 · 追梦笼式网球
+loj:4952	luogu:P9465	EGOI 2023 · 找箱子
+loj:4953	luogu:P9466	EGOI 2023 · 骑车与汽车
+loj:4954	luogu:P9467	EGOI 2023 · 狂欢节总管
+loj:4956	luogu:P9469	EGOI 2023 · 垃圾处理
+loj:4958	luogu:P10844	EGOI 2024 · 无限赛跑
+loj:4959	luogu:P10845	EGOI 2024 · 花束制作
+loj:4960	luogu:P10846	EGOI 2024 · 团队编程
+loj:4962	luogu:P10848	EGOI 2024 · 传球游戏
+loj:4963	luogu:P10849	EGOI 2024 · 车位分配
+loj:4964	luogu:P10850	EGOI 2024 · 灯泡安装
+loj:4965	luogu:P10851	EGOI 2024 · 活动面基
+loj:4978	poi:32/ana	POI 2025 · Podział na anagramy
+loj:4979	poi:32/drz	POI 2025 · Drzewo genealogiczne
+loj:4980	poi:32/por	POI 2025 · Porządki
+loj:4981	poi:32/sch	POI 2025 · Schody
+loj:4982	poi:32/ogr	POI 2025 · Ogrodzenie
+loj:4983	poi:32/imp	POI 2025 · Impreza
+loj:4984	poi:32/szp	POI 2025 · Szpiedzy
+loj:4985	poi:32/szu	POI 2025 · Szum
+loj:4986	poi:32/lok	POI 2025 · Lokacja miasta
+loj:4987	poi:32/piw	POI 2025 · Przyjaciele i wrogowie
+loj:4988	poi:32/red	POI 2025 · Redukcja połączeń
+loj:4989	poi:31/tel	POI 2024 · Telefony
+loj:4990	poi:31/lic	POI 2024 · Liczniki
+loj:4991	poi:31/ryc	POI 2024 · Rycerz
+loj:4992	poi:31/cia	POI 2024 · Ciąg binarny
+loj:4993	poi:31/poj	POI 2024 · Pojemniki
+loj:4994	luogu:P12541	APIO 2025 · Hack!
+loj:4995	luogu:P12542	APIO 2025 · 排列游戏
+loj:4997	poi:31/sta	POI 2024 · Stacje benzynowe
+loj:4998	poi:31/buk	POI 2024 · Bukmacher
+loj:5000	poi:31/wys	POI 2024 · Wyścig kolarski
+loj:5002	poi:31/wyj	POI 2024 · Wyjścia ewakuacyjne
+loj:5003	poi:31/zyr	POI 2024 · Żyrandol
+loj:5020	luogu:P12925	POI 2023 · Wirus
+loj:5021	luogu:P12926	POI 2023 · Gra w kolorowanie
+loj:5022	luogu:P12927	POI 2023 · Wagony
+loj:5023	luogu:P12928	POI 2023 · Drwale
+loj:5024	luogu:P12929	POI 2023 · Wspinaczka
+loj:5026	poi:30/lap	POI 2023 · Laptopy
+loj:5029	poi:30/par	POI 2023 · Park linowy
+loj:5030	poi:30/sie	POI 2023 · Siec spolecznosciowa
+loj:5031	poi:30/tor	POI 2023 · Tort
+loj:5046	uoj:969	JOISC 2025 · 比太郎之旅 2
+loj:5047	uoj:970	JOISC 2025 · 救护车
+loj:5049	uoj:972	JOISC 2025 · 宇宙怪盗
+loj:5050	uoj:973	JOISC 2025 · 勇者比太郎 3
+loj:5052	uoj:975	JOISC 2025 · 多方通信
+loj:5053	uoj:976	JOISC 2025 · 电路 2
+loj:5054	uoj:977	JOISC 2025 · 迁移计划
+loj:5114	luogu:P14433	JOISC 2013 · JOI 海报
+loj:5115	luogu:P14434	JOISC 2013 · 建设项目
+loj:5116	luogu:P14435	JOISC 2013 · 收拾吉祥物
+loj:5120	luogu:P14440	JOISC 2013 · 山岳救援队
+loj:5124	luogu:P14529	RMI 2018 · Climbers
+loj:5125	luogu:P14530	RMI 2018 · Password
+loj:5126	luogu:P14531	RMI 2018 · Traffickers
+loj:5127	luogu:P14532	RMI 2018 · Colors
+loj:5128	luogu:P14533	RMI 2018 · Squirrel
+loj:5139	luogu:P12966	CCO 2025 · Asteroid Mining
+loj:5140	luogu:P12967	CCO 2025 · Tree Decorations
+loj:5141	luogu:P12968	CCO 2025 · Balanced Integer
+loj:5142	luogu:P12969	CCO 2025 · Restaurant Recommendation Rescue
+loj:5143	luogu:P12970	CCO 2025 · Patrol Robot
+loj:5144	luogu:P12971	CCO 2025 · Shopping Deals
+loj:5242	ojuz:NOI20_labels	NOISG 2020 Final · Labels
+loj:5243	ojuz:NOI20_discharging	NOISG 2020 Final · Discharging
+loj:5244	ojuz:NOI20_progression	NOISG 2020 Final · Progression
+loj:5245	ojuz:NOI20_arcade	NOISG 2020 Final · Arcade
+loj:5246	ojuz:NOI20_aesthetic	NOISG 2020 Final · Aesthetic
+loj:5252	ojuz:NOI22_votingcity	NOISG 2022 Final · Voting Cities
+loj:5253	ojuz:NOI22_gymbadges	NOISG 2022 Final · Gym Badges
+loj:5254	ojuz:NOI22_towers	NOISG 2022 Final · Towers
+loj:5255	ojuz:NOI22_grapevine	NOISG 2022 Final · Grapevine
+loj:5256	ojuz:NOI22_fruits	NOISG 2022 Final · Fruits
+loj:5257	ojuz:NOI23_topical	NOISG 2023 Final · Topical
+loj:5258	ojuz:NOI23_inspections	NOISG 2023 Final · Inspections
+loj:5259	ojuz:NOI23_airplane	NOISG 2023 Final · Airplane
+loj:5260	ojuz:NOI23_curtains	NOISG 2023 Final · Curtains
+loj:5261	ojuz:NOI23_toxic	NOISG 2023 Final · Toxic Gene
+loj:5262	ojuz:NOI24_problemsetter	NOISG 2024 Final · Problem Setter
+loj:5263	ojuz:NOI24_shops	NOISG 2024 Final · Shops
+loj:5264	ojuz:NOI24_toxic	NOISG 2024 Final · Toxic Gene 2
+loj:5266	ojuz:NOI24_field	NOISG 2024 Final · Field
+loj:5267	ojuz:NOI25_monsters	NOISG 2025 Final · Monsters
+loj:5268	ojuz:NOI25_thumper	NOISG 2025 Final · Thumper
+loj:5269	ojuz:NOI25_reachability	NOISG 2025 Final · Reachability
+loj:5270	ojuz:NOI25_robots	NOISG 2025 Final · Robots
+loj:5271	ojuz:NOI25_flooding	NOISG 2025 Final · Flooding
+loj:5320	luogu:P13339	EGOI 2025 · 礼品盒
+loj:5321	luogu:P13340	EGOI 2025 · 黑暗乘车
+loj:5322	luogu:P13341	EGOI 2025 · 怪兽 Go
+loj:5323	luogu:P13342	EGOI 2025 · 风力涡轮机
+loj:5324	luogu:P13343	EGOI 2025 · 一个弦线问题
+loj:5485	luogu:P12202	COI 2022 · Mađioničar
+loj:5487	ojuz:COI22_povjerenstvo	COI 2022 · Povjerenstvo
+loj:5488	luogu:P12205	COI 2022 · Vinjete
+loj:5489	luogu:P10753	COI 2023 · Bliskost
+loj:5490	luogu:P10754	COI 2023 · Nestabilnost
+loj:5491	luogu:P10755	COI 2023 · Netrpeljivost
+loj:5492	luogu:P10756	COI 2023 · Sličnost
+loj:5510	luogu:P10749	COI 2024 · CERN
+loj:5511	luogu:P10750	COI 2024 · Koreografija
+loj:5512	luogu:P10751	COI 2024 · Ministarstvo
+loj:5513	luogu:P10752	COI 2024 · Sirologija
+loj:5524	luogu:P12401	COI 2025 · Bolivija
+loj:5525	luogu:P12402	COI 2025 · Korupcija
+loj:5526	luogu:P12403	COI 2025 · Lirili Larila
+loj:5572	luogu:P14716	RMI 2025 · Engineers
+loj:5574	luogu:P14718	RMI 2025 · Squirrel
+loj:5575	luogu:P14719	RMI 2025 · Cheap AI
+loj:5576	luogu:P14720	RMI 2025 · King of rats
+loj:5577	luogu:P14721	RMI 2025 · Oranges
+loj:5693	dmoj:coci24c1p1	COCI 2024/2025 #1 · Osobna
+loj:5694	dmoj:coci24c1p2	COCI 2024/2025 #1 · Skokovi
+loj:5695	luogu:P11389	COCI 2024/2025 #1 · Hijerarhija
+loj:5696	luogu:P11390	COCI 2024/2025 #1 · Učiteljica
+loj:5697	luogu:P11391	COCI 2024/2025 #1 · Zbunjenost
+loj:5698	luogu:P11429	COCI 2024/2025 #2 · Paradoks
+loj:5699	luogu:P11430	COCI 2024/2025 #2 · Igre
+loj:5700	luogu:P11431	COCI 2024/2025 #2 · Različitost
+loj:5701	luogu:P11432	COCI 2024/2025 #2 · Blistavost
+loj:5702	luogu:P11433	COCI 2024/2025 #2 · Trokuti
+loj:5703	luogu:P11474	COCI 2024/2025 #3 · Autobus
+loj:5704	luogu:P11475	COCI 2024/2025 #3 · Karte
+loj:5705	luogu:P11476	COCI 2024/2025 #3 · Bojanje
+loj:5706	luogu:P11477	COCI 2024/2025 #3 · Stablo
+loj:5707	luogu:P11478	COCI 2024/2025 #3 · Procesor
+loj:5719	luogu:P11650	COCI 2024/2025 #4 · Benzinska
+loj:5722	luogu:P11653	COCI 2024/2025 #4 · Tura Mačkica
+loj:5725	luogu:P11753	COCI 2024/2025 #5 · Tornjevi
+loj:5726	luogu:P11754	COCI 2024/2025 #5 · Crtež
+loj:5727	luogu:P11755	COCI 2024/2025 #5 · Stablo II
+loj:5747	dmoj:cco26p1	CCO 2026 · Waterloo Tag
+loj:5748	dmoj:cco26p2	CCO 2026 · Melborp
+loj:5749	dmoj:cco26p3	CCO 2026 · Beyond Counting
+loj:5750	dmoj:cco26p4	CCO 2026 · Asymmetry
+loj:5751	dmoj:cco26p5	CCO 2026 · Tree Traversals
+loj:5752	dmoj:cco26p6	CCO 2026 · Walking on a Graph
+loj:5773	luogu:P16539	EGOI 2026 · 摩天轮
+loj:5774	luogu:P16540	EGOI 2026 · 披萨大师
+loj:5777	luogu:P16543	EGOI 2026 · 给花浇水
+loj:5779	luogu:P16545	EGOI 2026 · 狐狸家族
+loj:5780	luogu:P16546	EGOI 2026 · 座位安排
+luogu:P2036	dmoj:coci08c2p3	COCI 2008/2009 #2 · PERKET
+luogu:P3561	poi:24/tur	POI 2017 · Turysta
+luogu:P3615	ojuz:JOI16_toilets	JOISC 2016 · 如厕计划 / Toilets
+luogu:P3776	uoj:303	APIO 2017 · 斑斓之地
+luogu:P3777	uoj:304	APIO 2017 · 考拉的游戏
+luogu:P4312	dmoj:coi08p2	COI 2009 · OTOCI
+luogu:P4325	dmoj:coci06c1p1	COCI 2006/2007 #1 · Modulo
+luogu:P4326	dmoj:coci06c1p2	COCI 2006/2007 #1 · Herman
+luogu:P4327	dmoj:coci06c1p3	COCI 2006/2007 #1 · Okviri
+luogu:P4328	dmoj:coci06c1p4	COCI 2006/2007 #1 · Slikar
+luogu:P4329	dmoj:coci06c1p5	COCI 2006/2007 #1 · Bond
+luogu:P4330	dmoj:coci06c1p6	COCI 2006/2007 #1 · Debug
+luogu:P4334	dmoj:coi06p2	COI 2007 · Policija
+luogu:P4335	dmoj:coi06p3	COI 2007 · Sabor
+luogu:P4415	dmoj:coci06c2p3	COCI 2006/2007 #2 · KOLONE
+luogu:P4416	ojuz:COCI17_plahte	COCI 2017/2018 #1 · Plahte
+luogu:P4417	dmoj:coci06c2p5	COCI 2006/2007 #2 · STOL
+luogu:P4418	dmoj:coci06c2p6	COCI 2006/2007 #2 · STRAZA
+luogu:P4419	ojuz:COCI17_cezar	COCI 2017/2018 #1 · Cezar
+luogu:P4420	ojuz:COCI17_tetris	COCI 2017/2018 #1 · Tetris
+luogu:P4421	ojuz:COCI17_lozinke	COCI 2017/2018 #1 · Lozinke
+luogu:P4422	ojuz:COCI17_deda	COCI 2017/2018 #1 · Deda
+luogu:P4431	ojuz:COCI17_kosnja	COCI 2017/2018 #2 · Košnja
+luogu:P4432	ojuz:COCI17_zigzag	COCI 2017/2018 #2 · ZigZag
+luogu:P4433	dmoj:coci09c1p6	COCI 2009/2010 #1 · ALADIN
+luogu:P4434	ojuz:COCI17_usmjeri	COCI 2017/2018 #2 · Usmjeri
+luogu:P4435	ojuz:COCI17_garaza	COCI 2017/2018 #2 · Garaža
+luogu:P4439	ojuz:COCI17_aron	COCI 2017/2018 #3 · Aron
+luogu:P4440	ojuz:COCI17_programiranje	COCI 2017/2018 #3 · Programiranje
+luogu:P4441	ojuz:COCI17_retro	COCI 2017/2018 #3 · Retro
+luogu:P4442	ojuz:COCI17_portal	COCI 2017/2018 #3 · Portal
+luogu:P4443	ojuz:COCI17_dojave	COCI 2017/2018 #3 · Dojave
+luogu:P4444	ojuz:COCI17_sazetak	COCI 2017/2018 #3 · Sažetak
+luogu:P4519	ojuz:COCI17_rasvjeta	COCI 2017/2018 #4 · Rasvjeta / 路灯
+luogu:P4520	ojuz:COCI17_izbori	COCI 2017/2018 #4 · Izbori
+luogu:P4521	ojuz:COCI17_automobil	COCI 2017/2018 #4 · Automobil
+luogu:P4522	ojuz:COCI17_vode	COCI 2017/2018 #4 · Vođe
+luogu:P4523	ojuz:COCI17_krov	COCI 2017/2018 #4 · Krov
+luogu:P4524	ojuz:COCI17_ceste	COCI 2017/2018 #4 · Ceste
+luogu:P4594	dmoj:coci11c5p5	COCI 2011/2012 #5 · BLOKOVI
+luogu:P4595	dmoj:coci11c5p6	COCI 2011/2012 #5 · POPLOČAVANJE
+luogu:P4596	dmoj:coci11c5p4	COCI 2011/2012 #5 · RAZBIBRIGA
+luogu:P4610	dmoj:coi11p1	COI 2012 · KAMPANJA
+luogu:P4611	dmoj:coi11p4	COI 2012 · TRAMPOLIN
+luogu:P4612	dmoj:coi11p3	COI 2012 · SETNJA
+luogu:P4613	ojuz:COCI18_olivander	COCI 2017/2018 #5 · Olivander
+luogu:P4614	ojuz:COCI18_spirale	COCI 2017/2018 #5 · Spirale
+luogu:P4615	ojuz:COCI18_birokracija	COCI 2017/2018 #5 · Birokracija
+luogu:P4616	ojuz:COCI18_pictionary	COCI 2017/2018 #5 · Pictionary
+luogu:P4617	ojuz:COCI18_planinarenje	COCI 2017/2018 #5 · Planinarenje
+luogu:P4621	dmoj:coci12c6p6	COCI 2012/2013 #6 · BAKTERIJE
+luogu:P4622	dmoj:coci12c6p5	COCI 2012/2013 #6 · JEDAN
+luogu:P4623	dmoj:coci12c6p4	COCI 2012/2013 #6 · BUREK
+luogu:P4630	uoj:416	APIO 2018 · 铁人两项
+luogu:P4645	dmoj:coci06c3p5	COCI 2006/2007 #3 · BICIKLI
+luogu:P4650	ojuz:COCI18_karte	COCI 2017/2018 #5 · Karte
+luogu:P4652	ojuz:CEOI17_oneway	CEOI 2017 · One-Way Streets
+luogu:P4653	ojuz:CEOI17_sure	CEOI 2017 · Sure Bet
+luogu:P4654	ojuz:CEOI17_mousetrap	CEOI 2017 · Mousetrap
+luogu:P4655	ojuz:CEOI17_building	CEOI 2017 · Building Bridges
+luogu:P4656	ojuz:CEOI17_palindromic	CEOI 2017 · Palindromic Partitions
+luogu:P4657	ojuz:CEOI17_chase	CEOI 2017 · Chase
+luogu:P4665	ojuz:BOI15_net	BalticOI 2015 · Network
+luogu:P4696	ojuz:CEOI11_mat	CEOI 2011 · Matching
+luogu:P4697	ojuz:CEOI11_bal	CEOI 2011 · Balloons
+luogu:P4698	ojuz:CEOI11_hot	CEOI 2011 · Hotel
+luogu:P4699	ojuz:CEOI11_tea	CEOI 2011 · Teams
+luogu:P4700	ojuz:CEOI11_tra	CEOI 2011 · Traffic
+luogu:P4731	ojuz:BOI15_bow	BalticOI 2015 · Bowling
+luogu:P4732	ojuz:BOI15_edi	BalticOI 2015 · Editor
+luogu:P4733	ojuz:BOI15_tug	BalticOI 2015 · Tug of War
+luogu:P4734	ojuz:BOI15_hac	BalticOI 2015 · Hacker
+luogu:P4786	ojuz:BOI18_election	BalkanOI 2018 · Election
+luogu:P4787	ojuz:BOI18_minmaxtree	BalkanOI 2018 · Minmaxtree
+luogu:P4788	ojuz:BOI18_parentrises	BalkanOI 2018 · Parentrises
+luogu:P4789	ojuz:BOI18_zalmoxis	BalkanOI 2018 · Zalmoxis
+luogu:P4810	dmoj:coci14c3p5	COCI 2014/2015 #3 · STOGOVI
+luogu:P4811	dmoj:coci14c3p6	COCI 2014/2015 #3 · KAMIONI
+luogu:P4812	dmoj:coci14c3p4	COCI 2014/2015 #3 · COCI
+luogu:P4956	dmoj:coci17c6p1	COCI 2017/2018 #6 · Davor
+luogu:P4957	ojuz:COCI18_alkemija	COCI 2017/2018 #6 · Alkemija
+luogu:P4958	ojuz:COCI18_mate	COCI 2017/2018 #6 · Mate
+luogu:P4959	ojuz:COCI18_cover	COCI 2017/2018 #6 · Cover
+luogu:P5051	ojuz:COCI18_timovi	COCI 2017/2018 #7 · Timovi
+luogu:P5053	ojuz:COCI18_clickbait	COCI 2017/2018 #7 · Clickbait
+luogu:P5054	ojuz:COCI18_dostavljac	COCI 2017/2018 #7 · Dostavljač
+luogu:P5100	ojuz:JOI17_soccer	JOI 2017 Final · 足球 / Soccer
+luogu:P5101	ojuz:JOI17_rope	JOI 2017 Final · 绳 / Rope
+luogu:P5181	dmoj:coci09c1p5	COCI 2009/2010 #1 · GENIJALAC
+luogu:P5183	dmoj:coci09c2p5	COCI 2009/2010 #2 · POSLOZI
+luogu:P5184	dmoj:coci09c2p6	COCI 2009/2010 #2 · PASIJANS
+luogu:P5185	dmoj:coci09c3p6	COCI 2009/2010 #3 · PLANETE
+luogu:P5187	dmoj:coci09c4p5	COCI 2009/2010 #4 · KABOOM
+luogu:P5188	dmoj:coci09c4p6	COCI 2009/2010 #4 · PALACINKE
+luogu:P5189	dmoj:coci09c5p4	COCI 2009/2010 #5 · ZUMA
+luogu:P5190	dmoj:coci09c5p5	COCI 2009/2010 #5 · PROGRAM
+luogu:P5191	dmoj:coci09c6p5	COCI 2009/2010 #6 · HOLMES
+luogu:P5306	ojuz:COCI19_transport	COCI 2018/2019 #5 · Transport
+luogu:P5307	ojuz:COCI19_mobitel	COCI 2018/2019 #6 · Mobitel
+luogu:P5308	ojuz:COCI19_akvizna	COCI 2018/2019 #4 · Akvizna
+luogu:P5444	uoj:367	APIO 2019 · 奇怪装置
+luogu:P5513	ojuz:CEOI13_board	CEOI 2013 · board
+luogu:P5531	ojuz:CCO19_day1problem1	CCO 2019 · Human Error
+luogu:P5532	ojuz:CCO19_day1problem2	CCO 2019 · Sirtet
+luogu:P5533	ojuz:CCO19_day1problem3	CCO 2019 · Winter Driving
+luogu:P5540	ojuz:balkan11_timeismoney	BalkanOI 2011 · Timeismoney
+luogu:P5840	dmoj:coci14c5p6	COCI 2014/2015 #5 · Divljak
+luogu:P5953	poi:25/roz	POI 2018 · Różnorodność
+luogu:P5955	poi:25/pio	POI 2018 · Pionek
+luogu:P5957	poi:24/fla	POI 2017 · Flappy Bird
+luogu:P5958	poi:24/sab	POI 2017 · Sabotaż
+luogu:P5959	poi:25/pla	POI 2018 · Plan metra
+luogu:P5964	poi:23/par	POI 2016 · Park wodny
+luogu:P5966	poi:23/hyd	POI 2016 · Hydrorozgrywka
+luogu:P5967	poi:23/kor	POI 2016 · Korale
+luogu:P5969	poi:23/nad	POI 2016 · Nadajniki
+luogu:P5970	poi:23/nim	POI 2016 · Nim z utrudnieniem
+luogu:P5976	ojuz:CEOI08_dominance	CEOI 2008 · Dominance
+luogu:P5977	ojuz:CEOI08_fence	CEOI 2008 · Fence
+luogu:P5978	ojuz:CEOI18_glo	CEOI 2018 · Global warming
+luogu:P5999	ojuz:CEOI16_kangaroo	CEOI 2016 · kangaroo
+luogu:P6000	ojuz:CEOI16_match	CEOI 2016 · match
+luogu:P6001	ojuz:CEOI16_popeala	CEOI 2016 · popeala
+luogu:P6044	poi:25/pra	POI 2018 · Prawnicy
+luogu:P6077	dmoj:btoi07p1	BalticOI 2007 · Escape
+luogu:P6117	ojuz:JOI19_ho_t4	JOI 2019 Final · 硬币收藏 / Coin Collecting
+luogu:P6118	ojuz:JOI19_ho_t5	JOI 2019 Final · 独特的城市 / Unique Cities
+luogu:P6219	ojuz:COCI20_konstrukcija	COCI 2019/2020 #6 · Konstrukcija
+luogu:P6220	ojuz:COCI20_skandi	COCI 2019/2020 #6 · Skandi
+luogu:P6221	ojuz:COCI20_trener	COCI 2019/2020 #6 · Trener
+luogu:P6226	ojuz:BOI19_nautilus	BalticOI 2019 · 潜艇 / Nautilus
+luogu:P6233	ojuz:eJOI19_adventure	eJOI 2019 · Awesome Arrowland Adventure
+luogu:P6236	dmoj:coci10c1p4	COCI 2010/2011 #1 · LJUTNJA
+luogu:P6237	ojuz:CEOI12_circuit	CEOI 2012 · Printed Circuit Board
+luogu:P6263	dmoj:coci14c3p1	COCI 2014/2015 #3 · STROJOPIS
+luogu:P6265	dmoj:coci14c3p3	COCI 2014/2015 #3 · SILUETA
+luogu:P6284	ojuz:COCI16_tarifa	COCI 2016/2017 #1 · Tarifa
+luogu:P6285	ojuz:COCI16_jetpack	COCI 2016/2017 #1 · Jetpack
+luogu:P6286	ojuz:COCI16_cezar	COCI 2016/2017 #1 · Cezar
+luogu:P6288	ojuz:COCI16_kralj	COCI 2016/2017 #1 · Kralj
+luogu:P6289	ojuz:COCI16_vjestica	COCI 2016/2017 #1 · Vještica
+luogu:P6314	dmoj:coci06c3p1	COCI 2006/2007 #3 · PATULJCI
+luogu:P6315	dmoj:coci06c3p2	COCI 2006/2007 #3 · NPUZZLE
+luogu:P6316	dmoj:coci06c3p3	COCI 2006/2007 #3 · TROJKE
+luogu:P6317	dmoj:coci06c3p4	COCI 2006/2007 #3 · TENKICI
+luogu:P6319	dmoj:coci06c3p6	COCI 2006/2007 #3 · LISTA
+luogu:P6320	dmoj:coci06c4p1	COCI 2006/2007 #4 · SIBICE
+luogu:P6321	dmoj:coci06c4p2	COCI 2006/2007 #4 · SKENER
+luogu:P6322	dmoj:coci06c4p3	COCI 2006/2007 #4 · PRSTENI
+luogu:P6323	dmoj:coci06c4p4	COCI 2006/2007 #4 · ZBRKA
+luogu:P6324	dmoj:coci06c4p5	COCI 2006/2007 #4 · JOGURT
+luogu:P6325	dmoj:coci06c4p6	COCI 2006/2007 #4 · ISPITI
+luogu:P6330	dmoj:coci07c1p1	COCI 2007/2008 #1 · CETVRTA
+luogu:P6332	dmoj:coci07c1p3	COCI 2007/2008 #1 · PRINOVA
+luogu:P6333	dmoj:coci07c1p4	COCI 2007/2008 #1 · ZAPIS
+luogu:P6334	dmoj:coci07c1p5	COCI 2007/2008 #1 · SREDNJI
+luogu:P6335	dmoj:coci07c1p6	COCI 2007/2008 #1 · STAZA
+luogu:P6336	dmoj:coci07c2p1	COCI 2007/2008 #2 · BIJELE
+luogu:P6337	dmoj:coci07c2p2	COCI 2007/2008 #2 · CRNE
+luogu:P6338	dmoj:coci07c2p3	COCI 2007/2008 #2 · PRVA
+luogu:P6339	dmoj:coci07c2p4	COCI 2007/2008 #2 · TURBO
+luogu:P6340	dmoj:coci07c2p5	COCI 2007/2008 #2 · KEMIJA
+luogu:P6341	dmoj:coci07c2p6	COCI 2007/2008 #2 · PRAVOKUTNI
+luogu:P6352	dmoj:coci07c3p1	COCI 2007/2008 #3 · CETIRI
+luogu:P6353	dmoj:coci07c3p2	COCI 2007/2008 #3 · OKTALNI
+luogu:P6354	dmoj:coci07c3p3	COCI 2007/2008 #3 · TAJNA
+luogu:P6355	dmoj:coci07c3p4	COCI 2007/2008 #3 · DEJAVU
+luogu:P6356	dmoj:coci07c3p5	COCI 2007/2008 #3 · CUDAK
+luogu:P6357	dmoj:coci07c3p6	COCI 2007/2008 #3 · REDOKS
+luogu:P6359	ojuz:CEOI18_clo	CEOI 2018 · Cloud computing
+luogu:P6360	ojuz:CEOI18_lot	CEOI 2018 · Lottery
+luogu:P6361	ojuz:CEOI18_fib	CEOI 2018 · Fibonacci representations
+luogu:P6367	dmoj:coci06c6p1	COCI 2006/2007 #6 · PRASE
+luogu:P6368	dmoj:coci06c6p2	COCI 2006/2007 #6 · MAGIJA
+luogu:P6369	dmoj:coci06c6p3	COCI 2006/2007 #6 · MARATON
+luogu:P6370	dmoj:coci06c6p4	COCI 2006/2007 #6 · KAMEN
+luogu:P6372	dmoj:coci06c6p6	COCI 2006/2007 #6 · PROSTOR
+luogu:P6386	dmoj:coci07c4p1	COCI 2007/2008 #4 · VAUVAU
+luogu:P6387	dmoj:coci07c4p2	COCI 2007/2008 #4 · VECI
+luogu:P6388	dmoj:coci07c4p3	COCI 2007/2008 #4 · LEKTIRA
+luogu:P6389	dmoj:coci07c4p4	COCI 2007/2008 #4 · MUZICARI
+luogu:P6390	dmoj:coci07c4p5	COCI 2007/2008 #4 · POKLON
+luogu:P6391	dmoj:coci07c4p6	COCI 2007/2008 #4 · KOCKE
+luogu:P6397	dmoj:coi07p1	COI 2008 · GLASNICI
+luogu:P6398	dmoj:coi07p2	COI 2008 · KOLEKCIJA
+luogu:P6399	dmoj:coi07p3	COI 2008 · TAMNICA
+luogu:P6400	dmoj:coi07p4	COI 2008 · UMNOZAK
+luogu:P6401	ojuz:COCI14_mobitel	COCI 2014/2015 #2 · MOBITEL
+luogu:P6402	ojuz:COCI14_utrka	COCI 2014/2015 #2 · UTRKA
+luogu:P6403	ojuz:COCI14_studentsko	COCI 2014/2015 #2 · STUDENTSKO
+luogu:P6405	dmoj:coci14c2p5	COCI 2014/2015 #2 · ŠUMA
+luogu:P6406	dmoj:coci14c2p6	COCI 2014/2015 #2 · Norma
+luogu:P6409	dmoj:coci08c3p2	COCI 2008/2009 #3 · KEMIJA
+luogu:P6410	dmoj:coci08c3p3	COCI 2008/2009 #3 · CROSS
+luogu:P6411	dmoj:coci08c3p4	COCI 2008/2009 #3 · MATRICA
+luogu:P6413	dmoj:coci08c3p6	COCI 2008/2009 #3 · NAJKRACI
+luogu:P6414	ojuz:COCI14_prosjek	COCI 2014/2015 #1 · PROSJEK
+luogu:P6415	dmoj:coci14c1p2	COCI 2014/2015 #1 · KLOPKA
+luogu:P6416	dmoj:coci14c1p3	COCI 2014/2015 #1 · PIRAMIDA
+luogu:P6417	dmoj:coci14c1p4	COCI 2014/2015 #1 · MAFIJA
+luogu:P6418	dmoj:coci14c1p5	COCI 2014/2015 #1 · ZABAVA
+luogu:P6419	dmoj:coci14c1p6	COCI 2014/2015 #1 · Kamp
+luogu:P6420	dmoj:coci08c2p1	COCI 2008/2009 #2 · KORNISLAV
+luogu:P6421	dmoj:coci08c2p2	COCI 2008/2009 #2 · RESETO
+luogu:P6423	dmoj:coci08c2p4	COCI 2008/2009 #2 · SVADA
+luogu:P6424	dmoj:coci08c2p5	COCI 2008/2009 #2 · SETNJA
+luogu:P6425	dmoj:coci08c2p6	COCI 2008/2009 #2 · CAVLI
+luogu:P6426	dmoj:coci08c1p1	COCI 2008/2009 #1 · SKOCIMIS
+luogu:P6427	dmoj:coci08c1p2	COCI 2008/2009 #1 · PTICE
+luogu:P6428	dmoj:coci08c1p3	COCI 2008/2009 #1 · MRAVOJED
+luogu:P6430	dmoj:coci08c1p5	COCI 2008/2009 #1 · SKAKAVAC
+luogu:P6431	dmoj:coci08c1p6	COCI 2008/2009 #1 · KRTICA
+luogu:P6437	dmoj:coci11c6p1	COCI 2011/2012 #6 · JACK
+luogu:P6438	dmoj:coci11c6p2	COCI 2011/2012 #6 · PROZORI
+luogu:P6439	dmoj:coci11c6p3	COCI 2011/2012 #6 · ZAGRADE
+luogu:P6441	dmoj:coci11c6p5	COCI 2011/2012 #6 · PASTELE
+luogu:P6442	dmoj:coci11c6p6	COCI 2011/2012 #6 · KOŠARE
+luogu:P6443	dmoj:coci10c1p1	COCI 2010/2011 #1 · TIMSKO
+luogu:P6444	dmoj:coci10c1p2	COCI 2010/2011 #1 · PROFESOR
+luogu:P6445	dmoj:coci10c1p3	COCI 2010/2011 #1 · SRETAN
+luogu:P6446	dmoj:coci10c1p5	COCI 2010/2011 #1 · TABOVI
+luogu:P6447	dmoj:coci10c1p6	COCI 2010/2011 #1 · ŽABE
+luogu:P6448	dmoj:coci08c4p1	COCI 2008/2009 #4 · MJEHURIC
+luogu:P6449	dmoj:coci08c4p2	COCI 2008/2009 #4 · DATUM
+luogu:P6451	dmoj:coci08c4p4	COCI 2008/2009 #4 · SLIKAR
+luogu:P6452	dmoj:coci08c4p5	COCI 2008/2009 #4 · TREZOR
+luogu:P6453	dmoj:coci08c4p6	COCI 2008/2009 #4 · PERIODNI
+luogu:P6456	dmoj:coci06c5p6	COCI 2006/2007 #5 · DVAPUT
+luogu:P6457	dmoj:coci06c5p5	COCI 2006/2007 #5 · IVANA
+luogu:P6458	dmoj:coci06c5p4	COCI 2006/2007 #5 · LIGA
+luogu:P6459	dmoj:coci06c5p3	COCI 2006/2007 #5 · TENIS
+luogu:P6460	dmoj:coci06c5p2	COCI 2006/2007 #5 · NATRIJ
+luogu:P6461	dmoj:coci06c5p1	COCI 2006/2007 #5 · TRIK
+luogu:P6467	dmoj:coci08c6p1	COCI 2008/2009 #6 · BUKA
+luogu:P6468	dmoj:coci08c6p2	COCI 2008/2009 #6 · BAZEN
+luogu:P6469	dmoj:coci08c6p3	COCI 2008/2009 #6 · NERED
+luogu:P6470	dmoj:coci08c6p4	COCI 2008/2009 #6 · CUSKIJA
+luogu:P6471	dmoj:coci08c6p5	COCI 2008/2009 #6 · DOSTAVA
+luogu:P6472	dmoj:coci08c6p6	COCI 2008/2009 #6 · SLICICE
+luogu:P6483	dmoj:coci10c4p2	COCI 2010/2011 #4 · PARKET
+luogu:P6484	dmoj:coci10c4p3	COCI 2010/2011 #4 · ASTRO
+luogu:P6485	dmoj:coci10c4p4	COCI 2010/2011 #4 · PROSJEK
+luogu:P6486	dmoj:coci10c4p5	COCI 2010/2011 #4 · DUGOVI
+luogu:P6487	dmoj:coci10c4p6	COCI 2010/2011 #4 · HRPA
+luogu:P6489	dmoj:coci10c6p2	COCI 2010/2011 #6 · USPON
+luogu:P6490	dmoj:coci10c6p3	COCI 2010/2011 #6 · RAZINE
+luogu:P6491	dmoj:coci10c6p4	COCI 2010/2011 #6 · ABECEDA
+luogu:P6492	dmoj:coci10c6p5	COCI 2010/2011 #6 · STEP
+luogu:P6493	dmoj:coci10c6p6	COCI 2010/2011 #6 · VODA
+luogu:P6495	ojuz:COCI16_tavan	COCI 2016/2017 #2 · Tavan
+luogu:P6496	ojuz:COCI16_nizin	COCI 2016/2017 #2 · Nizin
+luogu:P6497	ojuz:COCI16_prosjecni	COCI 2016/2017 #2 · Prosječni
+luogu:P6498	ojuz:COCI16_zamjene	COCI 2016/2017 #2 · Zamjene
+luogu:P6499	ojuz:COCI16_burza	COCI 2016/2017 #2 · Burza
+luogu:P6500	dmoj:coci10c3p2	COCI 2010/2011 #3 · ZBROJ
+luogu:P6501	dmoj:coci10c3p3	COCI 2010/2011 #3 · EKIPA
+luogu:P6502	dmoj:coci10c3p4	COCI 2010/2011 #3 · ZNANSTVENIK
+luogu:P6503	dmoj:coci10c3p5	COCI 2010/2011 #3 · DIFERENCIJA
+luogu:P6504	dmoj:coci10c3p6	COCI 2010/2011 #3 · MONO
+luogu:P6529	ojuz:COCI15_karte	COCI 2015/2016 #1 · KARTE
+luogu:P6530	ojuz:COCI15_akcija	COCI 2015/2016 #1 · AKCIJA
+luogu:P6531	ojuz:COCI15_baloni	COCI 2015/2016 #1 · BALONI
+luogu:P6532	ojuz:COCI15_topovi	COCI 2015/2016 #1 · TOPOVI
+luogu:P6533	ojuz:COCI15_relativnost	COCI 2015/2016 #1 · RELATIVNOST
+luogu:P6534	ojuz:COCI15_uzastopni	COCI 2015/2016 #1 · UZASTOPNI
+luogu:P6535	dmoj:coci13c1p1	COCI 2013/2014 #1 · TRENER
+luogu:P6536	dmoj:coci13c1p2	COCI 2013/2014 #1 · KUŠAČ
+luogu:P6537	dmoj:coci13c1p3	COCI 2013/2014 #1 · RATAR
+luogu:P6538	dmoj:coci13c1p4	COCI 2013/2014 #1 · LOPOV
+luogu:P6539	dmoj:coci13c1p5	COCI 2013/2014 #1 · ORGANIZATOR
+luogu:P6540	dmoj:coci13c1p6	COCI 2013/2014 #1 · SLASTIČAR
+luogu:P6544	ojuz:CEOI14_cake	CEOI 2014 · Cake
+luogu:P6547	dmoj:coci10c2p2	COCI 2010/2011 #2 · NAPOR
+luogu:P6548	dmoj:coci10c2p3	COCI 2010/2011 #2 · IGRA
+luogu:P6549	dmoj:coci10c2p4	COCI 2010/2011 #2 · KNJIGE
+luogu:P6550	dmoj:coci10c2p5	COCI 2010/2011 #2 · LUNAPARK
+luogu:P6551	dmoj:coci10c2p6	COCI 2010/2011 #2 · CRNI
+luogu:P6571	ojuz:BOI17_politicaldevelopment	BalticOI 2017 · Political Development
+luogu:P6572	ojuz:BOI17_railway	BalticOI 2017 · Railway
+luogu:P6573	ojuz:BOI17_toll	BalticOI 2017 · Toll
+luogu:P6574	ojuz:BOI17_catinatree	BalticOI 2017 · Cat in a tree
+luogu:P6575	ojuz:BOI17_friends	BalticOI 2017 · Friends
+luogu:P6576	ojuz:BOI17_plusminus	BalticOI 2017 · Plus Minus
+luogu:P6641	ojuz:CCO20_day1problem1	CCO 2020 · A Game with Grundy
+luogu:P6642	ojuz:CCO20_day1problem2	CCO 2020 · Exercise Deadlines
+luogu:P6643	ojuz:CCO20_day1problem3	CCO 2020 · Mountains and Valleys
+luogu:P6644	ojuz:CCO20_day2problem1	CCO 2020 · Travelling Salesperson
+luogu:P6645	ojuz:CCO20_day2problem2	CCO 2020 · Interval Collection
+luogu:P6646	ojuz:CCO20_day2problem3	CCO 2020 · Shopping Plans
+luogu:P6659	poi:27/nww	POI 2020 · Najmniejsza wspólna wielokrotność / 最小公倍数
+luogu:P6660	poi:27/pis	POI 2020 · Pisarze / 作家
+luogu:P6661	poi:27/pom	POI 2020 · Pomniejszenie / 削减
+luogu:P6662	poi:27/prz	POI 2020 · Przedszkole / 幼儿园
+luogu:P6663	poi:27/ukl	POI 2020 · Układ scalony / 集成电路
+luogu:P6674	ojuz:CCO19_day2problem1	CCO 2019 · Card Scoring
+luogu:P6676	ojuz:COCI19_slagalica2	COCI 2019/2020 #2 · Slagalica
+luogu:P6677	ojuz:COCI19_checker	COCI 2019/2020 #2 · Checker
+luogu:P6678	ojuz:COCI19_popcount	COCI 2019/2020 #2 · Popcount
+luogu:P6679	ojuz:COCI19_zvijezda	COCI 2019/2020 #2 · Zvijezda
+luogu:P6680	ojuz:CCO19_day2problem2	CCO 2019 · Marshmallow Molecules
+luogu:P6681	ojuz:CCO19_day2problem3	CCO 2019 · Bad Codes
+luogu:P6702	dmoj:coci10c7p1	COCI 2010/2011 #7 · ŠEĆER
+luogu:P6703	dmoj:coci10c7p2	COCI 2010/2011 #7 · KOLO
+luogu:P6704	dmoj:coci10c7p3	COCI 2010/2011 #7 · GITARA
+luogu:P6705	dmoj:coci10c7p4	COCI 2010/2011 #7 · POŠTAR
+luogu:P6706	dmoj:coci10c7p5	COCI 2010/2011 #7 · KUGLICE
+luogu:P6707	dmoj:coci10c7p6	COCI 2010/2011 #7 · UPIT
+luogu:P6713	dmoj:cco18p1	CCO 2018 · Geese vs. Hawks
+luogu:P6714	dmoj:cco18p2	CCO 2018 · Wrong Answer
+luogu:P6715	ojuz:CCO18_fun	CCO 2018 · Fun Palace
+luogu:P6716	dmoj:cco18p4	CCO 2018 · Gradient Descent
+luogu:P6717	dmoj:cco18p5	CCO 2018 · Boring Lectures
+luogu:P6718	dmoj:cco18p6	CCO 2018 · Flop Sorting
+luogu:P6719	ojuz:balkan11_2circles	BalkanOI 2011 · 2circles
+luogu:P6721	ojuz:balkan11_medians	BalkanOI 2011 · medians
+luogu:P6723	dmoj:coci15c5p1	COCI 2015/2016 #5 · ZAMKA
+luogu:P6724	dmoj:coci15c5p2	COCI 2015/2016 #5 · MULTIGRAM
+luogu:P6725	dmoj:coci15c5p3	COCI 2015/2016 #5 · PERICA
+luogu:P6726	dmoj:coci15c5p4	COCI 2015/2016 #5 · POPLAVA
+luogu:P6728	dmoj:coci15c5p6	COCI 2015/2016 #5 · PODNIZOVI
+luogu:P6744	ojuz:balkan11_trapezoid	BalkanOI 2011 · trapezoid
+luogu:P6756	ojuz:BOI13_brunhilda	BalticOI 2013 · Brunhilda's Birthday
+luogu:P6757	ojuz:BOI13_tracks	BalticOI 2013 · Tracks in the Snow
+luogu:P6764	uoj:555	APIO 2020 · 粉刷墙壁
+luogu:P6765	uoj:556	APIO 2020 · 交换城市
+luogu:P6766	uoj:557	APIO 2020 · 有趣的旅途
+luogu:P6843	ojuz:BOI15_fil	BalticOI 2015 · File Paths
+luogu:P6844	ojuz:CEOI19_skyscrapers	CEOI 2019 · Building Skyscrapers
+luogu:P6845	ojuz:CEOI19_diameter	CEOI 2019 · Dynamic Diameter
+luogu:P6846	ojuz:CEOI19_amusementpark	CEOI 2019 · Amusement Park
+luogu:P6847	ojuz:CEOI19_magictree	CEOI 2019 · Magic Tree
+luogu:P6848	ojuz:CEOI19_scissors	CEOI 2019 · Scissors and Tape
+luogu:P6866	ojuz:COCI20_emacs	COCI 2019/2020 #5 · Emacs
+luogu:P6867	ojuz:COCI20_politicari	COCI 2019/2020 #5 · Politicari
+luogu:P6868	ojuz:COCI20_matching	COCI 2019/2020 #5 · Matching
+luogu:P6869	ojuz:COCI20_putovanje	COCI 2019/2020 #5 · Putovanje
+luogu:P6870	ojuz:COCI20_zapina	COCI 2019/2020 #5 · Zapina
+luogu:P6871	dmoj:coci13c6p5	COCI 2013/2014 #6 · HASH
+luogu:P6872	dmoj:coci13c6p1	COCI 2013/2014 #6 · VJEKO
+luogu:P6873	dmoj:coci13c6p2	COCI 2013/2014 #6 · FONT
+luogu:P6874	dmoj:coci13c6p3	COCI 2013/2014 #6 · KOCKICE
+luogu:P6875	dmoj:coci13c6p4	COCI 2013/2014 #6 · KRUŽNICE
+luogu:P6877	ojuz:JOI20_ho_t1	JOI 2020 Final · 只不过是长的领带 / Just Long Neckties
+luogu:P6878	ojuz:JOI20_ho_t2	JOI 2020 Final · JJOOII 2
+luogu:P6879	ojuz:JOI20_ho_t3	JOI 2020 Final · 集邮比赛 3 / Collecting Stamps 3
+luogu:P6880	ojuz:JOI20_ho_t4	JOI 2020 Final · 奥运公交 / Olympic Bus
+luogu:P6881	ojuz:JOI20_ho_t5	JOI 2020 Final · 火灾 / Fire
+luogu:P6882	ojuz:COCI16_imena	COCI 2016/2017 #3 · Imena
+luogu:P6883	ojuz:COCI16_kronican	COCI 2016/2017 #3 · Kroničan
+luogu:P6884	ojuz:COCI16_kvalitetni	COCI 2016/2017 #3 · Kvalitetni
+luogu:P6885	ojuz:COCI16_zoltan	COCI 2016/2017 #3 · Zoltan
+luogu:P6886	ojuz:COCI16_meksikanac	COCI 2016/2017 #3 · Meksikanac
+luogu:P6887	ojuz:CEOI06_queue	CEOI 2006 · Queue
+luogu:P6888	ojuz:CEOI06_walk	CEOI 2006 · Walk
+luogu:P6889	ojuz:CEOI06_connect	CEOI 2006 · Connect
+luogu:P6890	ojuz:CEOI06_link	CEOI 2006 · Link
+luogu:P7161	ojuz:COCI20_euklid	COCI 2020/2021 #2 · Euklid
+luogu:P7162	ojuz:COCI20_sjekira	COCI 2020/2021 #2 · Sjekira
+luogu:P7163	ojuz:COCI20_svjetlo	COCI 2020/2021 #2 · Svjetlo
+luogu:P7164	ojuz:COCI20_histogram	COCI 2020/2021 #1 · 3D Histogram
+luogu:P7165	ojuz:COCI20_papricice	COCI 2020/2021 #1 · Papričice
+luogu:P7166	ojuz:COCI20_tenis	COCI 2020/2021 #1 · Tenis
+luogu:P7170	ojuz:COCI20_satellti	COCI 2020/2021 #3 · Sateliti
+luogu:P7171	ojuz:COCI20_selotejp	COCI 2020/2021 #3 · Selotejp
+luogu:P7172	ojuz:COCI20_specijacija	COCI 2020/2021 #3 · Specijacija
+luogu:P7174	dmoj:coci14c4p1	COCI 2014/2015 #4 · CESTA
+luogu:P7175	dmoj:coci14c4p2	COCI 2014/2015 #4 · PŠENICA
+luogu:P7176	dmoj:coci14c4p3	COCI 2014/2015 #4 · PRIPREME
+luogu:P7177	dmoj:coci14c4p4	COCI 2014/2015 #4 · MRAVI
+luogu:P7178	dmoj:coci14c4p5	COCI 2014/2015 #4 · SABOR
+luogu:P7179	dmoj:coci14c4p6	COCI 2014/2015 #4 · STANOVI
+luogu:P7189	dmoj:coci07c6p1	COCI 2007/2008 #6 · PARKING
+luogu:P7190	dmoj:coci07c6p2	COCI 2007/2008 #6 · SEMAFORI
+luogu:P7191	dmoj:coci07c6p3	COCI 2007/2008 #6 · GRANICA
+luogu:P7192	dmoj:coci07c6p4	COCI 2007/2008 #6 · GEORGE
+luogu:P7193	dmoj:coci07c6p5	COCI 2007/2008 #6 · PRINCEZA
+luogu:P7194	dmoj:coci07c6p6	COCI 2007/2008 #6 · CESTARINE
+luogu:P7199	ojuz:COCI19_trol	COCI 2019/2020 #1 · Trol
+luogu:P7200	ojuz:COCI19_lutrija	COCI 2019/2020 #1 · Lutrija
+luogu:P7201	ojuz:COCI19_dzumbus	COCI 2019/2020 #1 · Džumbus
+luogu:P7202	ojuz:COCI19_trobojnica	COCI 2019/2020 #1 · Trobojnica
+luogu:P7203	ojuz:COCI19_preokret	COCI 2019/2020 #3 · Preokret
+luogu:P7204	ojuz:COCI19_grudanje	COCI 2019/2020 #3 · Grudanje
+luogu:P7205	ojuz:COCI19_drvca	COCI 2019/2020 #3 · Drvca
+luogu:P7206	ojuz:COCI19_lampice	COCI 2019/2020 #3 · Lampice
+luogu:P7209	ojuz:COCI20_knjige	COCI 2020/2021 #3 · Knjige
+luogu:P7210	ojuz:COCI20_vlak	COCI 2020/2021 #3 · Vlak
+luogu:P7219	uoj:507	JOISC 2020 · 星座 3
+luogu:P7227	ojuz:COCI15_esej	COCI 2015/2016 #3 · ESEJ
+luogu:P7228	dmoj:coci15c3p3	COCI 2015/2016 #3 · MOLEKULE
+luogu:P7229	ojuz:COCI15_slon	COCI 2015/2016 #3 · SLON
+luogu:P7230	ojuz:COCI15_nekameleoni	COCI 2015/2016 #3 · NEKAMELEONI
+luogu:P7231	ojuz:COCI15_domino	COCI 2015/2016 #3 · DOMINO
+luogu:P7241	ojuz:COCI20_holding	COCI 2019/2020 #4 · Holding
+luogu:P7242	ojuz:COCI20_klasika	COCI 2019/2020 #4 · Klasika
+luogu:P7257	dmoj:coci09c3p1	COCI 2009/2010 #3 · FILIP
+luogu:P7258	dmoj:coci09c3p2	COCI 2009/2010 #3 · SLATKISI
+luogu:P7259	dmoj:coci09c3p3	COCI 2009/2010 #3 · SORT
+luogu:P7261	dmoj:coci09c3p5	COCI 2009/2010 #3 · PATULJCI
+luogu:P7280	ojuz:COCI21_pizza	COCI 2020/2021 #4 · Pizza
+luogu:P7281	ojuz:COCI21_vepar	COCI 2020/2021 #4 · Vepar
+luogu:P7283	ojuz:COCI21_janjetina	COCI 2020/2021 #4 · Janjetina
+luogu:P7284	ojuz:COCI21_patkice2	COCI 2020/2021 #4 · Patkice II
+luogu:P7303	ojuz:COCI18_nadan	COCI 2018/2019 #1 · Nadan
+luogu:P7304	ojuz:COCI18_zamjena	COCI 2018/2019 #1 · Zamjena
+luogu:P7305	ojuz:COCI18_cipele	COCI 2018/2019 #1 · Cipele
+luogu:P7306	ojuz:COCI18_strah	COCI 2018/2019 #1 · Strah
+luogu:P7307	ojuz:COCI18_teoreticar	COCI 2018/2019 #1 · Teoretičar
+luogu:P7308	ojuz:COCI18_preokret	COCI 2018/2019 #2 · Preokret
+luogu:P7309	ojuz:COCI18_kocka	COCI 2018/2019 #2 · Kocka
+luogu:P7310	ojuz:COCI18_deblo	COCI 2018/2019 #2 · Deblo
+luogu:P7311	ojuz:COCI18_maja	COCI 2018/2019 #2 · Maja
+luogu:P7312	ojuz:COCI18_suncanje	COCI 2018/2019 #2 · Sunčanje
+luogu:P7313	ojuz:COCI18_magnus	COCI 2018/2019 #3 · Magnus
+luogu:P7314	ojuz:COCI18_pismo	COCI 2018/2019 #3 · Pismo
+luogu:P7315	ojuz:COCI18_sajam	COCI 2018/2019 #3 · Sajam
+luogu:P7317	ojuz:COCI18_prakticni	COCI 2018/2019 #3 · Praktični
+luogu:P7369	ojuz:COCI19_elder	COCI 2018/2019 #4 · Elder
+luogu:P7370	ojuz:COCI19_wand	COCI 2018/2019 #4 · Wand
+luogu:P7371	ojuz:COCI19_kisik	COCI 2018/2019 #4 · Kisik
+luogu:P7372	ojuz:COCI19_slagalica	COCI 2018/2019 #4 · Slagalica
+luogu:P7374	ojuz:COCI19_titlovi	COCI 2018/2019 #5 · Titlovi
+luogu:P7375	ojuz:COCI19_jarvis	COCI 2018/2019 #5 · Jarvis
+luogu:P7376	ojuz:COCI19_ispit	COCI 2018/2019 #5 · Ispit
+luogu:P7377	ojuz:COCI19_parametriziran	COCI 2018/2019 #5 · Parametriziran
+luogu:P7380	ojuz:COCI19_konj	COCI 2018/2019 #6 · Konj
+luogu:P7381	ojuz:COCI19_slicice	COCI 2018/2019 #6 · Sličice
+luogu:P7382	ojuz:COCI19_simfonija	COCI 2018/2019 #6 · Simfonija
+luogu:P7398	ojuz:COCI21_sifra	COCI 2020/2021 #5 · Šifra
+luogu:P7400	ojuz:COCI21_magenta	COCI 2020/2021 #5 · Magenta
+luogu:P7401	ojuz:COCI21_planine	COCI 2020/2021 #5 · Planine
+luogu:P7402	ojuz:COCI21_sjeckanje	COCI 2020/2021 #5 · Sjeckanje
+luogu:P7404	ojuz:JOI21_ho_t1	JOI 2021 Final · 有趣的家庭菜园 4 / Growing Vegetables is Fun 4
+luogu:P7405	ojuz:JOI21_ho_t2	JOI 2021 Final · 雪球 / Snowball
+luogu:P7406	ojuz:JOI21_ho_t3	JOI 2021 Final · 集体照 / Group Photo
+luogu:P7407	ojuz:JOI21_ho_t4	JOI 2021 Final · 机器人 / Robot
+luogu:P7408	ojuz:JOI21_ho_t5	JOI 2021 Final · 地牢 3 / Dungeon 3
+luogu:P7533	ojuz:COCI17_bridz	COCI 2016/2017 #4 · Bridž
+luogu:P7534	ojuz:COCI17_kartomat	COCI 2016/2017 #4 · Kartomat
+luogu:P7536	dmoj:coci16c4p4	COCI 2016/2017 #4 · Rekonstruiraj
+luogu:P7537	ojuz:COCI17_rima	COCI 2016/2017 #4 · Rima
+luogu:P7538	ojuz:COCI17_osmosmjerka	COCI 2016/2017 #4 · Osmosmjerka / [BJWC2018] 八维
+luogu:P7539	dmoj:coci09c1p1	COCI 2009/2010 #1 · NOTE
+luogu:P7540	dmoj:coci09c1p2	COCI 2009/2010 #1 · DOMINO
+luogu:P7541	dmoj:coci09c1p3	COCI 2009/2010 #1 · DOBRA
+luogu:P7542	dmoj:coci09c1p4	COCI 2009/2010 #1 · MALI
+luogu:P7543	ojuz:CEOI11_tre	CEOI 2011 · Treasure Hunt
+luogu:P7544	ojuz:COCI20_nivelle	COCI 2019/2020 #4 · Nivelle
+luogu:P7550	ojuz:COCI21_bold	COCI 2020/2021 #6 · Bold
+luogu:P7551	ojuz:COCI21_alias	COCI 2020/2021 #6 · Alias
+luogu:P7552	ojuz:COCI21_anagramistica	COCI 2020/2021 #6 · Anagramistica
+luogu:P7553	ojuz:COCI21_geometrija	COCI 2020/2021 #6 · Geometrija
+luogu:P7554	ojuz:COCI21_index	COCI 2020/2021 #6 · Index
+luogu:P7585	dmoj:coci12c1p4	COCI 2012/2013 #1 · LJUBOMORA
+luogu:P7586	dmoj:coci12c1p5	COCI 2012/2013 #1 · SNAGA
+luogu:P7587	dmoj:coci12c1p6	COCI 2012/2013 #1 · MARS
+luogu:P7598	uoj:651	APIO 2021 · 六边形领域
+luogu:P7599	uoj:652	APIO 2021 · 雨林跳跃
+luogu:P7600	uoj:653	APIO 2021 · 封闭道路
+luogu:P7614	dmoj:coci11c2p1	COCI 2011/2012 #2 · NAJBOLJIH 5
+luogu:P7615	dmoj:coci11c2p2	COCI 2011/2012 #2 · OKRET
+luogu:P7616	dmoj:coci11c2p3	COCI 2011/2012 #2 · ZADAĆA
+luogu:P7617	dmoj:coci11c2p4	COCI 2011/2012 #2 · KOMPIĆI
+luogu:P7618	dmoj:coci11c2p5	COCI 2011/2012 #2 · FUNKCIJA
+luogu:P7619	dmoj:coci11c2p6	COCI 2011/2012 #2 · RASPORED
+luogu:P7625	dmoj:coci11c1p1	COCI 2011/2012 #1 · JABUKE
+luogu:P7626	dmoj:coci11c1p2	COCI 2011/2012 #1 · MATRIX
+luogu:P7628	dmoj:coci11c1p4	COCI 2011/2012 #1 · PLES
+luogu:P7629	dmoj:coci11c1p5	COCI 2011/2012 #1 · SORT
+luogu:P7630	dmoj:coci11c1p6	COCI 2011/2012 #1 · SKAKAC
+luogu:P7631	dmoj:coci10c5p1	COCI 2010/2011 #5 · GLJIVE
+luogu:P7632	dmoj:coci10c5p2	COCI 2010/2011 #5 · KOŠARKA
+luogu:P7633	dmoj:coci10c5p3	COCI 2010/2011 #5 · BRODOVI
+luogu:P7634	dmoj:coci10c5p4	COCI 2010/2011 #5 · HONI
+luogu:P7635	dmoj:coci10c5p5	COCI 2010/2011 #5 · DVONIZ
+luogu:P7636	dmoj:coci10c5p6	COCI 2010/2011 #5 · SLIKA
+luogu:P7644	dmoj:coci12c5p1	COCI 2012/2013 #5 · LJESTVICA
+luogu:P7645	dmoj:coci12c5p2	COCI 2012/2013 #5 · ARHIPELAG
+luogu:P7646	dmoj:coci12c5p4	COCI 2012/2013 #5 · HIPERCIJEVI
+luogu:P7647	dmoj:coci12c5p5	COCI 2012/2013 #5 · ROTIRAJ
+luogu:P7648	dmoj:coci12c5p6	COCI 2012/2013 #5 · MNOGOMET
+luogu:P7659	dmoj:coci14c5p1	COCI 2014/2015 #5 · FUNGHI
+luogu:P7660	dmoj:coci14c5p2	COCI 2014/2015 #5 · ZMIJA
+luogu:P7661	dmoj:coci14c5p3	COCI 2014/2015 #5 · TRAKTOR
+luogu:P7662	dmoj:coci14c5p4	COCI 2014/2015 #5 · ZGODAN
+luogu:P7663	dmoj:coci14c5p5	COCI 2014/2015 #5 · JABUKE
+luogu:P7666	ojuz:JOI18_stove	JOI 2018 Final · 寒冬暖炉 / Stove
+luogu:P7667	ojuz:JOI18_art	JOI 2018 Final · 美术展览 / Art Exhibition
+luogu:P7668	ojuz:JOI18_dango_maker	JOI 2018 Final · 团子制作 / Dango Maker
+luogu:P7669	ojuz:JOI18_commuter_pass	JOI 2018 Final · 月票购买 / Commuter Pass
+luogu:P7670	ojuz:JOI18_snake_escaping	JOI 2018 Final · 毒蛇越狱 / Snake Escaping
+luogu:P7672	dmoj:coci13c5p1	COCI 2013/2014 #5 · LOZINKA
+luogu:P7673	dmoj:coci13c5p2	COCI 2013/2014 #5 · OBILAZAK
+luogu:P7675	dmoj:coci13c5p4	COCI 2013/2014 #5 · DOMINE
+luogu:P7676	dmoj:coci13c5p5	COCI 2013/2014 #5 · TROKUTI
+luogu:P7677	dmoj:coci13c5p6	COCI 2013/2014 #5 · LADICE
+luogu:P7678	dmoj:coci08c5p1	COCI 2008/2009 #5 · LJESNJAK
+luogu:P7679	dmoj:coci08c5p2	COCI 2008/2009 #5 · JABUKA
+luogu:P7680	dmoj:coci08c5p3	COCI 2008/2009 #5 · JAGODA
+luogu:P7681	dmoj:coci08c5p4	COCI 2008/2009 #5 · LUBENICA
+luogu:P7682	dmoj:coci08c5p5	COCI 2008/2009 #5 · TRESNJA
+luogu:P7683	dmoj:coci08c5p6	COCI 2008/2009 #5 · KRUSKA
+luogu:P7694	dmoj:coci09c4p1	COCI 2009/2010 #4 · AUTORI
+luogu:P7695	dmoj:coci09c4p2	COCI 2009/2010 #4 · PLANINA
+luogu:P7742	dmoj:coci11c3p1	COCI 2011/2012 #3 · DIGITALNA
+luogu:P7743	dmoj:coci11c3p2	COCI 2011/2012 #3 · D’HONDT
+luogu:P7744	dmoj:coci11c3p3	COCI 2011/2012 #3 · POGODAK
+luogu:P7745	dmoj:coci11c3p4	COCI 2011/2012 #3 · ROBOT
+luogu:P7746	dmoj:coci11c3p5	COCI 2011/2012 #3 · PLAĆE
+luogu:P7747	dmoj:coci11c3p6	COCI 2011/2012 #3 · TRAKA
+luogu:P7748	dmoj:coci13c2p1	COCI 2013/2014 #2 · VOLIM
+luogu:P7749	dmoj:coci13c2p2	COCI 2013/2014 #2 · MISA
+luogu:P7750	dmoj:coci13c2p3	COCI 2013/2014 #2 · SLOM
+luogu:P7751	dmoj:coci13c2p4	COCI 2013/2014 #2 · PUTNIK
+luogu:P7752	dmoj:coci13c2p5	COCI 2013/2014 #2 · PALETA
+luogu:P7753	dmoj:coci13c2p6	COCI 2013/2014 #2 · LINIJE
+luogu:P7754	dmoj:coci12c3p1	COCI 2012/2013 #3 · SAHOVNICA
+luogu:P7755	dmoj:coci12c3p2	COCI 2012/2013 #3 · POREDAK
+luogu:P7756	dmoj:coci12c3p3	COCI 2012/2013 #3 · MALCOLM
+luogu:P7757	dmoj:coci12c3p4	COCI 2012/2013 #3 · AERODROM
+luogu:P7758	dmoj:coci12c3p5	COCI 2012/2013 #3 · HERKABE
+luogu:P7759	dmoj:coci12c3p6	COCI 2012/2013 #3 · PROCESOR
+luogu:P7760	ojuz:COCI17_tuna	COCI 2016/2017 #5 · TUNA
+luogu:P7761	ojuz:COCI17_pareto	COCI 2016/2017 #5 · Pareto
+luogu:P7762	ojuz:COCI17_unija	COCI 2016/2017 #5 · Unija
+luogu:P7763	ojuz:COCI17_ronald	COCI 2016/2017 #5 · Ronald
+luogu:P7764	ojuz:COCI17_poklon	COCI 2016/2017 #5 · Poklon
+luogu:P7765	dmoj:coci11c5p1	COCI 2011/2012 #5 · KRIŽALJKA
+luogu:P7772	dmoj:coci09c2p1	COCI 2009/2010 #2 · FAKTOR
+luogu:P7773	dmoj:coci09c2p2	COCI 2009/2010 #2 · RIMSKI
+luogu:P7774	dmoj:coci09c2p3	COCI 2009/2010 #2 · KUTEVI
+luogu:P7785	ojuz:COCI17_hindeks	COCI 2016/2017 #6 · Hindeks
+luogu:P7786	ojuz:COCI17_telefoni	COCI 2016/2017 #6 · Telefoni
+luogu:P7787	ojuz:COCI17_turnir	COCI 2016/2017 #6 · Turnir
+luogu:P7788	ojuz:COCI17_savrsen	COCI 2016/2017 #6 · Savrsen
+luogu:P7789	ojuz:COCI17_sirni	COCI 2016/2017 #6 · Sirni
+luogu:P7790	ojuz:COCI17_gauss	COCI 2016/2017 #6 · Gauss
+luogu:P7791	dmoj:coci14c7p1	COCI 2014/2015 #7 · TETA
+luogu:P7792	dmoj:coci14c7p2	COCI 2014/2015 #7 · KRIZA
+luogu:P7794	dmoj:coci14c7p4	COCI 2014/2015 #7 · JANJE
+luogu:P7795	dmoj:coci14c7p5	COCI 2014/2015 #7 · PROSJEK
+luogu:P7796	dmoj:coci14c7p6	COCI 2014/2015 #7 · POLICE
+luogu:P7797	dmoj:coci15c6p1	COCI 2015/2016 #6 · BELA
+luogu:P7798	dmoj:coci15c6p2	COCI 2015/2016 #6 · PUTOVANJE
+luogu:P7799	dmoj:coci15c6p3	COCI 2015/2016 #6 · PIANINO
+luogu:P7800	dmoj:coci15c6p4	COCI 2015/2016 #6 · PAROVI
+luogu:P7801	dmoj:coci15c6p5	COCI 2015/2016 #6 · KRUMPIRKO
+luogu:P7828	ojuz:CCO21_day1problem1	CCO 2021 · Swap Swap Sort
+luogu:P7829	ojuz:CCO21_day1problem2	CCO 2021 · Weird Numeral System
+luogu:P7830	ojuz:CCO21_day1problem3	CCO 2021 · Through Another Maze Darkly
+luogu:P7831	ojuz:CCO21_day2problem1	CCO 2021 · Travelling Merchant
+luogu:P7832	ojuz:CCO21_day2problem2	CCO 2021 · Bread First Search
+luogu:P7833	ojuz:CCO21_day2problem3	CCO 2021 · Loop Town
+luogu:P7858	ojuz:COCI15_marko	COCI 2015/2016 #2 · MARKO
+luogu:P7859	ojuz:COCI15_geppetto	COCI 2015/2016 #2 · GEPPETTO
+luogu:P7860	dmoj:coci15c2p3	COCI 2015/2016 #2 · ARTUR
+luogu:P7861	ojuz:COCI15_savez	COCI 2015/2016 #2 · SAVEZ
+luogu:P7862	ojuz:COCI15_drzava	COCI 2015/2016 #2 · DRŽAVA
+luogu:P7868	ojuz:COCI15_vudu	COCI 2015/2016 #2 · VUDU
+luogu:P7900	dmoj:coci06c2p4	COCI 2006/2007 #2 · SJECIŠTA
+luogu:P7927	ojuz:COCI21_ljeto	COCI 2021/2022 #1 · Ljeto
+luogu:P7928	ojuz:COCI21_kamencici	COCI 2021/2022 #1 · Kamenčići
+luogu:P7929	ojuz:COCI21_logicari	COCI 2021/2022 #1 · Logičari
+luogu:P7931	ojuz:COCI21_volontiranje	COCI 2021/2022 #1 · Volontiranje
+luogu:P7933	dmoj:coci07c5p2	COCI 2007/2008 #5 · PASCAL
+luogu:P7934	dmoj:coci07c5p3	COCI 2007/2008 #5 · JABUKE
+luogu:P7935	dmoj:coci07c5p4	COCI 2007/2008 #5 · AVOGADRO
+luogu:P7936	dmoj:coci07c5p5	COCI 2007/2008 #5 · BARICA
+luogu:P7937	dmoj:coci07c5p6	COCI 2007/2008 #5 · BAZA
+luogu:P7954	dmoj:coci14c6p1	COCI 2014/2015 #6 · PAPRIKA
+luogu:P7955	dmoj:coci14c6p2	COCI 2014/2015 #6 · NIKO
+luogu:P7956	dmoj:coci14c6p3	COCI 2014/2015 #6 · METEOR
+luogu:P7957	dmoj:coci14c6p4	COCI 2014/2015 #6 · KRATKI
+luogu:P7964	ojuz:COCI21_kaucuk	COCI 2021/2022 #2 · Kaučuk
+luogu:P7965	ojuz:COCI21_kutije	COCI 2021/2022 #2 · Kutije
+luogu:P7966	ojuz:COCI21_hiperkocka	COCI 2021/2022 #2 · Hiperkocka
+luogu:P7967	ojuz:COCI21_magneti	COCI 2021/2022 #2 · Magneti
+luogu:P7968	ojuz:COCI21_osumnjiceni	COCI 2021/2022 #2 · Osumnjičeni
+luogu:P8012	dmoj:coci13c4p1	COCI 2013/2014 #4 · NASLJEDSTVO
+luogu:P8014	dmoj:coci13c4p3	COCI 2013/2014 #4 · SUMO
+luogu:P8015	dmoj:coci13c4p4	COCI 2013/2014 #4 · GUMA
+luogu:P8016	dmoj:coci13c4p5	COCI 2013/2014 #4 · ČOKOLADE
+luogu:P8017	dmoj:coci13c4p6	COCI 2013/2014 #4 · UTRKA
+luogu:P8018	dmoj:coci16c5p6	COCI 2016/2017 #5 · Strelice
+luogu:P8027	ojuz:COCI21_lampice	COCI 2021/2022 #3 · Lampice
+luogu:P8028	ojuz:COCI21_cijanobakterije	COCI 2021/2022 #3 · Cijanobakterije
+luogu:P8029	ojuz:COCI21_akcija	COCI 2021/2022 #3 · Akcija
+luogu:P8030	ojuz:COCI21_ekoeko	COCI 2021/2022 #3 · Ekoeko
+luogu:P8031	ojuz:COCI21_kucice	COCI 2021/2022 #3 · Kućice
+luogu:P8032	dmoj:coci15c7p1	COCI 2015/2016 #7 · Nizovi
+luogu:P8033	dmoj:coci15c7p2	COCI 2015/2016 #7 · Prozor
+luogu:P8034	dmoj:coci15c7p3	COCI 2015/2016 #7 · Ozljeda
+luogu:P8035	dmoj:coci15c7p4	COCI 2015/2016 #7 · Otpor
+luogu:P8036	dmoj:coci15c7p5	COCI 2015/2016 #7 · Prosti
+luogu:P8037	dmoj:coci15c7p6	COCI 2015/2016 #7 · Prokletnik
+luogu:P8038	ojuz:COCI17_baza	COCI 2016/2017 #7 · BAZA
+luogu:P8039	ojuz:COCI17_uzastopni	COCI 2016/2017 #7 · UZASTOPNI
+luogu:P8040	ojuz:COCI17_igra	COCI 2016/2017 #7 · IGRA
+luogu:P8041	ojuz:COCI17_poklon7	COCI 2016/2017 #7 · POKLON
+luogu:P8042	ojuz:COCI17_paralelogrami	COCI 2016/2017 #7 · PARALELOGRAMI
+luogu:P8043	ojuz:COCI17_klavir	COCI 2016/2017 #7 · KLAVIR
+luogu:P8044	dmoj:coci15c4p1	COCI 2015/2016 #4 · YODA
+luogu:P8046	dmoj:coci15c4p4	COCI 2015/2016 #4 · CHEWBACCA
+luogu:P8047	dmoj:coci15c4p5	COCI 2015/2016 #4 · GALAKSIJA
+luogu:P8048	dmoj:coci15c4p6	COCI 2015/2016 #4 · ENDOR
+luogu:P8053	dmoj:coci15c4p3	COCI 2015/2016 #4 · DEATHSTAR
+luogu:P8071	dmoj:coci09c7p1	COCI 2009/2010 #7 · SPAVANAC
+luogu:P8072	dmoj:coci09c7p2	COCI 2009/2010 #7 · COKOLADA
+luogu:P8073	dmoj:coci09c7p3	COCI 2009/2010 #7 · BAKICE
+luogu:P8074	dmoj:coci09c7p4	COCI 2009/2010 #7 · SVEMIR
+luogu:P8075	dmoj:coci09c7p5	COCI 2009/2010 #7 · KRALJEVI
+luogu:P8076	dmoj:coci09c7p6	COCI 2009/2010 #7 · RESTORAN
+luogu:P8080	dmoj:coci11c4p1	COCI 2011/2012 #4 · KINO
+luogu:P8081	dmoj:coci11c4p2	COCI 2011/2012 #4 · ZIMA
+luogu:P8082	dmoj:coci11c4p3	COCI 2011/2012 #4 · KEKS
+luogu:P8083	dmoj:coci11c4p4	COCI 2011/2012 #4 · OGRADA
+luogu:P8084	dmoj:coci11c4p5	COCI 2011/2012 #4 · BROJ
+luogu:P8085	dmoj:coci11c4p6	COCI 2011/2012 #4 · KRIPTOGRAM
+luogu:P8160	ojuz:JOI22_ho_t1	JOI 2022 Final · 星际蛋糕 / Intercastellar
+luogu:P8161	ojuz:JOI22_ho_t2	JOI 2022 Final · 自学 / Self Study
+luogu:P8162	ojuz:JOI22_ho_t3	JOI 2022 Final · 让我们赢得选举 / Let's Win the Election
+luogu:P8163	ojuz:JOI22_ho_t4	JOI 2022 Final · 铁路旅行 2 / Railway Trip 2
+luogu:P8164	ojuz:JOI22_ho_t5	JOI 2022 Final · 沙堡 2 / Sandcastle 2
+luogu:P8165	ojuz:eJOI21_addk	eJOI 2021 · AddK
+luogu:P8166	ojuz:eJOI21_kpart	eJOI 2021 · Kpart
+luogu:P8171	ojuz:CEOI21_diversity	CEOI 2021 · Diversity
+luogu:P8172	ojuz:CEOI21_ltriominoes	CEOI 2021 · L-triominoes
+luogu:P8173	ojuz:CEOI21_newspapers	CEOI 2021 · Newspapers
+luogu:P8175	ojuz:CEOI21_tortoise	CEOI 2021 · Tortoise
+luogu:P8176	ojuz:CEOI21_wells	CEOI 2021 · Wells
+luogu:P8241	dmoj:coci13c3p1	COCI 2013/2014 #3 · RIJEČI
+luogu:P8242	dmoj:coci13c3p2	COCI 2013/2014 #3 · OKVIR
+luogu:P8243	dmoj:coci13c3p3	COCI 2013/2014 #3 · REČENICE
+luogu:P8244	dmoj:coci13c3p4	COCI 2013/2014 #3 · KOLINJE
+luogu:P8245	dmoj:coci13c3p5	COCI 2013/2014 #3 · PAROVI
+luogu:P8246	dmoj:coci13c3p6	COCI 2013/2014 #3 · ODAŠILJAČI
+luogu:P8295	dmoj:coci12c2p1	COCI 2012/2013 #2 · MORTADELA
+luogu:P8296	dmoj:coci12c2p2	COCI 2012/2013 #2 · KRIZALJKA
+luogu:P8297	dmoj:coci12c2p3	COCI 2012/2013 #2 · LANCI
+luogu:P8298	dmoj:coci12c2p4	COCI 2012/2013 #2 · POPUST
+luogu:P8299	dmoj:coci12c2p5	COCI 2012/2013 #2 · INFORMACIJE
+luogu:P8300	dmoj:coci12c2p6	COCI 2012/2013 #2 · INSPEKTOR
+luogu:P8311	ojuz:COCI22_autici	COCI 2021/2022 #4 · Autići
+luogu:P8312	ojuz:COCI22_autobus	COCI 2021/2022 #4 · Autobus
+luogu:P8313	ojuz:COCI22_izbori	COCI 2021/2022 #4 · Izbori
+luogu:P8314	ojuz:COCI22_parkovi	COCI 2021/2022 #4 · Parkovi
+luogu:P8315	ojuz:COCI22_sarenlist	COCI 2021/2022 #4 · Šarenlist
+luogu:P8324	ojuz:COCI22_kemija	COCI 2021/2022 #5 · Kemija
+luogu:P8325	ojuz:COCI22_dijamant	COCI 2021/2022 #5 · Dijamant
+luogu:P8326	ojuz:COCI22_fliper	COCI 2021/2022 #5 · Fliper
+luogu:P8327	ojuz:COCI22_radio	COCI 2021/2022 #5 · Radio
+luogu:P8328	ojuz:COCI22_usmjeravanje	COCI 2021/2022 #5 · Usmjeravanje
+luogu:P8343	ojuz:COCI22_zemljiste	COCI 2021/2022 #6 · Zemljište
+luogu:P8363	dmoj:coi08p3	COI 2009 · PLAHTE
+luogu:P8364	dmoj:coi08p1	COI 2009 · IZBORI
+luogu:P8387	ojuz:COI21_autobahn	COI 2021 · Autobahn
+luogu:P8388	ojuz:COI21_cigle	COI 2021 · Cigle
+luogu:P8389	ojuz:COI21_izvanzemaljci	COI 2021 · Izvanzemaljci
+luogu:P8390	ojuz:COI21_malnarisc	COI 2021 · MalnaRISC
+luogu:P8405	ojuz:COCI22_naboj	COCI 2021/2022 #6 · Naboj
+luogu:P8406	ojuz:COCI22_palindromi	COCI 2021/2022 #6 · Palindromi
+luogu:P8408	dmoj:coci09c6p6	COCI 2009/2010 #6 · GREMLINI
+luogu:P8409	dmoj:coci09c5p6	COCI 2009/2010 #5 · CHUCK
+luogu:P8427	ojuz:COI20_paint	COI 2020 · Paint
+luogu:P8428	ojuz:COI20_pastiri	COI 2020 · Pastiri
+luogu:P8429	ojuz:COI20_semafor	COI 2020 · Semafor
+luogu:P8430	ojuz:COI20_zagrade	COI 2020 · Zagrade
+luogu:P8996	ojuz:CEOI22_abracadabra	CEOI 2022 · Abracadabra
+luogu:P8997	ojuz:CEOI22_homework	CEOI 2022 · Homework
+luogu:P8999	ojuz:CEOI22_drawing	CEOI 2022 · Drawing
+luogu:P9000	ojuz:CEOI22_measures	CEOI 2022 · Measures
+luogu:P9001	ojuz:CEOI22_parking	CEOI 2022 · Parking
+luogu:P9028	dmoj:coci22c1p1	COCI 2022/2023 #1 · Desni klik
+luogu:P9029	dmoj:coci22c1p2	COCI 2022/2023 #1 · Čokolade
+luogu:P9030	dmoj:coci22c1p3	COCI 2022/2023 #1 · Berilij
+luogu:P9031	dmoj:coci22c1p4	COCI 2022/2023 #1 · Iksevi
+luogu:P9032	dmoj:coci22c1p5	COCI 2022/2023 #1 · Neboderi
+luogu:P9172	dmoj:coci22c4p1	COCI 2022/2023 #4 · 7Krokods
+luogu:P9173	dmoj:coci22c4p2	COCI 2022/2023 #4 · Zrinka
+luogu:P9174	dmoj:coci22c4p3	COCI 2022/2023 #4 · Bojanje
+luogu:P9175	dmoj:coci22c4p4	COCI 2022/2023 #4 · Mreža
+luogu:P9176	dmoj:coci22c4p5	COCI 2022/2023 #4 · Vrsta
+luogu:P9177	dmoj:coci22c5p1	COCI 2022/2023 #5 · Kalendar
+luogu:P9178	dmoj:coci22c5p2	COCI 2022/2023 #5 · Diskurs
+luogu:P9179	dmoj:coci22c5p3	COCI 2022/2023 #5 · Logaritam
+luogu:P9180	dmoj:coci22c5p4	COCI 2022/2023 #5 · Slastičarnica
+luogu:P9181	dmoj:coci22c5p5	COCI 2022/2023 #5 · Zastave
+luogu:P9270	ojuz:CEOI13_tram	CEOI 2013 · Tram
+luogu:P9294	poi:28/cuk	POI 2021 · Cukiernia
+luogu:P9295	poi:28/gan	POI 2021 · Gang Biciaków
+luogu:P9296	poi:28/gra	POI 2021 · Gra platformowa
+luogu:P9297	poi:28/lic	POI 2021 · Licznik długu
+luogu:P9298	poi:28/tab	POI 2021 · Tablica binarna
+luogu:P9317	ojuz:EGOI22_subsetmex	EGOI 2022 · SubsetMex / 子集 mex
+luogu:P9318	ojuz:EGOI22_legowall	EGOI 2022 · Lego Wall / 乐高墙
+luogu:P9319	ojuz:EGOI22_socialengineering	EGOI 2022 · Social Engineering / 社会工程
+luogu:P9320	ojuz:EGOI22_tourists	EGOI 2022 · Tourists / 乌托邦旅行团
+luogu:P9321	ojuz:EGOI22_datacenters	EGOI 2022 · Data Centers / 数据中心
+luogu:P9322	ojuz:EGOI22_superpiece	EGOI 2022 · Superpiece / 超级棋子
+luogu:P9323	ojuz:EGOI22_toydesign	EGOI 2022 · Toy Design / 玩具设计
+luogu:P9324	ojuz:EGOI22_cheat	EGOI 2022 · Chika Wants to Cheat / 出老千（通信题无法评测）
+luogu:P9349	ojuz:JOI23_ho_t1	JOI 2023 Final · 石子排列 2 / Stone Arranging 2
+luogu:P9350	ojuz:JOI23_ho_t2	JOI 2023 Final · 宣传 2 / Advertisement 2
+luogu:P9351	ojuz:JOI23_ho_t3	JOI 2023 Final · 迷宫 / Maze
+luogu:P9352	ojuz:JOI23_ho_t4	JOI 2023 Final · 训猫 / Cat Exercise
+luogu:P9353	ojuz:JOI23_ho_t5	JOI 2023 Final · 现代机器 / Modern Machine
+luogu:P9370	uoj:843	APIO 2023 · 赛博乐园
+luogu:P9371	ojuz:APIO23_sequence	APIO 2023 · 序列 / sequence
+luogu:P9372	ojuz:APIO23_abc	APIO 2023 · Alice, Bob and Circuit
+luogu:P9401	poi:28/kol	POI 2021 · Kolekcjoner Bajtemonów 2
+luogu:P9402	poi:28/dro	POI 2021 · Droga do domu
+luogu:P9403	poi:28/les	POI 2021 · Les Bitérables
+luogu:P9404	poi:28/sur	POI 2021 · Surowa zima
+luogu:P9406	poi:28/naw	POI 2021 · Nawiasowania
+luogu:P9407	poi:28/sum	POI 2021 · Suma liczb pierwszych
+luogu:P9416	poi:29/dom	POI 2022 · Domino
+luogu:P9417	poi:29/dru	POI 2022 · Druk
+luogu:P9418	poi:29/imp	POI 2022 · Impreza krasnali
+luogu:P9419	poi:29/ukl	POI 2022 · Układanie kart
+luogu:P9463	ojuz:EGOI23_inflation	EGOI 2023 · Inflation / 通货膨胀
+luogu:P9465	ojuz:EGOI23_findthebox	EGOI 2023 · Find the Box / 找箱子
+luogu:P9466	ojuz:EGOI23_bikesvscars	EGOI 2023 · Bikes vs Cars / 骑车与汽车
+luogu:P9468	ojuz:EGOI23_candy	EGOI 2023 · Candy / 糖果
+luogu:P9469	ojuz:EGOI23_sopsug	EGOI 2023 · Sopsug / 垃圾处理
+luogu:P9470	ojuz:EGOI23_guessinggame	EGOI 2023 · Guessing Game / 猜猜看
+luogu:P9506	ojuz:BOI18_homecoming	BalkanOI 2018 · Homecoming
+luogu:P9507	ojuz:BOI18_popa	BalkanOI 2018 · Popa
+luogu:P9735	dmoj:coci22c2p1	COCI 2022/2023 #2 · Tramvaji
+luogu:P9736	dmoj:coci22c2p2	COCI 2022/2023 #2 · Ekspert
+luogu:P9737	dmoj:coci22c2p3	COCI 2022/2023 #2 · Lampice
+luogu:P9738	dmoj:coci22c2p4	COCI 2022/2023 #2 · Prijateljice
+luogu:P9739	dmoj:coci22c2p5	COCI 2022/2023 #2 · Kruhologija
+luogu:P9756	dmoj:coci22c3p1	COCI 2022/2023 #3 · Estimathon
+luogu:P9757	dmoj:coci22c3p2	COCI 2022/2023 #3 · Dirigent
+luogu:P9758	dmoj:coci22c3p3	COCI 2022/2023 #3 · Baltazar
+luogu:P9759	dmoj:coci22c3p4	COCI 2022/2023 #3 · Bomboni
+luogu:P9760	dmoj:coci22c3p5	COCI 2022/2023 #3 · Skrivača
+luogu:P9903	dmoj:coci23c1p1	COCI 2023/2024 #1 · Sudoku
+luogu:P9904	dmoj:coci23c1p2	COCI 2023/2024 #1 · Labirint
+luogu:P9905	dmoj:coci23c1p3	COCI 2023/2024 #1 · AN2DL
+luogu:P9906	dmoj:coci23c1p4	COCI 2023/2024 #1 · Kocke
+luogu:P9907	dmoj:coci23c1p5	COCI 2023/2024 #1 · Mostovi
+luogu:P9908	dmoj:coci23c2p1	COCI 2023/2024 #2 · Pahuljice
+luogu:P9909	dmoj:coci23c2p2	COCI 2023/2024 #2 · Pingvin
+luogu:P9910	dmoj:coci23c2p3	COCI 2023/2024 #2 · Dizalo
+luogu:P9911	dmoj:coci23c2p4	COCI 2023/2024 #2 · Kuglice
+luogu:P9912	dmoj:coci23c2p5	COCI 2023/2024 #2 · Zatopljenje
+luogu:P9921	poi:31/bud	POI 2024 · Budowa lotniska
+luogu:P9922	poi:31/cza	POI 2024 · CzatBBB
+luogu:P9923	poi:31/prz	POI 2024 · Przyciski
+luogu:P9924	poi:31/sat	POI 2024 · Satelity
+luogu:P9925	poi:31/zap	POI 2024 · Zapobiegliwy student
+luogu:P10050	ojuz:CCO22_day1problem1	CCO 2022 · Alternating Heights
+luogu:P10051	ojuz:CCO22_day1problem2	CCO 2022 · Rainy Markets
+luogu:P10052	ojuz:CCO22_day1problem3	CCO 2022 · Double Attendance
+luogu:P10053	ojuz:CCO22_day2problem1	CCO 2022 · Bi-ing Lottery Treekets
+luogu:P10054	ojuz:CCO22_day2problem2	CCO 2022 · Phone Plans
+luogu:P10055	ojuz:CCO22_day2problem3	CCO 2022 · Good Game
+luogu:P10066	ojuz:CCO23_day1problem1	CCO 2023 · Binaria
+luogu:P10067	ojuz:CCO23_day1problem2	CCO 2023 · Real Mountains
+luogu:P10068	ojuz:CCO23_day1problem3	CCO 2023 · Line Town
+luogu:P10069	ojuz:CCO23_day2problem1	CCO 2023 · Flip it and Stick it
+luogu:P10070	ojuz:CCO23_day2problem2	CCO 2023 · Travelling Trader
+luogu:P10071	ojuz:CCO23_day2problem3	CCO 2023 · Triangle Collection
+luogu:P10205	ojuz:JOI24_ho_t1	JOI 2024 Final · 室温 / Room Temperature
+luogu:P10206	ojuz:JOI24_ho_t2	JOI 2024 Final · 建设工程 2 / Construction Project 2
+luogu:P10207	ojuz:JOI24_ho_t3	JOI 2024 Final · 马拉松比赛 2 / Marathon Race 2
+luogu:P10208	ojuz:JOI24_ho_t4	JOI 2024 Final · 礼物交换 / Gift Exchange
+luogu:P10209	ojuz:JOI24_ho_t5	JOI 2024 Final · 路网服务 2 / Road Service 2
+luogu:P10223	dmoj:coci23c3p1	COCI 2023/2024 #3 · Eurokod
+luogu:P10224	dmoj:coci23c3p2	COCI 2023/2024 #3 · Vrsar
+luogu:P10225	dmoj:coci23c3p3	COCI 2023/2024 #3 · Milano C.le
+luogu:P10226	dmoj:coci23c3p4	COCI 2023/2024 #3 · Restorani
+luogu:P10227	dmoj:coci23c3p5	COCI 2023/2024 #3 · Slučajna Cesta
+luogu:P10228	dmoj:coci23c4p1	COCI 2023/2024 #4 · Bingo
+luogu:P10229	dmoj:coci23c4p2	COCI 2023/2024 #4 · Knjige
+luogu:P10230	dmoj:coci23c4p3	COCI 2023/2024 #4 · Lepeze
+luogu:P10231	dmoj:coci23c4p4	COCI 2023/2024 #4 · Putovanje
+luogu:P10232	dmoj:coci23c4p5	COCI 2023/2024 #4 · Roboti
+luogu:P10257	dmoj:coci23c5p1	COCI 2023/2024 #5 · Zlagalica
+luogu:P10258	dmoj:coci23c5p2	COCI 2023/2024 #5 · Bitovi
+luogu:P10259	dmoj:coci23c5p3	COCI 2023/2024 #5 · Piratski kod
+luogu:P10260	dmoj:coci23c5p4	COCI 2023/2024 #5 · Rolete
+luogu:P10261	dmoj:coci23c5p5	COCI 2023/2024 #5 · Trokut
+luogu:P10538	uoj:906	APIO 2024 · 星际列车
+luogu:P10602	ojuz:CEOI09_harbingers	CEOI 2009 · harbingers
+luogu:P10612	dmoj:btoi01p3	BalticOI 2001 · Box of Mirrors
+luogu:P10749	ojuz:COI24_cern	COI 2024 · CERN
+luogu:P10750	ojuz:COI24_koreografija	COI 2024 · Koreografija
+luogu:P10751	ojuz:COI24_ministarstvo	COI 2024 · Ministarstvo
+luogu:P10752	ojuz:COI24_sirologija	COI 2024 · Sirologija
+luogu:P10753	ojuz:COI23_bliskost	COI 2023 · Bliskost
+luogu:P10754	ojuz:COI23_nestabilnost	COI 2023 · Nestabilnost
+luogu:P10755	ojuz:COI23_netrpeljivost	COI 2023 · Netrpeljivost
+luogu:P10756	ojuz:COI23_slicnost	COI 2023 · Sličnost
+luogu:P10759	ojuz:BOI24_jobs	BalticOI 2024 · Jobs
+luogu:P10760	ojuz:BOI24_portal	BalticOI 2024 · Portal
+luogu:P10761	ojuz:BOI24_trains	BalticOI 2024 · Trains
+luogu:P10762	ojuz:BOI24_fire	BalticOI 2024 · Fire
+luogu:P10763	ojuz:BOI24_tiles	BalticOI 2024 · Tiles
+luogu:P10844	ojuz:EGOI24_infiniterace2	EGOI 2024 · Infinite Race / 无限赛跑
+luogu:P10845	ojuz:EGOI24_bouquet	EGOI 2024 · Bouquet / 花束制作
+luogu:P10846	ojuz:EGOI24_teamcoding	EGOI 2024 · Team Coding / 团队编程
+luogu:P10848	ojuz:EGOI24_circlepassing	EGOI 2024 · Circle Passing / 传球游戏
+luogu:P10849	ojuz:EGOI24_bikeparking	EGOI 2024 · Bike Parking / 车位分配
+luogu:P10850	ojuz:EGOI24_lightbulbs	EGOI 2024 · Light Bulbs / 灯泡安装
+luogu:P10851	ojuz:EGOI24_makethemmeet	EGOI 2024 · Make Them Meet / 活动面基
+luogu:P10883	ojuz:COCI17_doktor	COCI 2017/2018 #2 · Doktor
+luogu:P11313	ojuz:RMI21_gardening	RMI 2021 · Gardening
+luogu:P11314	ojuz:RMI21_present	RMI 2021 · Present
+luogu:P11315	ojuz:RMI21_speedrun	RMI 2021 · 速通 / Speedrun
+luogu:P11317	ojuz:RMI21_paths	RMI 2021 · Paths
+luogu:P11318	ojuz:RMI21_weirdtree	RMI 2021 · Weirdtree
+luogu:P11337	ojuz:COI19_izlet	COI 2019 · IZLET
+luogu:P11338	ojuz:COI19_ljetopica	COI 2019 · LJEPOTICA
+luogu:P11339	ojuz:COI19_segway	COI 2019 · SEGWAY
+luogu:P11340	ojuz:COI19_tenis	COI 2019 · TENIS
+luogu:P11381	poi:32/bit	POI 2025 · Bitada
+luogu:P11383	poi:32/spr	POI 2025 · Sprawiedliwy podział
+luogu:P11384	poi:32/usu	POI 2025 · Usuwanie
+luogu:P11386	poi:32/zam	POI 2025 · Zamek cykliczny
+luogu:P11403	ojuz:RMI20_floppy	RMI 2020 · 软盘 / Floppy
+luogu:P11404	ojuz:RMI20_brperm	RMI 2020 · Brperm
+luogu:P11405	ojuz:RMI20_peru	RMI 2020 · Peru
+luogu:P11406	ojuz:RMI20_sumzero	RMI 2020 · Sum Zero
+luogu:P11407	ojuz:RMI20_nicelines	RMI 2020 · Nice Lines
+luogu:P11408	ojuz:RMI20_arboras	RMI 2020 · Arboras
+luogu:P11489	ojuz:BOI23_astronomer	BalticOI 2023 · Astronomer
+luogu:P11490	ojuz:BOI23_staringcontest	BalticOI 2023 · Staring Contest
+luogu:P11491	ojuz:BOI23_tycho	BalticOI 2023 · Tycho
+luogu:P11492	ojuz:BOI23_minequake	BalticOI 2023 · Minequake
+luogu:P11493	ojuz:BOI23_mineraldeposits	BalticOI 2023 · Mineral deposits
+luogu:P11494	ojuz:BOI23_sequence	BalticOI 2023 · Sequence
+luogu:P11514	ojuz:CCO24_day1problem1	CCO 2024 · Treasure Hunt
+luogu:P11515	ojuz:CCO24_day1problem2	CCO 2024 · Pizza Party
+luogu:P11516	ojuz:CCO24_day1problem3	CCO 2024 · Summer Driving
+luogu:P11517	ojuz:CCO24_day2problem1	CCO 2024 · Infiltration
+luogu:P11518	ojuz:CCO24_day2problem2	CCO 2024 · Heavy Light Decomposition
+luogu:P11519	ojuz:CCO24_day2problem3	CCO 2024 · Telephone Plans
+luogu:P11662	ojuz:JOI25_ho_t1	JOI 2025 Final · 方格染色 / Grid Coloring
+luogu:P11663	ojuz:JOI25_ho_t2	JOI 2025 Final · 勇者比太郎 2 / Bitaro the Brave 2
+luogu:P11664	ojuz:JOI25_ho_t3	JOI 2025 Final · 缆车 / Mi Teleférico
+luogu:P11665	ojuz:JOI25_ho_t4	JOI 2025 Final · 只不过是长的领带 2 / Just Long Neckties 2
+luogu:P11666	ojuz:JOI25_ho_t5	JOI 2025 Final · 邮局 / Post Office
+luogu:P11788	ojuz:JOI19_ho_t1	JOI 2019 Final · 勇者比太郎 / Bitaro the Brave
+luogu:P11789	ojuz:JOI19_ho_t2	JOI 2019 Final · 画展 / Exhibition
+luogu:P11790	ojuz:JOI17_foehn_phenomena	JOI 2017 Final · 焚风现象 / Foehn Phenomena
+luogu:P11791	ojuz:JOI17_semiexpress	JOI 2017 Final · 准高速电车 / Semiexpress
+luogu:P11857	dmoj:ccc25s1	CCC 2025 Senior · 挂画 / Positioning Peter's Paintings
+luogu:P11858	dmoj:ccc25s2	CCC 2025 Senior · 破译 / Cryptogram Cracking Club
+luogu:P11859	dmoj:ccc25s3	CCC 2025 Senior · 画画 / Pretty Pens
+luogu:P11860	dmoj:ccc25s4	CCC 2025 Senior · 熔岩路 / Floor is Lava
+luogu:P11861	dmoj:ccc25s5	CCC 2025 Senior · 写作业 / To-Do List
+luogu:P12086	ojuz:RMI19_devil	RMI 2019 · Devil's Share
+luogu:P12087	ojuz:RMI19_lucky	RMI 2019 · Lucky Numbers
+luogu:P12089	ojuz:RMI19_fishing	RMI 2019 · Fishing Game
+luogu:P12090	ojuz:RMI19_permutation	RMI 2019 · Secret Permutation
+luogu:P12091	ojuz:RMI19_santa	RMI 2019 · Santa Claus
+luogu:P12202	ojuz:COI22_madionicar	COI 2022 · Mađioničar
+luogu:P12205	ojuz:COI22_vinjete	COI 2022 · Vinjete
+luogu:P12357	ojuz:eJOI24_manypairs	eJOI 2024 · 贸易搭配 / Many Pairs
+luogu:P12358	ojuz:eJOI24_cheese	eJOI 2024 · 奶酪交易 / Cheese
+luogu:P12359	ojuz:eJOI24_orhei	eJOI 2024 · 古迹漫步 / Old Orhei
+luogu:P12360	ojuz:eJOI24_cfduels	eJOI 2024 · 足球决斗 / CF Duels
+luogu:P12361	ojuz:eJOI24_sweets	eJOI 2024 · 糖果售卖 / Sweets
+luogu:P12362	ojuz:eJOI24_hora	eJOI 2024 · 霍拉舞 / Hora
+luogu:P12401	ojuz:COI25_bolivija	COI 2025 · Bolivija
+luogu:P12402	ojuz:COI25_korupcija	COI 2025 · Korupcija
+luogu:P12403	ojuz:COI25_lirili	COI 2025 · Lirili Larila
+luogu:P12426	ojuz:BOI25_boi	BalticOI 2025 · BOI acronym
+luogu:P12427	ojuz:BOI25_tou	BalticOI 2025 · Tour
+luogu:P12428	ojuz:BOI25_tow	BalticOI 2025 · Tower
+luogu:P12429	ojuz:BOI25_dev	BalticOI 2025 · Developer
+luogu:P12430	ojuz:BOI25_exp	BalticOI 2025 · Exponents
+luogu:P12431	ojuz:BOI25_gcd	BalticOI 2025 · Gingerbread
+luogu:P12541	ojuz:APIO25_hack	APIO 2025 · Hack!
+luogu:P12542	uoj:965	APIO 2025 · 排列游戏
+luogu:P12609	dmoj:ccc25j1	CCC 2025 Junior · Roller Coaster Ride
+luogu:P12610	dmoj:ccc25j2	CCC 2025 Junior · Donut Shop
+luogu:P12611	dmoj:ccc25j3	CCC 2025 Junior · Product Codes
+luogu:P12612	dmoj:ccc25j4	CCC 2025 Junior · Sunny Days
+luogu:P12613	dmoj:ccc25j5	CCC 2025 Junior · Connecting Territories
+luogu:P12911	poi:28/pro	POI 2021 · Projekt planszy
+luogu:P12912	poi:28/ple	POI 2021 · Pakowanie plecaka
+luogu:P12913	poi:28/zdj	POI 2021 · Zdjęcia krasnali
+luogu:P12914	poi:28/pla	POI 2021 · Plażowicze
+luogu:P12915	poi:28/sza	POI 2021 · Szablon Bajtogrodu
+luogu:P12916	poi:29/mon	POI 2022 · Montażysta
+luogu:P12917	poi:29/im2	POI 2022 · Impreza krasnali 2
+luogu:P12920	poi:29/rze	POI 2022 · Rzeki
+luogu:P12921	poi:29/wyb	POI 2022 · Wybredny Bajtazar
+luogu:P12922	poi:29/met	POI 2022 · Meteory
+luogu:P12923	poi:29/sza	POI 2022 · Szablon 2
+luogu:P12925	poi:30/wir	POI 2023 · Wirus
+luogu:P12926	poi:30/gra	POI 2023 · Gra w kolorowanie
+luogu:P12927	poi:30/wag	POI 2023 · Wagony
+luogu:P12928	poi:30/drw	POI 2023 · Drwale
+luogu:P12929	poi:30/wsp	POI 2023 · Wspinaczka
+luogu:P12966	ojuz:CCO25_day1problem1	CCO 2025 · Asteroid Mining
+luogu:P12967	ojuz:CCO25_day1problem2	CCO 2025 · Tree Decorations
+luogu:P12968	ojuz:CCO25_day1problem3	CCO 2025 · Balanced Integer
+luogu:P12969	ojuz:CCO25_day2problem1	CCO 2025 · Restaurant Recommendation Rescue
+luogu:P12970	ojuz:CCO25_day2problem2	CCO 2025 · Patrol Robot
+luogu:P12971	ojuz:CCO25_day2problem3	CCO 2025 · Shopping Deals
+luogu:P13081	ojuz:NOI17_roadsideadverts	NOISG 2017 · Roadside Advertisements / 广告投放
+luogu:P13082	ojuz:NOI17_hotspot	NOISG 2017 · Hotspot / 热门地点
+luogu:P13084	ojuz:NOI17_pokemonmaster	NOISG 2017 · I want to be the very best too! / 宝可梦大师
+luogu:P13339	ojuz:EGOI25_giftboxes	EGOI 2025 · Gift Boxes / 礼品盒
+luogu:P13340	ojuz:EGOI25_darkride	EGOI 2025 · Dark Ride / 黑暗乘车
+luogu:P13341	ojuz:EGOI25_monstergo	EGOI 2025 · Monster-Go / 怪兽 Go
+luogu:P13342	ojuz:EGOI25_windturbines	EGOI 2025 · Wind Turbines / 风力涡轮机
+luogu:P13343	ojuz:EGOI25_stringproblem	EGOI 2025 · A String Problem / 一个弦线问题
+luogu:P13344	ojuz:EGOI25_currents	EGOI 2025 · Currents / 水流
+luogu:P13346	ojuz:EGOI25_laserstrike	EGOI 2025 · Laser Strike / 激光突击
+luogu:P13413	dmoj:coci12c4p1	COCI 2012/2013 #4 · OREHNJACA
+luogu:P13414	dmoj:coci12c4p2	COCI 2012/2013 #4 · ESEJ
+luogu:P13415	dmoj:coci12c4p3	COCI 2012/2013 #4 · VOYAGER
+luogu:P13416	dmoj:coci12c4p4	COCI 2012/2013 #4 · RAZLIKA
+luogu:P13417	dmoj:coci12c4p5	COCI 2012/2013 #4 · DLAKAVAC
+luogu:P13418	dmoj:coci12c4p6	COCI 2012/2013 #4 · AKVARIJ
+luogu:P13419	dmoj:coci12c6p1	COCI 2012/2013 #6 · BAKA
+luogu:P13420	dmoj:coci12c6p2	COCI 2012/2013 #6 · SUME
+luogu:P13421	dmoj:coci12c6p3	COCI 2012/2013 #6 · DOBRI
+luogu:P13422	ojuz:COCI20_psk	COCI 2019/2020 #4 · Pod starim krovovima
+luogu:P13423	ojuz:COCI20_spiderman	COCI 2019/2020 #4 · Spiderman
+luogu:P13424	ojuz:COCI20_patkice	COCI 2020/2021 #1 · Patkice
+luogu:P13425	ojuz:COCI20_bajka	COCI 2020/2021 #1 · Bajka
+luogu:P13426	ojuz:COCI20_crtanje	COCI 2020/2021 #2 · Crtanje
+luogu:P13427	ojuz:COCI20_odasiljaci	COCI 2020/2021 #2 · Odasiljaci
+luogu:P13690	ojuz:CEOI25_boardgames	CEOI 2025 · boardgames
+luogu:P13691	ojuz:CEOI25_highest	CEOI 2025 · highest
+luogu:P13692	ojuz:CEOI25_lawnmower	CEOI 2025 · lawnmower
+luogu:P13693	ojuz:CEOI25_equalmex	CEOI 2025 · Equal Mex
+luogu:P13694	ojuz:CEOI25_splits	CEOI 2025 · Splits
+luogu:P13695	ojuz:CEOI25_theseus	CEOI 2025 · theseus
+luogu:P14186	ojuz:COCI17_hokej	COCI 2017/2018 #1 · Hokej
+luogu:P14232	dmoj:coi10p1	COI 2011 · 排序 / SORT
+luogu:P14233	dmoj:coi10p2	COI 2011 · 收视率 / TELKA
+luogu:P14234	dmoj:coi10p3	COI 2011 · 河流 / RIJEKA
+luogu:P14235	dmoj:coi10p4	COI 2011 · 卡车 / KAMION
+luogu:P14236	dmoj:coi10p5	COI 2011 · 主教 / LOVCI
+luogu:P14340	ojuz:JOI19_examination	JOISC 2019 · 考试 / Examination
+luogu:P14341	ojuz:JOI19_meetings	JOISC 2019 · 海狸的会面 / Meetings
+luogu:P14342	ojuz:JOI19_naan	JOISC 2019 · 馕 / Naan
+luogu:P14343	ojuz:JOI19_antennas	JOISC 2019 · 两个天线 / Two Antennas
+luogu:P14344	ojuz:JOI19_dishes	JOISC 2019 · 两道料理 / Two Dishes
+luogu:P14345	ojuz:JOI19_transportations	JOISC 2019 · 两种交通 / Two Transportations
+luogu:P14346	ojuz:JOI19_designated_cities	JOISC 2019 · 指定城市 / Designated Cities
+luogu:P14347	ojuz:JOI19_lamps	JOISC 2019 · 灯 / Lamps
+luogu:P14348	ojuz:JOI19_timeleap	JOISC 2019 · 穿越时空 Bitaro / Bitaro, who Leaps through Time
+luogu:P14349	ojuz:JOI19_cake3	JOISC 2019 · 蛋糕 3 / Cake 3
+luogu:P14350	ojuz:JOI19_mergers	JOISC 2019 · 合并 / Mergers
+luogu:P14351	ojuz:JOI19_minerals	JOISC 2019 · 矿物 / Minerals
+luogu:P14365	ojuz:JOI18_construction	JOISC 2018 · 高速公路建设 / Construction of Highway
+luogu:P14366	ojuz:JOI18_fences	JOISC 2018 · 栅栏 / Fences
+luogu:P14367	ojuz:JOI18_tents	JOISC 2018 · 帐篷 / Tents
+luogu:P14368	ojuz:JOI18_asceticism	JOISC 2018 · 修行 / Asceticism
+luogu:P14369	ojuz:JOI18_road	JOISC 2018 · 路网服务 / Road Service
+luogu:P14370	ojuz:JOI18_worst_reporter3	JOISC 2018 · 最差的记者 3 / Worst Reporter 3
+luogu:P14371	ojuz:JOI18_airline	JOISC 2018 · 航空路线图 / Airline Route Map
+luogu:P14372	ojuz:JOI18_bitaro	JOISC 2018 · 比太郎的聚会 / Bitaro's Party
+luogu:P14373	ojuz:JOI18_security_gate	JOISC 2018 · 安全门 / Security Gate
+luogu:P14374	ojuz:JOI18_candies	JOISC 2018 · 糖果 / Candies
+luogu:P14375	ojuz:JOI18_library	JOISC 2018 · 图书馆 / Library
+luogu:P14376	ojuz:JOI18_wild_boar	JOISC 2018 · 野猪 / Wild Boar
+luogu:P14382	ojuz:JOI17_cultivation	JOISC 2017 · 开荒者 / Cultivation
+luogu:P14383	ojuz:JOI17_port_facility	JOISC 2017 · 港口设施 / Port Facility
+luogu:P14384	ojuz:JOI17_sparklers	JOISC 2017 · 烟花棒 / Sparklers
+luogu:P14385	ojuz:JOI17_arranging_tickets	JOISC 2017 · 门票安排 / Arranging Tickets
+luogu:P14387	ojuz:JOI17_railway_trip	JOISC 2017 · 火车旅行 / Railway Trip
+luogu:P14388	ojuz:JOI17_coach	JOISC 2017 · 长途巴士 / Long Distance Coach
+luogu:P14389	ojuz:JOI17_long_mansion	JOISC 2017 · 幽深府邸 / Long Mansion
+luogu:P14390	uoj:363	JOISC 2017 · 自然公园 / Natural Park
+luogu:P14391	ojuz:JOI17_abduction2	JOISC 2017 · 绑架 2 / Abduction 2
+luogu:P14392	ojuz:JOI17_city	JOISC 2017 · 都市 / City
+luogu:P14393	ojuz:JOI17_dragon2	JOISC 2017 · Dragon 2
+luogu:P14394	ojuz:JOI16_matryoshka	JOISC 2016 · 俄罗斯套娃 / Matryoshka
+luogu:P14395	ojuz:JOI16_memory2	JOISC 2016 · 神经衰弱 / Memory2
+luogu:P14396	ojuz:JOI16_solitaire	JOISC 2016 · 棋盘游戏 / Solitaire
+luogu:P14397	ojuz:JOI16_employment	JOISC 2016 · 雇佣计划 / Employment
+luogu:P14398	ojuz:JOI16_sandwich	JOISC 2016 · 三明治 / Sandwich
+luogu:P14399	ojuz:JOI16_dungeon2	JOISC 2016 · 地牢 2 / Dungeon 2
+luogu:P14400	ojuz:JOI16_sushi	JOISC 2016 · 回转寿司 / Sushi
+luogu:P14401	ojuz:JOI16_telegraph	JOISC 2016 · 电报 / Telegraph
+luogu:P14402	ojuz:JOI16_skating	JOISC 2016 · 危险的滑冰 / Dangerous Skating
+luogu:P14404	ojuz:JOI16_worst_reporter2	JOISC 2016 · 最差的记者 2 / Worst Reporter 2
+luogu:P14412	ojuz:JOI15_aaqqz	JOISC 2015 · AAQQZ
+luogu:P14425	ojuz:JOI14_joioji	JOISC 2014 · JOIOJI
+luogu:P14466	ojuz:COCI25_rima	COCI 2025/2026 #1 · 押韵 / Rima
+luogu:P14467	ojuz:COCI25_krugomet	COCI 2025/2026 #1 · 扔球 / Krugomet
+luogu:P14468	ojuz:COCI25_harmonija	COCI 2025/2026 #1 · 和谐 / Harmonija
+luogu:P14469	ojuz:COCI25_kraljica	COCI 2025/2026 #1 · 皇后 / Kraljica
+luogu:P14470	ojuz:COCI25_zagi	COCI 2025/2026 #1 · 松鼠 / Zagi
+luogu:P14529	ojuz:RMI18_climbers	RMI 2018 · Climbers
+luogu:P14530	ojuz:RMI18_password	RMI 2018 · Password
+luogu:P14531	ojuz:RMI18_traffickers	RMI 2018 · Traffickers
+luogu:P14532	ojuz:RMI18_colors	RMI 2018 · Colors
+luogu:P14533	ojuz:RMI18_squirrel	RMI 2018 · Squirrel
+luogu:P14594	ojuz:COCI25_minesweeper	COCI 2025/2026 #2 · 地雷 / Minesweeper
+luogu:P14595	ojuz:COCI25_dodatna	COCI 2025/2026 #2 · 集训 / Dodatna
+luogu:P14596	ojuz:COCI25_natjecanje	COCI 2025/2026 #2 · 比赛 / Natjecanje
+luogu:P14597	ojuz:COCI25_rastuci	COCI 2025/2026 #2 · 递增 / Rastući
+luogu:P14598	ojuz:COCI25_tornjevi	COCI 2025/2026 #2 · 搭塔 / Tornjevi
+luogu:P14645	poi:33/dos	POI 2026 · 传话 / Dostawy
+luogu:P14646	poi:33/han	POI 2026 · 并非哈诺塔 / Hanoj
+luogu:P14647	poi:33/laz	POI 2026 · 太空探测车 / Łazik kosmiczny
+luogu:P14648	poi:33/prz	POI 2026 · 浏览器 / Przeglądarka internetowa
+luogu:P14649	poi:33/rpk	POI 2026 · 互不侵犯 / Rozwiązanie pokojowe
+luogu:P14650	poi:33/sil	POI 2026 · 菜鸟健身房 / Siłownia dla początkujących
+luogu:P14777	ojuz:COCI25_kist	COCI 2025/2026 #3 · 画笔 / Kist
+luogu:P14778	ojuz:COCI25_festival	COCI 2025/2026 #3 · 节日 / Festival
+luogu:P14779	ojuz:COCI25_domjenak	COCI 2025/2026 #3 · 宴会 / Domjenak
+luogu:P14780	ojuz:COCI25_drzava	COCI 2025/2026 #3 · 国家 / Drzava
+luogu:P14781	ojuz:COCI25_ravnalo	COCI 2025/2026 #3 · 尺子 / Ravnalo
+luogu:P15352	ojuz:COCI26_magija	COCI 2025/2026 #4 · 魔术 / Magija
+luogu:P15354	ojuz:COCI26_tjelesni	COCI 2025/2026 #4 · 体育课 / Tjelesni
+luogu:P15505	ojuz:CEOI12_race	CEOI 2012 · Sailing Race
+luogu:P15506	ojuz:CEOI12_highway	CEOI 2012 · 公路设计 / Highway Design
+luogu:P15509	ojuz:CEOI14_carnival	CEOI 2014 · 狂欢节 / Carnival
+luogu:P15510	ojuz:CEOI14_fangorn	CEOI 2014 · 法贡森林 / The Forest of Fangorn
+luogu:P15517	ojuz:CEOI23_avoid	CEOI 2023 · How to Avoid Disqualification in 75 Easy Steps
+luogu:P15565	ojuz:COCI26_skare	COCI 2025/2026 #5 · 剪刀 / Škare
+luogu:P15566	ojuz:COCI26_tezina	COCI 2025/2026 #5 · 重量 / Težina
+luogu:P15568	ojuz:COCI26_slaganje	COCI 2025/2026 #5 · 摆放 / Slaganje
+luogu:P15569	ojuz:COCI26_struktura	COCI 2025/2026 #5 · 结构 / Struktura
+luogu:P16357	ojuz:BOI26_blocks	BalticOI 2026 · Blocks
+luogu:P16358	ojuz:BOI26_island	BalticOI 2026 · Island
+luogu:P16359	ojuz:BOI26_journey	BalticOI 2026 · Tourist's Journey
+luogu:P16360	ojuz:BOI26_distances	BalticOI 2026 · Distances
+luogu:P16361	ojuz:BOI26_hamilton	BalticOI 2026 · Hamilton
+luogu:P16362	ojuz:BOI26_sort	BalticOI 2026 · Sort
+luogu:P16539	ojuz:EGOI26_ferriswheel	EGOI 2026 · 摩天轮 / Ferris Wheel
+luogu:P16540	ojuz:EGOI26_ovenmasters	EGOI 2026 · 披萨大师 / Ovenmasters
+luogu:P16541	ojuz:EGOI26_biscuits	EGOI 2026 · 饼干 / Biscuits
+luogu:P16543	ojuz:EGOI26_wateringplants	EGOI 2026 · 给花浇水 / Watering Plants
+luogu:P16544	ojuz:EGOI26_cakes	EGOI 2026 · 蛋糕 / Cakes
+luogu:P16545	ojuz:EGOI26_foxfamilies	EGOI 2026 · 狐狸家族 / Fox Families
+luogu:P16546	ojuz:EGOI26_seatingplan	EGOI 2026 · 座位安排 / Seating Plan
+luogu:P17163	ojuz:CEOI26_birdwatchers	CEOI 2026 · Birdwatchers
+luogu:P17165	ojuz:CEOI26_hunt	CEOI 2026 · Treasure Hunt
+luogu:P17166	ojuz:CEOI26_flowers	CEOI 2026 · Flower Cutting
+luogu:P17167	ojuz:CEOI26_towers	CEOI 2026 · Towers
+ojuz:APIO23_abc	uoj:845	APIO 2023 · Alice, Bob and Circuit
+ojuz:APIO25_hack	uoj:964	APIO 2025 · Hack!
+ojuz:JOI17_abduction2	uoj:364	JOISC 2017 · 绑架 2 / Abduction 2
+ojuz:JOI17_arranging_tickets	uoj:358	JOISC 2017 · 门票安排 / Arranging Tickets
+ojuz:JOI17_city	uoj:365	JOISC 2017 · 都市 / City
+ojuz:JOI17_coach	uoj:361	JOISC 2017 · 长途巴士 / Long Distance Coach
+ojuz:JOI17_cultivation	uoj:355	JOISC 2017 · 开荒者 / Cultivation
+ojuz:JOI17_dragon2	uoj:366	JOISC 2017 · Dragon 2
+ojuz:JOI17_long_mansion	uoj:362	JOISC 2017 · 幽深府邸 / Long Mansion
+ojuz:JOI17_port_facility	uoj:356	JOISC 2017 · 港口设施 / Port Facility
+ojuz:JOI17_railway_trip	uoj:360	JOISC 2017 · 火车旅行 / Railway Trip
+ojuz:JOI17_sparklers	uoj:357	JOISC 2017 · 烟花棒 / Sparklers
+uoj:103	ojuz:APIO14_palindrome	APIO 2014 · Palindromes
+uoj:104	ojuz:APIO14_sequence	APIO 2014 · Split the sequence
+uoj:105	ojuz:APIO14_beads	APIO 2014 · Beads and wires
+uoj:107	ojuz:APIO13_robots	APIO 2013 · ROBOTS
+uoj:108	ojuz:APIO13_toll	APIO 2013 · TOLL
+uoj:110	ojuz:APIO15_sculpture	APIO 2015 · Bali Sculptures
+uoj:111	ojuz:APIO15_skyscraper	APIO 2015 · Jakarta Skyscrapers
+uoj:112	ojuz:APIO15_bridge	APIO 2015 · Palembang Bridges
+uoj:204	ojuz:APIO16_boat	APIO 2016 · Boat
+uoj:205	ojuz:APIO16_fireworks	APIO 2016 · Fireworks
+uoj:359	ojuz:JOI17_broken_device	JOISC 2017 · Broken Device
+uoj:843	ojuz:APIO23_cyberland	APIO 2023 · 赛博乐园 / cyberland

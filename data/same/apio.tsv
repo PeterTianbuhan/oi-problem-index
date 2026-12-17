@@ -1,0 +1,95 @@
+handle	same_as	basis
+bzoj:1150	dmoj:apio07p2	APIO 2007 · Backup / 数据备份
+bzoj:1151	dmoj:apio07p3	APIO 2007 · Zoo / 动物园
+bzoj:1177	dmoj:apio09p1	APIO 2009 · Digging for Oil / 采油区域
+bzoj:1178	dmoj:apio09p2	APIO 2009 · The Siruseri Convention Centre / 会议中心
+bzoj:1179	dmoj:apio09p3	APIO 2009 · The Great ATM Robbery / 抢掠计划
+bzoj:1912	dmoj:apio10p2	APIO 2010 · Patrol / 巡逻
+bzoj:1913	dmoj:apio10p3	APIO 2010 · Signaling / 信号覆盖
+bzoj:2304	dmoj:apio11p2	APIO 2011 · Find the Path / 寻路
+bzoj:4584	ojuz:APIO16_boat	APIO 2016 · Boat / 划艇
+bzoj:4585	ojuz:APIO16_fireworks	APIO 2016 · Fireworks / 烟花表演
+bzoj:4606	dmoj:apio08p3	APIO 2008 · DNA / DNA
+bzoj:5462	ojuz:APIO18_new_home	APIO 2018 · New Home / 新家
+loj:2308	ojuz:APIO17_merchant	APIO 2017 · Travelling Merchant / 商旅
+loj:2567	ojuz:APIO16_boat	APIO 2016 · Boat / 划艇
+loj:2585	ojuz:APIO18_new_home	APIO 2018 · New Home / 新家
+loj:3145	ojuz:APIO19_bridges	APIO 2019 · Bridges / 桥梁
+loj:3146	ojuz:APIO19_street_lamps	APIO 2019 · Street Lamps / 路灯
+loj:3771	ojuz:APIO22_mars	APIO 2022 · Mars / 火星
+loj:3772	ojuz:APIO22_game	APIO 2022 · Game / 游戏
+loj:3773	ojuz:APIO22_perm	APIO 2022 · Permutation / 排列
+loj:3965	ojuz:APIO23_sequence	APIO 2023 · Sequence / 序列
+loj:4160	ojuz:APIO24_september	APIO 2024 · September / 九月
+loj:4996	ojuz:APIO25_rotate	APIO 2025 · Rotating Lines / 转杆
+loj:5781	ojuz:APIO26_bike	APIO 2026 · APIOBike / APIOBike
+luogu:P1552	dmoj:apio12p1	APIO 2012 · Dispatching / 派遣
+luogu:P3620	dmoj:apio07p2	APIO 2007 · Backup / 数据备份
+luogu:P3621	dmoj:apio07p1	APIO 2007 · Mobiles / 风铃
+luogu:P3622	dmoj:apio07p3	APIO 2007 · Zoo / 动物园
+luogu:P3623	dmoj:apio08p2	APIO 2008 · Roads / 免费道路
+luogu:P3624	dmoj:apio08p3	APIO 2008 · DNA / DNA
+luogu:P3625	dmoj:apio09p1	APIO 2009 · Digging for Oil / 采油区域
+luogu:P3626	dmoj:apio09p2	APIO 2009 · The Siruseri Convention Centre / 会议中心
+luogu:P3627	dmoj:apio09p3	APIO 2009 · The Great ATM Robbery / 抢掠计划
+luogu:P3628	dmoj:apio10p1	APIO 2010 · Commando / 特别行动队
+luogu:P3629	dmoj:apio10p2	APIO 2010 · Patrol / 巡逻
+luogu:P3630	dmoj:apio10p3	APIO 2010 · Signaling / 信号覆盖
+luogu:P3631	dmoj:apio11p1	APIO 2011 · Table Coloring / 方格染色
+luogu:P3632	dmoj:apio11p2	APIO 2011 · Find the Path / 寻路
+luogu:P3633	dmoj:apio11p3	APIO 2011 · Guess My Word! / 猜单词
+luogu:P3634	dmoj:apio12p2	APIO 2012 · Guard / 守卫
+luogu:P3635	dmoj:apio12p3	APIO 2012 · Kunai / 苦无
+luogu:P3638	ojuz:APIO13_robots	APIO 2013 · Robots / 机器人
+luogu:P3639	ojuz:APIO13_toll	APIO 2013 · Toll / 道路费用
+luogu:P3641	ojuz:APIO16_gap	APIO 2016 · Gap / 最大差分
+luogu:P3642	ojuz:APIO16_fireworks	APIO 2016 · Fireworks / 烟花表演
+luogu:P3643	ojuz:APIO16_boat	APIO 2016 · Boat / 划艇
+luogu:P3644	ojuz:APIO15_bridge	APIO 2015 · Palembang Bridges / 巴邻旁之桥
+luogu:P3645	ojuz:APIO15_skyscraper	APIO 2015 · Jakarta Skyscrapers / 雅加达的摩天楼
+luogu:P3646	ojuz:APIO15_sculpture	APIO 2015 · Bali Sculptures / 巴厘岛的雕塑
+luogu:P3647	ojuz:APIO14_beads	APIO 2014 · Beads and Wires / 连珠线
+luogu:P3648	ojuz:APIO14_sequence	APIO 2014 · Split the Sequence / 序列分割
+luogu:P3649	ojuz:APIO14_palindrome	APIO 2014 · Palindromes / 回文串
+luogu:P3778	ojuz:APIO17_merchant	APIO 2017 · Travelling Merchant / 商旅
+luogu:P4631	ojuz:APIO18_circle_selection	APIO 2018 · Circle Selection / 选圆圈
+luogu:P4632	ojuz:APIO18_new_home	APIO 2018 · New Home / 新家
+luogu:P5443	ojuz:APIO19_bridges	APIO 2019 · Bridges / 桥梁
+luogu:P5445	ojuz:APIO19_street_lamps	APIO 2019 · Street Lamps / 路灯
+luogu:P8374	ojuz:APIO22_mars	APIO 2022 · Mars / 火星
+luogu:P8375	ojuz:APIO22_game	APIO 2022 · Game / 游戏
+luogu:P8376	ojuz:APIO22_perm	APIO 2022 · Permutation / 排列
+luogu:P10537	ojuz:APIO24_september	APIO 2024 · September / 九月
+luogu:P10539	ojuz:APIO24_show	APIO 2024 · Magic Show / 魔术表演
+luogu:P12543	ojuz:APIO25_rotate	APIO 2025 · Rotating Lines / 转杆
+luogu:P16433	loj:5741	APIO 2026 中国区 · 上升
+luogu:P16434	loj:5742	APIO 2026 中国区 · 蛋糕
+luogu:P16435	loj:5743	APIO 2026 中国区 · 集宝
+luogu:P16452	ojuz:APIO26_bike	APIO 2026 · APIOBike / APIOBike
+luogu:P16453	ojuz:APIO26_navigation	APIO 2026 · Navigation / Navigation
+luogu:P16454	ojuz:APIO26_party	APIO 2026 · Scallion Pancake Party / Scallion Pancake Party
+uoj:109	luogu:P3640	APIO 2013 · 出题人 / Tasks Author
+uoj:206	ojuz:APIO16_gap	APIO 2016 · Gap / 最大差分
+uoj:303	ojuz:APIO17_rainbow	APIO 2017 · Land of the Rainbow Gold / 斑斓之地
+uoj:304	ojuz:APIO17_koala	APIO 2017 · Koala Game / 考拉的游戏
+uoj:305	ojuz:APIO17_merchant	APIO 2017 · Travelling Merchant / 商旅
+uoj:367	ojuz:APIO19_strange_device	APIO 2019 · Strange Device / 奇怪装置
+uoj:368	ojuz:APIO19_bridges	APIO 2019 · Bridges / 桥梁
+uoj:369	ojuz:APIO19_street_lamps	APIO 2019 · Street Lamps / 路灯
+uoj:414	ojuz:APIO18_new_home	APIO 2018 · New Home / 新家
+uoj:415	ojuz:APIO18_circle_selection	APIO 2018 · Circle Selection / 选圆圈
+uoj:416	ojuz:APIO18_duathlon	APIO 2018 · Duathlon / 铁人两项
+uoj:555	ojuz:APIO20_paint	APIO 2020 · Painting Walls / 粉刷墙壁
+uoj:556	ojuz:APIO20_swap	APIO 2020 · Swapping Cities / 交换城市
+uoj:557	ojuz:APIO20_fun	APIO 2020 · Fun Tour / 有趣的旅途
+uoj:651	ojuz:APIO21_hexagon	APIO 2021 · Hexagonal Territory / 六边形领域
+uoj:652	ojuz:APIO21_jumps	APIO 2021 · Rainforest Jumps / 雨林跳跃
+uoj:653	ojuz:APIO21_roads	APIO 2021 · Road Closures / 封闭道路
+uoj:753	ojuz:APIO22_mars	APIO 2022 · Mars / 火星
+uoj:754	ojuz:APIO22_game	APIO 2022 · Game / 游戏
+uoj:755	ojuz:APIO22_perm	APIO 2022 · Permutation / 排列
+uoj:844	ojuz:APIO23_sequence	APIO 2023 · Sequence / 序列
+uoj:905	ojuz:APIO24_september	APIO 2024 · September / 九月
+uoj:906	ojuz:APIO24_train	APIO 2024 · Train / 星际列车
+uoj:965	ojuz:APIO25_permgame	APIO 2025 · Permutation Game / 排列游戏
+uoj:966	ojuz:APIO25_rotate	APIO 2025 · Rotating Lines / 转杆

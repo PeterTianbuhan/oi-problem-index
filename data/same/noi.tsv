@@ -1,0 +1,329 @@
+handle	same_as	basis
+bzoj:1415	luogu:P4206	NOI 2005 · 聪聪与可可
+bzoj:1500	luogu:P2042	NOI 2005 · 维护数列
+bzoj:1504	luogu:P4273	NOI 2004 · 降雨量
+bzoj:1507	luogu:P4008	NOI 2003 · 文本编辑器
+bzoj:1508	luogu:P2702	NOI 2003 · 木棒游戏
+bzoj:1509	luogu:P4408	NOI 2003 · 逃学的小孩
+dmoj:noi00p1	luogu:P5753	NOI 2000 D1 T1 · Ceramic Necklace
+dmoj:noi00p2	luogu:P5756	NOI 2000 D1 T2 · Program Parser
+dmoj:noi00p3	luogu:P5757	NOI 2000 D1 T3 · Mystery of the Lost City
+dmoj:noi00p4	luogu:P5755	NOI 2000 D2 T1 · Trie
+dmoj:noi00p5	luogu:P1244	NOI 2000 D2 T2 · Frogs Crossing the River
+dmoj:noi00p6	luogu:P5758	NOI 2000 D2 T3 · Symbol Deciphering
+dmoj:noi01p1	luogu:P2024	NOI 2001 D1 T1 · Food Chain
+dmoj:noi01p2	luogu:P2704	NOI 2001 D2 T1 · Artillery Positioning
+dmoj:noi01p3	luogu:P1949	NOI 2001 D1 T3 · The Clever Typist
+dmoj:noi01p4	luogu:P5695	NOI 2001 D1 T2 · Applications of Arctangent
+dmoj:noi01p5	luogu:P5691	NOI 2001 D2 T2 · Equation Solutions
+dmoj:noi01p6	luogu:P5694	NOI 2001 D2 T3 · Secret of the Meteorite
+dmoj:noi02p1	luogu:P1196	NOI 2002 D1 T1 · Legend of the Galactic Heroes
+dmoj:noi02p3	luogu:P4362	NOI 2002 D1 T3 · The Greedy Kuzuryū
+dmoj:noi02p4	luogu:P2421	NOI 2002 D2 T1 · Island of Cavemen
+dmoj:noi02p6	luogu:P5746	NOI 2002 D2 T3 · Robot No. M
+dmoj:noi03p1	luogu:P2702	NOI 2003 D1 T1 · Stick Game
+dmoj:noi03p2	luogu:P4008	NOI 2003 D1 T2 · Text Editor
+dmoj:noi03p4	luogu:P4408	NOI 2003 D2 T1 · Data Generator
+dmoj:noi03p6	luogu:P1526	NOI 2003 D2 T3 · Wisdom Breaking Connection
+dmoj:noi04p1	luogu:P1486	NOI 2004 D1 T1 · The Depressed Cashier
+dmoj:noi04p3	luogu:P5747	NOI 2004 D1 T3 · Manhattan
+dmoj:noi04p4	luogu:P4273	NOI 2004 D2 T1 · Rainfall
+dmoj:noi04p5	luogu:P4274	NOI 2004 D2 T2 · Little H's Little Hut
+dmoj:noi05p1	luogu:P2254	NOI 2005 D1 T1 · The Magnificent Waltz
+dmoj:noi05p2	luogu:P2042	NOI 2005 D1 T2 · Maintaining a Sequence
+dmoj:noi05p3	luogu:P4205	NOI 2005 D1 T3 · Wisdom Beads Game
+dmoj:noi05p4	luogu:P4206	NOI 2005 D2 T1 · CongCong and KoKo
+dmoj:noi05p6	luogu:P4207	NOI 2005 D2 T3 · Lemon Tree Under the Moon
+dmoj:noi06p1	luogu:P4297	NOI 2006 D1 T1 · Network Charges
+dmoj:noi06p3	luogu:P2703	NOI 2006 D1 T3 · Millennium Worm
+dmoj:noi06p4	luogu:P4174	NOI 2006 D2 T1 · Maximum Profit
+dmoj:noi06p5	luogu:P4252	NOI 2006 D2 T2 · The Clever Tour Guide
+dmoj:noi06p6	luogu:P4204	NOI 2006 D2 T3 · The Magical Bag
+dmoj:noi07p1	luogu:P2047	NOI 2007 D1 T1 · Social Network
+dmoj:noi07p2	luogu:P4027	NOI 2007 D1 T2 · Cash Exchange
+dmoj:noi07p3	luogu:P2099	NOI 2007 D1 T3 · Surrounding Battalions
+dmoj:noi07p4	luogu:P4130	NOI 2007 D2 T1 · Necklace Factory
+dmoj:noi07p5	luogu:P2109	NOI 2007 D2 T2 · Counting Spanning Trees
+dmoj:noi07p6	luogu:P2892	NOI 2007 D2 T3 · Thief Catching
+dmoj:noi08p1	luogu:P1477	NOI 2008 D1 T1 · Masquerade Party
+dmoj:noi08p2	luogu:P4201	NOI 2008 D1 T2 · Course Design
+dmoj:noi08p3	luogu:P3980	NOI 2008 D1 T3 · Hiring Employees
+dmoj:noi08p4	luogu:P4202	NOI 2008 D2 T1 · Olympic Logistics
+dmoj:noi08p5	luogu:P4203	NOI 2008 D2 T2 · Candy Rain
+dmoj:noi08p6	luogu:P5699	NOI 2008 D2 T3 · Tournament Matching
+dmoj:noi09p1	luogu:P1963	NOI 2009 D1 T1 · Transformed Sequence
+dmoj:noi09p2	luogu:P1912	NOI 2009 D1 T2 · Little G the Poet
+dmoj:noi09p3	luogu:P1864	NOI 2009 D1 T3 · Modified Treap
+dmoj:noi09p4	luogu:P2805	NOI 2009 D2 T1 · Plants vs. Zombies
+dmoj:noi09p5	luogu:P1758	NOI 2009 D2 T2 · Pipe Marbles
+dmoj:noi09p6	luogu:P1756	NOI 2009 D2 T3 · Tracing
+dmoj:noi10p1	luogu:P1447	NOI 2010 D1 T1 · Energy Harvesting
+dmoj:noi10p2	luogu:P2048	NOI 2010 D1 T2 · Super Piano
+dmoj:noi10p3	luogu:P2046	NOI 2010 D1 T3 · Altitude
+dmoj:noi10p4	luogu:P1954	NOI 2010 D2 T1 · Flight Control
+dmoj:noi10p5	luogu:P1933	NOI 2010 D2 T2 · Route Planning
+dmoj:noi10p6	luogu:P1915	NOI 2010 D2 T3 · Happily Growing
+dmoj:noi11p1	luogu:P2020	NOI 2011 D1 T1 · Rabbit Farming
+dmoj:noi11p2	luogu:P1995	NOI 2011 D1 T2 · Intelligent Car Racing
+dmoj:noi11p3	luogu:P2414	NOI 2011 D1 T3 · Ali's Typewriter
+dmoj:noi11p4	luogu:P2052	NOI 2011 D2 T1 · Road Construction
+dmoj:noi11p5	luogu:P1973	NOI 2011 D2 T2 · NOI Carnival
+dmoj:noi11p6	luogu:P1971	NOI 2011 D2 T3 · Bunny and Eggy's Game
+dmoj:noi12p1	luogu:P2044	NOI 2012 D1 T1 · Random Number Generator
+dmoj:noi12p2	luogu:P2179	NOI 2012 D1 T2 · Highway Cycling
+dmoj:noi12p3	luogu:P2086	NOI 2012 D1 T3 · Magic Chessboard
+dmoj:noi12p4	luogu:P2081	NOI 2012 D2 T1 · Lost in the Park
+dmoj:noi12p5	luogu:P2050	NOI 2012 D2 T2 · Food Festival
+dmoj:noi12p6	luogu:P5570	NOI 2012 D2 T3 · Triple Town
+dmoj:noi13p1	uoj:121	NOI 2013 D1 T1 · Inner Product
+dmoj:noi13p2	uoj:122	NOI 2013 D1 T2 · Tree Count
+dmoj:noi13p3	uoj:123	NOI 2013 D1 T3 · Little Q's Training
+dmoj:noi13p4	uoj:124	NOI 2013 D2 T1 · Matrix Game
+dmoj:noi13p5	uoj:125	NOI 2013 D2 T2 · Calligrapher
+dmoj:noi13p6	uoj:126	NOI 2013 D2 T3 · Fast Food Restaurant
+dmoj:noi14p1	uoj:2	NOI 2014 D1 T1 · Getting-Up Syndrome
+dmoj:noi14p2	uoj:3	NOI 2014 D1 T2 · Enchanted Forest
+dmoj:noi14p3	uoj:4	NOI 2014 D1 T3 · Deletion Game
+dmoj:noi14p4	uoj:5	NOI 2014 D2 T1 · Zoo
+dmoj:noi14p5	uoj:6	NOI 2014 D2 T2 · Random Number Generator
+dmoj:noi14p6	uoj:7	NOI 2014 D2 T3 · Ticket Purchase
+dmoj:noi15p1	uoj:127	NOI 2015 D1 T1 · Automated Program Analyzer
+dmoj:noi15p2	uoj:128	NOI 2015 D1 T2 · Software Package Manager
+dmoj:noi15p3	uoj:129	NOI 2015 D1 T3 · Sushi Dinner
+dmoj:noi15p4	uoj:130	NOI 2015 D2 T1 · Homeric Epics
+dmoj:noi15p5	uoj:131	NOI 2015 D2 T2 · Cocktail Party
+dmoj:noi15p6	uoj:132	NOI 2015 D2 T3 · Farm
+dmoj:noi16p1	uoj:219	NOI 2016 D1 T1 · Good Partitions
+dmoj:noi16p2	uoj:220	NOI 2016 D1 T2 · Grid
+dmoj:noi16p3	uoj:221	NOI 2016 D1 T3 · The Beauty of Cycles
+dmoj:noi16p4	uoj:222	NOI 2016 D2 T1 · Interval
+dmoj:noi16p5	uoj:223	NOI 2016 D2 T2 · Drinking Water
+dmoj:noi16p6	uoj:224	NOI 2016 D2 T3 · Computation
+dmoj:noi17p1	uoj:314	NOI 2017 D1 T1 · Integers
+dmoj:noi17p2	uoj:315	NOI 2017 D1 T2 · Queue
+dmoj:noi17p3	uoj:316	NOI 2017 D1 T3 · Pool
+dmoj:noi17p4	uoj:317	NOI 2017 D2 T1 · Game
+dmoj:noi17p5	uoj:318	NOI 2017 D2 T2 · Vegetables
+dmoj:noi17p6	uoj:319	NOI 2017 D2 T3 · Magic
+dmoj:noi18p1	uoj:393	NOI 2018 D1 T1 · Return
+dmoj:noi18p2	uoj:394	NOI 2018 D1 T2 · Inverse
+dmoj:noi18p3	uoj:395	NOI 2018 D1 T3 · Name
+dmoj:noi19p1	uoj:478	NOI 2019 D1 T1 · Route
+dmoj:noi19p2	uoj:479	NOI 2019 D1 T2 · Robot
+dmoj:noi19p3	uoj:480	NOI 2019 D1 T3 · Sequence
+dmoj:noi19p4	uoj:481	NOI 2019 D2 T1 · Jump
+dmoj:noi19p5	uoj:482	NOI 2019 D2 T2 · Landlords
+dmoj:noi19p6	uoj:483	NOI 2019 D2 T3 · Explore
+dmoj:noi20p1	uoj:558	NOI 2020 D1 T1 · Delicacy
+dmoj:noi20p2	uoj:559	NOI 2020 D1 T2 · Destiny
+dmoj:noi20p3	uoj:560	NOI 2020 D1 T3 · Tears
+dmoj:noi20p4	uoj:561	NOI 2020 D2 T1 · Dish
+dmoj:noi20p5	uoj:562	NOI 2020 D2 T2 · Surreal
+dmoj:noi20p6	uoj:563	NOI 2020 D2 T3 · Road
+dmoj:noi21p1	uoj:673	NOI 2021 D1 T1 · Light Heavy Edges
+dmoj:noi21p2	uoj:674	NOI 2021 D1 T2 · Intersecting Paths
+dmoj:noi21p3	uoj:675	NOI 2021 D1 T3 · Celebration
+dmoj:noi21p4	uoj:676	NOI 2021 D2 T1 · Quantum Communication
+dmoj:noi21p5	uoj:677	NOI 2021 D2 T2 · The Locked Box
+dmoj:noi21p6	uoj:678	NOI 2021 D2 T3 · Robot Game
+dmoj:noi22p1	uoj:764	NOI 2022 D1 T1 · Major
+dmoj:noi22p2	uoj:765	NOI 2022 D1 T2 · Stone
+dmoj:noi22p3	uoj:766	NOI 2022 D1 T3 · Count
+dmoj:noi22p4	uoj:767	NOI 2022 D2 T1 · Challenge NPC
+dmoj:noi22p5	uoj:768	NOI 2022 D2 T2 · Bubble Sort
+dmoj:noi22p6	uoj:769	NOI 2022 D2 T3 · Quadratic Integer Program
+dmoj:noi23p1	uoj:815	NOI 2023 D1 T1 · Square Coloring
+dmoj:noi23p2	uoj:816	NOI 2023 D1 T2 · Osmanthus Tree
+dmoj:noi23p3	uoj:817	NOI 2023 D1 T3 · Depth First Search
+dmoj:noi23p4	uoj:818	NOI 2023 D2 T1 · Trade
+dmoj:noi23p5	uoj:819	NOI 2023 D2 T2 · String
+dmoj:noi23p6	uoj:820	NOI 2023 D2 T3 · Merge the Books
+dmoj:noi24p1	uoj:893	NOI 2024 D1 T1 · Set
+dmoj:noi24p2	uoj:894	NOI 2024 D1 T2 · Richest
+dmoj:noi97p1	luogu:P5759	NOI 1997 D1 T1 · Competition Ranking
+dmoj:noi97p2	luogu:P5767	NOI 1997 D1 T2 · Optimal Routing
+dmoj:noi97p4	luogu:P5761	NOI 1997 D2 T1 · Perfect Tour
+dmoj:noi97p5	luogu:P5760	NOI 1997 D2 T2 · Building Game
+dmoj:noi97p6	luogu:P5762	NOI 1997 D2 T3 · Satellite Coverage
+dmoj:noi98p1	luogu:P15872	NOI 1998 D1 T1 · Personal Income Tax
+dmoj:noi98p2	luogu:P7302	NOI 1998 D1 T2 · Free Pizza
+dmoj:noi98p4	luogu:P1448	NOI 1998 D2 T1 · Scarf Cutting
+dmoj:noi98p5	luogu:P15873	NOI 1998 D2 T2 · SERNET Simulation
+dmoj:noi98p6	luogu:P15874	NOI 1998 D2 T3 · Parallel Computing
+dmoj:noi99p1	luogu:P5751	NOI 1999 D1 T1 · 01 Sequence
+dmoj:noi99p2	luogu:P5750	NOI 1999 D1 T2 · Nails and Ball
+dmoj:noi99p3	luogu:P1731	NOI 1999 D1 T3 · Birthday Cake
+dmoj:noi99p4	luogu:P5752	NOI 1999 D2 T1 · Chessboard Division
+dmoj:noi99p5	luogu:P5766	NOI 1999 D2 T2 · Optimally Connected Subset
+dmoj:noi99p6	luogu:P5763	NOI 1999 D2 T3 · Memory Allocation
+loj:2083	uoj:219	NOI 2016 D1 T1 · 优秀的拆分
+loj:2084	uoj:220	NOI 2016 D1 T2 · 网格
+loj:2085	uoj:221	NOI 2016 D1 T3 · 循环之美
+loj:2086	uoj:222	NOI 2016 D2 T1 · 区间
+loj:2087	uoj:223	NOI 2016 D2 T2 · 国王饮水记
+loj:2088	uoj:224	NOI 2016 D2 T3 · 旷野大计算
+loj:2129	uoj:127	NOI 2015 D1 T1 · 程序自动分析
+loj:2130	uoj:128	NOI 2015 D1 T2 · 软件包管理器
+loj:2131	uoj:129	NOI 2015 D1 T3 · 寿司晚宴
+loj:2132	uoj:130	NOI 2015 D2 T1 · 荷马史诗
+loj:2133	uoj:131	NOI 2015 D2 T2 · 品酒大会
+loj:2134	uoj:132	NOI 2015 D2 T3 · 小园丁与老司机
+loj:2244	uoj:2	NOI 2014 D1 T1 · 起床困难综合症
+loj:2245	uoj:3	NOI 2014 D1 T2 · 魔法森林
+loj:2246	uoj:5	NOI 2014 D2 T1 · 动物园
+loj:2247	uoj:4	NOI 2014 D1 T3 · 消除游戏
+loj:2248	uoj:6	NOI 2014 D2 T2 · 随机数生成器
+loj:2249	uoj:7	NOI 2014 D2 T3 · 购票
+loj:2302	uoj:314	NOI 2017 D1 T1 · 整数
+loj:2303	uoj:315	NOI 2017 D1 T2 · 蚯蚓排队
+loj:2304	uoj:316	NOI 2017 D1 T3 · 泳池
+loj:2305	uoj:317	NOI 2017 D2 T1 · 游戏
+loj:2306	uoj:318	NOI 2017 D2 T2 · 蔬菜
+loj:2307	uoj:319	NOI 2017 D2 T3 · 分身术
+loj:2664	uoj:121	NOI 2013 D1 T1 · 向量内积
+loj:2665	uoj:122	NOI 2013 D1 T2 · 树的计数
+loj:2666	uoj:123	NOI 2013 D1 T3 · 小Q的修炼
+loj:2667	uoj:124	NOI 2013 D2 T1 · 矩阵游戏
+loj:2668	uoj:125	NOI 2013 D2 T2 · 书法家
+loj:2669	uoj:126	NOI 2013 D2 T3 · 快餐店
+loj:2718	uoj:393	NOI 2018 D1 T1 · 归程
+loj:2719	uoj:394	NOI 2018 D1 T2 · 冒泡排序
+loj:2720	uoj:395	NOI 2018 D1 T3 · 你的名字
+loj:2721	uoj:396	NOI 2018 D2 T1 · 屠龙勇士
+loj:2722	uoj:397	NOI 2018 D2 T2 · 情报中心
+loj:2723	uoj:398	NOI 2018 D2 T3 · 多边形
+loj:3156	uoj:478	NOI 2019 D1 T1 · 回家路线
+loj:3157	uoj:479	NOI 2019 D1 T2 · 机器人
+loj:3158	uoj:480	NOI 2019 D1 T3 · 序列
+loj:3159	uoj:481	NOI 2019 D2 T1 · 弹跳
+loj:3160	uoj:482	NOI 2019 D2 T2 · 斗主地
+loj:3161	uoj:483	NOI 2019 D2 T3 · I君的探险
+loj:3339	uoj:558	NOI 2020 D1 T1 · 美食家
+loj:3340	uoj:559	NOI 2020 D1 T2 · 命运
+loj:3341	uoj:560	NOI 2020 D1 T3 · 时代的眼泪
+loj:3342	uoj:561	NOI 2020 D2 T1 · 制作菜品
+loj:3343	uoj:562	NOI 2020 D2 T2 · 超现实树
+loj:3344	uoj:563	NOI 2020 D2 T3 · 翻修道路
+loj:3532	uoj:673	NOI 2021 D1 T1 · 轻重边
+loj:3533	uoj:674	NOI 2021 D1 T2 · 路径交点
+loj:3534	uoj:675	NOI 2021 D1 T3 · 庆典
+loj:3535	uoj:676	NOI 2021 D2 T1 · 量子通信
+loj:3536	uoj:677	NOI 2021 D2 T2 · 密码箱
+loj:3537	uoj:678	NOI 2021 D2 T3 · 机器人游戏
+loj:3847	uoj:764	NOI 2022 D1 T1 · 众数
+loj:3848	uoj:765	NOI 2022 D1 T2 · 移除石子
+loj:3849	uoj:766	NOI 2022 D1 T3 · 树上邻域数点
+loj:3850	uoj:767	NOI 2022 D2 T1 · 挑战NPCⅡ
+loj:3851	uoj:768	NOI 2022 D2 T2 · 冒泡排序
+loj:3852	uoj:769	NOI 2022 D2 T3 · 二次整数规划问题
+loj:3979	uoj:815	NOI 2023 D1 T1 · 方格染色
+loj:3980	uoj:816	NOI 2023 D1 T2 · 桂花树
+loj:3981	uoj:817	NOI 2023 D1 T3 · 深搜
+loj:3982	uoj:818	NOI 2023 D2 T1 · 贸易
+loj:3983	uoj:819	NOI 2023 D2 T2 · 字符串
+loj:3984	uoj:820	NOI 2023 D2 T3 · 合并书本
+loj:4206	uoj:893	NOI 2024 D1 T1 · 集合
+loj:4207	uoj:894	NOI 2024 D1 T2 · 百万富翁
+loj:4208	uoj:895	NOI 2024 D1 T3 · 树的定向
+loj:4209	uoj:896	NOI 2024 D2 T1 · 分数
+loj:4210	uoj:897	NOI 2024 D2 T2 · 登山
+loj:4211	uoj:898	NOI 2024 D2 T3 · 树形图
+loj:5302	uoj:992	NOI 2025 D1 T1 · 机器人
+loj:5303	uoj:993	NOI 2025 D1 T2 · 序列变换
+loj:5304	uoj:994	NOI 2025 D1 T3 · 数字树
+loj:5305	uoj:995	NOI 2025 D2 T1 · 三目运算符
+loj:5306	uoj:996	NOI 2025 D2 T2 · 集合
+loj:5307	uoj:997	NOI 2025 D2 T3 · 绝对防御
+loj:5761	uoj:1102	NOI 2026 D1 T1 · 线段
+loj:5762	uoj:1103	NOI 2026 D1 T2 · 传送
+loj:5763	uoj:1104	NOI 2026 D1 T3 · 布丁
+loj:5764	uoj:1105	NOI 2026 D2 T1 · 中位数
+loj:5765	uoj:1106	NOI 2026 D2 T2 · 木棉
+loj:5766	uoj:1107	NOI 2026 D2 T3 · 彩虹树
+luogu:P1117	uoj:219	NOI 2016 D1 T1 · 优秀的拆分
+luogu:P1173	uoj:220	NOI 2016 D1 T2 · 网格
+luogu:P1224	uoj:121	NOI 2013 D1 T1 · 向量内积
+luogu:P1232	uoj:122	NOI 2013 D1 T2 · 树的计数
+luogu:P1335	uoj:123	NOI 2013 D1 T3 · 小Q的修炼
+luogu:P1397	uoj:124	NOI 2013 D2 T1 · 矩阵游戏
+luogu:P1398	uoj:125	NOI 2013 D2 T2 · 书法家
+luogu:P1399	uoj:126	NOI 2013 D2 T3 · 快餐店
+luogu:P1587	uoj:221	NOI 2016 D1 T3 · 循环之美
+luogu:P1712	uoj:222	NOI 2016 D2 T1 · 区间
+luogu:P1721	uoj:223	NOI 2016 D2 T2 · 国王饮水记
+luogu:P1737	uoj:224	NOI 2016 D2 T3 · 旷野大计算
+luogu:P1880	noi:1995/d1-t2	NOI 1995 D1 T2 · 石子合并
+luogu:P1955	uoj:127	NOI 2015 D1 T1 · 程序自动分析
+luogu:P2114	uoj:2	NOI 2014 D1 T1 · 起床困难综合症
+luogu:P2146	uoj:128	NOI 2015 D1 T2 · 软件包管理器
+luogu:P2150	uoj:129	NOI 2015 D1 T3 · 寿司晚宴
+luogu:P2168	uoj:130	NOI 2015 D2 T1 · 荷马史诗
+luogu:P2178	uoj:131	NOI 2015 D2 T2 · 品酒大会
+luogu:P2304	uoj:132	NOI 2015 D2 T3 · 小园丁与老司机
+luogu:P2305	uoj:7	NOI 2014 D2 T3 · 购票
+luogu:P2354	uoj:6	NOI 2014 D2 T2 · 随机数生成器
+luogu:P2375	uoj:5	NOI 2014 D2 T1 · 动物园
+luogu:P2387	uoj:3	NOI 2014 D1 T2 · 魔法森林
+luogu:P3822	uoj:314	NOI 2017 D1 T1 · 整数
+luogu:P3823	uoj:315	NOI 2017 D1 T2 · 蚯蚓排队
+luogu:P3824	uoj:316	NOI 2017 D1 T3 · 泳池
+luogu:P3825	uoj:317	NOI 2017 D2 T1 · 游戏
+luogu:P3826	uoj:318	NOI 2017 D2 T2 · 蔬菜
+luogu:P3827	uoj:319	NOI 2017 D2 T3 · 分身术
+luogu:P4768	uoj:393	NOI 2018 D1 T1 · 归程
+luogu:P4769	uoj:394	NOI 2018 D1 T2 · 冒泡排序
+luogu:P4770	uoj:395	NOI 2018 D1 T3 · 你的名字
+luogu:P4774	uoj:396	NOI 2018 D2 T1 · 屠龙勇士
+luogu:P4775	uoj:397	NOI 2018 D2 T2 · 情报中心
+luogu:P4776	uoj:398	NOI 2018 D2 T3 · 多边形
+luogu:P5267	uoj:4	NOI 2014 D1 T3 · 消除游戏
+luogu:P5468	uoj:478	NOI 2019 D1 T1 · 回家路线
+luogu:P5469	uoj:479	NOI 2019 D1 T2 · 机器人
+luogu:P5470	uoj:480	NOI 2019 D1 T3 · 序列
+luogu:P5471	uoj:481	NOI 2019 D2 T1 · 弹跳
+luogu:P5472	uoj:482	NOI 2019 D2 T2 · 斗主地
+luogu:P5473	uoj:483	NOI 2019 D2 T3 · I君的探险
+luogu:P6542	noi:2004/d1-t2	NOI 2004 D1 T2 · 沙丘
+luogu:P6772	uoj:558	NOI 2020 D1 T1 · 美食家
+luogu:P6773	uoj:559	NOI 2020 D1 T2 · 命运
+luogu:P6774	uoj:560	NOI 2020 D1 T3 · 时代的眼泪
+luogu:P6775	uoj:561	NOI 2020 D2 T1 · 制作菜品
+luogu:P6776	uoj:562	NOI 2020 D2 T2 · 超现实树
+luogu:P6777	uoj:563	NOI 2020 D2 T3 · 翻修道路
+luogu:P7735	uoj:673	NOI 2021 D1 T1 · 轻重边
+luogu:P7736	uoj:674	NOI 2021 D1 T2 · 路径交点
+luogu:P7737	uoj:675	NOI 2021 D1 T3 · 庆典
+luogu:P7738	uoj:676	NOI 2021 D2 T1 · 量子通信
+luogu:P7739	uoj:677	NOI 2021 D2 T2 · 密码箱
+luogu:P7740	uoj:678	NOI 2021 D2 T3 · 机器人游戏
+luogu:P8496	uoj:764	NOI 2022 D1 T1 · 众数
+luogu:P8497	uoj:765	NOI 2022 D1 T2 · 移除石子
+luogu:P8498	uoj:766	NOI 2022 D1 T3 · 树上邻域数点
+luogu:P8499	uoj:767	NOI 2022 D2 T1 · 挑战NPCⅡ
+luogu:P8500	uoj:768	NOI 2022 D2 T2 · 冒泡排序
+luogu:P8501	uoj:769	NOI 2022 D2 T3 · 二次整数规划问题
+luogu:P8853	dmoj:noi97p3	NOI 1997 D1 T3 · 文件匹配
+luogu:P9478	uoj:815	NOI 2023 D1 T1 · 方格染色
+luogu:P9479	uoj:816	NOI 2023 D1 T2 · 桂花树
+luogu:P9480	uoj:817	NOI 2023 D1 T3 · 深搜
+luogu:P9481	uoj:818	NOI 2023 D2 T1 · 贸易
+luogu:P9482	uoj:819	NOI 2023 D2 T2 · 字符串
+luogu:P9483	uoj:820	NOI 2023 D2 T3 · 合并书本
+luogu:P10785	uoj:893	NOI 2024 D1 T1 · 集合
+luogu:P10786	uoj:894	NOI 2024 D1 T2 · 百万富翁
+luogu:P10787	uoj:895	NOI 2024 D1 T3 · 树的定向
+luogu:P10788	uoj:896	NOI 2024 D2 T1 · 分数
+luogu:P10789	uoj:897	NOI 2024 D2 T2 · 登山
+luogu:P10790	uoj:898	NOI 2024 D2 T3 · 树形图
+luogu:P13271	uoj:992	NOI 2025 D1 T1 · 机器人
+luogu:P13272	uoj:993	NOI 2025 D1 T2 · 序列变换
+luogu:P13273	uoj:994	NOI 2025 D1 T3 · 数字树
+luogu:P13274	uoj:995	NOI 2025 D2 T1 · 三目运算符
+luogu:P13275	uoj:996	NOI 2025 D2 T2 · 集合
+luogu:P13276	uoj:997	NOI 2025 D2 T3 · 绝对防御
+luogu:P17140	uoj:1102	NOI 2026 D1 T1 · 线段
+luogu:P17141	uoj:1103	NOI 2026 D1 T2 · 传送
+luogu:P17142	uoj:1104	NOI 2026 D1 T3 · 布丁
+luogu:P17143	uoj:1105	NOI 2026 D2 T1 · 中位数
+luogu:P17144	uoj:1106	NOI 2026 D2 T2 · 木棉
+luogu:P17145	uoj:1107	NOI 2026 D2 T3 · 彩虹树

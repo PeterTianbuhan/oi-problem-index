@@ -1,0 +1,517 @@
+handle	title	url
+poi:1/ana	Anagramy	https://www.oi.edu.pl/pl/archive/oi/1/ana
+poi:1/kwa	Suma kwadratów cyfr	https://www.oi.edu.pl/pl/archive/oi/1/kwa
+poi:1/mak	Nasycanie makrofanów	https://www.oi.edu.pl/pl/archive/oi/1/mak
+poi:1/pio	Pionki	https://www.oi.edu.pl/pl/archive/oi/1/pio
+poi:1/prs	Przepustowość sieci	https://www.oi.edu.pl/pl/archive/oi/1/prs
+poi:1/prz	Przedsięwzięcie	https://www.oi.edu.pl/pl/archive/oi/1/prz
+poi:1/spo	Sponsor	https://www.oi.edu.pl/pl/archive/oi/1/spo
+poi:1/tro	Trójkąty	https://www.oi.edu.pl/pl/archive/oi/1/tro
+poi:1/wah	Wahania akcji na giełdzie	https://www.oi.edu.pl/pl/archive/oi/1/wah
+poi:1/wys	Wyspy na trójkątnej sieci	https://www.oi.edu.pl/pl/archive/oi/1/wys
+poi:2/drz	Drzewa	https://www.oi.edu.pl/pl/archive/oi/2/drz
+poi:2/jed	Jedynki i zera	https://www.oi.edu.pl/pl/archive/oi/2/jed
+poi:2/kod	Kodowanie permutacji	https://www.oi.edu.pl/pl/archive/oi/2/kod
+poi:2/kpk	Klub Prawoskrętnych Kierowców	https://www.oi.edu.pl/pl/archive/oi/2/kpk
+poi:2/mud	Mudstock Bis	https://www.oi.edu.pl/pl/archive/oi/2/mud
+poi:2/obc	Obchodzenie drzewa skokami	https://www.oi.edu.pl/pl/archive/oi/2/obc
+poi:2/opt	Optymalizacja dysku	https://www.oi.edu.pl/pl/archive/oi/2/opt
+poi:2/pal	Palindromy	https://www.oi.edu.pl/pl/archive/oi/2/pal
+poi:2/poc	Pochylnia	https://www.oi.edu.pl/pl/archive/oi/2/poc
+poi:2/skl	Składanie słów	https://www.oi.edu.pl/pl/archive/oi/2/skl
+poi:2/sza	Pokrywanie szachownicy	https://www.oi.edu.pl/pl/archive/oi/2/sza
+poi:2/sze	Szeregowanie czynności	https://www.oi.edu.pl/pl/archive/oi/2/sze
+poi:2/tro	Trójkąty	https://www.oi.edu.pl/pl/archive/oi/2/tro
+poi:2/wie	Wielokąt	https://www.oi.edu.pl/pl/archive/oi/2/wie
+poi:3/age	Agenci	https://www.oi.edu.pl/pl/archive/oi/3/age
+poi:3/gon	Gońcy	https://www.oi.edu.pl/pl/archive/oi/3/gon
+poi:3/haz	Hazard	https://www.oi.edu.pl/pl/archive/oi/3/haz
+poi:3/kul	Kule	https://www.oi.edu.pl/pl/archive/oi/3/kul
+poi:3/mok	Mokra robota	https://www.oi.edu.pl/pl/archive/oi/3/mok
+poi:3/mon	Pięć monet	https://www.oi.edu.pl/pl/archive/oi/3/mon
+poi:3/nie	Nieatakujące się skoczki	https://www.oi.edu.pl/pl/archive/oi/3/nie
+poi:3/per	Permutacje antyarytmetyczne	https://www.oi.edu.pl/pl/archive/oi/3/per
+poi:3/pre	Pręty	https://www.oi.edu.pl/pl/archive/oi/3/pre
+poi:3/slo	Słowa Fibonacciego	https://www.oi.edu.pl/pl/archive/oi/3/slo
+poi:3/wie	Wieże	https://www.oi.edu.pl/pl/archive/oi/3/wie
+poi:3/wyr	Wyrównywanie słów	https://www.oi.edu.pl/pl/archive/oi/3/wyr
+poi:3/zam	Zamek	https://www.oi.edu.pl/pl/archive/oi/3/zam
+poi:4/add	Addon	https://www.oi.edu.pl/pl/archive/oi/4/add
+poi:4/ali	Alibaba	https://www.oi.edu.pl/pl/archive/oi/4/ali
+poi:4/gen	Genotypy	https://www.oi.edu.pl/pl/archive/oi/4/gen
+poi:4/kaj	Kajaki	https://www.oi.edu.pl/pl/archive/oi/4/kaj
+poi:4/lic	Liczba wyborów symetrycznych	https://www.oi.edu.pl/pl/archive/oi/4/lic
+poi:4/liz	Liczba zbiorów n-k-specjalnych	https://www.oi.edu.pl/pl/archive/oi/4/liz
+poi:4/lot	Lotniska	https://www.oi.edu.pl/pl/archive/oi/4/lot
+poi:4/pal	Paliwo	https://www.oi.edu.pl/pl/archive/oi/4/pal
+poi:4/rek	Rekurencyjna mrówka	https://www.oi.edu.pl/pl/archive/oi/4/rek
+poi:4/rez	Rezerwacja sal wykładowych	https://www.oi.edu.pl/pl/archive/oi/4/rez
+poi:4/sko	Skok w bok	https://www.oi.edu.pl/pl/archive/oi/4/sko
+poi:4/tan	Tanie podróże	https://www.oi.edu.pl/pl/archive/oi/4/tan
+poi:4/tro	Trójkąty jednobarwne	https://www.oi.edu.pl/pl/archive/oi/4/tro
+poi:4/wia	Wiarygodność świadków	https://www.oi.edu.pl/pl/archive/oi/4/wia
+poi:4/xor	Bramki XOR	https://www.oi.edu.pl/pl/archive/oi/4/xor
+poi:5/abs	AB-słowa	https://www.oi.edu.pl/pl/archive/oi/5/abs
+poi:5/ban	Bankomaty	https://www.oi.edu.pl/pl/archive/oi/5/ban
+poi:5/gon	Gonitwa	https://www.oi.edu.pl/pl/archive/oi/5/gon
+poi:5/gra	Gra Ulama	https://www.oi.edu.pl/pl/archive/oi/5/gra
+poi:5/lam	Łamane płaskie	https://www.oi.edu.pl/pl/archive/oi/5/lam
+poi:5/mal	Pracownia malarska	https://www.oi.edu.pl/pl/archive/oi/5/mal
+poi:5/naj	Najlżejszy język	https://www.oi.edu.pl/pl/archive/oi/5/naj
+poi:5/okn	Okno	https://www.oi.edu.pl/pl/archive/oi/5/okn
+poi:5/pak	Pakowanie kontenerów	https://www.oi.edu.pl/pl/archive/oi/5/pak
+poi:5/ple	Płetwonurek	https://www.oi.edu.pl/pl/archive/oi/5/ple
+poi:5/pro	Prostokąty	https://www.oi.edu.pl/pl/archive/oi/5/pro
+poi:5/row	Równanie na słowach	https://www.oi.edu.pl/pl/archive/oi/5/row
+poi:5/sie	Sieć dróg	https://www.oi.edu.pl/pl/archive/oi/5/sie
+poi:5/sum	Suma ciągu jedynkowego	https://www.oi.edu.pl/pl/archive/oi/5/sum
+poi:5/ukl	Układy asemblerowe	https://www.oi.edu.pl/pl/archive/oi/5/ukl
+poi:5/wie	Wielokąt	https://www.oi.edu.pl/pl/archive/oi/5/wie
+poi:6/bit	Bitmapa	https://www.oi.edu.pl/pl/archive/oi/6/bit
+poi:6/gra	Gra w wielokąty	https://www.oi.edu.pl/pl/archive/oi/6/gra
+poi:6/gro	Grotołazi	https://www.oi.edu.pl/pl/archive/oi/6/gro
+poi:6/lod	Lodowisko	https://www.oi.edu.pl/pl/archive/oi/6/lod
+poi:6/lun	Lunatyk	https://www.oi.edu.pl/pl/archive/oi/6/lun
+poi:6/mag	Magazynier	https://www.oi.edu.pl/pl/archive/oi/6/mag
+poi:6/map	Mapa	https://www.oi.edu.pl/pl/archive/oi/6/map
+poi:6/mon	Monocyfrowe reprezentacje	https://www.oi.edu.pl/pl/archive/oi/6/mon
+poi:6/mus	Muszkieterowie	https://www.oi.edu.pl/pl/archive/oi/6/mus
+poi:6/olt	Ołtarze	https://www.oi.edu.pl/pl/archive/oi/6/olt
+poi:6/pie	Pierwotek abstrakcyjny	https://www.oi.edu.pl/pl/archive/oi/6/pie
+poi:6/pus	Puste prostopadłościany	https://www.oi.edu.pl/pl/archive/oi/6/pus
+poi:6/rak	Rakiety	https://www.oi.edu.pl/pl/archive/oi/6/rak
+poi:6/tro	Trójkolorowe drzewa binarne	https://www.oi.edu.pl/pl/archive/oi/6/tro
+poi:6/wod	Woda	https://www.oi.edu.pl/pl/archive/oi/6/wod
+poi:7/age	Agenci	https://www.oi.edu.pl/pl/archive/oi/7/age
+poi:7/aut	Automorfizmy	https://www.oi.edu.pl/pl/archive/oi/7/aut
+poi:7/bro	Gdzie zbudować browar?	https://www.oi.edu.pl/pl/archive/oi/7/bro
+poi:7/jaj	Jajka	https://www.oi.edu.pl/pl/archive/oi/7/jaj
+poi:7/kod	Kod	https://www.oi.edu.pl/pl/archive/oi/7/kod
+poi:7/lab	Labirynt studni	https://www.oi.edu.pl/pl/archive/oi/7/lab
+poi:7/lol	Lollobrygida	https://www.oi.edu.pl/pl/archive/oi/7/lol
+poi:7/nar	Narciarze	https://www.oi.edu.pl/pl/archive/oi/7/nar
+poi:7/pas	Paski	https://www.oi.edu.pl/pl/archive/oi/7/pas
+poi:7/pod	Podpisy	https://www.oi.edu.pl/pl/archive/oi/7/pod
+poi:7/pol	Po-łamana	https://www.oi.edu.pl/pl/archive/oi/7/pol
+poi:7/pow	Powtórzenia	https://www.oi.edu.pl/pl/archive/oi/7/pow
+poi:7/pro	Promocja	https://www.oi.edu.pl/pl/archive/oi/7/pro
+poi:7/tro	Trójramienny dźwig	https://www.oi.edu.pl/pl/archive/oi/7/tro
+poi:7/wir	Wirusy	https://www.oi.edu.pl/pl/archive/oi/7/wir
+poi:8/ant	Liczby antypierwsze	https://www.oi.edu.pl/pl/archive/oi/8/ant
+poi:8/ban	Bank	https://www.oi.edu.pl/pl/archive/oi/8/ban
+poi:8/gol	Gorszy Goldbach	https://www.oi.edu.pl/pl/archive/oi/8/gol
+poi:8/gra	Gra w zielone	https://www.oi.edu.pl/pl/archive/oi/8/gra
+poi:8/kop	Kopalnia złota	https://www.oi.edu.pl/pl/archive/oi/8/kop
+poi:8/lan	Łańcuch	https://www.oi.edu.pl/pl/archive/oi/8/lan
+poi:8/map	Mapa gęstości	https://www.oi.edu.pl/pl/archive/oi/8/map
+poi:8/mro	Mrówki i biedronka	https://www.oi.edu.pl/pl/archive/oi/8/mro
+poi:8/pch	Wędrowni treserzy pcheł	https://www.oi.edu.pl/pl/archive/oi/8/pch
+poi:8/pod	Podróż	https://www.oi.edu.pl/pl/archive/oi/8/pod
+poi:8/por	Porównywanie naszyjników	https://www.oi.edu.pl/pl/archive/oi/8/por
+poi:8/prz	Przedziały	https://www.oi.edu.pl/pl/archive/oi/8/prz
+poi:8/spo	Spokojna komisja	https://www.oi.edu.pl/pl/archive/oi/8/spo
+poi:8/wys	Wyspa	https://www.oi.edu.pl/pl/archive/oi/8/wys
+poi:8/zwi	Zwiedzanie miasta	https://www.oi.edu.pl/pl/archive/oi/8/zwi
+poi:9/dzi	Działka	https://www.oi.edu.pl/pl/archive/oi/9/dzi
+poi:9/izo	Izolator	https://www.oi.edu.pl/pl/archive/oi/9/izo
+poi:9/kol	Koleje	https://www.oi.edu.pl/pl/archive/oi/9/kol
+poi:9/kom	Komiwojażer Bajtazar	https://www.oi.edu.pl/pl/archive/oi/9/kom
+poi:9/kur	Kurort narciarski	https://www.oi.edu.pl/pl/archive/oi/9/kur
+poi:9/lic	Liczby B-gładkie	https://www.oi.edu.pl/pl/archive/oi/9/lic
+poi:9/min	Minusy	https://www.oi.edu.pl/pl/archive/oi/9/min
+poi:9/nar	Narciarze	https://www.oi.edu.pl/pl/archive/oi/9/nar
+poi:9/naw	Nawiasy	https://www.oi.edu.pl/pl/archive/oi/9/naw
+poi:9/pro	Protokoły	https://www.oi.edu.pl/pl/archive/oi/9/pro
+poi:9/sup	Superskoczek	https://www.oi.edu.pl/pl/archive/oi/9/sup
+poi:9/szy	Szyfr	https://www.oi.edu.pl/pl/archive/oi/9/szy
+poi:9/wag	Waga	https://www.oi.edu.pl/pl/archive/oi/9/wag
+poi:9/wyl	Wyliczanka	https://www.oi.edu.pl/pl/archive/oi/9/wyl
+poi:9/wys	Wyspa	https://www.oi.edu.pl/pl/archive/oi/9/wys
+poi:9/zam	Zamek	https://www.oi.edu.pl/pl/archive/oi/9/zam
+poi:10/aut	Autostrady	https://www.oi.edu.pl/pl/archive/oi/10/aut
+poi:10/cia	Ciągi bez zająknięć	https://www.oi.edu.pl/pl/archive/oi/10/cia
+poi:10/cze	Czekolada	https://www.oi.edu.pl/pl/archive/oi/10/cze
+poi:10/gra	Gra w dzielniki	https://www.oi.edu.pl/pl/archive/oi/10/gra
+poi:10/kaf	Kafelki	https://www.oi.edu.pl/pl/archive/oi/10/kaf
+poi:10/kry	Kryształ	https://www.oi.edu.pl/pl/archive/oi/10/kry
+poi:10/lic	Liczby Przesmyków	https://www.oi.edu.pl/pl/archive/oi/10/lic
+poi:10/mal	Małpki	https://www.oi.edu.pl/pl/archive/oi/10/mal
+poi:10/mas	Mastermind II	https://www.oi.edu.pl/pl/archive/oi/10/mas
+poi:10/ply	Płytki drukowane	https://www.oi.edu.pl/pl/archive/oi/10/ply
+poi:10/pol	Połączenia	https://www.oi.edu.pl/pl/archive/oi/10/pol
+poi:10/prz	Przemytnicy	https://www.oi.edu.pl/pl/archive/oi/10/prz
+poi:10/ska	Skarb	https://www.oi.edu.pl/pl/archive/oi/10/ska
+poi:10/sum	Sumy	https://www.oi.edu.pl/pl/archive/oi/10/sum
+poi:10/tas	Tasowanie	https://www.oi.edu.pl/pl/archive/oi/10/tas
+poi:10/tro	Trójmian	https://www.oi.edu.pl/pl/archive/oi/10/tro
+poi:11/bra	Bramki	https://www.oi.edu.pl/pl/archive/oi/11/bra
+poi:11/gra	Gra	https://www.oi.edu.pl/pl/archive/oi/11/gra
+poi:11/jas	Jaskinia	https://www.oi.edu.pl/pl/archive/oi/11/jas
+poi:11/kag	Kaglony	https://www.oi.edu.pl/pl/archive/oi/11/kag
+poi:11/mak	Maksymalne rzędy permutacji	https://www.oi.edu.pl/pl/archive/oi/11/mak
+poi:11/mis	Misie-Patysie	https://www.oi.edu.pl/pl/archive/oi/11/mis
+poi:11/mos	Most	https://www.oi.edu.pl/pl/archive/oi/11/mos
+poi:11/pin	PIN-kod	https://www.oi.edu.pl/pl/archive/oi/11/pin
+poi:11/prz	Przeprawa	https://www.oi.edu.pl/pl/archive/oi/11/prz
+poi:11/szn	Sznurki	https://www.oi.edu.pl/pl/archive/oi/11/szn
+poi:11/szp	Szpiedzy	https://www.oi.edu.pl/pl/archive/oi/11/szp
+poi:11/tur	Turniej	https://www.oi.edu.pl/pl/archive/oi/11/tur
+poi:11/wsc	Wschód-Zachód	https://www.oi.edu.pl/pl/archive/oi/11/wsc
+poi:11/wys	Wyspy	https://www.oi.edu.pl/pl/archive/oi/11/wys
+poi:11/zaw	Zawody	https://www.oi.edu.pl/pl/archive/oi/11/zaw
+poi:11/zga	Zgadywanka	https://www.oi.edu.pl/pl/archive/oi/11/zga
+poi:12/akc	Akcja komandosów	https://www.oi.edu.pl/pl/archive/oi/12/akc
+poi:12/aut	Autobus	https://www.oi.edu.pl/pl/archive/oi/12/aut
+poi:12/ban	Banknoty	https://www.oi.edu.pl/pl/archive/oi/12/ban
+poi:12/bnk	Bankomat	https://www.oi.edu.pl/pl/archive/oi/12/bnk
+poi:12/dwa	Dwa przyjęcia	https://www.oi.edu.pl/pl/archive/oi/12/dwa
+poi:12/dwu	Dwuszereg	https://www.oi.edu.pl/pl/archive/oi/12/dwu
+poi:12/dzi	Dziuple	https://www.oi.edu.pl/pl/archive/oi/12/dzi
+poi:12/kos	Kości	https://www.oi.edu.pl/pl/archive/oi/12/kos
+poi:12/lot	Lot na Marsa	https://www.oi.edu.pl/pl/archive/oi/12/lot
+poi:12/lus	Lustrzana pułapka	https://www.oi.edu.pl/pl/archive/oi/12/lus
+poi:12/pra	Prawoskrętny wielbłąd	https://www.oi.edu.pl/pl/archive/oi/12/pra
+poi:12/pun	Punkty	https://www.oi.edu.pl/pl/archive/oi/12/pun
+poi:12/sam	Samochodziki	https://www.oi.edu.pl/pl/archive/oi/12/sam
+poi:12/ska	Skarbonki	https://www.oi.edu.pl/pl/archive/oi/12/ska
+poi:12/sko	Skoczki	https://www.oi.edu.pl/pl/archive/oi/12/sko
+poi:12/sum	Sumy Fibonacciego	https://www.oi.edu.pl/pl/archive/oi/12/sum
+poi:12/sza	Szablon	https://www.oi.edu.pl/pl/archive/oi/12/sza
+poi:13/est	Estetyczny tekst	https://www.oi.edu.pl/pl/archive/oi/13/est
+poi:13/kra	Krążki	https://www.oi.edu.pl/pl/archive/oi/13/kra
+poi:13/kry	Kryształy	https://www.oi.edu.pl/pl/archive/oi/13/kry
+poi:13/lis	Listonosz	https://www.oi.edu.pl/pl/archive/oi/13/lis
+poi:13/mag	Magazyn	https://www.oi.edu.pl/pl/archive/oi/13/mag
+poi:13/met	Metro	https://www.oi.edu.pl/pl/archive/oi/13/met
+poi:13/mis	Misie	https://www.oi.edu.pl/pl/archive/oi/13/mis
+poi:13/naj	Najazd	https://www.oi.edu.pl/pl/archive/oi/13/naj
+poi:13/okr	Okresy słów	https://www.oi.edu.pl/pl/archive/oi/13/okr
+poi:13/ork	Orka	https://www.oi.edu.pl/pl/archive/oi/13/ork
+poi:13/pal	Palindromy	https://www.oi.edu.pl/pl/archive/oi/13/pal
+poi:13/pro	Profesor Szu	https://www.oi.edu.pl/pl/archive/oi/13/pro
+poi:13/szk	Szkoły	https://www.oi.edu.pl/pl/archive/oi/13/szk
+poi:13/tan	Tańce w kółkach	https://www.oi.edu.pl/pl/archive/oi/13/tan
+poi:13/tet	Tetris 3D	https://www.oi.edu.pl/pl/archive/oi/13/tet
+poi:13/zab	Żaby	https://www.oi.edu.pl/pl/archive/oi/13/zab
+poi:13/zos	Zosia	https://www.oi.edu.pl/pl/archive/oi/13/zos
+poi:14/atr	Atrakcje turystyczne	https://www.oi.edu.pl/pl/archive/oi/14/atr
+poi:14/biu	Biura	https://www.oi.edu.pl/pl/archive/oi/14/biu
+poi:14/drz	Drzewa	https://www.oi.edu.pl/pl/archive/oi/14/drz
+poi:14/egz	Egzamin na prawo jazdy	https://www.oi.edu.pl/pl/archive/oi/14/egz
+poi:14/gaz	Gazociągi	https://www.oi.edu.pl/pl/archive/oi/14/gaz
+poi:14/grz	Grzbiety i doliny	https://www.oi.edu.pl/pl/archive/oi/14/grz
+poi:14/klo	Klocki	https://www.oi.edu.pl/pl/archive/oi/14/klo
+poi:14/kol	Koleje	https://www.oi.edu.pl/pl/archive/oi/14/kol
+poi:14/meg	Megalopolis	https://www.oi.edu.pl/pl/archive/oi/14/meg
+poi:14/odw	Odważniki	https://www.oi.edu.pl/pl/archive/oi/14/odw
+poi:14/osi	Osie symetrii	https://www.oi.edu.pl/pl/archive/oi/14/osi
+poi:14/pow	Powódź	https://www.oi.edu.pl/pl/archive/oi/14/pow
+poi:14/ska	Skalniak	https://www.oi.edu.pl/pl/archive/oi/14/ska
+poi:14/tet	Tetris Attack	https://www.oi.edu.pl/pl/archive/oi/14/tet
+poi:14/wag	Waga czwórkowa	https://www.oi.edu.pl/pl/archive/oi/14/wag
+poi:14/zap	Zapytania	https://www.oi.edu.pl/pl/archive/oi/14/zap
+poi:15/bbb	BBB	https://www.oi.edu.pl/pl/archive/oi/15/bbb
+poi:15/blo	Blokada	https://www.oi.edu.pl/pl/archive/oi/15/blo
+poi:15/clo	Cło	https://www.oi.edu.pl/pl/archive/oi/15/clo
+poi:15/klo	Klocki	https://www.oi.edu.pl/pl/archive/oi/15/klo
+poi:15/kup	Kupno gruntu	https://www.oi.edu.pl/pl/archive/oi/15/kup
+poi:15/lam	Lampki	https://www.oi.edu.pl/pl/archive/oi/15/lam
+poi:15/maf	Mafia	https://www.oi.edu.pl/pl/archive/oi/15/maf
+poi:15/per	Permutacja	https://www.oi.edu.pl/pl/archive/oi/15/per
+poi:15/pla	Plakatowanie	https://www.oi.edu.pl/pl/archive/oi/15/pla
+poi:15/poc	Pociągi	https://www.oi.edu.pl/pl/archive/oi/15/poc
+poi:15/pod	Podział królestwa	https://www.oi.edu.pl/pl/archive/oi/15/pod
+poi:15/rob	Robinson	https://www.oi.edu.pl/pl/archive/oi/15/rob
+poi:15/sta	Stacja	https://www.oi.edu.pl/pl/archive/oi/15/sta
+poi:15/szk	Szklana pułapka	https://www.oi.edu.pl/pl/archive/oi/15/szk
+poi:15/tro	Trójkąty	https://www.oi.edu.pl/pl/archive/oi/15/tro
+poi:15/uci	Ucieczka	https://www.oi.edu.pl/pl/archive/oi/15/uci
+poi:16/arc	Architekci	https://www.oi.edu.pl/pl/archive/oi/16/arc
+poi:16/gas	Gaśnice	https://www.oi.edu.pl/pl/archive/oi/16/gas
+poi:16/kam	Kamyki	https://www.oi.edu.pl/pl/archive/oi/16/kam
+poi:16/kod	Kod	https://www.oi.edu.pl/pl/archive/oi/16/kod
+poi:16/kon	Konduktor	https://www.oi.edu.pl/pl/archive/oi/16/kon
+poi:16/lyz	Łyżwy	https://www.oi.edu.pl/pl/archive/oi/16/lyz
+poi:16/pos	Poszukiwania	https://www.oi.edu.pl/pl/archive/oi/16/pos
+poi:16/prb	Przechadzka Bajtusia	https://www.oi.edu.pl/pl/archive/oi/16/prb
+poi:16/prz	Przyspieszenie algorytmu	https://www.oi.edu.pl/pl/archive/oi/16/prz
+poi:16/slo	Słonie	https://www.oi.edu.pl/pl/archive/oi/16/slo
+poi:16/slw	Słowa	https://www.oi.edu.pl/pl/archive/oi/16/slw
+poi:16/str	Straż pożarna	https://www.oi.edu.pl/pl/archive/oi/16/str
+poi:16/tab	Tablice	https://www.oi.edu.pl/pl/archive/oi/16/tab
+poi:16/wie	Wiedźmak	https://www.oi.edu.pl/pl/archive/oi/16/wie
+poi:16/wsp	Wyspa	https://www.oi.edu.pl/pl/archive/oi/16/wsp
+poi:17/ant	Antysymetria	https://www.oi.edu.pl/pl/archive/oi/17/ant
+poi:17/cho	Chomiki	https://www.oi.edu.pl/pl/archive/oi/17/cho
+poi:17/gil	Gildie	https://www.oi.edu.pl/pl/archive/oi/17/gil
+poi:17/gra	Gra w minima	https://www.oi.edu.pl/pl/archive/oi/17/gra
+poi:17/jed	Jedynki	https://www.oi.edu.pl/pl/archive/oi/17/jed
+poi:17/klo	Klocki	https://www.oi.edu.pl/pl/archive/oi/17/klo
+poi:17/kol	Kolej	https://www.oi.edu.pl/pl/archive/oi/17/kol
+poi:17/kor	Korale	https://www.oi.edu.pl/pl/archive/oi/17/kor
+poi:17/lat	Latarnia	https://www.oi.edu.pl/pl/archive/oi/17/lat
+poi:17/mon	Monotoniczność	https://www.oi.edu.pl/pl/archive/oi/17/mon
+poi:17/mos	Mosty	https://www.oi.edu.pl/pl/archive/oi/17/mos
+poi:17/naj	Najdzielniejszy dzielnik	https://www.oi.edu.pl/pl/archive/oi/17/naj
+poi:17/owc	Owce	https://www.oi.edu.pl/pl/archive/oi/17/owc
+poi:17/pil	Piloci	https://www.oi.edu.pl/pl/archive/oi/17/pil
+poi:17/tel	Teleporty	https://www.oi.edu.pl/pl/archive/oi/17/tel
+poi:17/tes	Test na inteligencję	https://www.oi.edu.pl/pl/archive/oi/17/tes
+poi:17/zab	Żabka	https://www.oi.edu.pl/pl/archive/oi/17/zab
+poi:18/dyn	Dynamit	https://www.oi.edu.pl/pl/archive/oi/18/dyn
+poi:18/imp	Impreza	https://www.oi.edu.pl/pl/archive/oi/18/imp
+poi:18/ins	Inspekcja	https://www.oi.edu.pl/pl/archive/oi/18/ins
+poi:18/kon	Konspiracja	https://www.oi.edu.pl/pl/archive/oi/18/kon
+poi:18/liz	Lizak	https://www.oi.edu.pl/pl/archive/oi/18/liz
+poi:18/met	Meteory	https://www.oi.edu.pl/pl/archive/oi/18/met
+poi:18/okr	Okresowość	https://www.oi.edu.pl/pl/archive/oi/18/okr
+poi:18/pat	Patyczki	https://www.oi.edu.pl/pl/archive/oi/18/pat
+poi:18/pio	Piorunochron	https://www.oi.edu.pl/pl/archive/oi/18/pio
+poi:18/pro	Konkurs programistyczny	https://www.oi.edu.pl/pl/archive/oi/18/pro
+poi:18/prz	Przekładanka	https://www.oi.edu.pl/pl/archive/oi/18/prz
+poi:18/rot	Rotacje na drzewie	https://www.oi.edu.pl/pl/archive/oi/18/rot
+poi:18/roz	Różnica	https://www.oi.edu.pl/pl/archive/oi/18/roz
+poi:18/sej	Sejf	https://www.oi.edu.pl/pl/archive/oi/18/sej
+poi:18/smi	Śmieci	https://www.oi.edu.pl/pl/archive/oi/18/smi
+poi:18/tem	Temperatura	https://www.oi.edu.pl/pl/archive/oi/18/tem
+poi:18/wyk	Wykres	https://www.oi.edu.pl/pl/archive/oi/18/wyk
+poi:19/bez	Bezpieczeństwo minimalistyczne	https://www.oi.edu.pl/pl/archive/oi/19/bez
+poi:19/bon	Bony	https://www.oi.edu.pl/pl/archive/oi/19/bon
+poi:19/fes	Festyn	https://www.oi.edu.pl/pl/archive/oi/19/fes
+poi:19/hur	Hurtownia	https://www.oi.edu.pl/pl/archive/oi/19/hur
+poi:19/lic	Licytacja	https://www.oi.edu.pl/pl/archive/oi/19/lic
+poi:19/lit	Litery	https://www.oi.edu.pl/pl/archive/oi/19/lit
+poi:19/odl	Odległość	https://www.oi.edu.pl/pl/archive/oi/19/odl
+poi:19/okr	Okropny wiersz	https://www.oi.edu.pl/pl/archive/oi/19/okr
+poi:19/pen	Pensje	https://www.oi.edu.pl/pl/archive/oi/19/pen
+poi:19/pre	Prefiksufiks	https://www.oi.edu.pl/pl/archive/oi/19/pre
+poi:19/ran	Randka	https://www.oi.edu.pl/pl/archive/oi/19/ran
+poi:19/roz	Rozkład Fibonacciego	https://www.oi.edu.pl/pl/archive/oi/19/roz
+poi:19/squ	Squarki	https://www.oi.edu.pl/pl/archive/oi/19/squ
+poi:19/stu	Studnia	https://www.oi.edu.pl/pl/archive/oi/19/stu
+poi:19/sza	Szatnia	https://www.oi.edu.pl/pl/archive/oi/19/sza
+poi:19/tou	Tour de Bajtocja	https://www.oi.edu.pl/pl/archive/oi/19/tou
+poi:19/wyr	Wyrównywanie terenu	https://www.oi.edu.pl/pl/archive/oi/19/wyr
+poi:20/baj	Bajtokomputer	https://www.oi.edu.pl/pl/archive/oi/20/baj
+poi:20/cen	Cennik	https://www.oi.edu.pl/pl/archive/oi/20/cen
+poi:20/gdz	Gdzie jest jedynka?	https://www.oi.edu.pl/pl/archive/oi/20/gdz
+poi:20/gob	Gobeliny	https://www.oi.edu.pl/pl/archive/oi/20/gob
+poi:20/gra	Gra Tower Defense	https://www.oi.edu.pl/pl/archive/oi/20/gra
+poi:20/ins	Inspektor	https://www.oi.edu.pl/pl/archive/oi/20/ins
+poi:20/kon	Konewka	https://www.oi.edu.pl/pl/archive/oi/20/kon
+poi:20/lab	Labirynt	https://www.oi.edu.pl/pl/archive/oi/20/lab
+poi:20/lan	Łańcuch kolorowy	https://www.oi.edu.pl/pl/archive/oi/20/lan
+poi:20/las	Laser	https://www.oi.edu.pl/pl/archive/oi/20/las
+poi:20/luk	Łuk triumfalny	https://www.oi.edu.pl/pl/archive/oi/20/luk
+poi:20/mor	Morskie opowieści	https://www.oi.edu.pl/pl/archive/oi/20/mor
+poi:20/mul	Multidrink	https://www.oi.edu.pl/pl/archive/oi/20/mul
+poi:20/pol	Polaryzacja	https://www.oi.edu.pl/pl/archive/oi/20/pol
+poi:20/spa	Spacer	https://www.oi.edu.pl/pl/archive/oi/20/spa
+poi:20/tak	Taksówki	https://www.oi.edu.pl/pl/archive/oi/20/tak
+poi:20/usu	Usuwanka	https://www.oi.edu.pl/pl/archive/oi/20/usu
+poi:21/bar	Bar sałatkowy	https://www.oi.edu.pl/pl/archive/oi/21/bar
+poi:21/doo	Dookoła świata	https://www.oi.edu.pl/pl/archive/oi/21/doo
+poi:21/far	FarmerCraft	https://www.oi.edu.pl/pl/archive/oi/21/far
+poi:21/hot	Hotele	https://www.oi.edu.pl/pl/archive/oi/21/hot
+poi:21/kar	Karty	https://www.oi.edu.pl/pl/archive/oi/21/kar
+poi:21/klo	Klocki	https://www.oi.edu.pl/pl/archive/oi/21/klo
+poi:21/kur	Kurierzy	https://www.oi.edu.pl/pl/archive/oi/21/kur
+poi:21/lam	Lampy słoneczne	https://www.oi.edu.pl/pl/archive/oi/21/lam
+poi:21/mro	Mrowisko	https://www.oi.edu.pl/pl/archive/oi/21/mro
+poi:21/pan	Panele słoneczne	https://www.oi.edu.pl/pl/archive/oi/21/pan
+poi:21/prz	Przestępcy	https://www.oi.edu.pl/pl/archive/oi/21/prz
+poi:21/pta	Ptaszek	https://www.oi.edu.pl/pl/archive/oi/21/pta
+poi:21/raj	Rajd	https://www.oi.edu.pl/pl/archive/oi/21/raj
+poi:21/sup	Superkomputer	https://www.oi.edu.pl/pl/archive/oi/21/sup
+poi:21/tur	Turystyka	https://www.oi.edu.pl/pl/archive/oi/21/tur
+poi:21/waz	Wąż	https://www.oi.edu.pl/pl/archive/oi/21/waz
+poi:21/zal	Załadunek	https://www.oi.edu.pl/pl/archive/oi/21/zal
+poi:22/cza	Czarnoksiężnicy okrągłego stołu	https://www.oi.edu.pl/pl/archive/oi/22/cza
+poi:22/kin	Kinoman	https://www.oi.edu.pl/pl/archive/oi/22/kin
+poi:22/kol	Kolekcjoner Bajtemonów	https://www.oi.edu.pl/pl/archive/oi/22/kol
+poi:22/kur	Kurs szybkiego czytania	https://www.oi.edu.pl/pl/archive/oi/22/kur
+poi:22/kwa	Kwadraty	https://www.oi.edu.pl/pl/archive/oi/22/kwa
+poi:22/las	Łasuchy	https://www.oi.edu.pl/pl/archive/oi/22/las
+poi:22/log	Logistyka	https://www.oi.edu.pl/pl/archive/oi/22/log
+poi:22/mod	Modernizacja autostrady	https://www.oi.edu.pl/pl/archive/oi/22/mod
+poi:22/myj	Myjnie	https://www.oi.edu.pl/pl/archive/oi/22/myj
+poi:22/odw	Odwiedziny	https://www.oi.edu.pl/pl/archive/oi/22/odw
+poi:22/pie	Pieczęć	https://www.oi.edu.pl/pl/archive/oi/22/pie
+poi:22/pod	Podział naszyjnika	https://www.oi.edu.pl/pl/archive/oi/22/pod
+poi:22/pus	Pustynia	https://www.oi.edu.pl/pl/archive/oi/22/pus
+poi:22/tab	Tablice kierunkowe	https://www.oi.edu.pl/pl/archive/oi/22/tab
+poi:22/trz	Trzy wieże	https://www.oi.edu.pl/pl/archive/oi/22/trz
+poi:22/wil	Wilcze doły	https://www.oi.edu.pl/pl/archive/oi/22/wil
+poi:22/wyc	Wycieczki	https://www.oi.edu.pl/pl/archive/oi/22/wyc
+poi:23/ark	Arkanoid	https://www.oi.edu.pl/pl/archive/oi/23/ark
+poi:23/dro	Drogi zmiennokierunkowe	https://www.oi.edu.pl/pl/archive/oi/23/dro
+poi:23/hyd	Hydrorozgrywka	https://www.oi.edu.pl/pl/archive/oi/23/hyd
+poi:23/klu	Klubowicze	https://www.oi.edu.pl/pl/archive/oi/23/klu
+poi:23/kor	Korale	https://www.oi.edu.pl/pl/archive/oi/23/kor
+poi:23/nad	Nadajniki	https://www.oi.edu.pl/pl/archive/oi/23/nad
+poi:23/nie	Niebanalne podróże	https://www.oi.edu.pl/pl/archive/oi/23/nie
+poi:23/nim	Nim z utrudnieniem	https://www.oi.edu.pl/pl/archive/oi/23/nim
+poi:23/par	Park wodny	https://www.oi.edu.pl/pl/archive/oi/23/par
+poi:23/pos	Posłaniec	https://www.oi.edu.pl/pl/archive/oi/23/pos
+poi:23/pra	Pracowity Jaś	https://www.oi.edu.pl/pl/archive/oi/23/pra
+poi:23/prd	Parada	https://www.oi.edu.pl/pl/archive/oi/23/prd
+poi:23/row	Równoważne programy	https://www.oi.edu.pl/pl/archive/oi/23/row
+poi:23/swi	Świąteczny łańcuch	https://www.oi.edu.pl/pl/archive/oi/23/swi
+poi:23/wca	Wcale nie Nim	https://www.oi.edu.pl/pl/archive/oi/23/wca
+poi:23/zaj	Zająknięcia	https://www.oi.edu.pl/pl/archive/oi/23/zaj
+poi:23/zyw	Żywopłot	https://www.oi.edu.pl/pl/archive/oi/23/zyw
+poi:24/fla	Flappy Bird	https://www.oi.edu.pl/pl/archive/oi/24/fla
+poi:24/kon	Kontenery	https://www.oi.edu.pl/pl/archive/oi/24/kon
+poi:24/kuc	Kucharz	https://www.oi.edu.pl/pl/archive/oi/24/kuc
+poi:24/mid	Midas	https://www.oi.edu.pl/pl/archive/oi/24/mid
+poi:24/oce	Oceny	https://www.oi.edu.pl/pl/archive/oi/24/oce
+poi:24/piz	Dostawca pizzy	https://www.oi.edu.pl/pl/archive/oi/24/piz
+poi:24/pod	Podzielność	https://www.oi.edu.pl/pl/archive/oi/24/pod
+poi:24/rep	Reprezentacje różnicowe	https://www.oi.edu.pl/pl/archive/oi/24/rep
+poi:24/roz	Rozdroża parzystości	https://www.oi.edu.pl/pl/archive/oi/24/roz
+poi:24/sab	Sabotaż	https://www.oi.edu.pl/pl/archive/oi/24/sab
+poi:24/str	Strajki	https://www.oi.edu.pl/pl/archive/oi/24/str
+poi:24/sum	Suma cyfr	https://www.oi.edu.pl/pl/archive/oi/24/sum
+poi:24/tur	Turysta	https://www.oi.edu.pl/pl/archive/oi/24/tur
+poi:24/zam	Zamek	https://www.oi.edu.pl/pl/archive/oi/24/zam
+poi:24/zap	Zapiekanki	https://www.oi.edu.pl/pl/archive/oi/24/zap
+poi:24/zaw	Zawody sportowe	https://www.oi.edu.pl/pl/archive/oi/24/zaw
+poi:25/ddl	Dwa długie lizaki	https://www.oi.edu.pl/pl/archive/oi/25/ddl
+poi:25/dro	Drogi rowerowe	https://www.oi.edu.pl/pl/archive/oi/25/dro
+poi:25/dwa	Dwa pionki	https://www.oi.edu.pl/pl/archive/oi/25/dwa
+poi:25/kom	Liczby kompletne	https://www.oi.edu.pl/pl/archive/oi/25/kom
+poi:25/kon	Konduktor	https://www.oi.edu.pl/pl/archive/oi/25/kon
+poi:25/ogr	Ogrodzenie	https://www.oi.edu.pl/pl/archive/oi/25/ogr
+poi:25/pio	Pionek	https://www.oi.edu.pl/pl/archive/oi/25/pio
+poi:25/pla	Plan metra	https://www.oi.edu.pl/pl/archive/oi/25/pla
+poi:25/pow	Powódź	https://www.oi.edu.pl/pl/archive/oi/25/pow
+poi:25/pra	Prawnicy	https://www.oi.edu.pl/pl/archive/oi/25/pra
+poi:25/prz	Przelewy	https://www.oi.edu.pl/pl/archive/oi/25/prz
+poi:25/roz	Różnorodność	https://www.oi.edu.pl/pl/archive/oi/25/roz
+poi:25/tak	Taksówki	https://www.oi.edu.pl/pl/archive/oi/25/tak
+poi:25/tel	Przekaźniki telekomunikacyjne	https://www.oi.edu.pl/pl/archive/oi/25/tel
+poi:25/tom	Tomik poezji	https://www.oi.edu.pl/pl/archive/oi/25/tom
+poi:25/trz	Trzy wieże 2	https://www.oi.edu.pl/pl/archive/oi/25/trz
+poi:25/tur	Turniej trójinformatyczny	https://www.oi.edu.pl/pl/archive/oi/25/tur
+poi:25/wie	Wielomian	https://www.oi.edu.pl/pl/archive/oi/25/wie
+poi:26/cyk	Przesunięcie cykliczne	https://www.oi.edu.pl/pl/archive/oi/26/cyk
+poi:26/dlu	Długie podróże	https://www.oi.edu.pl/pl/archive/oi/26/dlu
+poi:26/gra	Gra w dzielniki	https://www.oi.edu.pl/pl/archive/oi/26/gra
+poi:26/gwi	Gwiazdy	https://www.oi.edu.pl/pl/archive/oi/26/gwi
+poi:26/klu	Klubowicze 2	https://www.oi.edu.pl/pl/archive/oi/26/klu
+poi:26/kol	Kolacje	https://www.oi.edu.pl/pl/archive/oi/26/kol
+poi:26/met	Metro	https://www.oi.edu.pl/pl/archive/oi/26/met
+poi:26/nie	Niedbałość	https://www.oi.edu.pl/pl/archive/oi/26/nie
+poi:26/orn	Ornitolog	https://www.oi.edu.pl/pl/archive/oi/26/orn
+poi:26/osi	Osiedla	https://www.oi.edu.pl/pl/archive/oi/26/osi
+poi:26/par	Para naszyjników	https://www.oi.edu.pl/pl/archive/oi/26/par
+poi:26/pod	Podciągi	https://www.oi.edu.pl/pl/archive/oi/26/pod
+poi:26/rem	Remont	https://www.oi.edu.pl/pl/archive/oi/26/rem
+poi:26/rob	Robocik	https://www.oi.edu.pl/pl/archive/oi/26/rob
+poi:26/roz	Rozliczenia	https://www.oi.edu.pl/pl/archive/oi/26/roz
+poi:26/wys	Wyścigi	https://www.oi.edu.pl/pl/archive/oi/26/wys
+poi:26/zja	Zjazd obieżyświatów	https://www.oi.edu.pl/pl/archive/oi/26/zja
+poi:27/czw	Drzewo czwórkowe	https://www.oi.edu.pl/pl/archive/oi/27/czw
+poi:27/mar	Marudny Bajtazar	https://www.oi.edu.pl/pl/archive/oi/27/mar
+poi:27/nww	Najmniejsza wspólna wielokrotność	https://www.oi.edu.pl/pl/archive/oi/27/nww
+poi:27/pis	Pisarze	https://www.oi.edu.pl/pl/archive/oi/27/pis
+poi:27/pom	Pomniejszenie	https://www.oi.edu.pl/pl/archive/oi/27/pom
+poi:27/prz	Przedszkole	https://www.oi.edu.pl/pl/archive/oi/27/prz
+poi:27/tru	Trudny dylemat przedszkolanina	https://www.oi.edu.pl/pl/archive/oi/27/tru
+poi:27/ukl	Układ scalony	https://www.oi.edu.pl/pl/archive/oi/27/ukl
+poi:27/wak	Wakacje Bajtazara	https://www.oi.edu.pl/pl/archive/oi/27/wak
+poi:27/wie	Wielki Upadek	https://www.oi.edu.pl/pl/archive/oi/27/wie
+poi:28/cuk	Cukiernia	https://www.oi.edu.pl/pl/archive/oi/28/cuk
+poi:28/dro	Droga do domu	https://www.oi.edu.pl/pl/archive/oi/28/dro
+poi:28/gan	Gang Biciaków	https://www.oi.edu.pl/pl/archive/oi/28/gan
+poi:28/gra	Gra platformowa	https://www.oi.edu.pl/pl/archive/oi/28/gra
+poi:28/kol	Kolekcjoner Bajtemonów 2	https://www.oi.edu.pl/pl/archive/oi/28/kol
+poi:28/kom	Komunikacja międzyplanetarna	https://www.oi.edu.pl/pl/archive/oi/28/kom
+poi:28/les	Les Bitérables	https://www.oi.edu.pl/pl/archive/oi/28/les
+poi:28/lic	Licznik długu	https://www.oi.edu.pl/pl/archive/oi/28/lic
+poi:28/naw	Nawiasowania	https://www.oi.edu.pl/pl/archive/oi/28/naw
+poi:28/pla	Plażowicze	https://www.oi.edu.pl/pl/archive/oi/28/pla
+poi:28/ple	Pakowanie plecaka	https://www.oi.edu.pl/pl/archive/oi/28/ple
+poi:28/pro	Projekt planszy	https://www.oi.edu.pl/pl/archive/oi/28/pro
+poi:28/sum	Suma liczb pierwszych	https://www.oi.edu.pl/pl/archive/oi/28/sum
+poi:28/sur	Surowa zima	https://www.oi.edu.pl/pl/archive/oi/28/sur
+poi:28/sza	Szablon Bajtogrodu	https://www.oi.edu.pl/pl/archive/oi/28/sza
+poi:28/tab	Tablica binarna	https://www.oi.edu.pl/pl/archive/oi/28/tab
+poi:28/zdj	Zdjęcia krasnali	https://www.oi.edu.pl/pl/archive/oi/28/zdj
+poi:29/age	Agenci	https://www.oi.edu.pl/pl/archive/oi/29/age
+poi:29/arm	Armia klonów	https://www.oi.edu.pl/pl/archive/oi/29/arm
+poi:29/bom	Bomberman	https://www.oi.edu.pl/pl/archive/oi/29/bom
+poi:29/dom	Domino	https://www.oi.edu.pl/pl/archive/oi/29/dom
+poi:29/dru	Druk	https://www.oi.edu.pl/pl/archive/oi/29/dru
+poi:29/glo	Głosowanie	https://www.oi.edu.pl/pl/archive/oi/29/glo
+poi:29/im2	Impreza krasnali 2	https://www.oi.edu.pl/pl/archive/oi/29/im2
+poi:29/imp	Impreza krasnali	https://www.oi.edu.pl/pl/archive/oi/29/imp
+poi:29/kon	Konkurs tańca towarzyskiego	https://www.oi.edu.pl/pl/archive/oi/29/kon
+poi:29/lic	Liczby względnie pierwsze	https://www.oi.edu.pl/pl/archive/oi/29/lic
+poi:29/met	Meteory	https://www.oi.edu.pl/pl/archive/oi/29/met
+poi:29/mon	Montażysta	https://www.oi.edu.pl/pl/archive/oi/29/mon
+poi:29/rze	Rzeki	https://www.oi.edu.pl/pl/archive/oi/29/rze
+poi:29/sza	Szablon 2	https://www.oi.edu.pl/pl/archive/oi/29/sza
+poi:29/ukl	Układanie kart	https://www.oi.edu.pl/pl/archive/oi/29/ukl
+poi:29/wag	Waga	https://www.oi.edu.pl/pl/archive/oi/29/wag
+poi:29/wyb	Wybredny Bajtazar	https://www.oi.edu.pl/pl/archive/oi/29/wyb
+poi:29/zer	Zera i jedynki	https://www.oi.edu.pl/pl/archive/oi/29/zer
+poi:30/drw	Drwale	https://www.oi.edu.pl/pl/archive/oi/30/drw
+poi:30/gra	Gra w kolorowanie	https://www.oi.edu.pl/pl/archive/oi/30/gra
+poi:30/kol	Kolorowy wąż	https://www.oi.edu.pl/pl/archive/oi/30/kol
+poi:30/lap	Laptopy	https://www.oi.edu.pl/pl/archive/oi/30/lap
+poi:30/nww	NWW	https://www.oi.edu.pl/pl/archive/oi/30/nww
+poi:30/par	Park linowy	https://www.oi.edu.pl/pl/archive/oi/30/par
+poi:30/ply	Płytkie nawiasowania	https://www.oi.edu.pl/pl/archive/oi/30/ply
+poi:30/poc	Pociąg towarowy	https://www.oi.edu.pl/pl/archive/oi/30/poc
+poi:30/sie	Sieć społecznościowa	https://www.oi.edu.pl/pl/archive/oi/30/sie
+poi:30/sko	Skoczek	https://www.oi.edu.pl/pl/archive/oi/30/sko
+poi:30/tor	Tort	https://www.oi.edu.pl/pl/archive/oi/30/tor
+poi:30/wag	Wagony	https://www.oi.edu.pl/pl/archive/oi/30/wag
+poi:30/wir	Wirus	https://www.oi.edu.pl/pl/archive/oi/30/wir
+poi:30/wsp	Wspinaczka	https://www.oi.edu.pl/pl/archive/oi/30/wsp
+poi:30/wyp	Wyprzedzanie	https://www.oi.edu.pl/pl/archive/oi/30/wyp
+poi:30/zbo	Zboże	https://www.oi.edu.pl/pl/archive/oi/30/zbo
+poi:31/bud	Budowa lotniska	https://www.oi.edu.pl/pl/archive/oi/31/bud
+poi:31/buk	Bukmacher	https://www.oi.edu.pl/pl/archive/oi/31/buk
+poi:31/cia	Ciąg binarny	https://www.oi.edu.pl/pl/archive/oi/31/cia
+poi:31/cza	CzatBBB	https://www.oi.edu.pl/pl/archive/oi/31/cza
+poi:31/lic	Liczniki	https://www.oi.edu.pl/pl/archive/oi/31/lic
+poi:31/per	Permutacje	https://www.oi.edu.pl/pl/archive/oi/31/per
+poi:31/poj	Pojemniki	https://www.oi.edu.pl/pl/archive/oi/31/poj
+poi:31/prz	Przyciski	https://www.oi.edu.pl/pl/archive/oi/31/prz
+poi:31/ryc	Rycerz	https://www.oi.edu.pl/pl/archive/oi/31/ryc
+poi:31/sat	Satelity	https://www.oi.edu.pl/pl/archive/oi/31/sat
+poi:31/ska	Skarb	https://www.oi.edu.pl/pl/archive/oi/31/ska
+poi:31/sta	Stacje benzynowe	https://www.oi.edu.pl/pl/archive/oi/31/sta
+poi:31/tel	Telefony	https://www.oi.edu.pl/pl/archive/oi/31/tel
+poi:31/wyj	Wyjścia ewakuacyjne	https://www.oi.edu.pl/pl/archive/oi/31/wyj
+poi:31/wys	Wyścig kolarski	https://www.oi.edu.pl/pl/archive/oi/31/wys
+poi:31/zap	Zapobiegliwy student	https://www.oi.edu.pl/pl/archive/oi/31/zap
+poi:31/zyr	Żyrandol	https://www.oi.edu.pl/pl/archive/oi/31/zyr
+poi:32/ana	Podział na anagramy	https://www.oi.edu.pl/pl/archive/oi/32/ana
+poi:32/bit	Bitada	https://www.oi.edu.pl/pl/archive/oi/32/bit
+poi:32/drz	Drzewo genealogiczne	https://www.oi.edu.pl/pl/archive/oi/32/drz
+poi:32/imp	Impreza	https://www.oi.edu.pl/pl/archive/oi/32/imp
+poi:32/kas	Kasyno	https://www.oi.edu.pl/pl/archive/oi/32/kas
+poi:32/lok	Lokacja miasta	https://www.oi.edu.pl/pl/archive/oi/32/lok
+poi:32/ogr	Ogrodzenie	https://www.oi.edu.pl/pl/archive/oi/32/ogr
+poi:32/piw	Przyjaciele i wrogowie	https://www.oi.edu.pl/pl/archive/oi/32/piw
+poi:32/por	Porządki	https://www.oi.edu.pl/pl/archive/oi/32/por
+poi:32/red	Redukcja połączeń	https://www.oi.edu.pl/pl/archive/oi/32/red
+poi:32/sch	Schody	https://www.oi.edu.pl/pl/archive/oi/32/sch
+poi:32/spr	Sprawiedliwy podział	https://www.oi.edu.pl/pl/archive/oi/32/spr
+poi:32/sss	Sekretna siatka szpiegowska	https://www.oi.edu.pl/pl/archive/oi/32/sss
+poi:32/szp	Szpiedzy	https://www.oi.edu.pl/pl/archive/oi/32/szp
+poi:32/szu	Szum	https://www.oi.edu.pl/pl/archive/oi/32/szu
+poi:32/usu	Usuwanie	https://www.oi.edu.pl/pl/archive/oi/32/usu
+poi:32/wal	Walki	https://www.oi.edu.pl/pl/archive/oi/32/wal
+poi:32/zam	Zamek cykliczny	https://www.oi.edu.pl/pl/archive/oi/32/zam
+poi:33/bag	Bagaż podręczny	https://www.oi.edu.pl/pl/archive/oi/33/bag
+poi:33/dos	Dostawy	https://www.oi.edu.pl/pl/archive/oi/33/dos
+poi:33/han	Hanoj	https://www.oi.edu.pl/pl/archive/oi/33/han
+poi:33/laz	Łazik kosmiczny	https://www.oi.edu.pl/pl/archive/oi/33/laz
+poi:33/prz	Przeglądarka internetowa	https://www.oi.edu.pl/pl/archive/oi/33/prz
+poi:33/rpk	Rozwiązanie pokojowe	https://www.oi.edu.pl/pl/archive/oi/33/rpk
+poi:33/sil	Siłownia dla początkujących	https://www.oi.edu.pl/pl/archive/oi/33/sil
+poi:33/wyr	Wyrażenie arytmetyczne	https://www.oi.edu.pl/pl/archive/oi/33/wyr

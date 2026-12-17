@@ -1,0 +1,668 @@
+handle	same_as	basis
+loj:2282	usaco:864	USACO 2018-12 Platinum · Balance Beam
+loj:2283	usaco:865	USACO 2018-12 Platinum · Sort It Out
+loj:2284	usaco:866	USACO 2018-12 Platinum · The Cow Gathering
+loj:2337	usaco:770	USACO 2017-12 Platinum · Greedy Gift Takers
+loj:2376	usaco:769	USACO 2017-12 Platinum · Push a Box
+loj:2385	usaco:792	USACO 2018-01 Platinum · Lifeguards
+loj:2386	usaco:793	USACO 2018-01 Platinum · Cow at Large
+loj:2387	usaco:794	USACO 2018-01 Platinum · Sprinklers
+loj:2388	usaco:768	USACO 2017-12 Platinum · Standing Out from the Herd
+loj:3168	usaco:900	USACO 2019-01 Platinum · Redistricting
+loj:3169	usaco:901	USACO 2019-01 Platinum · Exercise Route
+loj:3170	usaco:902	USACO 2019-01 Platinum · Train Tracking 2
+loj:3226	usaco:972	USACO 2019-12 Platinum · Greedy Pie Eaters
+loj:3227	usaco:973	USACO 2019-12 Platinum · Bessie's Snow Cow
+loj:3228	usaco:974	USACO 2019-12 Platinum · Tree Depth
+loj:3246	usaco:996	USACO 2020-01 Platinum · Cave Paintings
+loj:3247	usaco:997	USACO 2020-01 Platinum · Non-Decreasing Subsequences
+loj:3248	usaco:998	USACO 2020-01 Platinum · Falling Portals
+loj:3265	usaco:1020	USACO 2020-02 Platinum · Delegation
+loj:3266	usaco:1021	USACO 2020-02 Platinum · Equilateral Triangles
+loj:3267	usaco:1022	USACO 2020-02 Platinum · Help Yourself
+loj:3450	usaco:1068	USACO 2020-12 Platinum · Sleeping Cows
+loj:3451	usaco:1069	USACO 2020-12 Platinum · Spaceship
+loj:3452	usaco:1070	USACO 2020-12 Platinum · Cowmistry
+loj:3459	usaco:1092	USACO 2021-01 Platinum · Sum of Distances
+loj:3460	usaco:1093	USACO 2021-01 Platinum · Minimum Cost Paths
+loj:3461	usaco:1094	USACO 2021-01 Platinum · Paint by Letters
+loj:3481	usaco:1116	USACO 2021-02 Platinum · No Time to Dry
+loj:3482	usaco:1117	USACO 2021-02 Platinum · Minimizing Edges
+loj:3483	usaco:1118	USACO 2021-02 Platinum · Counting Graphs
+loj:3574	usaco:1164	USACO 2021-12 Platinum · Tickets
+loj:3575	usaco:1165	USACO 2021-12 Platinum · Paired Up
+loj:3576	usaco:1166	USACO 2021-12 Platinum · HILO
+loj:3589	usaco:816	USACO 2018-02 Platinum · Slingshot
+loj:3590	usaco:817	USACO 2018-02 Platinum · New Barns
+loj:3591	usaco:818	USACO 2018-02 Platinum · Cow Gymnasts
+loj:3623	usaco:1188	USACO 2022-01 Platinum · Minimizing Haybales
+loj:3624	usaco:1189	USACO 2022-01 Platinum · Counting Haybales
+loj:3625	usaco:1190	USACO 2022-01 Platinum · Multiple Choice Test
+loj:3667	usaco:1212	USACO 2022-02 Platinum · Paint by Rectangles
+loj:3668	usaco:1213	USACO 2022-02 Platinum · Sleeping in Class
+loj:3669	usaco:1214	USACO 2022-02 Platinum · Phone Numbers
+loj:3765	usaco:924	USACO 2019-02 Platinum · Cow Dating
+loj:3766	usaco:925	USACO 2019-02 Platinum · Moorio Kart
+loj:3767	usaco:926	USACO 2019-02 Platinum · Mowing Mischief
+loj:3922	usaco:1260	USACO 2022-12 Platinum · Breakdown
+loj:3923	usaco:1261	USACO 2022-12 Platinum · Making Friends
+loj:3924	usaco:1262	USACO 2022-12 Platinum · Palindromes
+loj:3934	usaco:1284	USACO 2023-01 Platinum · Tractor Paths
+loj:3935	usaco:1285	USACO 2023-01 Platinum · Mana Collection
+loj:3936	usaco:1286	USACO 2023-01 Platinum · Subtree Activation
+loj:3949	usaco:1308	USACO 2023-02 Platinum · Hungry Cow
+loj:3950	usaco:1309	USACO 2023-02 Platinum · Problem Setting
+loj:3951	usaco:1310	USACO 2023-02 Platinum · Watching Cowflix
+loj:4008	usaco:1356	USACO 2023-12 Platinum · Cowntact Tracing
+loj:4009	usaco:1357	USACO 2023-12 Platinum · A Graph Problem
+loj:4010	usaco:1358	USACO 2023-12 Platinum · Train Scheduling
+loj:4086	usaco:1380	USACO 2024-01 Platinum · Island Vacation
+loj:4087	usaco:1381	USACO 2024-01 Platinum · Merging Cells
+loj:4088	usaco:1382	USACO 2024-01 Platinum · Mooball Teams III
+loj:4097	usaco:1404	USACO 2024-02 Platinum · Lazy Cow
+loj:4098	usaco:1405	USACO 2024-02 Platinum · Minimum Sum of Maximums
+loj:4099	usaco:1406	USACO 2024-02 Platinum · Infinite Adventure
+loj:4762	usaco:1452	USACO 2024-12 Platinum · All Pairs Similarity
+loj:4763	usaco:1453	USACO 2024-12 Platinum · It's Mooin' Time
+loj:4764	usaco:1454	USACO 2024-12 Platinum · Maximize Minimum Difference
+loj:4778	usaco:1476	USACO 2025-01 Platinum · DFS Order
+loj:4779	usaco:1477	USACO 2025-01 Platinum · Shock Wave
+loj:4780	usaco:1478	USACO 2025-01 Platinum · Watering the Plants
+loj:4811	usaco:1500	USACO 2025-02 Platinum · Min Max Subarrays
+loj:4812	usaco:1501	USACO 2025-02 Platinum · Transforming Pairs
+loj:4813	usaco:1502	USACO 2025-02 Platinum · True or False Test
+luogu:P1555	usaco:85	USACO 2011-11 Bronze · Awkward Digits
+luogu:P1556	usaco:122	USACO 2012-03 Bronze · Connect the Cows
+luogu:P1561	usaco:108	USACO 2012-01 Silver · Mountain Climbing
+luogu:P1639	usaco:807	USACO 2018-02 Bronze · Teleportation
+luogu:P1677	usaco:808	USACO 2018-02 Bronze · Hoofball
+luogu:P1693	usaco:915	USACO 2019-02 Bronze · Sleepy Cow Herding
+luogu:P1694	usaco:916	USACO 2019-02 Bronze · The Great Revegetation
+luogu:P1695	usaco:917	USACO 2019-02 Bronze · Measuring Traffic
+luogu:P1696	usaco:783	USACO 2018-01 Bronze · Blocked Billboard II
+luogu:P1697	usaco:784	USACO 2018-01 Bronze · Lifeguards
+luogu:P1698	usaco:785	USACO 2018-01 Bronze · Out of Place
+luogu:P1699	usaco:939	USACO 2019-open Bronze · Bucket Brigade
+luogu:P1700	usaco:940	USACO 2019-open Bronze · Milk Factory
+luogu:P1701	usaco:941	USACO 2019-open Bronze · Cow Evolution
+luogu:P1711	usaco:809	USACO 2018-02 Bronze · Taming the Herd
+luogu:P1715	usaco:672	USACO 2016-12 Platinum · Lots of Triangles
+luogu:P1848	usaco:138	USACO 2012-open Gold · Bookshelf
+luogu:P1849	usaco:124	USACO 2012-03 Silver · Tractor
+luogu:P1885	usaco:114	USACO 2012-02 Bronze · Moo
+luogu:P2070	usaco:224	USACO 2013-01 Bronze · Painting the Fence
+luogu:P2098	usaco:673	USACO 2016-12 Platinum · Team Building
+luogu:P2115	usaco:419	USACO 2014-03 Gold · Sabotage
+luogu:P2202	usaco:227	USACO 2013-01 Silver · Square Overlap
+luogu:P2203	usaco:279	USACO 2013-open Bronze · Blink
+luogu:P2205	usaco:226	USACO 2013-01 Silver · Painting the Fence
+luogu:P2206	usaco:278	USACO 2013-open Bronze · Bovine Ballet
+luogu:P2207	usaco:280	USACO 2013-open Bronze · Photo
+luogu:P2208	usaco:282	USACO 2013-open Silver · What's Up With Gravity
+luogu:P2209	usaco:283	USACO 2013-open Silver · Fuel Economy
+luogu:P2210	usaco:281	USACO 2013-open Bronze · Haywire
+luogu:P2212	usaco:415	USACO 2014-03 Silver · Watering the Fields
+luogu:P2213	usaco:416	USACO 2014-03 Silver · The Lazy Cow
+luogu:P2214	usaco:417	USACO 2014-03 Silver · Mooo Moo
+luogu:P2237	usaco:397	USACO 2014-02 Silver · Auto-Complete
+luogu:P2255	usaco:381	USACO 2014-01 Silver · Recording the Moolympics
+luogu:P2338	usaco:379	USACO 2014-01 Silver · Bessie Slows Down
+luogu:P2541	usaco:674	USACO 2016-12 Platinum · Robotic Cow Herd
+luogu:P2698	usaco:125	USACO 2012-03 Silver · Flowerpot
+luogu:P2748	usaco:650	USACO 2016-open Platinum · Landscaping
+luogu:P2771	usaco:596	USACO 2016-01 Silver · Build Gates
+luogu:P2845	usaco:570	USACO 2015-12 Silver · Switching on the Lights
+luogu:P2847	usaco:669	USACO 2016-12 Gold · Moocast
+luogu:P2848	usaco:670	USACO 2016-12 Gold · Cow Checklist
+luogu:P2849	usaco:492	USACO 2014-12 Silver · Marathon
+luogu:P3029	usaco:89	USACO 2011-11 Silver · Cow Lineup
+luogu:P3030	usaco:90	USACO 2011-11 Silver · Tile Exchanging
+luogu:P3031	usaco:91	USACO 2011-11 Gold · Above the Median
+luogu:P3032	usaco:92	USACO 2011-11 Gold · Binary Sudoku
+luogu:P3033	usaco:93	USACO 2011-11 Gold · Cow Steeplechase
+luogu:P3035	usaco:99	USACO 2011-12 Silver · Umbrellas for Cows
+luogu:P3036	usaco:671	USACO 2016-12 Gold · Lasers and Mirrors
+luogu:P3037	usaco:101	USACO 2011-12 Gold · Simplifying the Farm
+luogu:P3038	usaco:102	USACO 2011-12 Gold · Grass Planting
+luogu:P3039	usaco:106	USACO 2012-01 Silver · Delivery Route
+luogu:P3040	usaco:107	USACO 2012-01 Silver · Bale Share
+luogu:P3041	usaco:109	USACO 2012-01 Gold · Video Game
+luogu:P3042	usaco:110	USACO 2012-01 Gold · Cow Run
+luogu:P3043	usaco:111	USACO 2012-01 Gold · Bovine Alliance
+luogu:P3044	usaco:117	USACO 2012-02 Silver · Relocation
+luogu:P3045	usaco:118	USACO 2012-02 Gold · Cow Coupons
+luogu:P3046	usaco:119	USACO 2012-02 Gold · Symmetry
+luogu:P3047	usaco:120	USACO 2012-02 Gold · Nearby Cows
+luogu:P3048	usaco:116	USACO 2012-02 Silver · Cow IDs
+luogu:P3049	usaco:126	USACO 2012-03 Silver · Landscaping
+luogu:P3050	usaco:127	USACO 2012-03 Gold · Large Banner
+luogu:P3051	usaco:128	USACO 2012-03 Gold · Haybale Restacking
+luogu:P3052	usaco:129	USACO 2012-03 Gold · Cows in a Skyscraper
+luogu:P3054	usaco:136	USACO 2012-open Silver · Running Laps
+luogu:P3055	usaco:137	USACO 2012-open Gold · Tied Down
+luogu:P3056	usaco:190	USACO 2012-11 Silver · Clumsy Cows
+luogu:P3057	usaco:191	USACO 2012-11 Silver · Distant Pastures
+luogu:P3059	usaco:194	USACO 2012-11 Gold · Concurrently Balanced Strings
+luogu:P3060	usaco:195	USACO 2012-11 Gold · Balanced Trees
+luogu:P3061	usaco:208	USACO 2012-12 Silver · Crazy Fences
+luogu:P3062	usaco:209	USACO 2012-12 Silver · Wifi Setup
+luogu:P3063	usaco:210	USACO 2012-12 Silver · Milk Routing
+luogu:P3065	usaco:212	USACO 2012-12 Gold · First!
+luogu:P3066	usaco:213	USACO 2012-12 Gold · Running Away From the Barn
+luogu:P3067	usaco:139	USACO 2012-open Gold · Balanced Cow Subsets
+luogu:P3068	usaco:228	USACO 2013-01 Silver · Party Invitations
+luogu:P3069	usaco:229	USACO 2013-01 Gold · Cow Lineup
+luogu:P3070	usaco:230	USACO 2013-01 Gold · Island Travels
+luogu:P3071	usaco:231	USACO 2013-01 Gold · Seating
+luogu:P3072	usaco:244	USACO 2013-02 Silver · Perimeter
+luogu:P3073	usaco:245	USACO 2013-02 Silver · Tractor
+luogu:P3074	usaco:246	USACO 2013-02 Silver · Milk Scheduling
+luogu:P3075	usaco:247	USACO 2013-02 Gold · Partitioning the Farm
+luogu:P3076	usaco:248	USACO 2013-02 Gold · Taxi
+luogu:P3077	usaco:249	USACO 2013-02 Gold · Route Design
+luogu:P3078	usaco:262	USACO 2013-03 Silver · Poker Hands
+luogu:P3079	usaco:263	USACO 2013-03 Silver · Farm Painting
+luogu:P3081	usaco:266	USACO 2013-03 Gold · Hill Walk
+luogu:P3082	usaco:267	USACO 2013-03 Gold · Necklace
+luogu:P3083	usaco:284	USACO 2013-open Silver · Luxury River Cruise
+luogu:P3084	usaco:285	USACO 2013-open Gold · Photo
+luogu:P3085	usaco:286	USACO 2013-open Gold · Yin and Yang
+luogu:P3086	usaco:287	USACO 2013-open Gold · Figure Eight
+luogu:P3087	usaco:343	USACO 2013-11 Silver · Farmer John has no Large Brown Cow
+luogu:P3088	usaco:344	USACO 2013-11 Silver · Crowded Cows
+luogu:P3089	usaco:345	USACO 2013-11 Silver · Pogo-Cow
+luogu:P3090	usaco:346	USACO 2013-11 Gold · Empty Stalls
+luogu:P3091	usaco:347	USACO 2013-11 Gold · Line of Sight
+luogu:P3092	usaco:348	USACO 2013-11 Gold · No Change
+luogu:P3093	usaco:361	USACO 2013-12 Silver · Milk Scheduling
+luogu:P3094	usaco:362	USACO 2013-12 Silver · Vacation Planning
+luogu:P3095	usaco:363	USACO 2013-12 Silver · The Bessie Shuffle
+luogu:P3097	usaco:365	USACO 2013-12 Gold · Optimal Milking
+luogu:P3099	usaco:382	USACO 2014-01 Gold · Cow Curling
+luogu:P3100	usaco:383	USACO 2014-01 Gold · Building a Ski Course
+luogu:P3101	usaco:384	USACO 2014-01 Gold · Ski Course Rating
+luogu:P3102	usaco:399	USACO 2014-02 Silver · Secret Code
+luogu:P3103	usaco:402	USACO 2014-02 Gold · Airplane Boarding
+luogu:P3104	usaco:420	USACO 2014-03 Gold · Counting Friends
+luogu:P3105	usaco:433	USACO 2014-open Silver · Fair Photography
+luogu:P3106	usaco:434	USACO 2014-open Silver · Dueling GPSs
+luogu:P3107	usaco:435	USACO 2014-open Silver · Odometer
+luogu:P3108	usaco:437	USACO 2014-open Gold · Cow Optics
+luogu:P3109	usaco:438	USACO 2014-open Gold · Code Breaking
+luogu:P3110	usaco:491	USACO 2014-12 Silver · Piggyback
+luogu:P3111	usaco:493	USACO 2014-12 Silver · Cow Jog
+luogu:P3112	usaco:494	USACO 2014-12 Gold · Guard Mark
+luogu:P3113	usaco:495	USACO 2014-12 Gold · Marathon
+luogu:P3114	usaco:511	USACO 2015-01 Silver · Stampede
+luogu:P3115	usaco:512	USACO 2015-01 Silver · Cow Routing
+luogu:P3116	usaco:513	USACO 2015-01 Silver · Meeting Time
+luogu:P3117	usaco:514	USACO 2015-01 Gold · Cow Rectangles
+luogu:P3118	usaco:515	USACO 2015-01 Gold · Moovie Mooving
+luogu:P3119	usaco:516	USACO 2015-01 Gold · Grass Cownoisseur
+luogu:P3122	usaco:534	USACO 2015-02 Gold · Fencing the Herd
+luogu:P3123	usaco:549	USACO 2015-open Silver · Bessie Goes Moo
+luogu:P3125	usaco:551	USACO 2015-open Silver · Bessie's Birthday Buffet
+luogu:P3126	usaco:553	USACO 2015-open Gold · Palindromic Paths
+luogu:P3128	usaco:576	USACO 2015-12 Platinum · Max Flow
+luogu:P3131	usaco:595	USACO 2016-01 Silver · Subsequences Summing to Sevens
+luogu:P3132	usaco:597	USACO 2016-01 Gold · Angry Cows
+luogu:P3133	usaco:598	USACO 2016-01 Gold · Radio Contact
+luogu:P3134	usaco:599	USACO 2016-01 Gold · Lights Out
+luogu:P3135	usaco:600	USACO 2016-01 Platinum · Fort Moo
+luogu:P3136	usaco:601	USACO 2016-01 Platinum · Mowing the Field
+luogu:P3137	usaco:618	USACO 2016-02 Silver · Circular Barn
+luogu:P3138	usaco:619	USACO 2016-02 Silver · Load Balancing
+luogu:P3139	usaco:620	USACO 2016-02 Silver · Milk Pails
+luogu:P3140	usaco:622	USACO 2016-02 Gold · Circular Barn Revisited
+luogu:P3141	usaco:625	USACO 2016-02 Platinum · Fenced In
+luogu:P3142	usaco:642	USACO 2016-open Silver · Field Reduction
+luogu:P3143	usaco:643	USACO 2016-open Silver · Diamond Collector
+luogu:P3144	usaco:644	USACO 2016-open Silver · Closing the Farm
+luogu:P3145	usaco:645	USACO 2016-open Gold · Splitting the Field
+luogu:P3146	usaco:647	USACO 2016-open Gold · 248
+luogu:P3147	usaco:648	USACO 2016-open Platinum · 262144
+luogu:P3148	usaco:649	USACO 2016-open Platinum · Bull in a China Shop
+luogu:P3184	usaco:666	USACO 2016-12 Silver · Counting Haybales
+luogu:P3405	usaco:667	USACO 2016-12 Silver · Cities and States
+luogu:P3416	usaco:668	USACO 2016-12 Silver · Moocast
+luogu:P3605	usaco:696	USACO 2017-01 Platinum · Promotion Counting
+luogu:P3606	usaco:697	USACO 2017-01 Platinum · Building a Tall Barn
+luogu:P3607	usaco:698	USACO 2017-01 Platinum · Subsequence Reversal
+luogu:P3608	usaco:693	USACO 2017-01 Gold · Balanced Photo
+luogu:P3610	usaco:695	USACO 2017-01 Gold · Cow Navigation
+luogu:P3611	usaco:690	USACO 2017-01 Silver · Cow Dance Show
+luogu:P3612	usaco:692	USACO 2017-01 Silver · Secret Cow Code
+luogu:P3657	usaco:721	USACO 2017-02 Platinum · Why Did the Cow Cross the Road II
+luogu:P3658	usaco:722	USACO 2017-02 Platinum · Why Did the Cow Cross the Road III
+luogu:P3660	usaco:719	USACO 2017-02 Gold · Why Did the Cow Cross the Road III
+luogu:P3661	usaco:714	USACO 2017-02 Silver · Why Did the Cow Cross the Road
+luogu:P3662	usaco:715	USACO 2017-02 Silver · Why Did the Cow Cross the Road II
+luogu:P3663	usaco:716	USACO 2017-02 Silver · Why Did the Cow Cross the Road III
+luogu:P3664	usaco:744	USACO 2017-open Platinum · Modern Art
+luogu:P3665	usaco:745	USACO 2017-open Platinum · Switch Grass
+luogu:P3666	usaco:746	USACO 2017-open Platinum · COWBASIC
+luogu:P3667	usaco:741	USACO 2017-open Gold · Bovine Genomics
+luogu:P3668	usaco:743	USACO 2017-open Gold · Modern Art 2
+luogu:P3669	usaco:738	USACO 2017-open Silver · Paired Up
+luogu:P3670	usaco:739	USACO 2017-open Silver · Bovine Genomics
+luogu:P3671	usaco:740	USACO 2017-open Silver · Where's Bessie?
+luogu:P4081	usaco:768	USACO 2017-12 Platinum · Standing Out from the Herd
+luogu:P4082	usaco:769	USACO 2017-12 Platinum · Push a Box
+luogu:P4083	usaco:765	USACO 2017-12 Gold · A Pie for a Pie
+luogu:P4084	usaco:766	USACO 2017-12 Gold · Barn Painting
+luogu:P4085	usaco:767	USACO 2017-12 Gold · Haybale Feast
+luogu:P4086	usaco:762	USACO 2017-12 Silver · My Cow Ate My Homework
+luogu:P4087	usaco:763	USACO 2017-12 Silver · Milk Measurement
+luogu:P4088	usaco:816	USACO 2018-02 Platinum · Slingshot
+luogu:P4089	usaco:764	USACO 2017-12 Silver · The Bovine Shuffle
+luogu:P4090	usaco:770	USACO 2017-12 Platinum · Greedy Gift Takers
+luogu:P4122	usaco:759	USACO 2017-12 Bronze · Blocked Billboard
+luogu:P4181	usaco:787	USACO 2018-01 Silver · Rental Service
+luogu:P4182	usaco:792	USACO 2018-01 Platinum · Lifeguards
+luogu:P4183	usaco:793	USACO 2018-01 Platinum · Cow at Large
+luogu:P4184	usaco:794	USACO 2018-01 Platinum · Sprinklers
+luogu:P4185	usaco:789	USACO 2018-01 Gold · MooTube
+luogu:P4186	usaco:790	USACO 2018-01 Gold · Cow at Large
+luogu:P4187	usaco:791	USACO 2018-01 Gold · Stamp Painting
+luogu:P4188	usaco:786	USACO 2018-01 Silver · Lifeguards
+luogu:P4264	usaco:812	USACO 2018-02 Silver · Teleportation
+luogu:P4265	usaco:811	USACO 2018-02 Silver · Snow Boots
+luogu:P4266	usaco:810	USACO 2018-02 Silver · Rest Stops
+luogu:P4267	usaco:815	USACO 2018-02 Gold · Taming the Herd
+luogu:P4268	usaco:814	USACO 2018-02 Gold · Directory Traversal
+luogu:P4269	usaco:813	USACO 2018-02 Gold · Snow Boots
+luogu:P4270	usaco:818	USACO 2018-02 Platinum · Cow Gymnasts
+luogu:P4271	usaco:817	USACO 2018-02 Platinum · New Barns
+luogu:P4372	usaco:840	USACO 2018-open Platinum · Out of Sorts
+luogu:P4373	usaco:841	USACO 2018-open Platinum · Train Tracking
+luogu:P4374	usaco:842	USACO 2018-open Platinum · Disruption
+luogu:P4376	usaco:838	USACO 2018-open Gold · Milking Order
+luogu:P4377	usaco:839	USACO 2018-open Gold · Talent Show
+luogu:P4378	usaco:834	USACO 2018-open Silver · Out of Sorts
+luogu:P4379	usaco:835	USACO 2018-open Silver · Lemonade Line
+luogu:P4380	usaco:836	USACO 2018-open Silver · Multiplayer Moo
+luogu:P4817	usaco:574	USACO 2015-12 Gold · Fruit Feast
+luogu:P4818	usaco:575	USACO 2015-12 Gold · Bessie's Dream
+luogu:P4826	usaco:531	USACO 2015-02 Silver · Superbull
+luogu:P4873	usaco:496	USACO 2014-12 Gold · Cow Jog
+luogu:P4875	usaco:436	USACO 2014-open Gold · Fair Photography
+luogu:P4876	usaco:418	USACO 2014-03 Gold · The Lazy Cow
+luogu:P4877	usaco:401	USACO 2014-02 Gold · Cow Decathlon
+luogu:P4955	usaco:380	USACO 2014-01 Silver · Cross Country Skiing
+luogu:P5116	usaco:855	USACO 2018-12 Bronze · Mixing Milk
+luogu:P5117	usaco:856	USACO 2018-12 Bronze · The Bucket List
+luogu:P5118	usaco:857	USACO 2018-12 Bronze · Back and Forth
+luogu:P5119	usaco:858	USACO 2018-12 Silver · Convention
+luogu:P5120	usaco:859	USACO 2018-12 Silver · Convention II
+luogu:P5121	usaco:860	USACO 2018-12 Silver · Mooyo Mooyo
+luogu:P5122	usaco:861	USACO 2018-12 Gold · Fine Dining
+luogu:P5123	usaco:862	USACO 2018-12 Gold · Cowpatibility
+luogu:P5124	usaco:863	USACO 2018-12 Gold · Teamwork
+luogu:P5155	usaco:864	USACO 2018-12 Platinum · Balance Beam
+luogu:P5156	usaco:865	USACO 2018-12 Platinum · Sort It Out
+luogu:P5157	usaco:866	USACO 2018-12 Platinum · The Cow Gathering
+luogu:P5196	usaco:897	USACO 2019-01 Gold · Cow Poetry
+luogu:P5197	usaco:894	USACO 2019-01 Silver · Grass Planting
+luogu:P5198	usaco:895	USACO 2019-01 Silver · Icy Perimeter
+luogu:P5199	usaco:896	USACO 2019-01 Silver · Mountain View
+luogu:P5200	usaco:898	USACO 2019-01 Gold · Sleepy Cow Sorting
+luogu:P5201	usaco:899	USACO 2019-01 Gold · Shortcut
+luogu:P5202	usaco:900	USACO 2019-01 Platinum · Redistricting
+luogu:P5203	usaco:901	USACO 2019-01 Platinum · Exercise Route
+luogu:P5204	usaco:902	USACO 2019-01 Platinum · Train Tracking 2
+luogu:P5242	usaco:924	USACO 2019-02 Platinum · Cow Dating
+luogu:P5243	usaco:925	USACO 2019-02 Platinum · Moorio Kart
+luogu:P5244	usaco:926	USACO 2019-02 Platinum · Mowing Mischief
+luogu:P5422	usaco:949	USACO 2019-open Platinum · Compound Escape
+luogu:P5423	usaco:950	USACO 2019-open Platinum · Valleys
+luogu:P5424	usaco:945	USACO 2019-open Gold · Snakes
+luogu:P5425	usaco:946	USACO 2019-open Gold · I Would Walk 500 Miles
+luogu:P5426	usaco:947	USACO 2019-open Gold · Balancing Inversions
+luogu:P5427	usaco:942	USACO 2019-open Silver · Left Out
+luogu:P5428	usaco:943	USACO 2019-open Silver · Cow Steeplechase II
+luogu:P5429	usaco:944	USACO 2019-open Silver · Fence Planning
+luogu:P5541	usaco:918	USACO 2019-02 Silver · Sleepy Cow Herding
+luogu:P5542	usaco:919	USACO 2019-02 Silver · Painting the Barn
+luogu:P5543	usaco:920	USACO 2019-02 Silver · The Great Revegetation
+luogu:P5831	usaco:963	USACO 2019-12 Bronze · Cow Gymnastics
+luogu:P5832	usaco:964	USACO 2019-12 Bronze · Where Am I?
+luogu:P5833	usaco:965	USACO 2019-12 Bronze · Livestock Lineup
+luogu:P5834	usaco:966	USACO 2019-12 Silver · MooBuzz
+luogu:P5835	usaco:967	USACO 2019-12 Silver · Meetings
+luogu:P5836	usaco:968	USACO 2019-12 Silver · Milk Visits
+luogu:P5837	usaco:969	USACO 2019-12 Gold · Milk Pumping
+luogu:P5838	usaco:970	USACO 2019-12 Gold · Milk Visits
+luogu:P5839	usaco:971	USACO 2019-12 Gold · Moortal Cowmbat
+luogu:P5851	usaco:972	USACO 2019-12 Platinum · Greedy Pie Eaters
+luogu:P5852	usaco:973	USACO 2019-12 Platinum · Bessie's Snow Cow
+luogu:P5853	usaco:974	USACO 2019-12 Platinum · Tree Depth
+luogu:P6002	usaco:990	USACO 2020-01 Silver · Berry Picking
+luogu:P6003	usaco:991	USACO 2020-01 Silver · Loan Repayment
+luogu:P6004	usaco:992	USACO 2020-01 Silver · Wormhole Sort
+luogu:P6005	usaco:993	USACO 2020-01 Gold · Time is Mooney
+luogu:P6006	usaco:994	USACO 2020-01 Gold · Farmer John Solves 3SUM
+luogu:P6007	usaco:995	USACO 2020-01 Gold · Springboards
+luogu:P6008	usaco:996	USACO 2020-01 Platinum · Cave Paintings
+luogu:P6009	usaco:997	USACO 2020-01 Platinum · Non-Decreasing Subsequences
+luogu:P6010	usaco:998	USACO 2020-01 Platinum · Falling Portals
+luogu:P6098	usaco:921	USACO 2019-02 Gold · Cow Land
+luogu:P6099	usaco:922	USACO 2019-02 Gold · Dishwashing
+luogu:P6100	usaco:923	USACO 2019-02 Gold · Painting the Barn
+luogu:P6111	usaco:788	USACO 2018-01 Silver · MooTube
+luogu:P6119	usaco:718	USACO 2017-02 Gold · Why Did the Cow Cross the Road II
+luogu:P6121	usaco:646	USACO 2016-open Gold · Closing the Farm
+luogu:P6142	usaco:1020	USACO 2020-02 Platinum · Delegation
+luogu:P6143	usaco:1021	USACO 2020-02 Platinum · Equilateral Triangles
+luogu:P6144	usaco:1022	USACO 2020-02 Platinum · Help Yourself
+luogu:P6145	usaco:1017	USACO 2020-02 Gold · Timeline
+luogu:P6146	usaco:1018	USACO 2020-02 Gold · Help Yourself
+luogu:P6147	usaco:1019	USACO 2020-02 Gold · Delegation
+luogu:P6148	usaco:1014	USACO 2020-02 Silver · Swapity Swapity Swap
+luogu:P6149	usaco:1015	USACO 2020-02 Silver · Triangles
+luogu:P6150	usaco:1016	USACO 2020-02 Silver · Clock Tree
+luogu:P6170	usaco:621	USACO 2016-02 Gold · Circular Barn
+luogu:P6171	usaco:623	USACO 2016-02 Gold · Fenced In
+luogu:P6172	usaco:624	USACO 2016-02 Platinum · Load Balancing
+luogu:P6173	usaco:626	USACO 2016-02 Platinum · Circular Barn
+luogu:P6174	usaco:594	USACO 2016-01 Silver · Angry Cows
+luogu:P6176	usaco:602	USACO 2016-01 Platinum · Lights Out
+luogu:P6179	usaco:571	USACO 2015-12 Silver · High Card Wins
+luogu:P6180	usaco:572	USACO 2015-12 Silver · Breed Counting
+luogu:P6275	usaco:1044	USACO 2020-open Platinum · Sprinklers 2: Return of the Alfalfa
+luogu:P6276	usaco:1045	USACO 2020-open Platinum · Exercise
+luogu:P6277	usaco:1046	USACO 2020-open Platinum · Circus
+luogu:P6278	usaco:1041	USACO 2020-open Gold · Haircut
+luogu:P6279	usaco:1042	USACO 2020-open Gold · Favorite Colors
+luogu:P6280	usaco:1043	USACO 2020-open Gold · Exercise
+luogu:P6281	usaco:1038	USACO 2020-open Silver · Social Distancing
+luogu:P6282	usaco:1039	USACO 2020-open Silver · Cereal
+luogu:P6283	usaco:1040	USACO 2020-open Silver · The Moo Particle
+luogu:P7148	usaco:1062	USACO 2020-12 Silver · Cowntagion
+luogu:P7149	usaco:1063	USACO 2020-12 Silver · Rectangular Pasture
+luogu:P7150	usaco:1064	USACO 2020-12 Silver · Stuck in a Rut
+luogu:P7151	usaco:1065	USACO 2020-12 Gold · Replication
+luogu:P7152	usaco:1066	USACO 2020-12 Gold · Bovine Genetics
+luogu:P7153	usaco:1067	USACO 2020-12 Gold · Square Pasture
+luogu:P7154	usaco:1068	USACO 2020-12 Platinum · Sleeping Cows
+luogu:P7155	usaco:1069	USACO 2020-12 Platinum · Spaceship
+luogu:P7156	usaco:1070	USACO 2020-12 Platinum · Cowmistry
+luogu:P7293	usaco:1092	USACO 2021-01 Platinum · Sum of Distances
+luogu:P7294	usaco:1093	USACO 2021-01 Platinum · Minimum Cost Paths
+luogu:P7295	usaco:1094	USACO 2021-01 Platinum · Paint by Letters
+luogu:P7296	usaco:1089	USACO 2021-01 Gold · Uddered but not Herd
+luogu:P7297	usaco:1090	USACO 2021-01 Gold · Telephone
+luogu:P7298	usaco:1091	USACO 2021-01 Gold · Dance Mooves
+luogu:P7299	usaco:1086	USACO 2021-01 Silver · Dance Mooves
+luogu:P7300	usaco:1087	USACO 2021-01 Silver · No Time to Paint
+luogu:P7301	usaco:1088	USACO 2021-01 Silver · Spaced Out
+luogu:P7410	usaco:1112	USACO 2021-02 Silver · Just Green Enough
+luogu:P7411	usaco:1110	USACO 2021-02 Silver · Comfortable Cows
+luogu:P7412	usaco:1111	USACO 2021-02 Silver · Year of the Cow
+luogu:P7413	usaco:1113	USACO 2021-02 Gold · Stone Game
+luogu:P7414	usaco:1114	USACO 2021-02 Gold · Modern Art 3
+luogu:P7415	usaco:1115	USACO 2021-02 Gold · Count the Cows
+luogu:P7416	usaco:1116	USACO 2021-02 Platinum · No Time to Dry
+luogu:P7417	usaco:1117	USACO 2021-02 Platinum · Minimizing Edges
+luogu:P7418	usaco:1118	USACO 2021-02 Platinum · Counting Graphs
+luogu:P7527	usaco:1137	USACO 2021-open Gold · United Cows of Farmer John
+luogu:P7528	usaco:1138	USACO 2021-open Gold · Portals
+luogu:P7529	usaco:1139	USACO 2021-open Gold · Permutation
+luogu:P7530	usaco:1140	USACO 2021-open Platinum · United Cows of Farmer John
+luogu:P7531	usaco:1141	USACO 2021-open Platinum · Routing Schemes
+luogu:P7532	usaco:1142	USACO 2021-open Platinum · Balanced Subsets
+luogu:P7555	usaco:1134	USACO 2021-open Silver · Maze Tac Toe
+luogu:P7556	usaco:1135	USACO 2021-open Silver · Do You Know Your ABCs?
+luogu:P7557	usaco:1136	USACO 2021-open Silver · Acowdemia
+luogu:P7984	usaco:1164	USACO 2021-12 Platinum · Tickets
+luogu:P7985	usaco:1165	USACO 2021-12 Platinum · Paired Up
+luogu:P7986	usaco:1166	USACO 2021-12 Platinum · HILO
+luogu:P7987	usaco:1161	USACO 2021-12 Gold · Paired Up
+luogu:P7988	usaco:1162	USACO 2021-12 Gold · HILO
+luogu:P7989	usaco:1163	USACO 2021-12 Gold · Bracelet Crossings
+luogu:P7990	usaco:1158	USACO 2021-12 Silver · Closest Cow Wins
+luogu:P7991	usaco:1159	USACO 2021-12 Silver · Connecting Two Barns
+luogu:P7992	usaco:1160	USACO 2021-12 Silver · Convoluted Intervals
+luogu:P7993	usaco:1155	USACO 2021-12 Bronze · Lonely Photo
+luogu:P7994	usaco:1156	USACO 2021-12 Bronze · Air Cownditioning
+luogu:P7995	usaco:1157	USACO 2021-12 Bronze · Walking Home
+luogu:P8090	usaco:1179	USACO 2022-01 Bronze · Herdle
+luogu:P8091	usaco:1180	USACO 2022-01 Bronze · Non-Transitive Dice
+luogu:P8092	usaco:1181	USACO 2022-01 Bronze · Drought
+luogu:P8093	usaco:1182	USACO 2022-01 Silver · Searching for Soulmates
+luogu:P8094	usaco:1183	USACO 2022-01 Silver · Cow Frisbee
+luogu:P8095	usaco:1184	USACO 2022-01 Silver · Cereal 2
+luogu:P8096	usaco:1185	USACO 2022-01 Gold · Drought
+luogu:P8097	usaco:1186	USACO 2022-01 Gold · Farm Updates
+luogu:P8098	usaco:1187	USACO 2022-01 Gold · Tests for Haybales
+luogu:P8099	usaco:1188	USACO 2022-01 Platinum · Minimizing Haybales
+luogu:P8100	usaco:1189	USACO 2022-01 Platinum · Counting Haybales
+luogu:P8101	usaco:1190	USACO 2022-01 Platinum · Multiple Choice Test
+luogu:P8183	usaco:1203	USACO 2022-02 Bronze · Sleeping in Class
+luogu:P8184	usaco:1204	USACO 2022-02 Bronze · Photoshoot 2
+luogu:P8185	usaco:1205	USACO 2022-02 Bronze · Blocks
+luogu:P8186	usaco:1206	USACO 2022-02 Silver · Redistributing Gifts
+luogu:P8187	usaco:1207	USACO 2022-02 Silver · Robot Instructions
+luogu:P8188	usaco:1208	USACO 2022-02 Silver · Email Filing
+luogu:P8189	usaco:1209	USACO 2022-02 Gold · Redistributing Gifts
+luogu:P8190	usaco:1210	USACO 2022-02 Gold · Cow Camp
+luogu:P8191	usaco:1211	USACO 2022-02 Gold · Moo Network
+luogu:P8192	usaco:1212	USACO 2022-02 Platinum · Paint by Rectangles
+luogu:P8193	usaco:1213	USACO 2022-02 Platinum · Sleeping in Class
+luogu:P8194	usaco:1214	USACO 2022-02 Platinum · Phone Numbers
+luogu:P8266	usaco:1227	USACO 2022-open Bronze · Photoshoot
+luogu:P8267	usaco:1228	USACO 2022-open Bronze · Counting Liars
+luogu:P8268	usaco:1229	USACO 2022-open Bronze · Alchemy
+luogu:P8269	usaco:1230	USACO 2022-open Silver · Visits
+luogu:P8270	usaco:1231	USACO 2022-open Silver · Subset Equality
+luogu:P8271	usaco:1232	USACO 2022-open Silver · COW Operations
+luogu:P8272	usaco:1233	USACO 2022-open Gold · Apple Catching
+luogu:P8273	usaco:1234	USACO 2022-open Gold · Pair Programming
+luogu:P8274	usaco:1235	USACO 2022-open Gold · Balancing a Tree
+luogu:P8275	usaco:1236	USACO 2022-open Platinum · 262144 Revisited
+luogu:P8276	usaco:1237	USACO 2022-open Platinum · Hoof and Brain
+luogu:P8277	usaco:1238	USACO 2022-open Platinum · Up Down Subsequence
+luogu:P8897	usaco:1251	USACO 2022-12 Bronze · Cow College
+luogu:P8898	usaco:1252	USACO 2022-12 Bronze · Feeding the Cows
+luogu:P8899	usaco:1253	USACO 2022-12 Bronze · Reverse Engineering
+luogu:P8900	usaco:1254	USACO 2022-12 Silver · Barn Tree
+luogu:P8901	usaco:1255	USACO 2022-12 Silver · Circular Barn
+luogu:P8902	usaco:1256	USACO 2022-12 Silver · Range Reconstruction
+luogu:P8903	usaco:1257	USACO 2022-12 Gold · Bribing Friends
+luogu:P8904	usaco:1258	USACO 2022-12 Gold · Mountains
+luogu:P8905	usaco:1259	USACO 2022-12 Gold · Strongest Friendship Group
+luogu:P8906	usaco:1260	USACO 2022-12 Platinum · Breakdown
+luogu:P8907	usaco:1261	USACO 2022-12 Platinum · Making Friends
+luogu:P8908	usaco:1262	USACO 2022-12 Platinum · Palindromes
+luogu:P9010	usaco:1275	USACO 2023-01 Bronze · Leaders
+luogu:P9011	usaco:1276	USACO 2023-01 Bronze · Air Cownditioning II
+luogu:P9012	usaco:1277	USACO 2023-01 Bronze · Moo Operations
+luogu:P9013	usaco:1278	USACO 2023-01 Silver · Find and Replace
+luogu:P9014	usaco:1279	USACO 2023-01 Silver · Following Directions
+luogu:P9015	usaco:1280	USACO 2023-01 Silver · Moo Route
+luogu:P9016	usaco:1281	USACO 2023-01 Gold · Find and Replace
+luogu:P9017	usaco:1282	USACO 2023-01 Gold · Lights Off
+luogu:P9018	usaco:1283	USACO 2023-01 Gold · Moo Route
+luogu:P9019	usaco:1284	USACO 2023-01 Platinum · Tractor Paths
+luogu:P9020	usaco:1285	USACO 2023-01 Platinum · Mana Collection
+luogu:P9021	usaco:1286	USACO 2023-01 Platinum · Subtree Activation
+luogu:P9121	usaco:1299	USACO 2023-02 Bronze · Hungry Cow
+luogu:P9122	usaco:1300	USACO 2023-02 Bronze · Stamp Grid
+luogu:P9123	usaco:1301	USACO 2023-02 Bronze · Watching Mooloo
+luogu:P9124	usaco:1302	USACO 2023-02 Silver · Bakery
+luogu:P9125	usaco:1303	USACO 2023-02 Silver · Cow-libi
+luogu:P9126	usaco:1304	USACO 2023-02 Silver · Moo Route II
+luogu:P9127	usaco:1305	USACO 2023-02 Gold · Equal Sum Subarrays
+luogu:P9128	usaco:1306	USACO 2023-02 Gold · Fertilizing Pastures
+luogu:P9129	usaco:1307	USACO 2023-02 Gold · Piling Papers
+luogu:P9130	usaco:1308	USACO 2023-02 Platinum · Hungry Cow
+luogu:P9131	usaco:1309	USACO 2023-02 Platinum · Problem Setting
+luogu:P9132	usaco:1310	USACO 2023-02 Platinum · Watching Cowflix
+luogu:P9183	usaco:1323	USACO 2023-open Bronze · FEB
+luogu:P9184	usaco:1324	USACO 2023-open Bronze · Moo Language
+luogu:P9185	usaco:1325	USACO 2023-open Bronze · Rotate and Shift
+luogu:P9186	usaco:1326	USACO 2023-open Silver · Milk Sum
+luogu:P9187	usaco:1327	USACO 2023-open Silver · Field Day
+luogu:P9188	usaco:1328	USACO 2023-open Silver · Pareidolia
+luogu:P9189	usaco:1329	USACO 2023-open Gold · Custodial Cleanup
+luogu:P9190	usaco:1330	USACO 2023-open Gold · Pareidolia
+luogu:P9191	usaco:1331	USACO 2023-open Gold · Tree Merging
+luogu:P9192	usaco:1332	USACO 2023-open Platinum · Pareidolia
+luogu:P9193	usaco:1333	USACO 2023-open Platinum · Good Bitstrings
+luogu:P9194	usaco:1334	USACO 2023-open Platinum · Triples of Cows
+luogu:P9937	usaco:1131	USACO 2021-open Bronze · Acowdemia I
+luogu:P9938	usaco:1132	USACO 2021-open Bronze · Acowdemia II
+luogu:P9939	usaco:1133	USACO 2021-open Bronze · Acowdemia III
+luogu:P9940	usaco:1083	USACO 2021-01 Bronze · Uddered but not Herd
+luogu:P9941	usaco:1084	USACO 2021-01 Bronze · Even More Odd Photos
+luogu:P9942	usaco:1085	USACO 2021-01 Bronze · Just Stalling
+luogu:P9943	usaco:1107	USACO 2021-02 Bronze · Year of the Cow
+luogu:P9944	usaco:1108	USACO 2021-02 Bronze · Comfortable Cows
+luogu:P9945	usaco:1109	USACO 2021-02 Bronze · Clockwise Fence
+luogu:P9946	usaco:987	USACO 2020-01 Bronze · Word Processor
+luogu:P9947	usaco:988	USACO 2020-01 Bronze · Photoshoot
+luogu:P9948	usaco:989	USACO 2020-01 Bronze · Race
+luogu:P9949	usaco:1011	USACO 2020-02 Bronze · Triangles
+luogu:P9950	usaco:1012	USACO 2020-02 Bronze · Mad Scientist
+luogu:P9951	usaco:1013	USACO 2020-02 Bronze · Swapity Swap
+luogu:P9952	usaco:1035	USACO 2020-open Bronze · Social Distancing I
+luogu:P9953	usaco:1036	USACO 2020-open Bronze · Social Distancing II
+luogu:P9954	usaco:1037	USACO 2020-open Bronze · Cowntact Tracing
+luogu:P9955	usaco:1059	USACO 2020-12 Bronze · Do You Know Your ABCs?
+luogu:P9956	usaco:1060	USACO 2020-12 Bronze · Daisy Chains
+luogu:P9957	usaco:1061	USACO 2020-12 Bronze · Stuck in a Rut
+luogu:P9958	usaco:891	USACO 2019-01 Bronze · Shell Game
+luogu:P9959	usaco:892	USACO 2019-01 Bronze · Sleepy Cow Sorting
+luogu:P9960	usaco:893	USACO 2019-01 Bronze · Guess the Animal
+luogu:P9974	usaco:1347	USACO 2023-12 Bronze · Candy Cane Feast
+luogu:P9975	usaco:1348	USACO 2023-12 Bronze · Cowntact Tracing 2
+luogu:P9976	usaco:1349	USACO 2023-12 Bronze · Farmer John Actually Farms
+luogu:P9977	usaco:1350	USACO 2023-12 Silver · Bovine Acrobatics
+luogu:P9978	usaco:1351	USACO 2023-12 Silver · Cycle Correspondence
+luogu:P9979	usaco:1352	USACO 2023-12 Silver · Target Practice
+luogu:P9980	usaco:1353	USACO 2023-12 Gold · Flight Routes
+luogu:P9981	usaco:1354	USACO 2023-12 Gold · Minimum Longest Trip
+luogu:P9982	usaco:1355	USACO 2023-12 Gold · Haybale Distribution
+luogu:P9983	usaco:1356	USACO 2023-12 Platinum · Cowntact Tracing
+luogu:P9984	usaco:1357	USACO 2023-12 Platinum · A Graph Problem
+luogu:P9985	usaco:1358	USACO 2023-12 Platinum · Train Scheduling
+luogu:P10122	usaco:831	USACO 2018-open Bronze · Team Tic Tac Toe
+luogu:P10123	usaco:832	USACO 2018-open Bronze · Milking Order
+luogu:P10124	usaco:833	USACO 2018-open Bronze · Family Tree
+luogu:P10131	usaco:1371	USACO 2024-01 Bronze · Majority Opinion
+luogu:P10132	usaco:1372	USACO 2024-01 Bronze · Cannonball
+luogu:P10133	usaco:1373	USACO 2024-01 Bronze · Balancing Bacteria
+luogu:P10134	usaco:1374	USACO 2024-01 Silver · Cowmpetency
+luogu:P10135	usaco:1375	USACO 2024-01 Silver · Potion Farming
+luogu:P10136	usaco:1376	USACO 2024-01 Silver · Cowlendar
+luogu:P10137	usaco:1377	USACO 2024-01 Gold · Walking in Manhattan
+luogu:P10138	usaco:1378	USACO 2024-01 Gold · Cowmpetency
+luogu:P10139	usaco:1379	USACO 2024-01 Gold · Nap Sort
+luogu:P10140	usaco:1380	USACO 2024-01 Platinum · Island Vacation
+luogu:P10141	usaco:1381	USACO 2024-01 Platinum · Merging Cells
+luogu:P10142	usaco:1382	USACO 2024-01 Platinum · Mooball Teams III
+luogu:P10187	usaco:1395	USACO 2024-02 Bronze · Palindrome Game
+luogu:P10188	usaco:1396	USACO 2024-02 Bronze · Milk Exchange
+luogu:P10189	usaco:1397	USACO 2024-02 Bronze · Maximizing Productivity
+luogu:P10190	usaco:1398	USACO 2024-02 Silver · Target Practice II
+luogu:P10191	usaco:1399	USACO 2024-02 Silver · Test Tubes
+luogu:P10192	usaco:1400	USACO 2024-02 Silver · Moorbles
+luogu:P10193	usaco:1401	USACO 2024-02 Gold · Bessla Motors
+luogu:P10194	usaco:1402	USACO 2024-02 Gold · Milk Exchange
+luogu:P10195	usaco:1403	USACO 2024-02 Gold · Quantum Moochanics
+luogu:P10196	usaco:1404	USACO 2024-02 Platinum · Lazy Cow
+luogu:P10197	usaco:1405	USACO 2024-02 Platinum · Minimum Sum of Maximums
+luogu:P10198	usaco:1406	USACO 2024-02 Platinum · Infinite Adventure
+luogu:P10274	usaco:1419	USACO 2024-open Bronze · Logical Moos
+luogu:P10275	usaco:1420	USACO 2024-open Bronze · Walking Along a Fence
+luogu:P10276	usaco:1421	USACO 2024-open Bronze · Farmer John's Favorite Permutation
+luogu:P10277	usaco:1422	USACO 2024-open Silver · Bessie's Interview
+luogu:P10278	usaco:1423	USACO 2024-open Silver · Painting Fence Posts
+luogu:P10279	usaco:1424	USACO 2024-open Silver · The 'Winning' Gene
+luogu:P10280	usaco:1425	USACO 2024-open Gold · Cowreography
+luogu:P10281	usaco:1426	USACO 2024-open Gold · Grass Segments
+luogu:P10282	usaco:1427	USACO 2024-open Gold · Smaller Averages
+luogu:P10283	usaco:1428	USACO 2024-open Platinum · Identity Theft
+luogu:P10284	usaco:1429	USACO 2024-open Platinum · Splitting Haybales
+luogu:P10285	usaco:1430	USACO 2024-open Platinum · Activating Robots
+luogu:P11450	usaco:1444	USACO 2024-12 Bronze · Farmer John's Cheese Block
+luogu:P11451	usaco:1445	USACO 2024-12 Bronze · It's Mooin' Time
+luogu:P11452	usaco:1446	USACO 2024-12 Silver · Cake Game
+luogu:P11453	usaco:1447	USACO 2024-12 Silver · Deforestation
+luogu:P11455	usaco:1449	USACO 2024-12 Gold · Cowdependence
+luogu:P11456	usaco:1450	USACO 2024-12 Gold · Interstellar Intervals
+luogu:P11457	usaco:1451	USACO 2024-12 Gold · Job Completion
+luogu:P11458	usaco:1452	USACO 2024-12 Platinum · All Pairs Similarity
+luogu:P11459	usaco:1453	USACO 2024-12 Platinum · It's Mooin' Time
+luogu:P11460	usaco:1454	USACO 2024-12 Platinum · Maximize Minimum Difference
+luogu:P11667	usaco:1467	USACO 2025-01 Bronze · Astral Superposition
+luogu:P11668	usaco:1468	USACO 2025-01 Bronze · It's Mooin' Time II
+luogu:P11669	usaco:1469	USACO 2025-01 Bronze · Cow Checkups
+luogu:P11670	usaco:1470	USACO 2025-01 Silver · Cow Checkups
+luogu:P11671	usaco:1471	USACO 2025-01 Silver · Farmer John's Favorite Operation
+luogu:P11672	usaco:1472	USACO 2025-01 Silver · Table Recovery
+luogu:P11673	usaco:1473	USACO 2025-01 Gold · Median Heap
+luogu:P11674	usaco:1474	USACO 2025-01 Gold · Reachable Pairs
+luogu:P11675	usaco:1475	USACO 2025-01 Gold · Photo Op
+luogu:P11676	usaco:1476	USACO 2025-01 Platinum · DFS Order
+luogu:P11677	usaco:1477	USACO 2025-01 Platinum · Shock Wave
+luogu:P11678	usaco:1478	USACO 2025-01 Platinum · Watering the Plants
+luogu:P11836	usaco:1491	USACO 2025-02 Bronze · Reflection
+luogu:P11837	usaco:1492	USACO 2025-02 Bronze · Making Mexes
+luogu:P11838	usaco:1493	USACO 2025-02 Bronze · Printing Sequences
+luogu:P11839	usaco:1494	USACO 2025-02 Silver · The Best Lineup
+luogu:P11840	usaco:1495	USACO 2025-02 Silver · Vocabulary Quiz
+luogu:P11841	usaco:1496	USACO 2025-02 Silver · Transforming Pairs
+luogu:P11842	usaco:1497	USACO 2025-02 Gold · Bessie's Function
+luogu:P11843	usaco:1498	USACO 2025-02 Gold · The Best Subsequence
+luogu:P11844	usaco:1499	USACO 2025-02 Gold · Friendship Editing
+luogu:P11845	usaco:1500	USACO 2025-02 Platinum · Min Max Subarrays
+luogu:P11846	usaco:1501	USACO 2025-02 Platinum · Transforming Pairs
+luogu:P11847	usaco:1502	USACO 2025-02 Platinum · True or False Test
+luogu:P12022	usaco:1515	USACO 2025-open Bronze · Hoof Paper Scissors Minus One
+luogu:P12023	usaco:1516	USACO 2025-open Bronze · More Cow Photos
+luogu:P12024	usaco:1517	USACO 2025-open Bronze · It's Mooin' Time III
+luogu:P12025	usaco:1518	USACO 2025-open Silver · Sequence Construction
+luogu:P12026	usaco:1519	USACO 2025-open Silver · Compatible Pairs
+luogu:P12027	usaco:1520	USACO 2025-open Silver · Ski Slope
+luogu:P12028	usaco:1521	USACO 2025-open Gold · Moo Decomposition
+luogu:P12029	usaco:1522	USACO 2025-open Gold · Election Queries
+luogu:P12030	usaco:1523	USACO 2025-open Gold · OohMoo Milk
+luogu:P12031	usaco:1524	USACO 2025-open Platinum · Forklift Certified
+luogu:P12032	usaco:1525	USACO 2025-open Platinum · Lazy Sort
+luogu:P12033	usaco:1526	USACO 2025-open Platinum · Package Pickup
+luogu:P14974	usaco:1539	USACO 2026-contest1 Bronze · Chip Exchange
+luogu:P14975	usaco:1540	USACO 2026-contest1 Bronze · COW Splits
+luogu:P14976	usaco:1541	USACO 2026-contest1 Bronze · Photoshoot
+luogu:P14977	usaco:1542	USACO 2026-contest1 Silver · Lineup Queries
+luogu:P14978	usaco:1543	USACO 2026-contest1 Silver · Mooclear Reactor
+luogu:P14979	usaco:1544	USACO 2026-contest1 Silver · Sliding Window Summation
+luogu:P14980	usaco:1545	USACO 2026-contest1 Gold · COW Traversals
+luogu:P14981	usaco:1546	USACO 2026-contest1 Gold · Milk Buckets
+luogu:P14982	usaco:1547	USACO 2026-contest1 Gold · Supervision
+luogu:P14983	usaco:1548	USACO 2026-contest1 Platinum · Hoof, Paper, Scissors Triples
+luogu:P14984	usaco:1549	USACO 2026-contest1 Platinum · Lineup Counting Queries
+luogu:P14985	usaco:1550	USACO 2026-contest1 Platinum · Pluses and Minuses
+luogu:P15254	usaco:1563	USACO 2026-contest2 Bronze · It's Mooin' Time IV
+luogu:P15255	usaco:1564	USACO 2026-contest2 Bronze · Moo Hunt
+luogu:P15256	usaco:1565	USACO 2026-contest2 Bronze · Purchasing Milk
+luogu:P15257	usaco:1566	USACO 2026-contest2 Silver · Cow-libi 2
+luogu:P15258	usaco:1567	USACO 2026-contest2 Silver · Declining Invitations
+luogu:P15259	usaco:1568	USACO 2026-contest2 Silver · Farmer John Loves Rotations
+luogu:P15260	usaco:1569	USACO 2026-contest2 Gold · Balancing the Barns
+luogu:P15261	usaco:1570	USACO 2026-contest2 Gold · Lexicographically Smallest Path
+luogu:P15262	usaco:1571	USACO 2026-contest2 Gold · The Chase
+luogu:P15263	usaco:1572	USACO 2026-contest2 Platinum · Circle of Cows
+luogu:P15264	usaco:1573	USACO 2026-contest2 Platinum · Cow Circle
+luogu:P15265	usaco:1574	USACO 2026-contest2 Platinum · Dynamic Instability
+luogu:P15570	usaco:1587	USACO 2026-contest3 Bronze · Make All Distinct
+luogu:P15571	usaco:1588	USACO 2026-contest3 Bronze · Strange Function
+luogu:P15572	usaco:1589	USACO 2026-contest3 Bronze · Swap to Win
+luogu:P15573	usaco:1590	USACO 2026-contest3 Silver · Clash!
+luogu:P15574	usaco:1591	USACO 2026-contest3 Silver · Milk Buckets
+luogu:P15575	usaco:1592	USACO 2026-contest3 Silver · Point Elimination
+luogu:P15576	usaco:1593	USACO 2026-contest3 Gold · Good Cyclic Shifts
+luogu:P15577	usaco:1594	USACO 2026-contest3 Gold · Picking Flowers
+luogu:P15578	usaco:1595	USACO 2026-contest3 Gold · Random Tree Generation
+luogu:P15579	usaco:1596	USACO 2026-contest3 Platinum · All Pairs Shortest Paths
+luogu:P15580	usaco:1597	USACO 2026-contest3 Platinum · Blast Damage
+luogu:P15581	usaco:1598	USACO 2026-contest3 Platinum · Min Max Subarrays II

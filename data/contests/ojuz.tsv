@@ -1,0 +1,852 @@
+event	day	task	handle	source
+APIO 2016	-	3	ojuz:APIO16_gap	https://oj.uz/problems/source/apio2016
+APIO 2017	-	3	ojuz:APIO17_koala	https://oj.uz/problems/source/apio2017
+APIO 2020	-	1	ojuz:APIO20_paint	https://oj.uz/problems/source/apio2020
+APIO 2020	-	2	ojuz:APIO20_swap	https://oj.uz/problems/source/apio2020
+APIO 2020	-	3	ojuz:APIO20_fun	https://oj.uz/problems/source/apio2020
+APIO 2021	-	1	ojuz:APIO21_hexagon	https://oj.uz/problems/source/apio2021
+APIO 2021	-	2	ojuz:APIO21_jumps	https://oj.uz/problems/source/apio2021
+APIO 2021	-	3	ojuz:APIO21_roads	https://oj.uz/problems/source/apio2021
+APIO 2022	-	1	ojuz:APIO22_mars	https://oj.uz/problems/source/apio2022
+APIO 2024	-	1	ojuz:APIO24_september	https://oj.uz/problems/source/apio2024
+APIO 2024	-	2	ojuz:APIO24_train	https://oj.uz/problems/source/apio2024
+APIO 2024	-	3	ojuz:APIO24_show	https://oj.uz/problems/source/apio2024
+APIO 2025	-	1	ojuz:APIO25_hack	https://oj.uz/problems/source/apio2025
+APIO 2025	-	2	ojuz:APIO25_permgame	https://oj.uz/problems/source/apio2025
+APIO 2025	-	3	ojuz:APIO25_rotate	https://oj.uz/problems/source/apio2025
+APIO 2026	-	1	ojuz:APIO26_bike	https://oj.uz/problems/source/apio2026
+APIO 2026	-	2	ojuz:APIO26_navigation	https://oj.uz/problems/source/apio2026
+APIO 2026	-	3	ojuz:APIO26_party	https://oj.uz/problems/source/apio2026
+BalkanOI 2011	D1	1	ojuz:balkan11_2circles	https://oj.uz/problems/source/balkanoi2011
+BalkanOI 2011	D1	3	ojuz:balkan11_medians	https://oj.uz/problems/source/balkanoi2011
+BalkanOI 2011	D2	1	ojuz:balkan11_cmp	https://oj.uz/problems/source/balkanoi2011
+BalkanOI 2011	D2	2	ojuz:balkan11_timeismoney	https://oj.uz/problems/source/balkanoi2011
+BalkanOI 2011	D2	3	ojuz:balkan11_trapezoid	https://oj.uz/problems/source/balkanoi2011
+BalkanOI 2018	D1	1	ojuz:BOI18_election	https://oj.uz/problems/source/balkanoi2018
+BalkanOI 2018	D1	2	ojuz:BOI18_homecoming	https://oj.uz/problems/source/balkanoi2018
+BalkanOI 2018	D1	3	ojuz:BOI18_minmaxtree	https://oj.uz/problems/source/balkanoi2018
+BalkanOI 2018	D2	1	ojuz:BOI18_parentrises	https://oj.uz/problems/source/balkanoi2018
+BalkanOI 2018	D2	2	ojuz:BOI18_popa	https://oj.uz/problems/source/balkanoi2018
+BalkanOI 2018	D2	3	ojuz:BOI18_zalmoxis	https://oj.uz/problems/source/balkanoi2018
+BalticOI 2006	D1	1	ojuz:BOI06_bitwise	https://oj.uz/problems/source/boi2006
+BalticOI 2006	D1	2	ojuz:BOI06_coins	https://oj.uz/problems/source/boi2006
+BalticOI 2006	D1	3	ojuz:BOI06_countries	https://oj.uz/problems/source/boi2006
+BalticOI 2006	D2	1	ojuz:BOI06_city	https://oj.uz/problems/source/boi2006
+BalticOI 2006	D2	2	ojuz:BOI06_rle	https://oj.uz/problems/source/boi2006
+BalticOI 2006	D2	3	ojuz:BOI06_jump	https://oj.uz/problems/source/boi2006
+BalticOI 2011	D1	1	ojuz:BOI11_grow	https://oj.uz/problems/source/boi2011
+BalticOI 2013	D1	1	ojuz:BOI13_ballmachine	https://oj.uz/problems/source/boi2013
+BalticOI 2013	D1	2	ojuz:BOI13_numbers	https://oj.uz/problems/source/boi2013
+BalticOI 2013	D1	3	ojuz:BOI13_pipes	https://oj.uz/problems/source/boi2013
+BalticOI 2013	D2	1	ojuz:BOI13_brunhilda	https://oj.uz/problems/source/boi2013
+BalticOI 2013	D2	2	ojuz:BOI13_tracks	https://oj.uz/problems/source/boi2013
+BalticOI 2013	D2	3	ojuz:BOI13_vim	https://oj.uz/problems/source/boi2013
+BalticOI 2014	D1	1	ojuz:BOI14_coprobber	https://oj.uz/problems/source/boi2014
+BalticOI 2014	D1	2	ojuz:BOI14_friends	https://oj.uz/problems/source/boi2014
+BalticOI 2014	D1	3	ojuz:BOI14_sequence	https://oj.uz/problems/source/boi2014
+BalticOI 2014	D2	1	ojuz:BOI14_demarcation	https://oj.uz/problems/source/boi2014
+BalticOI 2014	D2	2	ojuz:BOI14_portals	https://oj.uz/problems/source/boi2014
+BalticOI 2014	D2	3	ojuz:BOI14_postmen	https://oj.uz/problems/source/boi2014
+BalticOI 2015	D1	1	ojuz:BOI15_bow	https://oj.uz/problems/source/boi2015
+BalticOI 2015	D1	2	ojuz:BOI15_edi	https://oj.uz/problems/source/boi2015
+BalticOI 2015	D1	3	ojuz:BOI15_net	https://oj.uz/problems/source/boi2015
+BalticOI 2015	D2	1	ojuz:BOI15_fil	https://oj.uz/problems/source/boi2015
+BalticOI 2015	D2	2	ojuz:BOI15_hac	https://oj.uz/problems/source/boi2015
+BalticOI 2015	D2	3	ojuz:BOI15_tug	https://oj.uz/problems/source/boi2015
+BalticOI 2016	D1	1	ojuz:BOI16_bosses	https://oj.uz/problems/source/boi2016
+BalticOI 2016	D1	2	ojuz:BOI16_park	https://oj.uz/problems/source/boi2016
+BalticOI 2016	D1	3	ojuz:BOI16_spiral	https://oj.uz/problems/source/boi2016
+BalticOI 2016	D2	1	ojuz:BOI16_cities	https://oj.uz/problems/source/boi2016
+BalticOI 2016	D2	3	ojuz:BOI16_swap	https://oj.uz/problems/source/boi2016
+BalticOI 2017	D1	1	ojuz:BOI17_politicaldevelopment	https://oj.uz/problems/source/boi2017
+BalticOI 2017	D1	2	ojuz:BOI17_railway	https://oj.uz/problems/source/boi2017
+BalticOI 2017	D1	3	ojuz:BOI17_toll	https://oj.uz/problems/source/boi2017
+BalticOI 2017	D2	1	ojuz:BOI17_catinatree	https://oj.uz/problems/source/boi2017
+BalticOI 2017	D2	2	ojuz:BOI17_friends	https://oj.uz/problems/source/boi2017
+BalticOI 2017	D2	3	ojuz:BOI17_plusminus	https://oj.uz/problems/source/boi2017
+BalticOI 2018	D1	1	ojuz:BOI18_polygon	https://oj.uz/problems/source/boi2018
+BalticOI 2018	D1	2	ojuz:BOI18_dna	https://oj.uz/problems/source/boi2018
+BalticOI 2018	D1	3	ojuz:BOI18_worm	https://oj.uz/problems/source/boi2018
+BalticOI 2018	D2	1	ojuz:BOI18_alternating	https://oj.uz/problems/source/boi2018
+BalticOI 2018	D2	2	ojuz:BOI18_genetics	https://oj.uz/problems/source/boi2018
+BalticOI 2018	D2	3	ojuz:BOI18_paths	https://oj.uz/problems/source/boi2018
+BalticOI 2019	D1	2	ojuz:BOI19_nautilus	https://oj.uz/problems/source/boi2019
+BalticOI 2019	D1	3	ojuz:BOI19_valley	https://oj.uz/problems/source/boi2019
+BalticOI 2019	D2	1	ojuz:BOI19_kitchen	https://oj.uz/problems/source/boi2019
+BalticOI 2019	D2	2a	ojuz:BOI19_necklace1	https://oj.uz/problems/source/boi2019
+BalticOI 2019	D2	2b	ojuz:BOI19_necklace4	https://oj.uz/problems/source/boi2019
+BalticOI 2019	D2	3	ojuz:BOI19_olympiads	https://oj.uz/problems/source/boi2019
+BalticOI 2020	D1	1	ojuz:BOI20_colors	https://oj.uz/problems/source/boi2020
+BalticOI 2020	D1	2	ojuz:BOI20_mixture	https://oj.uz/problems/source/boi2020
+BalticOI 2020	D1	3	ojuz:BOI20_joker	https://oj.uz/problems/source/boi2020
+BalticOI 2020	D2	1	ojuz:BOI20_graph	https://oj.uz/problems/source/boi2020
+BalticOI 2020	D2	2	ojuz:BOI20_village	https://oj.uz/problems/source/boi2020
+BalticOI 2020	D2	3	ojuz:BOI20_viruses	https://oj.uz/problems/source/boi2020
+BalticOI 2021	D1	1	ojuz:BOI21_books	https://oj.uz/problems/source/boi2021
+BalticOI 2021	D1	2	ojuz:BOI21_servers	https://oj.uz/problems/source/boi2021
+BalticOI 2021	D1	3	ojuz:BOI21_watchmen	https://oj.uz/problems/source/boi2021
+BalticOI 2021	D2	1	ojuz:BOI21_prison	https://oj.uz/problems/source/boi2021
+BalticOI 2021	D2	2	ojuz:BOI21_swaps	https://oj.uz/problems/source/boi2021
+BalticOI 2021	D2	3	ojuz:BOI21_xanadu	https://oj.uz/problems/source/boi2021
+BalticOI 2022	D1	1	ojuz:BOI22_art	https://oj.uz/problems/source/boi2022
+BalticOI 2022	D1	2	ojuz:BOI22_events	https://oj.uz/problems/source/boi2022
+BalticOI 2022	D1	3	ojuz:BOI22_vault	https://oj.uz/problems/source/boi2022
+BalticOI 2022	D2	1	ojuz:BOI22_communication	https://oj.uz/problems/source/boi2022
+BalticOI 2022	D2	2	ojuz:BOI22_island	https://oj.uz/problems/source/boi2022
+BalticOI 2022	D2	3	ojuz:BOI22_passes	https://oj.uz/problems/source/boi2022
+BalticOI 2023	D1	A	ojuz:BOI23_astronomer	https://oj.uz/problems/source/boi2023
+BalticOI 2023	D1	B	ojuz:BOI23_staringcontest	https://oj.uz/problems/source/boi2023
+BalticOI 2023	D1	C	ojuz:BOI23_tycho	https://oj.uz/problems/source/boi2023
+BalticOI 2023	D2	D	ojuz:BOI23_minequake	https://oj.uz/problems/source/boi2023
+BalticOI 2023	D2	E	ojuz:BOI23_mineraldeposits	https://oj.uz/problems/source/boi2023
+BalticOI 2023	D2	F	ojuz:BOI23_sequence	https://oj.uz/problems/source/boi2023
+BalticOI 2024	D1	1	ojuz:BOI24_jobs	https://oj.uz/problems/source/boi2024
+BalticOI 2024	D1	2	ojuz:BOI24_portal	https://oj.uz/problems/source/boi2024
+BalticOI 2024	D1	3	ojuz:BOI24_trains	https://oj.uz/problems/source/boi2024
+BalticOI 2024	D2	1	ojuz:BOI24_fire	https://oj.uz/problems/source/boi2024
+BalticOI 2024	D2	2	ojuz:BOI24_tiles	https://oj.uz/problems/source/boi2024
+BalticOI 2024	D2	3	ojuz:BOI24_wall	https://oj.uz/problems/source/boi2024
+BalticOI 2025	D1	1	ojuz:BOI25_boi	https://oj.uz/problems/source/boi2025
+BalticOI 2025	D1	2	ojuz:BOI25_tou	https://oj.uz/problems/source/boi2025
+BalticOI 2025	D1	3	ojuz:BOI25_tow	https://oj.uz/problems/source/boi2025
+BalticOI 2025	D2	1	ojuz:BOI25_dev	https://oj.uz/problems/source/boi2025
+BalticOI 2025	D2	2	ojuz:BOI25_exp	https://oj.uz/problems/source/boi2025
+BalticOI 2025	D2	3	ojuz:BOI25_gcd	https://oj.uz/problems/source/boi2025
+BalticOI 2026	D1	1	ojuz:BOI26_blocks	https://oj.uz/problems/source/boi2026
+BalticOI 2026	D1	2	ojuz:BOI26_island	https://oj.uz/problems/source/boi2026
+BalticOI 2026	D1	3	ojuz:BOI26_journey	https://oj.uz/problems/source/boi2026
+BalticOI 2026	D2	1	ojuz:BOI26_distances	https://oj.uz/problems/source/boi2026
+BalticOI 2026	D2	2	ojuz:BOI26_hamilton	https://oj.uz/problems/source/boi2026
+BalticOI 2026	D2	3	ojuz:BOI26_sort	https://oj.uz/problems/source/boi2026
+CCO 2017	D1	3	ojuz:CCO17_art	https://oj.uz/problems/source/cco2017
+CCO 2017	D2	3	ojuz:CCO17_shifty	https://oj.uz/problems/source/cco2017
+CCO 2018	D1	3	ojuz:CCO18_fun	https://oj.uz/problems/source/cco2018
+CCO 2019	D1	1	ojuz:CCO19_day1problem1	https://oj.uz/problems/source/cco2019
+CCO 2019	D1	2	ojuz:CCO19_day1problem2	https://oj.uz/problems/source/cco2019
+CCO 2019	D1	3	ojuz:CCO19_day1problem3	https://oj.uz/problems/source/cco2019
+CCO 2019	D2	1	ojuz:CCO19_day2problem1	https://oj.uz/problems/source/cco2019
+CCO 2019	D2	2	ojuz:CCO19_day2problem2	https://oj.uz/problems/source/cco2019
+CCO 2019	D2	3	ojuz:CCO19_day2problem3	https://oj.uz/problems/source/cco2019
+CCO 2020	D1	1	ojuz:CCO20_day1problem1	https://oj.uz/problems/source/cco2020
+CCO 2020	D1	2	ojuz:CCO20_day1problem2	https://oj.uz/problems/source/cco2020
+CCO 2020	D1	3	ojuz:CCO20_day1problem3	https://oj.uz/problems/source/cco2020
+CCO 2020	D2	1	ojuz:CCO20_day2problem1	https://oj.uz/problems/source/cco2020
+CCO 2020	D2	2	ojuz:CCO20_day2problem2	https://oj.uz/problems/source/cco2020
+CCO 2020	D2	3	ojuz:CCO20_day2problem3	https://oj.uz/problems/source/cco2020
+CCO 2021	D1	1	ojuz:CCO21_day1problem1	https://oj.uz/problems/source/cco2021
+CCO 2021	D1	2	ojuz:CCO21_day1problem2	https://oj.uz/problems/source/cco2021
+CCO 2021	D1	3	ojuz:CCO21_day1problem3	https://oj.uz/problems/source/cco2021
+CCO 2021	D2	1	ojuz:CCO21_day2problem1	https://oj.uz/problems/source/cco2021
+CCO 2021	D2	2	ojuz:CCO21_day2problem2	https://oj.uz/problems/source/cco2021
+CCO 2021	D2	3	ojuz:CCO21_day2problem3	https://oj.uz/problems/source/cco2021
+CCO 2022	D1	1	ojuz:CCO22_day1problem1	https://oj.uz/problems/source/cco2022
+CCO 2022	D1	2	ojuz:CCO22_day1problem2	https://oj.uz/problems/source/cco2022
+CCO 2022	D1	3	ojuz:CCO22_day1problem3	https://oj.uz/problems/source/cco2022
+CCO 2022	D2	1	ojuz:CCO22_day2problem1	https://oj.uz/problems/source/cco2022
+CCO 2022	D2	2	ojuz:CCO22_day2problem2	https://oj.uz/problems/source/cco2022
+CCO 2022	D2	3	ojuz:CCO22_day2problem3	https://oj.uz/problems/source/cco2022
+CCO 2023	D1	1	ojuz:CCO23_day1problem1	https://oj.uz/problems/source/cco2023
+CCO 2023	D1	2	ojuz:CCO23_day1problem2	https://oj.uz/problems/source/cco2023
+CCO 2023	D1	3	ojuz:CCO23_day1problem3	https://oj.uz/problems/source/cco2023
+CCO 2023	D2	1	ojuz:CCO23_day2problem1	https://oj.uz/problems/source/cco2023
+CCO 2023	D2	2	ojuz:CCO23_day2problem2	https://oj.uz/problems/source/cco2023
+CCO 2023	D2	3	ojuz:CCO23_day2problem3	https://oj.uz/problems/source/cco2023
+CCO 2024	D1	1	ojuz:CCO24_day1problem1	https://oj.uz/problems/source/cco2024
+CCO 2024	D1	2	ojuz:CCO24_day1problem2	https://oj.uz/problems/source/cco2024
+CCO 2024	D1	3	ojuz:CCO24_day1problem3	https://oj.uz/problems/source/cco2024
+CCO 2024	D2	1	ojuz:CCO24_day2problem1	https://oj.uz/problems/source/cco2024
+CCO 2024	D2	2	ojuz:CCO24_day2problem2	https://oj.uz/problems/source/cco2024
+CCO 2024	D2	3	ojuz:CCO24_day2problem3	https://oj.uz/problems/source/cco2024
+CCO 2025	D1	1	ojuz:CCO25_day1problem1	https://oj.uz/problems/source/cco2025
+CCO 2025	D1	2	ojuz:CCO25_day1problem2	https://oj.uz/problems/source/cco2025
+CCO 2025	D1	3	ojuz:CCO25_day1problem3	https://oj.uz/problems/source/cco2025
+CCO 2025	D2	1	ojuz:CCO25_day2problem1	https://oj.uz/problems/source/cco2025
+CCO 2025	D2	2	ojuz:CCO25_day2problem2	https://oj.uz/problems/source/cco2025
+CCO 2025	D2	3	ojuz:CCO25_day2problem3	https://oj.uz/problems/source/cco2025
+CEOI 2006	D1	2	ojuz:CEOI06_queue	https://oj.uz/problems/source/ceoi2006
+CEOI 2006	D1	3	ojuz:CEOI06_walk	https://oj.uz/problems/source/ceoi2006
+CEOI 2006	D2	1	ojuz:CEOI06_connect	https://oj.uz/problems/source/ceoi2006
+CEOI 2006	D2	2	ojuz:CEOI06_link	https://oj.uz/problems/source/ceoi2006
+CEOI 2006	D2	3	ojuz:CEOI06_meandian	https://oj.uz/problems/source/ceoi2006
+CEOI 2008	D1	1	ojuz:CEOI08_dominance	https://oj.uz/problems/source/ceoi2008
+CEOI 2008	D1	3	ojuz:CEOI08_information	https://oj.uz/problems/source/ceoi2008
+CEOI 2008	D2	1	ojuz:CEOI08_snake	https://oj.uz/problems/source/ceoi2008
+CEOI 2008	D2	3	ojuz:CEOI08_fence	https://oj.uz/problems/source/ceoi2008
+CEOI 2009	D1	2	ojuz:CEOI09_harbingers	https://oj.uz/problems/source/ceoi2009
+CEOI 2009	D2	3	ojuz:CEOI09_tri	https://oj.uz/problems/source/ceoi2009
+CEOI 2010	D1	3	ojuz:CEOI10_bodyguards	https://oj.uz/problems/source/ceoi2010
+CEOI 2010	D2	1	ojuz:CEOI10_mp3player	https://oj.uz/problems/source/ceoi2010
+CEOI 2010	D2	2	ojuz:CEOI10_pin	https://oj.uz/problems/source/ceoi2010
+CEOI 2010	D2	3	ojuz:CEOI10_tower	https://oj.uz/problems/source/ceoi2010
+CEOI 2011	D1	1	ojuz:CEOI11_bal	https://oj.uz/problems/source/ceoi2011
+CEOI 2011	D1	2	ojuz:CEOI11_mat	https://oj.uz/problems/source/ceoi2011
+CEOI 2011	D1	3	ojuz:CEOI11_tre	https://oj.uz/problems/source/ceoi2011
+CEOI 2011	D2	1	ojuz:CEOI11_hot	https://oj.uz/problems/source/ceoi2011
+CEOI 2011	D2	2	ojuz:CEOI11_tea	https://oj.uz/problems/source/ceoi2011
+CEOI 2011	D2	3	ojuz:CEOI11_tra	https://oj.uz/problems/source/ceoi2011
+CEOI 2012	D1	1	ojuz:CEOI12_jobs	https://oj.uz/problems/source/ceoi2012
+CEOI 2012	D1	2	ojuz:CEOI12_circuit	https://oj.uz/problems/source/ceoi2012
+CEOI 2012	D1	3	ojuz:CEOI12_race	https://oj.uz/problems/source/ceoi2012
+CEOI 2012	D2	1	ojuz:CEOI12_highway	https://oj.uz/problems/source/ceoi2012
+CEOI 2013	D1	1	ojuz:CEOI13_treasure2	https://oj.uz/problems/source/ceoi2013
+CEOI 2013	D1	2	ojuz:CEOI13_tram	https://oj.uz/problems/source/ceoi2013
+CEOI 2013	D2	1	ojuz:CEOI13_board	https://oj.uz/problems/source/ceoi2013
+CEOI 2013	D2	2	ojuz:CEOI13_adriatic	https://oj.uz/problems/source/ceoi2013
+CEOI 2014	D1	1	ojuz:CEOI14_carnival	https://oj.uz/problems/source/ceoi2014
+CEOI 2014	D1	2	ojuz:CEOI14_fangorn	https://oj.uz/problems/source/ceoi2014
+CEOI 2014	D1	3	ojuz:CEOI14_question_grader	https://oj.uz/problems/source/ceoi2014
+CEOI 2014	D2	1	ojuz:CEOI14_007	https://oj.uz/problems/source/ceoi2014
+CEOI 2014	D2	2	ojuz:CEOI14_cake	https://oj.uz/problems/source/ceoi2014
+CEOI 2014	D2	3	ojuz:CEOI14_wall	https://oj.uz/problems/source/ceoi2014
+CEOI 2015	D1	1	ojuz:CEOI15_indcyc	https://oj.uz/problems/source/ceoi2015
+CEOI 2015	D1	2	ojuz:CEOI15_teams	https://oj.uz/problems/source/ceoi2015
+CEOI 2015	D1	3	ojuz:CEOI15_pipes	https://oj.uz/problems/source/ceoi2015
+CEOI 2015	D2	4	ojuz:CEOI15_bobek	https://oj.uz/problems/source/ceoi2015
+CEOI 2015	D2	5	ojuz:CEOI15_nuclearia	https://oj.uz/problems/source/ceoi2015
+CEOI 2016	D1	1	ojuz:CEOI16_icc	https://oj.uz/problems/source/ceoi2016
+CEOI 2016	D1	2	ojuz:CEOI16_kangaroo	https://oj.uz/problems/source/ceoi2016
+CEOI 2016	D2	1	ojuz:CEOI16_match	https://oj.uz/problems/source/ceoi2016
+CEOI 2016	D2	2	ojuz:CEOI16_popeala	https://oj.uz/problems/source/ceoi2016
+CEOI 2016	D2	3	ojuz:CEOI16_router	https://oj.uz/problems/source/ceoi2016
+CEOI 2017	D1	1	ojuz:CEOI17_oneway	https://oj.uz/problems/source/ceoi2017
+CEOI 2017	D1	2	ojuz:CEOI17_sure	https://oj.uz/problems/source/ceoi2017
+CEOI 2017	D1	3	ojuz:CEOI17_mousetrap	https://oj.uz/problems/source/ceoi2017
+CEOI 2017	D2	1	ojuz:CEOI17_building	https://oj.uz/problems/source/ceoi2017
+CEOI 2017	D2	2	ojuz:CEOI17_palindromic	https://oj.uz/problems/source/ceoi2017
+CEOI 2017	D2	3	ojuz:CEOI17_chase	https://oj.uz/problems/source/ceoi2017
+CEOI 2018	D1	1	ojuz:CEOI18_clo	https://oj.uz/problems/source/ceoi2018
+CEOI 2018	D1	2	ojuz:CEOI18_glo	https://oj.uz/problems/source/ceoi2018
+CEOI 2018	D1	3	ojuz:CEOI18_lot	https://oj.uz/problems/source/ceoi2018
+CEOI 2018	D2	1	ojuz:CEOI18_fib	https://oj.uz/problems/source/ceoi2018
+CEOI 2018	D2	2	ojuz:CEOI18_toy	https://oj.uz/problems/source/ceoi2018
+CEOI 2018	D2	3	ojuz:CEOI18_tri	https://oj.uz/problems/source/ceoi2018
+CEOI 2019	D1	1	ojuz:CEOI19_skyscrapers	https://oj.uz/problems/source/ceoi2019
+CEOI 2019	D1	2	ojuz:CEOI19_cubeword	https://oj.uz/problems/source/ceoi2019
+CEOI 2019	D1	3	ojuz:CEOI19_diameter	https://oj.uz/problems/source/ceoi2019
+CEOI 2019	D2	1	ojuz:CEOI19_amusementpark	https://oj.uz/problems/source/ceoi2019
+CEOI 2019	D2	2	ojuz:CEOI19_magictree	https://oj.uz/problems/source/ceoi2019
+CEOI 2019	D2	3	ojuz:CEOI19_scissors	https://oj.uz/problems/source/ceoi2019
+CEOI 2020	D1	1	ojuz:CEOI20_fancyfence	https://oj.uz/problems/source/ceoi2020
+CEOI 2020	D1	2	ojuz:CEOI20_roads	https://oj.uz/problems/source/ceoi2020
+CEOI 2020	D1	3	ojuz:CEOI20_startrek	https://oj.uz/problems/source/ceoi2020
+CEOI 2020	D2	1	ojuz:CEOI20_potion	https://oj.uz/problems/source/ceoi2020
+CEOI 2020	D2	2	ojuz:CEOI20_cleaning	https://oj.uz/problems/source/ceoi2020
+CEOI 2020	D2	3	ojuz:CEOI20_chessrush	https://oj.uz/problems/source/ceoi2020
+CEOI 2021	D1	1	ojuz:CEOI21_diversity	https://oj.uz/problems/source/ceoi2021
+CEOI 2021	D1	2	ojuz:CEOI21_ltriominoes	https://oj.uz/problems/source/ceoi2021
+CEOI 2021	D1	3	ojuz:CEOI21_newspapers	https://oj.uz/problems/source/ceoi2021
+CEOI 2021	D2	2	ojuz:CEOI21_tortoise	https://oj.uz/problems/source/ceoi2021
+CEOI 2021	D2	3	ojuz:CEOI21_wells	https://oj.uz/problems/source/ceoi2021
+CEOI 2022	D1	1	ojuz:CEOI22_abracadabra	https://oj.uz/problems/source/ceoi2022
+CEOI 2022	D1	2	ojuz:CEOI22_homework	https://oj.uz/problems/source/ceoi2022
+CEOI 2022	D1	3	ojuz:CEOI22_prize	https://oj.uz/problems/source/ceoi2022
+CEOI 2022	D2	4	ojuz:CEOI22_drawing	https://oj.uz/problems/source/ceoi2022
+CEOI 2022	D2	5	ojuz:CEOI22_measures	https://oj.uz/problems/source/ceoi2022
+CEOI 2022	D2	6	ojuz:CEOI22_parking	https://oj.uz/problems/source/ceoi2022
+CEOI 2023	D1	1	ojuz:CEOI23_light	https://oj.uz/problems/source/ceoi2023
+CEOI 2023	D1	2	ojuz:CEOI23_gradingserver	https://oj.uz/problems/source/ceoi2023
+CEOI 2023	D1	3	ojuz:CEOI23_balance	https://oj.uz/problems/source/ceoi2023
+CEOI 2023	D2	1	ojuz:CEOI23_trade	https://oj.uz/problems/source/ceoi2023
+CEOI 2023	D2	2	ojuz:CEOI23_incursion	https://oj.uz/problems/source/ceoi2023
+CEOI 2023	D2	3	ojuz:CEOI23_avoid	https://oj.uz/problems/source/ceoi2023
+CEOI 2024	D1	1	ojuz:CEOI24_battle	https://oj.uz/problems/source/ceoi2024
+CEOI 2024	D1	2	ojuz:CEOI24_covid	https://oj.uz/problems/source/ceoi2024
+CEOI 2024	D1	3	ojuz:CEOI24_editor	https://oj.uz/problems/source/ceoi2024
+CEOI 2024	D2	1	ojuz:CEOI24_toy	https://oj.uz/problems/source/ceoi2024
+CEOI 2024	D2	2	ojuz:CEOI24_stations	https://oj.uz/problems/source/ceoi2024
+CEOI 2024	D2	3	ojuz:CEOI24_sprinklers	https://oj.uz/problems/source/ceoi2024
+CEOI 2025	D1	1	ojuz:CEOI25_boardgames	https://oj.uz/problems/source/ceoi2025
+CEOI 2025	D1	2	ojuz:CEOI25_equalmex	https://oj.uz/problems/source/ceoi2025
+CEOI 2025	D1	3	ojuz:CEOI25_highest	https://oj.uz/problems/source/ceoi2025
+CEOI 2025	D2	4	ojuz:CEOI25_lawnmower	https://oj.uz/problems/source/ceoi2025
+CEOI 2025	D2	5	ojuz:CEOI25_splits	https://oj.uz/problems/source/ceoi2025
+CEOI 2025	D2	6	ojuz:CEOI25_theseus	https://oj.uz/problems/source/ceoi2025
+CEOI 2026	D1	1	ojuz:CEOI26_birdwatchers	https://oj.uz/problems/source/ceoi2026
+CEOI 2026	D1	2	ojuz:CEOI26_dfs	https://oj.uz/problems/source/ceoi2026
+CEOI 2026	D1	3	ojuz:CEOI26_hunt	https://oj.uz/problems/source/ceoi2026
+CEOI 2026	D2	4	ojuz:CEOI26_flowers	https://oj.uz/problems/source/ceoi2026
+CEOI 2026	D2	5	ojuz:CEOI26_towers	https://oj.uz/problems/source/ceoi2026
+CEOI 2026	D2	6	ojuz:CEOI26_vim	https://oj.uz/problems/source/ceoi2026
+COCI 2025/2026 #2	-	1	ojuz:COCI25_minesweeper	https://oj.uz/problems/source/coci20252026
+COCI 2025/2026 #2	-	2	ojuz:COCI25_dodatna	https://oj.uz/problems/source/coci20252026
+COCI 2025/2026 #2	-	3	ojuz:COCI25_natjecanje	https://oj.uz/problems/source/coci20252026
+COCI 2025/2026 #2	-	4	ojuz:COCI25_rastuci	https://oj.uz/problems/source/coci20252026
+COCI 2025/2026 #2	-	5	ojuz:COCI25_tornjevi	https://oj.uz/problems/source/coci20252026
+COCI 2025/2026 #3	-	1	ojuz:COCI25_kist	https://oj.uz/problems/source/coci20252026
+COCI 2025/2026 #3	-	2	ojuz:COCI25_festival	https://oj.uz/problems/source/coci20252026
+COCI 2025/2026 #3	-	3	ojuz:COCI25_domjenak	https://oj.uz/problems/source/coci20252026
+COCI 2025/2026 #3	-	4	ojuz:COCI25_drzava	https://oj.uz/problems/source/coci20252026
+COCI 2025/2026 #3	-	5	ojuz:COCI25_ravnalo	https://oj.uz/problems/source/coci20252026
+COCI 2025/2026 #4	-	1	ojuz:COCI26_zombie	https://oj.uz/problems/source/coci20252026
+COCI 2025/2026 #4	-	2	ojuz:COCI26_tomahawk	https://oj.uz/problems/source/coci20252026
+COCI 2025/2026 #4	-	3	ojuz:COCI26_magija	https://oj.uz/problems/source/coci20252026
+COCI 2025/2026 #4	-	4	ojuz:COCI26_sladoled	https://oj.uz/problems/source/coci20252026
+COCI 2025/2026 #4	-	5	ojuz:COCI26_tjelesni	https://oj.uz/problems/source/coci20252026
+COCI 2025/2026 #4	-	6	ojuz:COCI26_matcha	https://oj.uz/problems/source/coci20252026
+COI 2014 Final	-	1	ojuz:COI14_css	https://oj.uz/problems/source/coi2014
+COI 2014 Final	-	3	ojuz:COI14_mostovi	https://oj.uz/problems/source/coi2014
+COI 2014 Final	-	4	ojuz:COI14_nizovi	https://oj.uz/problems/source/coi2014
+COI 2014 Final Exam #1	-	1	ojuz:COI14_gta	https://oj.uz/problems/source/coi2014
+COI 2014 Final Exam #1	-	2	ojuz:COI14_kosta	https://oj.uz/problems/source/coi2014
+COI 2014 Final Exam #2	-	1	ojuz:COI14_grad	https://oj.uz/problems/source/coi2014
+COI 2014 Final Exam #2	-	2	ojuz:COI14_krave	https://oj.uz/problems/source/coi2014
+COI 2015 Final	-	1	ojuz:COI15_cvenk	https://oj.uz/problems/source/coi2015
+COI 2015 Final	-	2	ojuz:COI15_kovanice	https://oj.uz/problems/source/coi2015
+COI 2015 Final	-	3	ojuz:COI15_ogledala	https://oj.uz/problems/source/coi2015
+COI 2015 Final	-	4	ojuz:COI15_sir	https://oj.uz/problems/source/coi2015
+COI 2015 Final Exam #1	-	1	ojuz:COI15_ruka	https://oj.uz/problems/source/coi2015
+COI 2015 Final Exam #1	-	2	ojuz:COI15_zarulje	https://oj.uz/problems/source/coi2015
+COI 2015 Final Exam #2	-	2	ojuz:COI15_nafta	https://oj.uz/problems/source/coi2015
+COI 2022	-	1	ojuz:COI22_madionicar	https://oj.uz/problems/source/coi2022
+COI 2022	-	2	ojuz:COI22_mensza	https://oj.uz/problems/source/coi2022
+COI 2022	-	3	ojuz:COI22_povjerenstvo	https://oj.uz/problems/source/coi2022
+COI 2022	-	4	ojuz:COI22_vinjete	https://oj.uz/problems/source/coi2022
+COI 2023	-	1	ojuz:COI23_bliskost	https://oj.uz/problems/source/coi2023
+COI 2023	-	2	ojuz:COI23_nestabilnost	https://oj.uz/problems/source/coi2023
+COI 2023	-	3	ojuz:COI23_netrpeljivost	https://oj.uz/problems/source/coi2023
+COI 2023	-	4	ojuz:COI23_slicnost	https://oj.uz/problems/source/coi2023
+COI 2024	-	1	ojuz:COI24_cern	https://oj.uz/problems/source/coi2024
+COI 2024	-	2	ojuz:COI24_koreografija	https://oj.uz/problems/source/coi2024
+COI 2024	-	3	ojuz:COI24_ministarstvo	https://oj.uz/problems/source/coi2024
+COI 2024	-	4	ojuz:COI24_sirologija	https://oj.uz/problems/source/coi2024
+COI 2025	-	1	ojuz:COI25_automatizacija	https://oj.uz/problems/source/coi2025
+COI 2025	-	2	ojuz:COI25_bolivija	https://oj.uz/problems/source/coi2025
+COI 2025	-	3	ojuz:COI25_korupcija	https://oj.uz/problems/source/coi2025
+COI 2025	-	4	ojuz:COI25_lirili	https://oj.uz/problems/source/coi2025
+EGOI 2022	D1	1	ojuz:EGOI22_subsetmex	https://oj.uz/problems/source/egoi2022
+EGOI 2022	D1	2	ojuz:EGOI22_legowall	https://oj.uz/problems/source/egoi2022
+EGOI 2022	D1	3	ojuz:EGOI22_socialengineering	https://oj.uz/problems/source/egoi2022
+EGOI 2022	D1	4	ojuz:EGOI22_tourists	https://oj.uz/problems/source/egoi2022
+EGOI 2022	D2	1	ojuz:EGOI22_datacenters	https://oj.uz/problems/source/egoi2022
+EGOI 2022	D2	2	ojuz:EGOI22_superpiece	https://oj.uz/problems/source/egoi2022
+EGOI 2022	D2	3	ojuz:EGOI22_toydesign	https://oj.uz/problems/source/egoi2022
+EGOI 2022	D2	4	ojuz:EGOI22_cheat	https://oj.uz/problems/source/egoi2022
+EGOI 2023	D1	1	ojuz:EGOI23_inflation	https://oj.uz/problems/source/egoi2023
+EGOI 2023	D1	2	ojuz:EGOI23_ppp	https://oj.uz/problems/source/egoi2023
+EGOI 2023	D1	3	ojuz:EGOI23_findthebox	https://oj.uz/problems/source/egoi2023
+EGOI 2023	D1	4	ojuz:EGOI23_bikesvscars	https://oj.uz/problems/source/egoi2023
+EGOI 2023	D2	1	ojuz:EGOI23_carnival	https://oj.uz/problems/source/egoi2023
+EGOI 2023	D2	2	ojuz:EGOI23_candy	https://oj.uz/problems/source/egoi2023
+EGOI 2023	D2	3	ojuz:EGOI23_sopsug	https://oj.uz/problems/source/egoi2023
+EGOI 2023	D2	4	ojuz:EGOI23_guessinggame	https://oj.uz/problems/source/egoi2023
+EGOI 2024	D1	1	ojuz:EGOI24_infiniterace2	https://oj.uz/problems/source/egoi2024
+EGOI 2024	D1	2	ojuz:EGOI24_bouquet	https://oj.uz/problems/source/egoi2024
+EGOI 2024	D1	3	ojuz:EGOI24_teamcoding	https://oj.uz/problems/source/egoi2024
+EGOI 2024	D2	1	ojuz:EGOI24_circlepassing	https://oj.uz/problems/source/egoi2024
+EGOI 2024	D2	2	ojuz:EGOI24_bikeparking	https://oj.uz/problems/source/egoi2024
+EGOI 2024	D2	3	ojuz:EGOI24_lightbulbs	https://oj.uz/problems/source/egoi2024
+EGOI 2024	D2	4	ojuz:EGOI24_makethemmeet	https://oj.uz/problems/source/egoi2024
+EGOI 2025	D1	1	ojuz:EGOI25_giftboxes	https://oj.uz/problems/source/egoi2025
+EGOI 2025	D1	2	ojuz:EGOI25_darkride	https://oj.uz/problems/source/egoi2025
+EGOI 2025	D1	3	ojuz:EGOI25_monstergo	https://oj.uz/problems/source/egoi2025
+EGOI 2025	D1	4	ojuz:EGOI25_windturbines	https://oj.uz/problems/source/egoi2025
+EGOI 2025	D2	1	ojuz:EGOI25_stringproblem	https://oj.uz/problems/source/egoi2025
+EGOI 2025	D2	2	ojuz:EGOI25_currents	https://oj.uz/problems/source/egoi2025
+EGOI 2025	D2	3	ojuz:EGOI25_imo	https://oj.uz/problems/source/egoi2025
+EGOI 2025	D2	4	ojuz:EGOI25_laserstrike	https://oj.uz/problems/source/egoi2025
+EGOI 2026	D1	1	ojuz:EGOI26_ferriswheel	https://oj.uz/problems/source/egoi2026
+EGOI 2026	D1	2	ojuz:EGOI26_ovenmasters	https://oj.uz/problems/source/egoi2026
+EGOI 2026	D1	3	ojuz:EGOI26_biscuits	https://oj.uz/problems/source/egoi2026
+EGOI 2026	D2	1	ojuz:EGOI26_wateringplants	https://oj.uz/problems/source/egoi2026
+EGOI 2026	D2	2	ojuz:EGOI26_cakes	https://oj.uz/problems/source/egoi2026
+EGOI 2026	D2	3	ojuz:EGOI26_foxfamilies	https://oj.uz/problems/source/egoi2026
+EGOI 2026	D2	4	ojuz:EGOI26_seatingplan	https://oj.uz/problems/source/egoi2026
+eJOI 2019	D1	1	ojuz:eJOI19_xoranges	https://oj.uz/problems/source/ejoi2019
+eJOI 2019	D1	2	ojuz:eJOI19_rack	https://oj.uz/problems/source/ejoi2019
+eJOI 2019	D1	3	ojuz:eJOI19_covering	https://oj.uz/problems/source/ejoi2019
+eJOI 2019	D2	2	ojuz:eJOI19_adventure	https://oj.uz/problems/source/ejoi2019
+eJOI 2019	D2	3	ojuz:eJOI19_colouring	https://oj.uz/problems/source/ejoi2019
+eJOI 2020	D1	1	ojuz:eJOI20_fountain	https://oj.uz/problems/source/ejoi2020
+eJOI 2020	D1	3	ojuz:eJOI20_exam	https://oj.uz/problems/source/ejoi2020
+eJOI 2020	D2	1	ojuz:eJOI20_xorsort	https://oj.uz/problems/source/ejoi2020
+eJOI 2020	D2	3	ojuz:eJOI20_game	https://oj.uz/problems/source/ejoi2020
+eJOI 2021	D1	1	ojuz:eJOI21_addk	https://oj.uz/problems/source/ejoi2021
+eJOI 2021	D1	2	ojuz:eJOI21_kpart	https://oj.uz/problems/source/ejoi2021
+eJOI 2024	D1	1	ojuz:eJOI24_manypairs	https://oj.uz/problems/source/ejoi2024
+eJOI 2024	D1	2	ojuz:eJOI24_cheese	https://oj.uz/problems/source/ejoi2024
+eJOI 2024	D1	3	ojuz:eJOI24_orhei	https://oj.uz/problems/source/ejoi2024
+eJOI 2024	D2	1	ojuz:eJOI24_cfduels	https://oj.uz/problems/source/ejoi2024
+eJOI 2024	D2	2	ojuz:eJOI24_hora	https://oj.uz/problems/source/ejoi2024
+eJOI 2024	D2	3	ojuz:eJOI24_sweets	https://oj.uz/problems/source/ejoi2024
+info(1)cup 2017 International Round	-	1	ojuz:info1cup17_eastereggs	https://oj.uz/problems/source/info1cup2017
+info(1)cup 2017 International Round	-	2	ojuz:info1cup17_xorsum	https://oj.uz/problems/source/info1cup2017
+info(1)cup 2017 International Round	-	3	ojuz:info1cup17_binary	https://oj.uz/problems/source/info1cup2017
+info(1)cup 2017 International Round	-	4	ojuz:info1cup17_permutation	https://oj.uz/problems/source/info1cup2017
+info(1)cup 2018 International Round	-	1	ojuz:info1cup18_maxcomp	https://oj.uz/problems/source/info1cup2018
+info(1)cup 2018 International Round	-	2	ojuz:info1cup18_del13	https://oj.uz/problems/source/info1cup2018
+info(1)cup 2018 International Round	-	3	ojuz:info1cup18_hidden	https://oj.uz/problems/source/info1cup2018
+info(1)cup 2018 International Round	-	4	ojuz:info1cup18_balancedtree	https://oj.uz/problems/source/info1cup2018
+info(1)cup 2018 National Round	-	1	ojuz:info1cup18_palindromes	https://oj.uz/problems/source/info1cup2018
+info(1)cup 2018 National Round	-	2	ojuz:info1cup18_norela	https://oj.uz/problems/source/info1cup2018
+info(1)cup 2018 National Round	-	3	ojuz:info1cup18_shell	https://oj.uz/problems/source/info1cup2018
+info(1)cup 2018 National Round	-	4	ojuz:info1cup18_thegrade	https://oj.uz/problems/source/info1cup2018
+info(1)cup 2018 National Round	-	5	ojuz:info1cup18_cambridge	https://oj.uz/problems/source/info1cup2018
+info(1)cup 2019 International Round	-	1	ojuz:info1cup19_consul	https://oj.uz/problems/source/info1cup2019
+info(1)cup 2019 International Round	-	2	ojuz:info1cup19_costinland	https://oj.uz/problems/source/info1cup2019
+info(1)cup 2019 International Round	-	3	ojuz:info1cup19_cat	https://oj.uz/problems/source/info1cup2019
+info(1)cup 2019 International Round	-	4	ojuz:info1cup19_mouse	https://oj.uz/problems/source/info1cup2019
+info(1)cup 2019 National Round	-	1	ojuz:info1cup19_split	https://oj.uz/problems/source/info1cup2019
+info(1)cup 2019 National Round	-	2	ojuz:info1cup19_treasure	https://oj.uz/problems/source/info1cup2019
+info(1)cup 2019 National Round	-	3	ojuz:info1cup19_mean	https://oj.uz/problems/source/info1cup2019
+info(1)cup 2019 National Round	-	4	ojuz:info1cup19_simple	https://oj.uz/problems/source/info1cup2019
+info(1)cup 2019 National Round	-	5	ojuz:info1cup19_subway	https://oj.uz/problems/source/info1cup2019
+info(1)cup 2020	-	1	ojuz:info1cup20_tabletennis	https://oj.uz/problems/source/info1cup2020
+info(1)cup 2020	-	2	ojuz:info1cup20_trampoline	https://oj.uz/problems/source/info1cup2020
+info(1)cup 2020	-	3	ojuz:info1cup20_football	https://oj.uz/problems/source/info1cup2020
+info(1)cup 2020	-	4	ojuz:info1cup20_cheerleaders	https://oj.uz/problems/source/info1cup2020
+IZhO 2011	D1	A	ojuz:IZhO11_triangle	https://oj.uz/problems/source/izho2011
+IZhO 2011	D1	B	ojuz:IZhO11_hyper	https://oj.uz/problems/source/izho2011
+IZhO 2011	D1	C	ojuz:IZhO11_turtle	https://oj.uz/problems/source/izho2011
+IZhO 2011	D1	D	ojuz:IZhO11_stones	https://oj.uz/problems/source/izho2011
+IZhO 2011	D2	E	ojuz:IZhO11_oddeven	https://oj.uz/problems/source/izho2011
+IZhO 2011	D2	F	ojuz:IZhO11_skyline	https://oj.uz/problems/source/izho2011
+IZhO 2011	D2	G	ojuz:IZhO11_collider	https://oj.uz/problems/source/izho2011
+IZhO 2011	D2	H	ojuz:IZhO11_kthpath	https://oj.uz/problems/source/izho2011
+IZhO 2012	D1	A	ojuz:IZhO12_train	https://oj.uz/problems/source/izho2012
+IZhO 2012	D1	B	ojuz:IZhO12_beauty	https://oj.uz/problems/source/izho2012
+IZhO 2012	D1	C	ojuz:IZhO12_xor	https://oj.uz/problems/source/izho2012
+IZhO 2012	D1	D	ojuz:IZhO12_biochips	https://oj.uz/problems/source/izho2012
+IZhO 2012	D2	E	ojuz:IZhO12_ants	https://oj.uz/problems/source/izho2012
+IZhO 2012	D2	F	ojuz:IZhO12_apple	https://oj.uz/problems/source/izho2012
+IZhO 2012	D2	G	ojuz:IZhO12_route	https://oj.uz/problems/source/izho2012
+IZhO 2013	D1	A	ojuz:IZhO13_expgorl	https://oj.uz/problems/source/izho2013
+IZhO 2013	D1	B	ojuz:IZhO13_riddicks	https://oj.uz/problems/source/izho2013
+IZhO 2013	D1	C	ojuz:IZhO13_school	https://oj.uz/problems/source/izho2013
+IZhO 2013	D1	D	ojuz:IZhO13_specialg	https://oj.uz/problems/source/izho2013
+IZhO 2013	D2	E	ojuz:IZhO13_crazy	https://oj.uz/problems/source/izho2013
+IZhO 2013	D2	F	ojuz:IZhO13_burrow	https://oj.uz/problems/source/izho2013
+IZhO 2013	D2	G	ojuz:IZhO13_rowords	https://oj.uz/problems/source/izho2013
+IZhO 2013	D2	H	ojuz:IZhO13_trading	https://oj.uz/problems/source/izho2013
+IZhO 2014	D1	A	ojuz:IZhO14_divide	https://oj.uz/problems/source/izho2014
+IZhO 2014	D1	B	ojuz:IZhO14_bank	https://oj.uz/problems/source/izho2014
+IZhO 2014	D1	C	ojuz:IZhO14_shymbulak	https://oj.uz/problems/source/izho2014
+IZhO 2014	D2	D	ojuz:IZhO14_ufo	https://oj.uz/problems/source/izho2014
+IZhO 2014	D2	E	ojuz:IZhO14_blocks	https://oj.uz/problems/source/izho2014
+IZhO 2014	D2	F	ojuz:IZhO14_marriage	https://oj.uz/problems/source/izho2014
+IZhO 2017	D1	1	ojuz:IZhO17_bootfall	https://oj.uz/problems/source/izho2017
+IZhO 2017	D1	2	ojuz:IZhO17_money	https://oj.uz/problems/source/izho2017
+IZhO 2017	D1	3	ojuz:IZhO17_subsequence	https://oj.uz/problems/source/izho2017
+IZhO 2017	D2	1	ojuz:IZhO17_game	https://oj.uz/problems/source/izho2017
+IZhO 2017	D2	2	ojuz:IZhO17_bomb	https://oj.uz/problems/source/izho2017
+IZhO 2017	D2	3	ojuz:IZhO17_road	https://oj.uz/problems/source/izho2017
+IZhO 2018	D1	1	ojuz:IZhO18_chessboard	https://oj.uz/problems/source/izho2018
+IZhO 2018	D1	2	ojuz:IZhO18_plan	https://oj.uz/problems/source/izho2018
+IZhO 2018	D1	3	ojuz:IZhO18_nicegift	https://oj.uz/problems/source/izho2018
+IZhO 2018	D2	1	ojuz:IZhO18_segments	https://oj.uz/problems/source/izho2018
+IZhO 2018	D2	2	ojuz:IZhO18_sequence	https://oj.uz/problems/source/izho2018
+IZhO 2018	D2	3	ojuz:IZhO18_treearray	https://oj.uz/problems/source/izho2018
+IZhO 2019	D1	1	ojuz:IZhO19_stones	https://oj.uz/problems/source/izho2019
+IZhO 2019	D1	2	ojuz:IZhO19_sortbooks	https://oj.uz/problems/source/izho2019
+IZhO 2019	D1	3	ojuz:IZhO19_xorsum	https://oj.uz/problems/source/izho2019
+IZhO 2019	D2	1	ojuz:IZhO19_xoractive	https://oj.uz/problems/source/izho2019
+IZhO 2019	D2	2	ojuz:IZhO19_segments	https://oj.uz/problems/source/izho2019
+IZhO 2019	D2	3	ojuz:IZhO19_lyuboyn	https://oj.uz/problems/source/izho2019
+JOI 2014 Final	-	1	ojuz:JOI14_ho_t1	https://oj.uz/problems/source/joifinal20132014
+JOI 2014 Final	-	2	ojuz:JOI14_ho_t2	https://oj.uz/problems/source/joifinal20132014
+JOI 2014 Final	-	3	ojuz:JOI14_ho_t3	https://oj.uz/problems/source/joifinal20132014
+JOI 2014 Final	-	4	ojuz:JOI14_ho_t4	https://oj.uz/problems/source/joifinal20132014
+JOI 2014 Final	-	5	ojuz:JOI14_ho_t5	https://oj.uz/problems/source/joifinal20132014
+JOI 2014 Open	D1	1	ojuz:JOI14_factories	https://oj.uz/problems/source/joioc2014
+JOI 2014 Open	D1	2	ojuz:JOI14_fortune_telling2	https://oj.uz/problems/source/joioc2014
+JOI 2014 Open	D1	3	ojuz:JOI14_space_pirate	https://oj.uz/problems/source/joioc2014
+JOI 2014 Open	D2	1	ojuz:JOI14_migration	https://oj.uz/problems/source/joioc2014
+JOI 2014 Open	D2	2	ojuz:JOI14_pinball	https://oj.uz/problems/source/joioc2014
+JOI 2014 Open	D2	3	ojuz:JOI14_secret	https://oj.uz/problems/source/joioc2014
+JOI 2015 Open	-	2	ojuz:JOI15_election_campaign	https://oj.uz/problems/source/joioc2015
+JOI 2015 Open	-	3	ojuz:JOI15_sterilizing	https://oj.uz/problems/source/joioc2015
+JOI 2016 Final	-	1	ojuz:JOI16_ho_t1	https://oj.uz/problems/source/joifinal20152016
+JOI 2016 Final	-	2	ojuz:JOI16_ho_t2	https://oj.uz/problems/source/joifinal20152016
+JOI 2016 Final	-	3	ojuz:JOI16_ho_t3	https://oj.uz/problems/source/joifinal20152016
+JOI 2016 Final	-	4	ojuz:JOI16_ho_t4	https://oj.uz/problems/source/joifinal20152016
+JOI 2016 Final	-	5	ojuz:JOI16_ho_t5	https://oj.uz/problems/source/joifinal20152016
+JOI 2016 Open	-	1	ojuz:JOI16_joiris	https://oj.uz/problems/source/joioc2016
+JOI 2017 Final	-	3	ojuz:JOI17_joioi	https://oj.uz/problems/source/joifinal20162017
+JOI 2017 Final	-	4	ojuz:JOI17_soccer	https://oj.uz/problems/source/joifinal20162017
+JOI 2017 Final	-	5	ojuz:JOI17_rope	https://oj.uz/problems/source/joifinal20162017
+JOI 2017 Open	-	1	ojuz:JOI17_amusement_park	https://oj.uz/problems/source/joioc2017
+JOI 2017 Open	-	2	ojuz:JOI17_bulldozer	https://oj.uz/problems/source/joioc2017
+JOI 2017 Open	-	3	ojuz:JOI17_golf	https://oj.uz/problems/source/joioc2017
+JOI 2018 Final	-	1	ojuz:JOI18_stove	https://oj.uz/problems/source/joifinal20172018
+JOI 2018 Final	-	2	ojuz:JOI18_art	https://oj.uz/problems/source/joifinal20172018
+JOI 2018 Final	-	3	ojuz:JOI18_dango_maker	https://oj.uz/problems/source/joifinal20172018
+JOI 2018 Open	-	2	ojuz:JOI18_catdog	https://oj.uz/problems/source/joioc2018
+JOI 2018 Open	-	3	ojuz:JOI18_collapse	https://oj.uz/problems/source/joioc2018
+JOI 2018 Open	-	4	ojuz:JOI18_xylophone	https://oj.uz/problems/source/joioc2018
+JOI 2019 Final	-	1	ojuz:JOI19_ho_t1	https://oj.uz/problems/source/joifinal20182019
+JOI 2019 Final	-	2	ojuz:JOI19_ho_t2	https://oj.uz/problems/source/joifinal20182019
+JOI 2019 Final	-	3	ojuz:JOI19_ho_t3	https://oj.uz/problems/source/joifinal20182019
+JOI 2019 Final	-	4	ojuz:JOI19_ho_t4	https://oj.uz/problems/source/joifinal20182019
+JOI 2019 Final	-	5	ojuz:JOI19_ho_t5	https://oj.uz/problems/source/joifinal20182019
+JOI 2020 Final	-	1	ojuz:JOI20_ho_t1	https://oj.uz/problems/source/joifinal20192020
+JOI 2020 Final	-	2	ojuz:JOI20_ho_t2	https://oj.uz/problems/source/joifinal20192020
+JOI 2020 Final	-	4	ojuz:JOI20_ho_t4	https://oj.uz/problems/source/joifinal20192020
+JOI 2020 Final	-	5	ojuz:JOI20_ho_t5	https://oj.uz/problems/source/joifinal20192020
+JOI 2021 Final	-	1	ojuz:JOI21_ho_t1	https://oj.uz/problems/source/joifinal20202021
+JOI 2021 Final	-	2	ojuz:JOI21_ho_t2	https://oj.uz/problems/source/joifinal20202021
+JOI 2021 Final	-	3	ojuz:JOI21_ho_t3	https://oj.uz/problems/source/joifinal20202021
+JOI 2021 Final	-	4	ojuz:JOI21_ho_t4	https://oj.uz/problems/source/joifinal20202021
+JOI 2021 Final	-	5	ojuz:JOI21_ho_t5	https://oj.uz/problems/source/joifinal20202021
+JOI 2021 Open	-	3	ojuz:JOI21_monster	https://oj.uz/problems/source/joioc2021
+JOI 2022 Final	-	3	ojuz:JOI22_ho_t3	https://oj.uz/problems/source/joifinal20212022
+JOI 2022 Final	-	4	ojuz:JOI22_ho_t4	https://oj.uz/problems/source/joifinal20212022
+JOI 2022 Final	-	5	ojuz:JOI22_ho_t5	https://oj.uz/problems/source/joifinal20212022
+JOI 2023 Final	-	1	ojuz:JOI23_ho_t1	https://oj.uz/problems/source/joifinal20222023
+JOI 2023 Final	-	2	ojuz:JOI23_ho_t2	https://oj.uz/problems/source/joifinal20222023
+JOI 2023 Final	-	3	ojuz:JOI23_ho_t3	https://oj.uz/problems/source/joifinal20222023
+JOI 2023 Final	-	4	ojuz:JOI23_ho_t4	https://oj.uz/problems/source/joifinal20222023
+JOI 2023 Final	-	5	ojuz:JOI23_ho_t5	https://oj.uz/problems/source/joifinal20222023
+JOI 2024 Final	-	1	ojuz:JOI24_ho_t1	https://oj.uz/problems/source/joifinal20232024
+JOI 2024 Final	-	2	ojuz:JOI24_ho_t2	https://oj.uz/problems/source/joifinal20232024
+JOI 2024 Final	-	3	ojuz:JOI24_ho_t3	https://oj.uz/problems/source/joifinal20232024
+JOI 2024 Final	-	4	ojuz:JOI24_ho_t4	https://oj.uz/problems/source/joifinal20232024
+JOI 2024 Final	-	5	ojuz:JOI24_ho_t5	https://oj.uz/problems/source/joifinal20232024
+JOI 2024 Open	-	1	ojuz:JOI24_examination2	https://oj.uz/problems/source/joioc2024
+JOI 2024 Open	-	2	ojuz:JOI24_heat	https://oj.uz/problems/source/joioc2024
+JOI 2024 Open	-	3	ojuz:JOI24_library3	https://oj.uz/problems/source/joioc2024
+JOI 2025 Final	-	1	ojuz:JOI25_ho_t1	https://oj.uz/problems/source/joifinal20242025
+JOI 2025 Final	-	2	ojuz:JOI25_ho_t2	https://oj.uz/problems/source/joifinal20242025
+JOI 2025 Final	-	3	ojuz:JOI25_ho_t3	https://oj.uz/problems/source/joifinal20242025
+JOI 2025 Final	-	4	ojuz:JOI25_ho_t4	https://oj.uz/problems/source/joifinal20242025
+JOI 2025 Final	-	5	ojuz:JOI25_ho_t5	https://oj.uz/problems/source/joifinal20242025
+JOI 2025 Open	-	1	ojuz:JOI25_bubble	https://oj.uz/problems/source/joioc2025
+JOI 2025 Open	-	2	ojuz:JOI25_lottery	https://oj.uz/problems/source/joioc2025
+JOI 2025 Open	-	3	ojuz:JOI25_telepathy	https://oj.uz/problems/source/joioc2025
+JOISC 2012	D2	2	ojuz:JOI12_constellation	https://oj.uz/problems/source/joisc2012
+JOISC 2012	D2	3	ojuz:JOI12_rotate	https://oj.uz/problems/source/joisc2012
+JOISC 2013	D1	2	ojuz:JOI13_collecting	https://oj.uz/problems/source/joisc2013
+JOISC 2013	D2	1	ojuz:JOI13_construction	https://oj.uz/problems/source/joisc2013
+JOISC 2013	D2	2	ojuz:JOI13_mascots	https://oj.uz/problems/source/joisc2013
+JOISC 2013	D2	3	ojuz:JOI13_spy	https://oj.uz/problems/source/joisc2013
+JOISC 2013	D3	1	ojuz:JOI13_cake	https://oj.uz/problems/source/joisc2013
+JOISC 2013	D3	2	ojuz:JOI13_koala	https://oj.uz/problems/source/joisc2013
+JOISC 2013	D3	3	ojuz:JOI13_mountain	https://oj.uz/problems/source/joisc2013
+JOISC 2014	D1	1	ojuz:JOI14_bus	https://oj.uz/problems/source/joisc2014
+JOISC 2014	D1	2	ojuz:JOI14_growing	https://oj.uz/problems/source/joisc2014
+JOISC 2014	D1	3	ojuz:JOI14_historical	https://oj.uz/problems/source/joisc2014
+JOISC 2014	D1	4	ojuz:JOI14_ramen	https://oj.uz/problems/source/joisc2014
+JOISC 2014	D2	1	ojuz:JOI14_bottle	https://oj.uz/problems/source/joisc2014
+JOISC 2014	D2	2	ojuz:JOI14_friends	https://oj.uz/problems/source/joisc2014
+JOISC 2014	D2	3	ojuz:JOI14_stamps	https://oj.uz/problems/source/joisc2014
+JOISC 2014	D3	1	ojuz:JOI14_joioji	https://oj.uz/problems/source/joisc2014
+JOISC 2014	D3	2	ojuz:JOI14_scarecrows	https://oj.uz/problems/source/joisc2014
+JOISC 2014	D3	3	ojuz:JOI14_voltage	https://oj.uz/problems/source/joisc2014
+JOISC 2014	D4	1	ojuz:JOI14_constellation2	https://oj.uz/problems/source/joisc2014
+JOISC 2014	D4	2	ojuz:JOI14_kanji	https://oj.uz/problems/source/joisc2014
+JOISC 2014	D4	3	ojuz:JOI14_straps	https://oj.uz/problems/source/joisc2014
+JOISC 2015	D1	1	ojuz:JOI15_copypaste2	https://oj.uz/problems/source/joisc2015
+JOISC 2015	D2	1	ojuz:JOI15_building3	https://oj.uz/problems/source/joisc2015
+JOISC 2015	D2	2	ojuz:JOI15_keys	https://oj.uz/problems/source/joisc2015
+JOISC 2015	D2	3	ojuz:JOI15_road_development	https://oj.uz/problems/source/joisc2015
+JOISC 2015	D3	1	ojuz:JOI15_aaqqz	https://oj.uz/problems/source/joisc2015
+JOISC 2015	D3	2	ojuz:JOI15_cardgame2	https://oj.uz/problems/source/joisc2015
+JOISC 2015	D4	2	ojuz:JOI15_memory	https://oj.uz/problems/source/joisc2015
+JOISC 2015	D4	3	ojuz:JOI15_walls	https://oj.uz/problems/source/joisc2015
+JOISC 2016	D1	1	ojuz:JOI16_matryoshka	https://oj.uz/problems/source/joisc2016
+JOISC 2016	D1	-	ojuz:JOI16_memory2	https://oj.uz/problems/source/joisc2016
+JOISC 2016	D1	-	ojuz:JOI16_solitaire	https://oj.uz/problems/source/joisc2016
+JOISC 2016	D2	1	ojuz:JOI16_employment	https://oj.uz/problems/source/joisc2016
+JOISC 2016	D2	2	ojuz:JOI16_sandwich	https://oj.uz/problems/source/joisc2016
+JOISC 2016	D2	3	ojuz:JOI16_toilets	https://oj.uz/problems/source/joisc2016
+JOISC 2016	D3	1	ojuz:JOI16_dungeon2	https://oj.uz/problems/source/joisc2016
+JOISC 2016	D3	-	ojuz:JOI16_sushi	https://oj.uz/problems/source/joisc2016
+JOISC 2016	D3	-	ojuz:JOI16_telegraph	https://oj.uz/problems/source/joisc2016
+JOISC 2016	D4	1	ojuz:JOI16_skating	https://oj.uz/problems/source/joisc2016
+JOISC 2016	D4	2	ojuz:JOI16_snowy	https://oj.uz/problems/source/joisc2016
+JOISC 2016	D4	3	ojuz:JOI16_worst_reporter2	https://oj.uz/problems/source/joisc2016
+JOISC 2017	D1	1	ojuz:JOI17_cultivation	https://oj.uz/problems/source/joisc2017
+JOISC 2017	D1	2	ojuz:JOI17_port_facility	https://oj.uz/problems/source/joisc2017
+JOISC 2017	D1	3	ojuz:JOI17_sparklers	https://oj.uz/problems/source/joisc2017
+JOISC 2017	D2	1	ojuz:JOI17_arranging_tickets	https://oj.uz/problems/source/joisc2017
+JOISC 2017	D2	2	ojuz:JOI17_broken_device	https://oj.uz/problems/source/joisc2017
+JOISC 2017	D2	3	ojuz:JOI17_railway_trip	https://oj.uz/problems/source/joisc2017
+JOISC 2017	D3	1	ojuz:JOI17_coach	https://oj.uz/problems/source/joisc2017
+JOISC 2017	D3	2	ojuz:JOI17_long_mansion	https://oj.uz/problems/source/joisc2017
+JOISC 2017	D3	3	ojuz:JOI17_park	https://oj.uz/problems/source/joisc2017
+JOISC 2017	D4	1	ojuz:JOI17_abduction2	https://oj.uz/problems/source/joisc2017
+JOISC 2017	D4	2	ojuz:JOI17_city	https://oj.uz/problems/source/joisc2017
+JOISC 2017	D4	3	ojuz:JOI17_dragon2	https://oj.uz/problems/source/joisc2017
+JOISC 2018	D1	1	ojuz:JOI18_construction	https://oj.uz/problems/source/joisc2018
+JOISC 2018	D1	2	ojuz:JOI18_fences	https://oj.uz/problems/source/joisc2018
+JOISC 2018	D1	3	ojuz:JOI18_tents	https://oj.uz/problems/source/joisc2018
+JOISC 2018	D2	1	ojuz:JOI18_asceticism	https://oj.uz/problems/source/joisc2018
+JOISC 2018	D2	2	ojuz:JOI18_road	https://oj.uz/problems/source/joisc2018
+JOISC 2018	D2	3	ojuz:JOI18_worst_reporter3	https://oj.uz/problems/source/joisc2018
+JOISC 2018	D3	1	ojuz:JOI18_airline	https://oj.uz/problems/source/joisc2018
+JOISC 2018	D3	2	ojuz:JOI18_bitaro	https://oj.uz/problems/source/joisc2018
+JOISC 2018	D3	3	ojuz:JOI18_security_gate	https://oj.uz/problems/source/joisc2018
+JOISC 2018	D4	1	ojuz:JOI18_candies	https://oj.uz/problems/source/joisc2018
+JOISC 2018	D4	2	ojuz:JOI18_library	https://oj.uz/problems/source/joisc2018
+JOISC 2018	D4	3	ojuz:JOI18_wild_boar	https://oj.uz/problems/source/joisc2018
+JOISC 2019	D1	1	ojuz:JOI19_examination	https://oj.uz/problems/source/joisc2019
+JOISC 2019	D1	2	ojuz:JOI19_meetings	https://oj.uz/problems/source/joisc2019
+JOISC 2019	D1	3	ojuz:JOI19_naan	https://oj.uz/problems/source/joisc2019
+JOISC 2019	D2	1	ojuz:JOI19_antennas	https://oj.uz/problems/source/joisc2019
+JOISC 2019	D2	2	ojuz:JOI19_dishes	https://oj.uz/problems/source/joisc2019
+JOISC 2019	D2	3	ojuz:JOI19_transportations	https://oj.uz/problems/source/joisc2019
+JOISC 2019	D3	1	ojuz:JOI19_designated_cities	https://oj.uz/problems/source/joisc2019
+JOISC 2019	D3	2	ojuz:JOI19_lamps	https://oj.uz/problems/source/joisc2019
+JOISC 2019	D3	3	ojuz:JOI19_timeleap	https://oj.uz/problems/source/joisc2019
+JOISC 2019	D4	1	ojuz:JOI19_cake3	https://oj.uz/problems/source/joisc2019
+JOISC 2019	D4	2	ojuz:JOI19_mergers	https://oj.uz/problems/source/joisc2019
+JOISC 2019	D4	3	ojuz:JOI19_minerals	https://oj.uz/problems/source/joisc2019
+JOISC 2020	D1	1	ojuz:JOI20_building4	https://oj.uz/problems/source/joisc2020
+JOISC 2020	D1	2	ojuz:JOI20_hamburg	https://oj.uz/problems/source/joisc2020
+JOISC 2020	D1	3	ojuz:JOI20_sweeping	https://oj.uz/problems/source/joisc2020
+JOISC 2020	D2	1	ojuz:JOI20_chameleon	https://oj.uz/problems/source/joisc2020
+JOISC 2020	D2	2	ojuz:JOI20_joitter2	https://oj.uz/problems/source/joisc2020
+JOISC 2020	D2	3	ojuz:JOI20_ruins3	https://oj.uz/problems/source/joisc2020
+JOISC 2020	D3	1	ojuz:JOI20_constellation3	https://oj.uz/problems/source/joisc2020
+JOISC 2020	D3	2	ojuz:JOI20_harvest	https://oj.uz/problems/source/joisc2020
+JOISC 2020	D3	3	ojuz:JOI20_stray	https://oj.uz/problems/source/joisc2020
+JOISC 2020	D4	1	ojuz:JOI20_capital_city	https://oj.uz/problems/source/joisc2020
+JOISC 2020	D4	2	ojuz:JOI20_dango2	https://oj.uz/problems/source/joisc2020
+JOISC 2020	D4	3	ojuz:JOI20_treatment	https://oj.uz/problems/source/joisc2020
+JOISC 2021	D1	1	ojuz:JOI21_aerobatics	https://oj.uz/problems/source/joisc2021
+JOISC 2021	D1	2	ojuz:JOI21_fever	https://oj.uz/problems/source/joisc2021
+JOISC 2021	D1	3	ojuz:JOI21_foodcourt	https://oj.uz/problems/source/joisc2021
+JOISC 2021	D2	1	ojuz:JOI21_escape_route	https://oj.uz/problems/source/joisc2021
+JOISC 2021	D2	2	ojuz:JOI21_road_construction	https://oj.uz/problems/source/joisc2021
+JOISC 2021	D2	3	ojuz:JOI21_shopping	https://oj.uz/problems/source/joisc2021
+JOISC 2021	D3	1	ojuz:JOI21_ancient_machine	https://oj.uz/problems/source/joisc2021
+JOISC 2021	D3	2	ojuz:JOI21_bodyguard	https://oj.uz/problems/source/joisc2021
+JOISC 2021	D3	3	ojuz:JOI21_meetings2	https://oj.uz/problems/source/joisc2021
+JOISC 2021	D4	1	ojuz:JOI21_event2	https://oj.uz/problems/source/joisc2021
+JOISC 2021	D4	2	ojuz:JOI21_navigation2	https://oj.uz/problems/source/joisc2021
+JOISC 2021	D4	3	ojuz:JOI21_worst_reporter4	https://oj.uz/problems/source/joisc2021
+JOISC 2022	D1	1	ojuz:JOI22_jail	https://oj.uz/problems/source/joisc2022
+JOISC 2022	D1	2	ojuz:JOI22_kyoto	https://oj.uz/problems/source/joisc2022
+JOISC 2022	D1	3	ojuz:JOI22_misspelling	https://oj.uz/problems/source/joisc2022
+JOISC 2022	D2	1	ojuz:JOI22_copypaste3	https://oj.uz/problems/source/joisc2022
+JOISC 2022	D2	-	ojuz:JOI22_flights	https://oj.uz/problems/source/joisc2022
+JOISC 2022	D2	-	ojuz:JOI22_team	https://oj.uz/problems/source/joisc2022
+JOISC 2022	D3	1	ojuz:JOI22_device2	https://oj.uz/problems/source/joisc2022
+JOISC 2022	D3	2	ojuz:JOI22_sprinkler	https://oj.uz/problems/source/joisc2022
+JOISC 2022	D3	3	ojuz:JOI22_sugar	https://oj.uz/problems/source/joisc2022
+JOISC 2022	D4	1	ojuz:JOI22_dango3	https://oj.uz/problems/source/joisc2022
+JOISC 2022	D4	2	ojuz:JOI22_fish2	https://oj.uz/problems/source/joisc2022
+JOISC 2022	D4	3	ojuz:JOI22_reconstruction	https://oj.uz/problems/source/joisc2022
+JOISC 2023	D1	1	ojuz:JOI23_currencies	https://oj.uz/problems/source/joisc2023
+JOISC 2023	D1	2	ojuz:JOI23_festival2	https://oj.uz/problems/source/joisc2023
+JOISC 2023	D1	3	ojuz:JOI23_passport	https://oj.uz/problems/source/joisc2023
+JOISC 2023	D2	2	ojuz:JOI23_council	https://oj.uz/problems/source/joisc2023
+JOISC 2023	D2	3	ojuz:JOI23_mizuyokan2	https://oj.uz/problems/source/joisc2023
+JOISC 2023	D3	1	ojuz:JOI23_chorus	https://oj.uz/problems/source/joisc2023
+JOISC 2023	D3	2	ojuz:JOI23_cookies	https://oj.uz/problems/source/joisc2023
+JOISC 2023	D3	3	ojuz:JOI23_tourism	https://oj.uz/problems/source/joisc2023
+JOISC 2023	D4	2	ojuz:JOI23_guard	https://oj.uz/problems/source/joisc2023
+JOISC 2023	D4	3	ojuz:JOI23_travel	https://oj.uz/problems/source/joisc2023
+JOISC 2024	D1	1	ojuz:JOI24_fish3	https://oj.uz/problems/source/joisc2024
+JOISC 2024	D1	2	ojuz:JOI24_ski2	https://oj.uz/problems/source/joisc2024
+JOISC 2024	D1	3	ojuz:JOI24_spy3	https://oj.uz/problems/source/joisc2024
+JOISC 2024	D2	1	ojuz:JOI24_boardgame	https://oj.uz/problems/source/joisc2024
+JOISC 2024	D2	2	ojuz:JOI24_tricolor	https://oj.uz/problems/source/joisc2024
+JOISC 2024	D2	3	ojuz:JOI24_vegetables5	https://oj.uz/problems/source/joisc2024
+JOISC 2024	D3	1	ojuz:JOI24_collection	https://oj.uz/problems/source/joisc2024
+JOISC 2024	D3	2	ojuz:JOI24_joitour	https://oj.uz/problems/source/joisc2024
+JOISC 2024	D3	3	ojuz:JOI24_tower	https://oj.uz/problems/source/joisc2024
+JOISC 2024	D4	1	ojuz:JOI24_escape2	https://oj.uz/problems/source/joisc2024
+JOISC 2024	D4	2	ojuz:JOI24_island	https://oj.uz/problems/source/joisc2024
+JOISC 2024	D4	3	ojuz:JOI24_tabletennis	https://oj.uz/problems/source/joisc2024
+JOISC 2025	D1	1	ojuz:JOI25_exhibition3	https://oj.uz/problems/source/joisc2025
+JOISC 2025	D1	2	ojuz:JOI25_fortune3	https://oj.uz/problems/source/joisc2025
+JOISC 2025	D1	3	ojuz:JOI25_travel2	https://oj.uz/problems/source/joisc2025
+JOISC 2025	D2	1	ojuz:JOI25_ambulance	https://oj.uz/problems/source/joisc2025
+JOISC 2025	D2	2	ojuz:JOI25_stamps4	https://oj.uz/problems/source/joisc2025
+JOISC 2025	D2	3	ojuz:JOI25_thief	https://oj.uz/problems/source/joisc2025
+JOISC 2025	D3	1	ojuz:JOI25_brave3	https://oj.uz/problems/source/joisc2025
+JOISC 2025	D3	2	ojuz:JOI25_conference	https://oj.uz/problems/source/joisc2025
+JOISC 2025	D3	3	ojuz:JOI25_multi	https://oj.uz/problems/source/joisc2025
+JOISC 2025	D4	1	ojuz:JOI25_circuit2	https://oj.uz/problems/source/joisc2025
+JOISC 2025	D4	2	ojuz:JOI25_migration	https://oj.uz/problems/source/joisc2025
+JOISC 2025	D4	3	ojuz:JOI25_uiro	https://oj.uz/problems/source/joisc2025
+JOISC 2026	D1	1	ojuz:JOI26_dango	https://oj.uz/problems/source/joisc2026
+JOISC 2026	D1	2	ojuz:JOI26_garden	https://oj.uz/problems/source/joisc2026
+JOISC 2026	D1	3	ojuz:JOI26_multi	https://oj.uz/problems/source/joisc2026
+JOISC 2026	D2	1	ojuz:JOI26_casino	https://oj.uz/problems/source/joisc2026
+JOISC 2026	D2	2	ojuz:JOI26_joitour	https://oj.uz/problems/source/joisc2026
+JOISC 2026	D2	3	ojuz:JOI26_teleporter	https://oj.uz/problems/source/joisc2026
+JOISC 2026	D3	1	ojuz:JOI26_rainfall	https://oj.uz/problems/source/joisc2026
+JOISC 2026	D3	2	ojuz:JOI26_scarecrows	https://oj.uz/problems/source/joisc2026
+JOISC 2026	D3	3	ojuz:JOI26_stamps	https://oj.uz/problems/source/joisc2026
+JOISC 2026	D4	1	ojuz:JOI26_baker	https://oj.uz/problems/source/joisc2026
+JOISC 2026	D4	2	ojuz:JOI26_festival	https://oj.uz/problems/source/joisc2026
+JOISC 2026	D4	3	ojuz:JOI26_voltage	https://oj.uz/problems/source/joisc2026
+KOI 2011 중등부 지역본선	-	1	ojuz:KOI11_train2	https://oj.uz/problems/source/koi2011
+KOI 2011 중등부 지역본선	-	2	ojuz:KOI11_flower	https://oj.uz/problems/source/koi2011
+KOI 2011 중등부 지역본선	-	3	ojuz:KOI11_player	https://oj.uz/problems/source/koi2011
+KOI 2011 중등부 지역본선	-	4	ojuz:KOI11_block	https://oj.uz/problems/source/koi2011
+KOI 2011 중등부 지역본선	-	5	ojuz:KOI11_cost	https://oj.uz/problems/source/koi2011
+KOI 2013 고등부 전국본선	-	1	ojuz:KOI13_hunter	https://oj.uz/problems/source/koi2013
+KOI 2013 고등부 전국본선	-	2	ojuz:KOI13_game	https://oj.uz/problems/source/koi2013
+KOI 2013 고등부 전국본선	-	3	ojuz:KOI13_pole	https://oj.uz/problems/source/koi2013
+KOI 2013 고등부 전국본선	-	4	ojuz:KOI13_aqua3	https://oj.uz/problems/source/koi2013
+KOI 2013 고등부 지역본선	-	1	ojuz:KOI13_tomato	https://oj.uz/problems/source/koi2013
+KOI 2013 고등부 지역본선	-	2	ojuz:KOI13_probe	https://oj.uz/problems/source/koi2013
+KOI 2013 고등부 지역본선	-	3	ojuz:KOI13_factory	https://oj.uz/problems/source/koi2013
+KOI 2013 고등부 지역본선	-	4	ojuz:KOI13_app	https://oj.uz/problems/source/koi2013
+KOI 2013 고등부 지역본선	-	5	ojuz:KOI13_vaccine	https://oj.uz/problems/source/koi2013
+KOI 2013 중등부 전국본선	-	1	ojuz:KOI13_hunter	https://oj.uz/problems/source/koi2013
+KOI 2013 중등부 전국본선	-	2	ojuz:KOI13_mystery	https://oj.uz/problems/source/koi2013
+KOI 2013 중등부 전국본선	-	3	ojuz:KOI13_game	https://oj.uz/problems/source/koi2013
+KOI 2013 중등부 전국본선	-	4	ojuz:KOI13_aqua2	https://oj.uz/problems/source/koi2013
+KOI 2013 중등부 지역본선	-	1	ojuz:KOI13_kanji	https://oj.uz/problems/source/koi2013
+KOI 2013 중등부 지역본선	-	2	ojuz:KOI13_fish	https://oj.uz/problems/source/koi2013
+KOI 2013 중등부 지역본선	-	3	ojuz:KOI13_frog	https://oj.uz/problems/source/koi2013
+KOI 2013 중등부 지역본선	-	4	ojuz:KOI13_jul	https://oj.uz/problems/source/koi2013
+KOI 2013 중등부 지역본선	-	5	ojuz:KOI13_vaccine	https://oj.uz/problems/source/koi2013
+KOI 2013 초등부 전국본선	-	1	ojuz:KOI13_olympic	https://oj.uz/problems/source/koi2013
+KOI 2013 초등부 전국본선	-	2	ojuz:KOI13_delivery	https://oj.uz/problems/source/koi2013
+KOI 2013 초등부 전국본선	-	3	ojuz:KOI13_mystery	https://oj.uz/problems/source/koi2013
+KOI 2013 초등부 전국본선	-	4	ojuz:KOI13_aqua1	https://oj.uz/problems/source/koi2013
+KOI 2013 초등부 지역본선	-	1	ojuz:KOI13_bowl	https://oj.uz/problems/source/koi2013
+KOI 2013 초등부 지역본선	-	2	ojuz:KOI13_body	https://oj.uz/problems/source/koi2013
+KOI 2013 초등부 지역본선	-	3	ojuz:KOI13_tomato3D	https://oj.uz/problems/source/koi2013
+KOI 2013 초등부 지역본선	-	4	ojuz:KOI13_jul	https://oj.uz/problems/source/koi2013
+KOI 2013 초등부 지역본선	-	5	ojuz:KOI13_collect	https://oj.uz/problems/source/koi2013
+KOI 2016 고등부	-	1	ojuz:KOI16_resort	https://oj.uz/problems/source/koi2016
+KOI 2016 고등부	-	2	ojuz:KOI16_gas	https://oj.uz/problems/source/koi2016
+KOI 2016 고등부	-	3	ojuz:KOI16_tree	https://oj.uz/problems/source/koi2016
+KOI 2016 고등부	-	4	ojuz:KOI16_dist	https://oj.uz/problems/source/koi2016
+KOI 2016 중등부	-	1	ojuz:KOI16_room	https://oj.uz/problems/source/koi2016
+KOI 2016 중등부	-	2	ojuz:KOI16_gasM	https://oj.uz/problems/source/koi2016
+KOI 2016 중등부	-	3	ojuz:KOI16_treeM	https://oj.uz/problems/source/koi2016
+KOI 2016 중등부	-	4	ojuz:KOI16_laser	https://oj.uz/problems/source/koi2016
+KOI 2016 초등부	-	1	ojuz:KOI16_aa	https://oj.uz/problems/source/koi2016
+KOI 2016 초등부	-	2	ojuz:KOI16_bb	https://oj.uz/problems/source/koi2016
+KOI 2016 초등부	-	3	ojuz:KOI16_resort	https://oj.uz/problems/source/koi2016
+KOI 2016 초등부	-	4	ojuz:KOI16_dd	https://oj.uz/problems/source/koi2016
+KOI 2017 고등부	-	1	ojuz:KOI17_bucket	https://oj.uz/problems/source/koi2017
+KOI 2017 고등부	-	2	ojuz:KOI17_civilization	https://oj.uz/problems/source/koi2017
+KOI 2017 고등부	-	3	ojuz:KOI17_cook	https://oj.uz/problems/source/koi2017
+KOI 2017 고등부	-	4	ojuz:KOI17_shell	https://oj.uz/problems/source/koi2017
+KOI 2017 중등부	-	1	ojuz:KOI17_room	https://oj.uz/problems/source/koi2017
+KOI 2017 중등부	-	2	ojuz:KOI17_cut	https://oj.uz/problems/source/koi2017
+KOI 2017 중등부	-	3	ojuz:KOI17_line	https://oj.uz/problems/source/koi2017
+KOI 2017 중등부	-	4	ojuz:KOI17_cat	https://oj.uz/problems/source/koi2017
+KOI 2017 초등부	-	1	ojuz:KOI17_card	https://oj.uz/problems/source/koi2017
+KOI 2017 초등부	-	2	ojuz:KOI17_room	https://oj.uz/problems/source/koi2017
+KOI 2017 초등부	-	3	ojuz:KOI17_travel	https://oj.uz/problems/source/koi2017
+KOI 2017 초등부	-	4	ojuz:KOI17_line	https://oj.uz/problems/source/koi2017
+KOI 2018 고등부	-	1	ojuz:KOI18_arrowH	https://oj.uz/problems/source/koi2018
+KOI 2018 고등부	-	2	ojuz:KOI18_XCorr	https://oj.uz/problems/source/koi2018
+KOI 2018 고등부	-	3	ojuz:KOI18_matrix	https://oj.uz/problems/source/koi2018
+KOI 2018 고등부	-	4	ojuz:KOI18_family	https://oj.uz/problems/source/koi2018
+KOI 2018 중등부	-	1	ojuz:KOI18_box	https://oj.uz/problems/source/koi2018
+KOI 2018 중등부	-	2	ojuz:KOI18_robot	https://oj.uz/problems/source/koi2018
+KOI 2018 중등부	-	3	ojuz:KOI18_watertank	https://oj.uz/problems/source/koi2018
+KOI 2018 중등부	-	4	ojuz:KOI18_footprint	https://oj.uz/problems/source/koi2018
+LOI 2018	D1	1	ojuz:LMIO18_menesinis_bilietas	https://oj.uz/problems/source/loi2018
+LOI 2018	D1	2	ojuz:LMIO18_pigus_skrydziai	https://oj.uz/problems/source/loi2018
+LOI 2018	D1	3	ojuz:LMIO18_staciakampis	https://oj.uz/problems/source/loi2018
+LOI 2018	D2	1	ojuz:LMIO18_asm	https://oj.uz/problems/source/loi2018
+LOI 2018	D2	2	ojuz:LMIO18_plaukimo_varzybos	https://oj.uz/problems/source/loi2018
+LOI 2018	D2	3	ojuz:LMIO18_sauga	https://oj.uz/problems/source/loi2018
+LOI 2019	D1	1	ojuz:LMIO19_bulves	https://oj.uz/problems/source/loi2019
+LOI 2019	D1	2	ojuz:LMIO19_noras	https://oj.uz/problems/source/loi2019
+LOI 2019	D1	3	ojuz:LMIO19_triusis	https://oj.uz/problems/source/loi2019
+LOI 2019	D2	1	ojuz:LMIO19_korteles	https://oj.uz/problems/source/loi2019
+LOI 2019	D2	2	ojuz:LMIO19_monetos	https://oj.uz/problems/source/loi2019
+LOI 2019	D2	3	ojuz:LMIO19_mokesciai	https://oj.uz/problems/source/loi2019
+NOISG 2012	-	1	ojuz:NOI12_modsum	https://oj.uz/problems/source/sgnoi2012
+NOISG 2012	-	2	ojuz:NOI12_pancake	https://oj.uz/problems/source/sgnoi2012
+NOISG 2012	-	3	ojuz:NOI12_forensic	https://oj.uz/problems/source/sgnoi2012
+NOISG 2012	-	4	ojuz:NOI12_walking	https://oj.uz/problems/source/sgnoi2012
+NOISG 2013	-	1	ojuz:NOI13_gw	https://oj.uz/problems/source/sgnoi2013
+NOISG 2013	-	3	ojuz:NOI13_ferries	https://oj.uz/problems/source/sgnoi2013
+NOISG 2014	-	1	ojuz:NOI14_orchard	https://oj.uz/problems/source/sgnoi2014
+NOISG 2014	-	2	ojuz:NOI14_sightseeing	https://oj.uz/problems/source/sgnoi2014
+NOISG 2014	-	3	ojuz:NOI14_cats	https://oj.uz/problems/source/sgnoi2014
+NOISG 2014	-	4	ojuz:NOI14_obelisk	https://oj.uz/problems/source/sgnoi2014
+NOISG 2017	-	1	ojuz:NOI17_bestplace	https://oj.uz/problems/source/sgnoi2017
+NOISG 2017	-	2	ojuz:NOI17_roadsideadverts	https://oj.uz/problems/source/sgnoi2017
+NOISG 2017	-	3	ojuz:NOI17_hotspot	https://oj.uz/problems/source/sgnoi2017
+NOISG 2017	-	4	ojuz:NOI17_rmq	https://oj.uz/problems/source/sgnoi2017
+NOISG 2017	-	5	ojuz:NOI17_pokemonmaster	https://oj.uz/problems/source/sgnoi2017
+NOISG 2018 Final	-	1	ojuz:NOI18_collectmushrooms	https://oj.uz/problems/source/sgnoi2018
+NOISG 2018 Final	-	2	ojuz:NOI18_journey	https://oj.uz/problems/source/sgnoi2018
+NOISG 2018 Final	-	3	ojuz:NOI18_lightningrod	https://oj.uz/problems/source/sgnoi2018
+NOISG 2018 Final	-	4	ojuz:NOI18_citymapping	https://oj.uz/problems/source/sgnoi2018
+NOISG 2018 Final	-	5	ojuz:NOI18_safety	https://oj.uz/problems/source/sgnoi2018
+NOISG 2018 Preliminary	-	1	ojuz:NOI18_snail	https://oj.uz/problems/source/sgnoi2018
+NOISG 2018 Preliminary	-	2	ojuz:NOI18_knapsack	https://oj.uz/problems/source/sgnoi2018
+NOISG 2018 Preliminary	-	3	ojuz:NOI18_island	https://oj.uz/problems/source/sgnoi2018
+NOISG 2019 Final	-	1	ojuz:NOI19_pilot	https://oj.uz/problems/source/sgnoi2019
+NOISG 2019 Final	-	2	ojuz:NOI19_lasers	https://oj.uz/problems/source/sgnoi2019
+NOISG 2019 Final	-	3	ojuz:NOI19_feast	https://oj.uz/problems/source/sgnoi2019
+NOISG 2019 Final	-	4	ojuz:NOI19_riggedroads	https://oj.uz/problems/source/sgnoi2019
+NOISG 2019 Final	-	5	ojuz:NOI19_shuffle	https://oj.uz/problems/source/sgnoi2019
+NOISG 2019 Preliminary	-	1	ojuz:NOI19_palindrome	https://oj.uz/problems/source/sgnoi2019
+NOISG 2019 Preliminary	-	2	ojuz:NOI19_lostarray	https://oj.uz/problems/source/sgnoi2019
+NOISG 2019 Preliminary	-	3	ojuz:NOI19_charges	https://oj.uz/problems/source/sgnoi2019
+NOISG 2019 Preliminary	-	4	ojuz:NOI19_squarerect	https://oj.uz/problems/source/sgnoi2019
+NOISG 2020 Final	-	1	ojuz:NOI20_labels	https://oj.uz/problems/source/sgnoi2020
+NOISG 2020 Final	-	2	ojuz:NOI20_discharging	https://oj.uz/problems/source/sgnoi2020
+NOISG 2020 Final	-	3	ojuz:NOI20_progression	https://oj.uz/problems/source/sgnoi2020
+NOISG 2020 Final	-	4	ojuz:NOI20_arcade	https://oj.uz/problems/source/sgnoi2020
+NOISG 2020 Final	-	5	ojuz:NOI20_aesthetic	https://oj.uz/problems/source/sgnoi2020
+NOISG 2020 Preliminary	-	1	ojuz:NOI20_mountains	https://oj.uz/problems/source/sgnoi2020
+NOISG 2020 Preliminary	-	2	ojuz:NOI20_visitingsingapore	https://oj.uz/problems/source/sgnoi2020
+NOISG 2020 Preliminary	-	3	ojuz:NOI20_solarstorm	https://oj.uz/problems/source/sgnoi2020
+NOISG 2020 Qualification	-	1	ojuz:NOI20_crypto	https://oj.uz/problems/source/sgnoi2020
+NOISG 2020 Qualification	-	2	ojuz:NOI20_fuelstation	https://oj.uz/problems/source/sgnoi2020
+NOISG 2020 Qualification	-	3	ojuz:NOI20_relaymarathon	https://oj.uz/problems/source/sgnoi2020
+NOISG 2020 Qualification	-	4	ojuz:NOI20_firefighting	https://oj.uz/problems/source/sgnoi2020
+NOISG 2022 Final	-	1	ojuz:NOI22_votingcity	https://oj.uz/problems/source/sgnoi2022
+NOISG 2022 Final	-	2	ojuz:NOI22_gymbadges	https://oj.uz/problems/source/sgnoi2022
+NOISG 2022 Final	-	3	ojuz:NOI22_towers	https://oj.uz/problems/source/sgnoi2022
+NOISG 2022 Final	-	4	ojuz:NOI22_grapevine	https://oj.uz/problems/source/sgnoi2022
+NOISG 2022 Final	-	5	ojuz:NOI22_fruits	https://oj.uz/problems/source/sgnoi2022
+NOISG 2023 Final	-	1	ojuz:NOI23_topical	https://oj.uz/problems/source/sgnoi2023
+NOISG 2023 Final	-	2	ojuz:NOI23_inspections	https://oj.uz/problems/source/sgnoi2023
+NOISG 2023 Final	-	3	ojuz:NOI23_airplane	https://oj.uz/problems/source/sgnoi2023
+NOISG 2023 Final	-	4	ojuz:NOI23_curtains	https://oj.uz/problems/source/sgnoi2023
+NOISG 2023 Final	-	5	ojuz:NOI23_toxic	https://oj.uz/problems/source/sgnoi2023
+NOISG 2023 Qualification	-	1	ojuz:NOI23_area	https://oj.uz/problems/source/sgnoi2023
+NOISG 2023 Qualification	-	2	ojuz:NOI23_swords	https://oj.uz/problems/source/sgnoi2023
+NOISG 2023 Qualification	-	3	ojuz:NOI23_dolls	https://oj.uz/problems/source/sgnoi2023
+NOISG 2023 Qualification	-	4	ojuz:NOI23_burgers	https://oj.uz/problems/source/sgnoi2023
+NOISG 2023 Qualification	-	5	ojuz:NOI23_network	https://oj.uz/problems/source/sgnoi2023
+NOISG 2024 Final	-	1	ojuz:NOI24_problemsetter	https://oj.uz/problems/source/sgnoi2024
+NOISG 2024 Final	-	2	ojuz:NOI24_shops	https://oj.uz/problems/source/sgnoi2024
+NOISG 2024 Final	-	3	ojuz:NOI24_toxic	https://oj.uz/problems/source/sgnoi2024
+NOISG 2024 Final	-	4	ojuz:NOI24_coin	https://oj.uz/problems/source/sgnoi2024
+NOISG 2024 Final	-	5	ojuz:NOI24_field	https://oj.uz/problems/source/sgnoi2024
+NOISG 2024 Preliminary	-	1	ojuz:NOI24_tourist	https://oj.uz/problems/source/sgnoi2024
+NOISG 2024 Preliminary	-	2	ojuz:NOI24_party	https://oj.uz/problems/source/sgnoi2024
+NOISG 2024 Preliminary	-	3	ojuz:NOI24_photo	https://oj.uz/problems/source/sgnoi2024
+NOISG 2024 Preliminary	-	4	ojuz:NOI24_park	https://oj.uz/problems/source/sgnoi2024
+NOISG 2024 Preliminary	-	5	ojuz:NOI24_explosives	https://oj.uz/problems/source/sgnoi2024
+NOISG 2025 Final	-	1	ojuz:NOI25_monsters	https://oj.uz/problems/source/sgnoi2025
+NOISG 2025 Final	-	2	ojuz:NOI25_thumper	https://oj.uz/problems/source/sgnoi2025
+NOISG 2025 Final	-	3	ojuz:NOI25_reachability	https://oj.uz/problems/source/sgnoi2025
+NOISG 2025 Final	-	4	ojuz:NOI25_robots	https://oj.uz/problems/source/sgnoi2025
+NOISG 2025 Final	-	5	ojuz:NOI25_flooding	https://oj.uz/problems/source/sgnoi2025
+NOISG 2025 Preliminary	-	1	ojuz:NOI25_trainorbus	https://oj.uz/problems/source/sgnoi2025
+NOISG 2025 Preliminary	-	2	ojuz:NOI25_duckbuttons	https://oj.uz/problems/source/sgnoi2025
+NOISG 2025 Preliminary	-	3	ojuz:NOI25_snacks	https://oj.uz/problems/source/sgnoi2025
+NOISG 2025 Preliminary	-	4	ojuz:NOI25_itinerary	https://oj.uz/problems/source/sgnoi2025
+NOISG 2025 Preliminary	-	5	ojuz:NOI25_lasers2	https://oj.uz/problems/source/sgnoi2025
+RMI 2018	D1	1	ojuz:RMI18_climbers	https://oj.uz/problems/source/rmi2018
+RMI 2018	D1	2	ojuz:RMI18_password	https://oj.uz/problems/source/rmi2018
+RMI 2018	D1	3	ojuz:RMI18_traffickers	https://oj.uz/problems/source/rmi2018
+RMI 2018	D2	1	ojuz:RMI18_colors	https://oj.uz/problems/source/rmi2018
+RMI 2018	D2	2	ojuz:RMI18_squirrel	https://oj.uz/problems/source/rmi2018
+RMI 2018	D2	3	ojuz:RMI18_w	https://oj.uz/problems/source/rmi2018
+RMI 2019	D1	1	ojuz:RMI19_devil	https://oj.uz/problems/source/rmi2019
+RMI 2019	D1	2	ojuz:RMI19_lucky	https://oj.uz/problems/source/rmi2019
+RMI 2019	D1	3	ojuz:RMI19_restore	https://oj.uz/problems/source/rmi2019
+RMI 2019	D2	1	ojuz:RMI19_fishing	https://oj.uz/problems/source/rmi2019
+RMI 2019	D2	2	ojuz:RMI19_permutation	https://oj.uz/problems/source/rmi2019
+RMI 2019	D2	3	ojuz:RMI19_santa	https://oj.uz/problems/source/rmi2019
+RMI 2020	D1	1	ojuz:RMI20_floppy	https://oj.uz/problems/source/rmi2020
+RMI 2020	D1	2	ojuz:RMI20_brperm	https://oj.uz/problems/source/rmi2020
+RMI 2020	D1	3	ojuz:RMI20_peru	https://oj.uz/problems/source/rmi2020
+RMI 2020	D2	1	ojuz:RMI20_nicelines	https://oj.uz/problems/source/rmi2020
+RMI 2020	D2	2	ojuz:RMI20_sumzero	https://oj.uz/problems/source/rmi2020
+RMI 2020	D2	3	ojuz:RMI20_arboras	https://oj.uz/problems/source/rmi2020
+RMI 2021	D1	1	ojuz:RMI21_gardening	https://oj.uz/problems/source/rmi2021
+RMI 2021	D1	2	ojuz:RMI21_present	https://oj.uz/problems/source/rmi2021
+RMI 2021	D1	3	ojuz:RMI21_speedrun	https://oj.uz/problems/source/rmi2021
+RMI 2021	D2	1	ojuz:RMI21_nom	https://oj.uz/problems/source/rmi2021
+RMI 2021	D2	2	ojuz:RMI21_paths	https://oj.uz/problems/source/rmi2021
+RMI 2021	D2	3	ojuz:RMI21_weirdtree	https://oj.uz/problems/source/rmi2021

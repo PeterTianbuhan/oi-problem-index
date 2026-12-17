@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.sqlite*
+dist/
+local/
+.DS_Store

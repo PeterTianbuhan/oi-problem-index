@@ -1,0 +1,237 @@
+handle	topic
+yosupo:addition_of_big_integers	Big Integer
+yosupo:addition_of_hex_big_integers	Big Integer
+yosupo:adjugate_matrix	Linear Algebra
+yosupo:aplusb	Sample
+yosupo:area_of_union_of_rectangles	Data Structure
+yosupo:assignment	Graph
+yosupo:associative_array	Data Structure
+yosupo:bell_number	Enumerative Combinatorics
+yosupo:bernoulli_number	Number Theory
+yosupo:biconnected_components	Graph
+yosupo:binomial_coefficient	Enumerative Combinatorics
+yosupo:binomial_coefficient_prime_mod	Enumerative Combinatorics
+yosupo:bipartite_edge_coloring	Graph
+yosupo:bipartitematching	Graph
+yosupo:bitwise_and_convolution	Convolution
+yosupo:bitwise_xor_convolution	Convolution
+yosupo:cartesian_tree	Tree
+yosupo:characteristic_polynomial	Linear Algebra
+yosupo:chordal_graph_recognition	Graph
+yosupo:chromatic_number	Graph
+yosupo:chromatic_polynomial	Graph
+yosupo:closest_pair	Geometry
+yosupo:common_interval_decomposition_tree	Tree
+yosupo:composition_of_formal_power_series	Polynomial
+yosupo:composition_of_formal_power_series_large	Polynomial
+yosupo:compositional_inverse_of_formal_power_series	Polynomial
+yosupo:compositional_inverse_of_formal_power_series_large	Polynomial
+yosupo:connected_components_of_complement_graph	Graph
+yosupo:consecutive_terms_of_linear_recurrent_sequence	Other
+yosupo:conversion_from_monomial_basis_to_newton_basis	Polynomial
+yosupo:convex_layers	Geometry
+yosupo:convolution_mod	Convolution
+yosupo:convolution_mod_1000000007	Convolution
+yosupo:convolution_mod_2_64	Convolution
+yosupo:convolution_mod_large	Convolution
+yosupo:count_points_in_triangle	Geometry
+yosupo:counting_c4	Graph
+yosupo:counting_eulerian_circuits	Graph
+yosupo:counting_primes	Number Theory
+yosupo:counting_spanning_tree_directed	Graph
+yosupo:counting_spanning_tree_undirected	Graph
+yosupo:counting_squarefrees	Number Theory
+yosupo:cycle_detection	Graph
+yosupo:cycle_detection_undirected	Graph
+yosupo:deque_operate_all_composite	Data Structure
+yosupo:directedmst	Graph
+yosupo:discrete_logarithm_mod	Number Theory
+yosupo:division_of_big_integers	Big Integer
+yosupo:division_of_hex_big_integers	Big Integer
+yosupo:division_of_polynomials	Polynomial
+yosupo:dominatortree	Graph
+yosupo:double_ended_priority_queue	Data Structure
+yosupo:dynamic_graph_vertex_add_component_sum	Graph
+yosupo:dynamic_point_set_rectangle_affine_rectangle_sum	Data Structure
+yosupo:dynamic_sequence_range_affine_range_sum	Data Structure
+yosupo:dynamic_tree_subtree_add_subtree_sum	Tree
+yosupo:dynamic_tree_vertex_add_path_sum	Tree
+yosupo:dynamic_tree_vertex_add_subtree_sum	Tree
+yosupo:dynamic_tree_vertex_set_path_composite	Tree
+yosupo:eertree	String
+yosupo:enumerate_cliques	Graph
+yosupo:enumerate_palindromes	String
+yosupo:enumerate_primes	Number Theory
+yosupo:enumerate_quotients	Number Theory
+yosupo:enumerate_triangles	Graph
+yosupo:euclidean_mst	Geometry
+yosupo:eulerian_trail_directed	Graph
+yosupo:eulerian_trail_undirected	Graph
+yosupo:exp_of_formal_power_series	Polynomial
+yosupo:exp_of_formal_power_series_sparse	Polynomial
+yosupo:exp_of_set_power_series	Set Power Series
+yosupo:factorial	Enumerative Combinatorics
+yosupo:factorization_of_polynomials	Polynomial
+yosupo:factorize	Number Theory
+yosupo:find_linear_recurrence	Other
+yosupo:frequency_table_of_tree_distance	Tree
+yosupo:furthest_pair	Geometry
+yosupo:gcd_convolution	Convolution
+yosupo:gcd_of_gaussian_integers	Number Theory
+yosupo:general_matching	Graph
+yosupo:general_weighted_matching	Graph
+yosupo:global_minimum_cut_of_dynamic_star_augmented_graph	Graph
+yosupo:hafnian_of_matrix	Linear Algebra
+yosupo:incremental_scc	Graph
+yosupo:intersection_of_f2_vector_spaces	Linear Algebra
+yosupo:inv_of_formal_power_series	Polynomial
+yosupo:inv_of_formal_power_series_sparse	Polynomial
+yosupo:inv_of_polynomials	Polynomial
+yosupo:inverse_matrix	Linear Algebra
+yosupo:inverse_matrix_mod_2	Linear Algebra
+yosupo:jump_on_tree	Tree
+yosupo:k_shortest_walk	Graph
+yosupo:kth_root_integer	Number Theory
+yosupo:kth_root_mod	Number Theory
+yosupo:kth_term_of_linearly_recurrent_sequence	Other
+yosupo:lca	Tree
+yosupo:lcm_convolution	Convolution
+yosupo:line_add_get_min	Data Structure
+yosupo:log_of_formal_power_series	Polynomial
+yosupo:log_of_formal_power_series_sparse	Polynomial
+yosupo:longest_common_substring	String
+yosupo:longest_increasing_subsequence	Other
+yosupo:lyndon_factorization	String
+yosupo:manhattanmst	Geometry
+yosupo:many_aplusb	Sample
+yosupo:many_aplusb_128bit	Sample
+yosupo:many_factorials	Enumerative Combinatorics
+yosupo:matrix_det	Linear Algebra
+yosupo:matrix_det_arbitrary_mod	Linear Algebra
+yosupo:matrix_det_mod_2	Linear Algebra
+yosupo:matrix_product	Linear Algebra
+yosupo:matrix_product_mod_2	Linear Algebra
+yosupo:matrix_rank	Linear Algebra
+yosupo:matrix_rank_mod_2	Linear Algebra
+yosupo:maximum_independent_set	Graph
+yosupo:min_cost_b_flow	Graph
+yosupo:min_of_mod_of_linear	Number Theory
+yosupo:min_plus_convolution_concave_arbitrary	Convolution
+yosupo:min_plus_convolution_convex_arbitrary	Convolution
+yosupo:min_plus_convolution_convex_convex	Convolution
+yosupo:minimum_diameter_spanning_tree	Graph
+yosupo:minimum_spanning_tree	Graph
+yosupo:montmort_number_mod	Enumerative Combinatorics
+yosupo:mul_mod2n_convolution	Convolution
+yosupo:mul_modp_convolution	Convolution
+yosupo:multiplication_of_big_integers	Big Integer
+yosupo:multiplication_of_hex_big_integers	Big Integer
+yosupo:multipoint_evaluation	Polynomial
+yosupo:multipoint_evaluation_on_geometric_sequence	Polynomial
+yosupo:multivariate_convolution	Convolution
+yosupo:multivariate_convolution_cyclic	Convolution
+yosupo:nim_product_64	Number Theory
+yosupo:number_of_increasing_sequences_between_two_sequences	Enumerative Combinatorics
+yosupo:number_of_subsequences	Enumerative Combinatorics
+yosupo:number_of_substrings	String
+yosupo:ordered_set	Data Structure
+yosupo:palindromes_in_deque	String
+yosupo:partition_function	Enumerative Combinatorics
+yosupo:persistent_queue	Data Structure
+yosupo:persistent_range_affine_range_sum	Data Structure
+yosupo:persistent_unionfind	Data Structure
+yosupo:point_add_range_sum	Data Structure
+yosupo:point_add_rectangle_sum	Data Structure
+yosupo:point_set_range_composite	Data Structure
+yosupo:point_set_range_composite_large_array	Data Structure
+yosupo:point_set_range_frequency	Data Structure
+yosupo:point_set_range_sort_range_composite	Data Structure
+yosupo:point_set_tree_path_composite_sum	Tree
+yosupo:point_set_tree_path_composite_sum_fixed_root	Tree
+yosupo:polynomial_composite_set_power_series	Set Power Series
+yosupo:polynomial_interpolation	Polynomial
+yosupo:polynomial_interpolation_on_geometric_sequence	Polynomial
+yosupo:polynomial_root_finding	Polynomial
+yosupo:polynomial_taylor_shift	Polynomial
+yosupo:pow_of_formal_power_series	Polynomial
+yosupo:pow_of_formal_power_series_sparse	Polynomial
+yosupo:pow_of_matrix	Linear Algebra
+yosupo:power_projection_of_set_power_series	Set Power Series
+yosupo:predecessor_problem	Data Structure
+yosupo:prefix_substring_lcs	String
+yosupo:prefix_sum_of_binomial_coefficient	Enumerative Combinatorics
+yosupo:primality_test	Number Theory
+yosupo:primitive_root	Number Theory
+yosupo:product_of_polynomial_sequence	Polynomial
+yosupo:q_binomial_coefficient_prime_mod	Enumerative Combinatorics
+yosupo:queue_operate_all_composite	Data Structure
+yosupo:range_affine_point_get	Data Structure
+yosupo:range_affine_range_sum	Data Structure
+yosupo:range_affine_range_sum_large_array	Data Structure
+yosupo:range_chmin_chmax_add_range_sum	Data Structure
+yosupo:range_kth_smallest	Data Structure
+yosupo:range_linear_add_range_min	Data Structure
+yosupo:range_parallel_unionfind	Data Structure
+yosupo:range_reverse_range_sum	Data Structure
+yosupo:range_set_range_composite	Data Structure
+yosupo:rational_approximation	Number Theory
+yosupo:rectangle_add_point_get	Data Structure
+yosupo:rectangle_sum	Data Structure
+yosupo:rooted_tree_isomorphism_classification	Tree
+yosupo:rooted_tree_topological_order_with_minimum_inversions	Tree
+yosupo:runenumerate	String
+yosupo:scc	Graph
+yosupo:segment_add_get_min	Data Structure
+yosupo:set_xor_min	Data Structure
+yosupo:sharp_p_subset_sum	Enumerative Combinatorics
+yosupo:shift_of_sampling_points_of_polynomial	Polynomial
+yosupo:shortest_path	Graph
+yosupo:sort_points_by_argument	Geometry
+yosupo:sparse_matrix_det	Linear Algebra
+yosupo:sqrt_mod	Number Theory
+yosupo:sqrt_of_formal_power_series	Polynomial
+yosupo:sqrt_of_formal_power_series_sparse	Polynomial
+yosupo:st_numbering	Graph
+yosupo:static_convex_hull	Geometry
+yosupo:static_range_count_distinct	Data Structure
+yosupo:static_range_frequency	Data Structure
+yosupo:static_range_inversions_query	Data Structure
+yosupo:static_range_lis_query	Data Structure
+yosupo:static_range_mode_query	Data Structure
+yosupo:static_range_sum	Data Structure
+yosupo:static_rectangle_add_rectangle_sum	Data Structure
+yosupo:staticrmq	Data Structure
+yosupo:stern_brocot_tree	Number Theory
+yosupo:stirling_number_of_the_first_kind	Enumerative Combinatorics
+yosupo:stirling_number_of_the_first_kind_fixed_k	Enumerative Combinatorics
+yosupo:stirling_number_of_the_first_kind_small_p_large_n	Enumerative Combinatorics
+yosupo:stirling_number_of_the_second_kind	Enumerative Combinatorics
+yosupo:stirling_number_of_the_second_kind_fixed_k	Enumerative Combinatorics
+yosupo:stirling_number_of_the_second_kind_small_p_large_n	Enumerative Combinatorics
+yosupo:subset_convolution	Set Power Series
+yosupo:suffixarray	String
+yosupo:sum_of_exponential_times_polynomial	Other
+yosupo:sum_of_exponential_times_polynomial_limit	Other
+yosupo:sum_of_floor_of_linear	Number Theory
+yosupo:sum_of_multiplicative_function_large	Number Theory
+yosupo:sum_of_totient_function	Number Theory
+yosupo:system_of_linear_equations	Linear Algebra
+yosupo:system_of_linear_equations_mod_2	Linear Algebra
+yosupo:tetration_mod	Number Theory
+yosupo:three_edge_connected_components	Graph
+yosupo:tree_decomposition_width_2	Graph
+yosupo:tree_diameter	Tree
+yosupo:tree_path_composite_sum	Tree
+yosupo:two_edge_connected_components	Graph
+yosupo:two_sat	Other
+yosupo:two_square_sum	Number Theory
+yosupo:unionfind	Data Structure
+yosupo:unionfind_with_potential	Data Structure
+yosupo:unionfind_with_potential_non_commutative_group	Data Structure
+yosupo:vertex_add_path_sum	Tree
+yosupo:vertex_add_range_contour_sum_on_tree	Tree
+yosupo:vertex_add_subtree_sum	Tree
+yosupo:vertex_get_range_contour_add_on_tree	Tree
+yosupo:vertex_set_path_composite	Tree
+yosupo:wildcard_pattern_matching	String
+yosupo:zalgorithm	String
