@@ -1,0 +1,1659 @@
+handle	same_as	basis
+cf:80C	cf:77A	CF 80 C · CF 77 A · Heroes
+cf:80D	cf:77B	CF 80 D · CF 77 B · Falling Anvils
+cf:80E	cf:77C	CF 80 E · CF 77 C · Beavermuncher-0xFF
+cf:84B	cf:83A	CF 84 B · CF 83 A · Magical Array
+cf:84D	cf:83B	CF 84 D · CF 83 B · Doctor
+cf:84E	cf:83C	CF 84 E · CF 83 C · Track
+cf:88C	cf:87A	CF 88 C · CF 87 A · Trains
+cf:88D	cf:87B	CF 88 D · CF 87 B · Vasya and Types
+cf:88E	cf:87C	CF 88 E · CF 87 C · Interesting Game
+cf:90C	cf:89A	CF 90 C · CF 89 A · Robbery
+cf:90D	cf:89B	CF 90 D · CF 89 B · Widget Library
+cf:90E	cf:89C	CF 90 E · CF 89 C · Chip Play
+cf:92C	cf:91A	CF 92 C · CF 91 A · Newspaper Headline
+cf:92D	cf:91B	CF 92 D · CF 91 B · Queue
+cf:92E	cf:91C	CF 92 E · CF 91 C · Ski Base
+cf:94C	cf:93A	CF 94 C · CF 93 A · Frames
+cf:94D	cf:93B	CF 94 D · CF 93 B · End of Exams
+cf:94E	cf:93C	CF 94 E · CF 93 C · Azembler
+cf:96C	cf:95A	CF 96 C · CF 95 A · Hockey
+cf:96D	cf:95C	CF 96 D · CF 95 C · Volleyball
+cf:96E	cf:95D	CF 96 E · CF 95 D · Horse Races
+cf:99C	cf:98A	CF 99 C · CF 98 A · Help Victoria the Wise
+cf:99D	cf:98B	CF 99 D · CF 98 B · Help King
+cf:99E	cf:98C	CF 99 E · CF 98 C · Help Greg the Dwarf
+cf:102C	cf:101A	CF 102 C · CF 101 A · Homework
+cf:102D	cf:101B	CF 102 D · CF 101 B · Buses
+cf:102E	cf:101C	CF 102 E · CF 101 C · Vectors
+cf:104B	cf:103A	CF 104 B · CF 103 A · Testing Pants for Sadness
+cf:104C	cf:103B	CF 104 C · CF 103 B · Cthulhu
+cf:104D	cf:103C	CF 104 D · CF 103 C · Russian Roulette
+cf:104E	cf:103D	CF 104 E · CF 103 D · Time to Raid Cowavans
+cf:108C	cf:107A	CF 108 C · CF 107 A · Dorm Water Supply
+cf:108D	cf:107B	CF 108 D · CF 107 B · Basketball Team
+cf:108E	cf:107C	CF 108 E · CF 107 C · Arrangement
+cf:110C	cf:109A	CF 110 C · CF 109 A · Lucky Sum of Digits
+cf:110D	cf:109B	CF 110 D · CF 109 B · Lucky Probability
+cf:110E	cf:109C	CF 110 E · CF 109 C · Lucky Tree
+cf:112C	cf:111A	CF 112 C · CF 111 A · Petya and Inequiations
+cf:112D	cf:111B	CF 112 D · CF 111 B · Petya and Divisors
+cf:112E	cf:111C	CF 112 E · CF 111 C · Petya and Spiders
+cf:114C	cf:113A	CF 114 C · CF 113 A · Grammar Lessons
+cf:114D	cf:113B	CF 114 D · CF 113 B · Petr#
+cf:114E	cf:113C	CF 114 E · CF 113 C · Double Happiness
+cf:116C	cf:115A	CF 116 C · CF 115 A · Party
+cf:116D	cf:115B	CF 116 D · CF 115 B · Lawnmower
+cf:116E	cf:115C	CF 116 E · CF 115 C · Plumber
+cf:122C	cf:121A	CF 122 C · CF 121 A · Lucky Sum
+cf:122D	cf:121B	CF 122 D · CF 121 B · Lucky Transformation
+cf:122E	cf:121C	CF 122 E · CF 121 C · Lucky Permutation
+cf:124C	cf:123A	CF 124 C · CF 123 A · Prime Permutation
+cf:124D	cf:123B	CF 124 D · CF 123 B · Squares
+cf:124E	cf:123C	CF 124 E · CF 123 C · Brackets
+cf:127C	cf:126A	CF 127 C · CF 126 A · Hot Bath
+cf:127D	cf:126B	CF 127 D · CF 126 B · Password
+cf:127E	cf:126C	CF 127 E · CF 126 C · E-reader Display
+cf:129C	cf:128A	CF 129 C · CF 128 A · Statues
+cf:129D	cf:128B	CF 129 D · CF 128 B · String
+cf:129E	cf:128C	CF 129 E · CF 128 C · Games with Rectangle
+cf:133C	cf:132A	CF 133 C · CF 132 A · Turing Tape
+cf:133D	cf:132B	CF 133 D · CF 132 B · Piet
+cf:133E	cf:132C	CF 133 E · CF 132 C · Logo Turtle
+cf:136C	cf:135A	CF 136 C · CF 135 A · Replacement
+cf:136D	cf:135B	CF 136 D · CF 135 B · Rectangle and Square
+cf:136E	cf:135C	CF 136 E · CF 135 C · Zero-One
+cf:139C	cf:138A	CF 139 C · CF 138 A · Literature Lesson
+cf:139D	cf:138B	CF 139 D · CF 138 B · Digits Permutations
+cf:139E	cf:138C	CF 139 E · CF 138 C · Mushroom Gnomes - 2
+cf:143C	cf:142A	CF 143 C · CF 142 A · Help Farmer
+cf:143D	cf:142B	CF 143 D · CF 142 B · Help General
+cf:143E	cf:142C	CF 143 E · CF 142 C · Help Caretaker
+cf:146C	cf:145A	CF 146 C · CF 145 A · Lucky Conversion
+cf:146D	cf:145B	CF 146 D · CF 145 B · Lucky Number 2
+cf:146E	cf:145C	CF 146 E · CF 145 C · Lucky Subsequence
+cf:151C	cf:150A	CF 151 C · CF 150 A · Win or Freeze
+cf:151D	cf:150B	CF 151 D · CF 150 B · Quantity of Strings
+cf:151E	cf:150C	CF 151 E · CF 150 C · Smart Cheater
+cf:155C	cf:154A	CF 155 C · CF 154 A · Hometask
+cf:155D	cf:154B	CF 155 D · CF 154 B · Colliders
+cf:155E	cf:154C	CF 155 E · CF 154 C · Double Profiles
+cf:157C	cf:156A	CF 157 C · CF 156 A · Message
+cf:157D	cf:156B	CF 157 D · CF 156 B · Suspects
+cf:157E	cf:156C	CF 157 E · CF 156 C · Cipher
+cf:168C	cf:167A	CF 168 C · CF 167 A · Wizards and Trolleybuses
+cf:168D	cf:167B	CF 168 D · CF 167 B · Wizards and Huge Prize
+cf:168E	cf:167C	CF 168 E · CF 167 C · Wizards and Numbers
+cf:169C	cf:163A	CF 169 C · CF 163 A · Substring and Subsequence
+cf:169D	cf:163B	CF 169 D · CF 163 B · Lemmings
+cf:169E	cf:163C	CF 169 E · CF 163 C · Conveyor
+cf:174D	cf:164A	CF 174 D · CF 164 A · Variable, or There and Back Again
+cf:174E	cf:164B	CF 174 E · CF 164 B · Ancient Berland Hieroglyphs
+cf:181C	cf:176A	CF 181 C · CF 176 A · Trading Business
+cf:181D	cf:176B	CF 181 D · CF 176 B · Word Cut
+cf:181E	cf:176C	CF 181 E · CF 176 C · Playing with Superglue
+cf:186C	cf:185A	CF 186 C · CF 185 A · Plant
+cf:186D	cf:185B	CF 186 D · CF 185 B · Mushroom Scientists
+cf:186E	cf:185C	CF 186 E · CF 185 C · Clever Fat Rat
+cf:189C	cf:187A	CF 189 C · CF 187 A · Permutations
+cf:189D	cf:187B	CF 189 D · CF 187 B · AlgoRace
+cf:189E	cf:187C	CF 189 E · CF 187 C · Weak Memory
+cf:192C	cf:191A	CF 192 C · CF 191 A · Dynasty Puzzles
+cf:192D	cf:191B	CF 192 D · CF 191 B · Demonstration
+cf:192E	cf:191C	CF 192 E · CF 191 C · Fools and Roads
+cf:194C	cf:193A	CF 194 C · CF 193 A · Cutting Figure
+cf:194D	cf:193B	CF 194 D · CF 193 B · Xor
+cf:194E	cf:193C	CF 194 E · CF 193 C · Hamming Distance
+cf:197C	cf:196A	CF 197 C · CF 196 A · Lexicographically Maximum Subsequence
+cf:197D	cf:196B	CF 197 D · CF 196 B · Infinite Maze
+cf:197E	cf:196C	CF 197 E · CF 196 C · Paint Tree
+cf:199C	cf:198A	CF 199 C · CF 198 A · About Bacteria
+cf:199D	cf:198B	CF 199 D · CF 198 B · Jumping on Walls
+cf:199E	cf:198C	CF 199 E · CF 198 C · Delivering Carcinogen
+cf:202C	cf:201A	CF 202 C · CF 201 A · Clear Symmetry
+cf:202D	cf:201B	CF 202 D · CF 201 B · Guess That Car!
+cf:202E	cf:201C	CF 202 E · CF 201 C · Fragile Bridges
+cf:205C	cf:204A	CF 205 C · CF 204 A · Little Elephant and Interval
+cf:205D	cf:204B	CF 205 D · CF 204 B · Little Elephant and Cards
+cf:205E	cf:204C	CF 205 E · CF 204 C · Little Elephant and Furik and Rubik
+cf:214C	cf:213A	CF 214 C · CF 213 A · Game
+cf:214D	cf:213B	CF 214 D · CF 213 B · Numbers
+cf:214E	cf:213C	CF 214 E · CF 213 C · Relay Race
+cf:218C	cf:217A	CF 218 C · CF 217 A · Ice Skating
+cf:218D	cf:217B	CF 218 D · CF 217 B · Blackboard Fibonacci
+cf:218E	cf:217C	CF 218 E · CF 217 C · Formurosa
+cf:221C	cf:220A	CF 221 C · CF 220 A · Little Elephant and Problem
+cf:221D	cf:220B	CF 221 D · CF 220 B · Little Elephant and Array
+cf:221E	cf:220C	CF 221 E · CF 220 C · Little Elephant and Shifts
+cf:224C	cf:223A	CF 224 C · CF 223 A · Bracket Sequence
+cf:224D	cf:223B	CF 224 D · CF 223 B · Two Strings
+cf:224E	cf:223C	CF 224 E · CF 223 C · Partial Sums
+cf:227C	cf:226A	CF 227 C · CF 226 A · Flying Saucer Segments
+cf:227D	cf:226B	CF 227 D · CF 226 B · Naughty Stone Piles
+cf:227E	cf:226C	CF 227 E · CF 226 C · Anniversary
+cf:230C	cf:229A	CF 230 C · CF 229 A · Shifts
+cf:230D	cf:229B	CF 230 D · CF 229 B · Planets
+cf:230E	cf:229C	CF 230 E · CF 229 C · Triangles
+cf:233C	cf:232A	CF 233 C · CF 232 A · Cycles
+cf:233D	cf:232B	CF 233 D · CF 232 B · Table
+cf:233E	cf:232C	CF 233 E · CF 232 C · Doe Graphs
+cf:236C	cf:235A	CF 236 C · CF 235 A · LCM Challenge
+cf:236D	cf:235B	CF 236 D · CF 235 B · Let's Play Osu!
+cf:236E	cf:235C	CF 236 E · CF 235 C · Cyclical Quest
+cf:239C	cf:238A	CF 239 C · CF 238 A · Not Wool Sequences
+cf:239D	cf:238B	CF 239 D · CF 238 B · Boring Partition
+cf:239E	cf:238C	CF 239 E · CF 238 C · World Eater Brothers
+cf:240A	cf:234D	CF 240 A · CF 234 D · Cinema
+cf:240B	cf:234F	CF 240 B · CF 234 F · Fence
+cf:240C	cf:234G	CF 240 C · CF 234 G · Practice
+cf:240D	cf:234H	CF 240 D · CF 234 H · Merging Two Decks
+cf:244C	cf:243A	CF 244 C · CF 243 A · The Brand New Function
+cf:244D	cf:243B	CF 244 D · CF 243 B · Hydra
+cf:244E	cf:243C	CF 244 E · CF 243 C · Colorado Potato Beetle
+cf:249A	cf:248C	CF 249 A · CF 248 C · Robo-Footballer
+cf:249B	cf:248D	CF 249 B · CF 248 D · Sweets for Everyone!
+cf:249C	cf:248E	CF 249 C · CF 248 E · Piglet's Birthday
+cf:252C	cf:251A	CF 252 C · CF 251 A · Points on Line
+cf:252D	cf:251B	CF 252 D · CF 251 B · Playing with Permutations
+cf:252E	cf:251C	CF 252 E · CF 251 C · Number Transformation
+cf:256A	cf:255C	CF 256 A · CF 255 C · Almost Arithmetical Progression
+cf:256B	cf:255D	CF 256 B · CF 255 D · Mr. Bender and Square
+cf:256C	cf:255E	CF 256 C · CF 255 E · Furlo and Rublo and Game
+cf:259C	cf:258A	CF 259 C · CF 258 A · Little Elephant and Bits
+cf:259D	cf:258B	CF 259 D · CF 258 B · Little Elephant and Elections
+cf:259E	cf:258C	CF 259 E · CF 258 C · Little Elephant and LCM
+cf:262C	cf:261A	CF 262 C · CF 261 A · Maxim and Discounts
+cf:262D	cf:261B	CF 262 D · CF 261 B · Maxim and Restaurant
+cf:262E	cf:261C	CF 262 E · CF 261 C · Maxim and Matrix
+cf:265C	cf:264A	CF 265 C · CF 264 A · Escape from Stones
+cf:265D	cf:264B	CF 265 D · CF 264 B · Good Sequences
+cf:265E	cf:264C	CF 265 E · CF 264 C · Choosing Balls
+cf:270C	cf:269A	CF 270 C · CF 269 A · Magical Boxes
+cf:270D	cf:269B	CF 270 D · CF 269 B · Greenhouse Effect
+cf:270E	cf:269C	CF 270 E · CF 269 C · Flawed Flow
+cf:273A	cf:272C	CF 273 A · CF 272 C · Dima and Staircase
+cf:273B	cf:272D	CF 273 B · CF 272 D · Dima and Two Sequences
+cf:273C	cf:272E	CF 273 C · CF 272 E · Dima and Horses
+cf:275C	cf:274A	CF 275 C · CF 274 A · k-Multiple Free Set
+cf:275D	cf:274B	CF 275 D · CF 274 B · Zero Tree
+cf:275E	cf:274C	CF 275 E · CF 274 C · The Last Hole!
+cf:278C	cf:277A	CF 278 C · CF 277 A · Learning Languages
+cf:278D	cf:277B	CF 278 D · CF 277 B · Set of Points
+cf:278E	cf:277C	CF 278 E · CF 277 C · Game
+cf:281C	cf:280A	CF 281 C · CF 280 A · Rectangle Puzzle
+cf:281D	cf:280B	CF 281 D · CF 280 B · Maximum Xor Secondary
+cf:281E	cf:280C	CF 281 E · CF 280 C · Game on Tree
+cf:284C	cf:283A	CF 284 C · CF 283 A · Cows and Sequence
+cf:284D	cf:283B	CF 284 D · CF 283 B · Cow Program
+cf:284E	cf:283C	CF 284 E · CF 283 C · Coin Troubles
+cf:287C	cf:286A	CF 287 C · CF 286 A · Lucky Permutation
+cf:287D	cf:286B	CF 287 D · CF 286 B · Shifting
+cf:287E	cf:286C	CF 287 E · CF 286 C · Main Sequence
+cf:289C	cf:288A	CF 289 C · CF 288 A · Polo the Penguin and Strings
+cf:289D	cf:288B	CF 289 D · CF 288 B · Polo the Penguin and Houses
+cf:289E	cf:288C	CF 289 E · CF 288 C · Polo the Penguin and XOR operation
+cf:296C	cf:295A	CF 296 C · CF 295 A · Greg and Array
+cf:296D	cf:295B	CF 296 D · CF 295 B · Greg and Graph
+cf:296E	cf:295C	CF 296 E · CF 295 C · Greg and Friends
+cf:298C	cf:297A	CF 298 C · CF 297 A · Parity Game
+cf:298D	cf:297B	CF 298 D · CF 297 B · Fish Weight
+cf:298E	cf:297C	CF 298 E · CF 297 C · Splitting the Uniqueness
+cf:302C	cf:301A	CF 302 C · CF 301 A · Yaroslav and Sequence
+cf:302D	cf:301B	CF 302 D · CF 301 B · Yaroslav and Time
+cf:302E	cf:301C	CF 302 E · CF 301 C · Yaroslav and Algorithm
+cf:304C	cf:303A	CF 304 C · CF 303 A · Lucky Permutation Triple
+cf:304D	cf:303B	CF 304 D · CF 303 B · Rectangle Puzzle II
+cf:304E	cf:303C	CF 304 E · CF 303 C · Minimum Modular
+cf:312C	cf:311A	CF 312 C · CF 311 A · The Closest Pair
+cf:312D	cf:311B	CF 312 D · CF 311 B · Cats Transport
+cf:312E	cf:311C	CF 312 E · CF 311 C · Fetch the Treasure
+cf:315C	cf:314A	CF 315 C · CF 314 A · Sereja and Contest
+cf:315D	cf:314B	CF 315 D · CF 314 B · Sereja and Periods
+cf:315E	cf:314C	CF 315 E · CF 314 C · Sereja and Subsequences
+cf:318C	cf:317A	CF 318 C · CF 317 A · Perfect Pair
+cf:318D	cf:317B	CF 318 D · CF 317 B · Ants
+cf:318E	cf:317C	CF 318 E · CF 317 C · Balance
+cf:320C	cf:319A	CF 320 C · CF 319 A · Malek Dance Club
+cf:320D	cf:319B	CF 320 D · CF 319 B · Psychos in a Line
+cf:320E	cf:319C	CF 320 E · CF 319 C · Kalila and Dimna in the Logging Industry
+cf:322C	cf:321A	CF 322 C · CF 321 A · Ciel and Robot
+cf:322D	cf:321B	CF 322 D · CF 321 B · Ciel and Duel
+cf:322E	cf:321C	CF 322 E · CF 321 C · Ciel the Commander
+cf:326A	cf:335A	CF 326 A · CF 335 A · Banana
+cf:326B	cf:335B	CF 326 B · CF 335 B · Palindrome
+cf:326C	cf:335C	CF 326 C · CF 335 C · More Reclamation
+cf:326D	cf:335D	CF 326 D · CF 335 D · Rectangles and Square
+cf:326E	cf:335E	CF 326 E · CF 335 E · Counting Skyscrapers
+cf:326F	cf:335F	CF 326 F · CF 335 F · Buy One, Get One Free
+cf:330C	cf:329A	CF 330 C · CF 329 A · Purification
+cf:330D	cf:329B	CF 330 D · CF 329 B · Biridian Forest
+cf:330E	cf:329C	CF 330 E · CF 329 C · Graph Reconstruction
+cf:334C	cf:333A	CF 334 C · CF 333 A · Secrets
+cf:334D	cf:333B	CF 334 D · CF 333 B · Chips
+cf:334E	cf:333C	CF 334 E · CF 333 C · Lucky Tickets
+cf:338A	cf:337C	CF 338 A · CF 337 C · Quiz
+cf:338B	cf:337D	CF 338 B · CF 337 D · Book of Evil
+cf:338C	cf:337E	CF 338 C · CF 337 E · Divisor Tree
+cf:341A	cf:340C	CF 341 A · CF 340 C · Tourist Problem
+cf:341B	cf:340D	CF 341 B · CF 340 D · Bubble Sort Graph
+cf:341C	cf:340E	CF 341 C · CF 340 E · Iahub and Permutations
+cf:344C	cf:343A	CF 344 C · CF 343 A · Rational Resistance
+cf:344D	cf:343B	CF 344 D · CF 343 B · Alternating Current
+cf:344E	cf:343C	CF 344 E · CF 343 C · Read Time
+cf:347C	cf:346A	CF 347 C · CF 346 A · Alice and Bob
+cf:347D	cf:346B	CF 347 D · CF 346 B · Lucky Common Subsequence
+cf:347E	cf:346C	CF 347 E · CF 346 C · Number Transformation II
+cf:349C	cf:348A	CF 349 C · CF 348 A · Mafia
+cf:349D	cf:348B	CF 349 D · CF 348 B · Apple Tree
+cf:349E	cf:348C	CF 349 E · CF 348 C · Subset Sums
+cf:352C	cf:351A	CF 352 C · CF 351 A · Jeff and Rounding
+cf:352D	cf:351B	CF 352 D · CF 351 B · Jeff and Furik
+cf:352E	cf:351C	CF 352 E · CF 351 C · Jeff and Brackets
+cf:355C	cf:354A	CF 355 C · CF 354 A · Vasya and Robot
+cf:355D	cf:354B	CF 355 D · CF 354 B · Game with Strings
+cf:355E	cf:354C	CF 355 E · CF 354 C · Vasya and Beautiful Arrays
+cf:357C	cf:356A	CF 357 C · CF 356 A · Knight Tournament
+cf:357D	cf:356B	CF 357 D · CF 356 B · Xenia and Hamming
+cf:357E	cf:356C	CF 357 E · CF 356 C · Compartments
+cf:361C	cf:360A	CF 361 C · CF 360 A · Levko and Array Recovery
+cf:361D	cf:360B	CF 361 D · CF 360 B · Levko and Array
+cf:361E	cf:360C	CF 361 E · CF 360 C · Levko and Strings
+cf:365C	cf:364A	CF 365 C · CF 364 A · Matrix
+cf:365D	cf:364B	CF 365 D · CF 364 B · Free Market
+cf:365E	cf:364C	CF 365 E · CF 364 C · Beautiful Set
+cf:368C	cf:367A	CF 368 C · CF 367 A · Sereja and Algorithm
+cf:368D	cf:367B	CF 368 D · CF 367 B · Sereja ans Anagrams
+cf:368E	cf:367C	CF 368 E · CF 367 C · Sereja and the Arrangement of Numbers
+cf:373C	cf:372A	CF 373 C · CF 372 A · Counting Kangaroos is Fun
+cf:373D	cf:372B	CF 373 D · CF 372 B · Counting Rectangles is Fun
+cf:373E	cf:372C	CF 373 E · CF 372 C · Watching Fireworks is Fun
+cf:376C	cf:375A	CF 376 C · CF 375 A · Divisible by Seven
+cf:376D	cf:375B	CF 376 D · CF 375 B · Maximum Submatrix 2
+cf:376E	cf:375C	CF 376 E · CF 375 C · Circling Round Treasures
+cf:378C	cf:377A	CF 378 C · CF 377 A · Maze
+cf:378D	cf:377B	CF 378 D · CF 377 B · Preparing for the Contest
+cf:378E	cf:377C	CF 378 E · CF 377 C · Captains Mode
+cf:381C	cf:380A	CF 381 C · CF 380 A · Sereja and Prefixes
+cf:381D	cf:380B	CF 381 D · CF 380 B · Sereja and Tree
+cf:381E	cf:380C	CF 381 E · CF 380 C · Sereja and Brackets
+cf:384C	cf:383A	CF 384 C · CF 383 A · Milking cows
+cf:384D	cf:383B	CF 384 D · CF 383 B · Volcanoes
+cf:384E	cf:383C	CF 384 E · CF 383 C · Propagating tree
+cf:389C	cf:388A	CF 389 C · CF 388 A · Fox and Box Accumulation
+cf:389D	cf:388B	CF 389 D · CF 388 B · Fox and Minimal path
+cf:389E	cf:388C	CF 389 E · CF 388 C · Fox and Card Game
+cf:393C	cf:392A	CF 393 C · CF 392 A · Blocked Points
+cf:393D	cf:392B	CF 393 D · CF 392 B · Tower of Hanoi
+cf:393E	cf:392C	CF 393 E · CF 392 C · Yet Another Number Sequence
+cf:397C	cf:396A	CF 397 C · CF 396 A · On Number of Decompositions into Multipliers
+cf:397D	cf:396B	CF 397 D · CF 396 B · On Sum of Fractions
+cf:397E	cf:396C	CF 397 E · CF 396 C · On Changing Tree
+cf:399C	cf:398A	CF 399 C · CF 398 A · Cards
+cf:399D	cf:398B	CF 399 D · CF 398 B · Painting The Wall
+cf:399E	cf:398C	CF 399 E · CF 398 C · Tree and Array
+cf:403A	cf:402C	CF 403 A · CF 402 C · Searching for Graph
+cf:403B	cf:402D	CF 403 B · CF 402 D · Upgrading Array
+cf:403C	cf:402E	CF 403 C · CF 402 E · Strictly Positive Matrix
+cf:406A	cf:405C	CF 406 A · CF 405 C · Unusual Product
+cf:406B	cf:405D	CF 406 B · CF 405 D · Toy Sum
+cf:406C	cf:405E	CF 406 C · CF 405 E · Graph Cutting
+cf:408C	cf:407A	CF 408 C · CF 407 A · Triangle
+cf:408D	cf:407B	CF 408 D · CF 407 B · Long Path
+cf:408E	cf:407C	CF 408 E · CF 407 C · Curious Array
+cf:415C	cf:414A	CF 415 C · CF 414 A · Mashmokh and Numbers
+cf:415D	cf:414B	CF 415 D · CF 414 B · Mashmokh and ACM
+cf:415E	cf:414C	CF 415 E · CF 414 C · Mashmokh and Reverse Operation
+cf:418A	cf:417C	CF 418 A · CF 417 C · Football
+cf:418B	cf:417D	CF 418 B · CF 417 D · Cunning Gena
+cf:418C	cf:417E	CF 418 C · CF 417 E · Square Table
+cf:426C	cf:425A	CF 426 C · CF 425 A · Sereja and Swaps
+cf:426D	cf:425B	CF 426 D · CF 425 B · Sereja and Table
+cf:426E	cf:425C	CF 426 E · CF 425 C · Sereja and Two Sequences
+cf:430C	cf:429A	CF 430 C · CF 429 A · Xor-tree
+cf:430D	cf:429B	CF 430 D · CF 429 B · Working out
+cf:430E	cf:429C	CF 430 E · CF 429 C · Guess the Tree
+cf:434A	cf:433C	CF 434 A · CF 433 C · Ryouko's Memory Note
+cf:434B	cf:433D	CF 434 B · CF 433 D · Nanami's Digital Board
+cf:434C	cf:433E	CF 434 C · CF 433 E · Tachibana Kanade's Tofu
+cf:438A	cf:437C	CF 438 A · CF 437 C · The Child and Toy
+cf:438B	cf:437D	CF 438 B · CF 437 D · The Child and Zoo
+cf:438C	cf:437E	CF 438 C · CF 437 E · The Child and Polygon
+cf:443C	cf:442A	CF 443 C · CF 442 A · Borya and Hanabi
+cf:443D	cf:442B	CF 443 D · CF 442 B · Andrey and Problem
+cf:443E	cf:442C	CF 443 E · CF 442 C · Artem and Array
+cf:445C	cf:444A	CF 445 C · CF 444 A · DZY Loves Physics
+cf:445D	cf:444B	CF 445 D · CF 444 B · DZY Loves FFT
+cf:445E	cf:444C	CF 445 E · CF 444 C · DZY Loves Colors
+cf:447C	cf:446A	CF 447 C · CF 446 A · DZY Loves Sequences
+cf:447D	cf:446B	CF 447 D · CF 446 B · DZY Loves Modification
+cf:447E	cf:446C	CF 447 E · CF 446 C · DZY Loves Fibonacci Numbers
+cf:450C	cf:449A	CF 450 C · CF 449 A · Jzzhu and Chocolate
+cf:450D	cf:449B	CF 450 D · CF 449 B · Jzzhu and Cities
+cf:450E	cf:449C	CF 450 E · CF 449 C · Jzzhu and Apples
+cf:454C	cf:453A	CF 454 C · CF 453 A · Little Pony and Expected Maximum
+cf:454D	cf:453B	CF 454 D · CF 453 B · Little Pony and Harmony Chest
+cf:454E	cf:453C	CF 454 E · CF 453 C · Little Pony and Summer Sun Celebration
+cf:456C	cf:455A	CF 456 C · CF 455 A · Boredom
+cf:456D	cf:455B	CF 456 D · CF 455 B · A Lot of Games
+cf:456E	cf:455C	CF 456 E · CF 455 C · Civilization
+cf:458A	cf:457A	CF 458 A · CF 457 A · Golden System
+cf:458B	cf:457B	CF 458 B · CF 457 B · Distributed Join
+cf:458C	cf:457C	CF 458 C · CF 457 C · Elections
+cf:458D	cf:457D	CF 458 D · CF 457 D · Bingo!
+cf:458E	cf:457E	CF 458 E · CF 457 E · Flow Optimality
+cf:458F	cf:457F	CF 458 F · CF 457 F · An easy problem about trees
+cf:462C	cf:461A	CF 462 C · CF 461 A · Appleman and Toastman
+cf:462D	cf:461B	CF 462 D · CF 461 B · Appleman and Tree
+cf:462E	cf:461C	CF 462 E · CF 461 C · Appleman and a Sheet of Paper
+cf:465C	cf:464A	CF 465 C · CF 464 A · No to Palindromes!
+cf:465D	cf:464B	CF 465 D · CF 464 B · Restore Cube
+cf:465E	cf:464C	CF 465 E · CF 464 C · Substitutes in Number
+cf:469C	cf:468A	CF 469 C · CF 468 A · 24 Game
+cf:469D	cf:468B	CF 469 D · CF 468 B · Two Sets
+cf:469E	cf:468C	CF 469 E · CF 468 C · Hack it!
+cf:477A	cf:476C	CF 477 A · CF 476 C · Dreamoon and Sums
+cf:477B	cf:476D	CF 477 B · CF 476 D · Dreamoon and Sets
+cf:477C	cf:476E	CF 477 C · CF 476 E · Dreamoon and Strings
+cf:480A	cf:479C	CF 480 A · CF 479 C · Exams
+cf:480B	cf:479D	CF 480 B · CF 479 D · Long Jumps
+cf:480C	cf:479E	CF 480 C · CF 479 E · Riding in a Lift
+cf:483C	cf:482A	CF 483 C · CF 482 A · Diverse Permutation
+cf:483D	cf:482B	CF 483 D · CF 482 B · Interesting Array
+cf:483E	cf:482C	CF 483 E · CF 482 C · Game with Strings
+cf:485C	cf:484A	CF 485 C · CF 484 A · Bits
+cf:485D	cf:484B	CF 485 D · CF 484 B · Maximum Value
+cf:485E	cf:484C	CF 485 E · CF 484 C · Strange Sorting
+cf:488C	cf:487A	CF 488 C · CF 487 A · Fight the Monster
+cf:488D	cf:487B	CF 488 D · CF 487 B · Strip
+cf:488E	cf:487C	CF 488 E · CF 487 C · Prefix Product Sequence
+cf:495C	cf:494A	CF 495 C · CF 494 A · Treasure
+cf:495D	cf:494B	CF 495 D · CF 494 B · Obsessive String
+cf:495E	cf:494C	CF 495 E · CF 494 C · Helping People
+cf:497A	cf:496C	CF 497 A · CF 496 C · Removing Columns
+cf:497B	cf:496D	CF 497 B · CF 496 D · Tennis Game
+cf:497C	cf:496E	CF 497 C · CF 496 E · Distributing Parts
+cf:499C	cf:498A	CF 499 C · CF 498 A · Crazy Town
+cf:499D	cf:498B	CF 499 D · CF 498 B · Name That Tune
+cf:499E	cf:498C	CF 499 E · CF 498 C · Array and Operations
+cf:504A	cf:501C	CF 504 A · CF 501 C · Misha and Forest
+cf:504B	cf:501D	CF 504 B · CF 501 D · Misha and Permutations Summation
+cf:504C	cf:501E	CF 504 C · CF 501 E · Misha and Palindrome Degree
+cf:506A	cf:505C	CF 506 A · CF 505 C · Mr. Kitayuta, the Treasure Hunter
+cf:506B	cf:505D	CF 506 B · CF 505 D · Mr. Kitayuta's Technology
+cf:506C	cf:505E	CF 506 C · CF 505 E · Mr. Kitayuta vs. Bamboos
+cf:512A	cf:510C	CF 512 A · CF 510 C · Fox And Names
+cf:512B	cf:510D	CF 512 B · CF 510 D · Fox And Jumping
+cf:512C	cf:510E	CF 512 C · CF 510 E · Fox And Dinner
+cf:516A	cf:515C	CF 516 A · CF 515 C · Drazil and Factorial
+cf:516B	cf:515D	CF 516 B · CF 515 D · Drazil and Tiles
+cf:516C	cf:515E	CF 516 C · CF 515 E · Drazil and Park
+cf:521A	cf:520C	CF 521 A · CF 520 C · DNA Alignment
+cf:521B	cf:520D	CF 521 B · CF 520 D · Cubes
+cf:521C	cf:520E	CF 521 C · CF 520 E · Pluses everywhere
+cf:528A	cf:527C	CF 528 A · CF 527 C · Glass Carving
+cf:528B	cf:527D	CF 528 B · CF 527 D · Clique Problem
+cf:528C	cf:527E	CF 528 C · CF 527 E · Data Center Drama
+cf:531A	cf:530A	CF 531 A · CF 530 A · Quadratic equation
+cf:531B	cf:530B	CF 531 B · CF 530 B · String inside out
+cf:531C	cf:530C	CF 531 C · CF 530 C · Diophantine equation
+cf:531D	cf:530D	CF 531 D · CF 530 D · Set subtraction
+cf:531E	cf:530E	CF 531 E · CF 530 E · Sum and product
+cf:531F	cf:530F	CF 531 F · CF 530 F · Jumping frogs
+cf:531G	cf:530G	CF 531 G · CF 530 G · Levenshtein distance
+cf:531H	cf:530H	CF 531 H · CF 530 H · Points in triangle
+cf:531I	cf:530I	CF 531 I · CF 530 I · Different variables
+cf:532A	cf:533A	CF 532 A · CF 533 A · Berland Miners
+cf:532B	cf:533B	CF 532 B · CF 533 B · Work Group
+cf:532C	cf:533C	CF 532 C · CF 533 C · Board Game
+cf:532D	cf:533D	CF 532 D · CF 533 D · Landmarks
+cf:532E	cf:533E	CF 532 E · CF 533 E · Correcting Mistakes
+cf:532F	cf:533F	CF 532 F · CF 533 F · Encoding
+cf:536A	cf:535C	CF 536 A · CF 535 C · Tavas and Karafs
+cf:536B	cf:535D	CF 536 B · CF 535 D · Tavas and Malekas
+cf:536C	cf:535E	CF 536 C · CF 535 E · Tavas and Pashmaks
+cf:541A	cf:542A	CF 541 A · CF 542 A · Place Your Ad Here
+cf:541B	cf:542B	CF 541 B · CF 542 B · Duck Hunt
+cf:541C	cf:542C	CF 541 C · CF 542 C · Idempotent functions
+cf:541D	cf:542D	CF 541 D · CF 542 D · Superhero's Job
+cf:541E	cf:542E	CF 541 E · CF 542 E · Playing on Graph
+cf:541F	cf:542F	CF 541 F · CF 542 F · Quest
+cf:544C	cf:543A	CF 544 C · CF 543 A · Writing Code
+cf:544D	cf:543B	CF 544 D · CF 543 B · Destroying Roads
+cf:544E	cf:543C	CF 544 E · CF 543 C · Remembering Strings
+cf:548C	cf:547A	CF 548 C · CF 547 A · Mike and Frog
+cf:548D	cf:547B	CF 548 D · CF 547 B · Mike and Feet
+cf:548E	cf:547C	CF 548 E · CF 547 C · Mike and Foam
+cf:554C	cf:553A	CF 554 C · CF 553 A · Kyoya and Colored Balls
+cf:554D	cf:553B	CF 554 D · CF 553 B · Kyoya and Permutation
+cf:554E	cf:553C	CF 554 E · CF 553 C · Love Triangles
+cf:556C	cf:555A	CF 556 C · CF 555 A · Case of Matryoshkas
+cf:556D	cf:555B	CF 556 D · CF 555 B · Case of Fugitive
+cf:556E	cf:555C	CF 556 E · CF 555 C · Case of Chocolate
+cf:560C	cf:559A	CF 560 C · CF 559 A · Gerald's Hexagon
+cf:560D	cf:559B	CF 560 D · CF 559 B · Equivalent Strings
+cf:560E	cf:559C	CF 560 E · CF 559 C · Gerald and Giant Chess
+cf:569C	cf:568A	CF 569 C · CF 568 A · Primes or Palindromes?
+cf:569D	cf:568B	CF 569 D · CF 568 B · Symmetric and Transitive
+cf:569E	cf:568C	CF 569 E · CF 568 C · New Language
+cf:572C	cf:571A	CF 572 C · CF 571 A · Lengthening Sticks
+cf:572D	cf:571B	CF 572 D · CF 571 B · Minimization
+cf:572E	cf:571C	CF 572 E · CF 571 C · CNF 2
+cf:574C	cf:573A	CF 574 C · CF 573 A · Bear and Poker
+cf:574D	cf:573B	CF 574 D · CF 573 B · Bear and Blocks
+cf:574E	cf:573C	CF 574 E · CF 573 C · Bear and Drawing
+cf:577C	cf:576A	CF 577 C · CF 576 A · Vasya and Petya's Game
+cf:577D	cf:576B	CF 577 D · CF 576 B · Invariance of Tree
+cf:577E	cf:576C	CF 577 E · CF 576 C · Points on Plane
+cf:579C	cf:578A	CF 579 C · CF 578 A · A Problem about Polyline
+cf:579D	cf:578B	"CF 579 D · CF 578 B · ""Or"" Game"
+cf:579E	cf:578C	CF 579 E · CF 578 C · Weakness and Poorness
+cf:579F	cf:578D	CF 579 F · CF 578 D · LCS Again
+cf:583C	cf:582A	CF 583 C · CF 582 A · GCD Table
+cf:583D	cf:582B	CF 583 D · CF 582 B · Once Again...
+cf:583E	cf:582C	CF 583 E · CF 582 C · Superior Periodic Subarrays
+cf:586C	cf:585A	CF 586 C · CF 585 A · Gennady the Dentist
+cf:586D	cf:585B	CF 586 D · CF 585 B · Phillip and Trains
+cf:586E	cf:585C	CF 586 E · CF 585 C · Alice, Bob, Oranges and Apples
+cf:586F	cf:585D	CF 586 F · CF 585 D · Lizard Era: Beginning
+cf:588C	cf:587A	CF 588 C · CF 587 A · Duff and Weight Lifting
+cf:588D	cf:587B	CF 588 D · CF 587 B · Duff in Beach
+cf:588E	cf:587C	CF 588 E · CF 587 C · Duff in the Army
+cf:588F	cf:587D	CF 588 F · CF 587 D · Duff in Mafia
+cf:591C	cf:590A	CF 591 C · CF 590 A · Median Smoothing
+cf:591D	cf:590B	CF 591 D · CF 590 B · Chip 'n Dale Rescue Rangers
+cf:591E	cf:590C	CF 591 E · CF 590 C · Three States
+cf:595C	cf:594A	CF 595 C · CF 594 A · Warrior and Archer
+cf:595D	cf:594B	CF 595 D · CF 594 B · Max and Bike
+cf:595E	cf:594C	CF 595 E · CF 594 C · Edo and Magnets
+cf:602C	cf:601A	CF 602 C · CF 601 A · The Two Routes
+cf:602D	cf:601B	CF 602 D · CF 601 B · Lipshitz Sequence
+cf:602E	cf:601C	CF 602 E · CF 601 C · Kleofáš and the n-thlon
+cf:604C	cf:603A	CF 604 C · CF 603 A · Alternative Thinking
+cf:604D	cf:603B	CF 604 D · CF 603 B · Moodular Arithmetic
+cf:604E	cf:603C	CF 604 E · CF 603 C · Lieges of Legendre
+cf:606C	cf:605A	CF 606 C · CF 605 A · Sorting Railway Cars
+cf:606D	cf:605B	CF 606 D · CF 605 B · Lazy Student
+cf:606E	cf:605C	CF 606 E · CF 605 C · Freelancer's Dreams
+cf:608C	cf:607A	CF 608 C · CF 607 A · Chain Reaction
+cf:608D	cf:607B	CF 608 D · CF 607 B · Zuma
+cf:608E	cf:607C	CF 608 E · CF 607 C · Marbles
+cf:614C	cf:613A	CF 614 C · CF 613 A · Peter and Snow Blower
+cf:614D	cf:613B	CF 614 D · CF 613 B · Skills
+cf:614E	cf:613C	CF 614 E · CF 613 C · Necklace
+cf:624C	cf:623A	CF 624 C · CF 623 A · Graph and String
+cf:624D	cf:623B	CF 624 D · CF 623 B · Array GCD
+cf:624E	cf:623C	CF 624 E · CF 623 C · Electric Charges
+cf:634B	cf:627A	CF 634 B · CF 627 A · XOR Equation
+cf:634C	cf:627B	CF 634 C · CF 627 B · Factory Repairs
+cf:634D	cf:627C	CF 634 D · CF 627 C · Package Delivery
+cf:634E	cf:627D	CF 634 E · CF 627 D · Preorder Test
+cf:635C	cf:627A	CF 635 C · CF 627 A · XOR Equation
+cf:635D	cf:627B	CF 635 D · CF 627 B · Factory Repairs
+cf:635E	cf:627C	CF 635 E · CF 627 C · Package Delivery
+cf:635F	cf:627D	CF 635 F · CF 627 D · Preorder Test
+cf:640A	cf:661A	CF 640 A · CF 661 A · Lazy Caterer Sequence
+cf:640B	cf:661B	CF 640 B · CF 661 B · Seasons
+cf:640C	cf:661C	CF 640 C · CF 661 C · Array Sum
+cf:640D	cf:661D	CF 640 D · CF 661 D · Maximal Difference
+cf:640E	cf:661E	CF 640 E · CF 661 E · Divisibility Check
+cf:640F	cf:661F	CF 640 F · CF 661 F · Primes in Interval
+cf:640G	cf:661G	CF 640 G · CF 661 G · Hungarian Notation
+cf:640H	cf:661H	CF 640 H · CF 661 H · Rotate Matrix
+cf:651C	cf:650A	CF 651 C · CF 650 A · Watchmen
+cf:651D	cf:650B	CF 651 D · CF 650 B · Image Preview
+cf:651E	cf:650C	CF 651 E · CF 650 C · Table Compression
+cf:655A	cf:645A	CF 655 A · CF 645 A · Amity Assessment
+cf:655B	cf:645B	CF 655 B · CF 645 B · Mischievous Mess Makers
+cf:655C	cf:645C	CF 655 C · CF 645 C · Enduring Exodus
+cf:655D	cf:645D	CF 655 D · CF 645 D · Robot Rapping Results Report
+cf:655E	cf:645E	CF 655 E · CF 645 E · Intellectual Inquiry
+cf:655F	cf:645F	CF 655 F · CF 645 F · Cowslip Collections
+cf:655G	cf:645G	CF 655 G · CF 645 G · Armistice Area Apportionment
+cf:657A	cf:639B	CF 657 A · CF 639 B · Bear and Forgotten Tree 3
+cf:657B	cf:639C	CF 657 B · CF 639 C · Bear and Polynomials
+cf:657C	cf:639D	CF 657 C · CF 639 D · Bear and Contribution
+cf:657D	cf:639E	CF 657 D · CF 639 E · Bear and Paradox
+cf:657E	cf:639F	CF 657 E · CF 639 F · Bear and Chemistry
+cf:658B	cf:639A	CF 658 B · CF 639 A · Bear and Displayed Friends
+cf:658C	cf:639B	CF 658 C · CF 639 B · Bear and Forgotten Tree 3
+cf:658D	cf:639C	CF 658 D · CF 639 C · Bear and Polynomials
+cf:658E	cf:639D	CF 658 E · CF 639 D · Bear and Contribution
+cf:664B	cf:663A	CF 664 B · CF 663 A · Rebus
+cf:667C	cf:666A	CF 667 C · CF 666 A · Reberland Linguistics
+cf:667D	cf:666B	CF 667 D · CF 666 B · World Tour
+cf:667E	cf:666D	CF 667 E · CF 666 D · Chain Reaction
+cf:668A	cf:641B	CF 668 A · CF 641 B · Little Artem and Matrix
+cf:668B	cf:641C	CF 668 B · CF 641 C · Little Artem and Dance
+cf:668C	cf:641D	CF 668 C · CF 641 D · Little Artem and Random Variable
+cf:668D	cf:641E	CF 668 D · CF 641 E · Little Artem and Time Machine
+cf:668E	cf:641F	CF 668 E · CF 641 F · Little Artem and 2-SAT
+cf:668F	cf:641G	CF 668 F · CF 641 G · Little Artem and Graph
+cf:669B	cf:641A	CF 669 B · CF 641 A · Little Artem and Grasshopper
+cf:669C	cf:641B	CF 669 C · CF 641 B · Little Artem and Matrix
+cf:669D	cf:641C	CF 669 D · CF 641 C · Little Artem and Dance
+cf:669E	cf:641E	CF 669 E · CF 641 E · Little Artem and Time Machine
+cf:672C	cf:671A	CF 672 C · CF 671 A · Recycling Bottles
+cf:672D	cf:671B	CF 672 D · CF 671 B · Robin Hood
+cf:672E	cf:671C	CF 672 E · CF 671 C · Ultimate Weirdness of an Array
+cf:673C	cf:643A	CF 673 C · CF 643 A · Bear and Colors
+cf:673D	cf:643B	CF 673 D · CF 643 B · Bear and Two Paths
+cf:673E	cf:643C	CF 673 E · CF 643 C · Levels and Regions
+cf:673F	cf:643D	CF 673 F · CF 643 D · Bearish Fanpages
+cf:674A	cf:643A	CF 674 A · CF 643 A · Bear and Colors
+cf:674B	cf:643B	CF 674 B · CF 643 B · Bear and Two Paths
+cf:674C	cf:643C	CF 674 C · CF 643 C · Levels and Regions
+cf:674D	cf:643D	CF 674 D · CF 643 D · Bearish Fanpages
+cf:674E	cf:643E	CF 674 E · CF 643 E · Bear and Destroying Subtrees
+cf:674F	cf:643F	CF 674 F · CF 643 F · Bears and Juice
+cf:674G	cf:643G	CF 674 G · CF 643 G · Choosing Ads
+cf:680C	cf:679A	CF 680 C · CF 679 A · Bear and Prime 100
+cf:680D	cf:679B	CF 680 D · CF 679 B · Bear and Tower of Cubes
+cf:680E	cf:679C	CF 680 E · CF 679 C · Bear and Square Grid
+cf:686C	cf:685A	CF 686 C · CF 685 A · Robbers' watch
+cf:686D	cf:685B	CF 686 D · CF 685 B · Kay and Snowflake
+cf:686E	cf:685C	CF 686 E · CF 685 C · Optimal Point
+cf:688C	cf:687A	CF 688 C · CF 687 A · NP-Hard Problem
+cf:688D	cf:687B	CF 688 D · CF 687 B · Remainders Game
+cf:688E	cf:687C	CF 688 E · CF 687 C · The Values You Can Make
+cf:697C	cf:696A	CF 697 C · CF 696 A · Lorenzo Von Matterhorn
+cf:697D	cf:696B	CF 697 D · CF 696 B · Puzzles
+cf:697E	cf:696C	CF 697 E · CF 696 C · PLEASE
+cf:697F	cf:696D	CF 697 F · CF 696 D · Legen...
+cf:699C	cf:698A	CF 699 C · CF 698 A · Vacations
+cf:699D	cf:698B	CF 699 D · CF 698 B · Fix a Tree
+cf:699E	cf:698C	CF 699 E · CF 698 C · LRU
+cf:699F	cf:698D	CF 699 F · CF 698 D · Limak and Shooting Points
+cf:701D	cf:700A	CF 701 D · CF 700 A · As Fast As Possible
+cf:701E	cf:700B	CF 701 E · CF 700 B · Connecting Universities
+cf:701F	cf:700C	CF 701 F · CF 700 C · Break Up
+cf:705C	cf:704A	CF 705 C · CF 704 A · Thor
+cf:705D	cf:704B	CF 705 D · CF 704 B · Ant Man
+cf:705E	cf:704C	CF 705 E · CF 704 C · Black Widow
+cf:709C	cf:708A	CF 709 C · CF 708 A · Letters Cyclic Shift
+cf:709D	cf:708B	CF 709 D · CF 708 B · Recover the String
+cf:709E	cf:708C	CF 709 E · CF 708 C · Centroids
+cf:714C	cf:713A	CF 714 C · CF 713 A · Sonya and Queries
+cf:714D	cf:713B	CF 714 D · CF 713 B · Searching Rectangles
+cf:714E	cf:713C	CF 714 E · CF 713 C · Sonya and Problem Wihtout a Legend
+cf:716C	cf:715A	CF 716 C · CF 715 A · Plus and Square Root
+cf:716D	cf:715B	CF 716 D · CF 715 B · Complete The Graph
+cf:716E	cf:715C	CF 716 E · CF 715 C · Digit Tree
+cf:719C	cf:718A	CF 719 C · CF 718 A · Efim and Strange Grade
+cf:719E	cf:718C	CF 719 E · CF 718 C · Sasha and Array
+cf:736A	cf:735C	CF 736 A · CF 735 C · Tennis Championship
+cf:736B	cf:735D	CF 736 B · CF 735 D · Taxes
+cf:736C	cf:735E	CF 736 C · CF 735 E · Ostap and Tree
+cf:737A	cf:729C	CF 737 A · CF 729 C · Road to Cinema
+cf:737B	cf:729D	CF 737 B · CF 729 D · Sea Battle
+cf:737C	cf:729E	CF 737 C · CF 729 E · Subordinates
+cf:737D	cf:729F	CF 737 D · CF 729 F · Financiers Game
+cf:738A	cf:729A	CF 738 A · CF 729 A · Interview with Oleg
+cf:738B	cf:729B	CF 738 B · CF 729 B · Spotlights
+cf:738C	cf:729C	CF 738 C · CF 729 C · Road to Cinema
+cf:738D	cf:729D	CF 738 D · CF 729 D · Sea Battle
+cf:738E	cf:729E	CF 738 E · CF 729 E · Subordinates
+cf:738F	cf:729F	CF 738 F · CF 729 F · Financiers Game
+cf:740C	cf:739A	CF 740 C · CF 739 A · Alyona and mex
+cf:740D	cf:739B	CF 740 D · CF 739 B · Alyona and a tree
+cf:740E	cf:739C	CF 740 E · CF 739 C · Alyona and towers
+cf:742C	cf:741A	CF 742 C · CF 741 A · Arpa's loud Owf and Mehrdad's evil plan
+cf:742D	cf:741B	CF 742 D · CF 741 B · Arpa's weak amphitheater and Mehrdad's valuable Hoses
+cf:742E	cf:741C	CF 742 E · CF 741 C · Arpa’s overnight party and Mehrdad’s silent entering
+cf:745C	cf:744A	CF 745 C · CF 744 A · Hongcow Builds A Nation
+cf:745D	cf:744B	CF 745 D · CF 744 B · Hongcow's Game
+cf:745E	cf:744C	CF 745 E · CF 744 C · Hongcow Buys a Deck of Cards
+cf:752A	cf:748A	CF 752 A · CF 748 A · Santa Claus and a Place in a Class
+cf:752B	cf:748B	CF 752 B · CF 748 B · Santa Claus and Keyboard Check
+cf:752C	cf:748C	CF 752 C · CF 748 C · Santa Claus and Robot
+cf:752D	cf:748D	CF 752 D · CF 748 D · Santa Claus and a Palindrome
+cf:752E	cf:748E	CF 752 E · CF 748 E · Santa Claus and Tangerines
+cf:752F	cf:748F	CF 752 F · CF 748 F · Santa Clauses and a Soccer Championship
+cf:759A	cf:756A	CF 759 A · CF 756 A · Pavel and barbecue
+cf:759B	cf:756B	CF 759 B · CF 756 B · Travel Card
+cf:759C	cf:756C	CF 759 C · CF 756 C · Nikita and stack
+cf:759D	cf:756D	CF 759 D · CF 756 D · Bacterial Melee
+cf:759E	cf:756E	CF 759 E · CF 756 E · Byteland coins
+cf:759F	cf:756F	CF 759 F · CF 756 F · Long number
+cf:760C	cf:756A	CF 760 C · CF 756 A · Pavel and barbecue
+cf:760D	cf:756B	CF 760 D · CF 756 B · Travel Card
+cf:760E	cf:756C	CF 760 E · CF 756 C · Nikita and stack
+cf:760F	cf:756D	CF 760 F · CF 756 D · Bacterial Melee
+cf:764C	cf:763A	CF 764 C · CF 763 A · Timofey and a tree
+cf:764D	cf:763B	CF 764 D · CF 763 B · Timofey and rectangles
+cf:764E	cf:763C	CF 764 E · CF 763 C · Timofey and remoduling
+cf:779D	cf:778A	CF 779 D · CF 778 A · String Game
+cf:779E	cf:778B	CF 779 E · CF 778 B · Bitwise Formula
+cf:779F	cf:778C	CF 779 F · CF 778 C · Peterson Polyglot
+cf:787C	cf:786A	CF 787 C · CF 786 A · Berzerk
+cf:787D	cf:786B	CF 787 D · CF 786 B · Legacy
+cf:787E	cf:786C	CF 787 E · CF 786 C · Till I Collapse
+cf:789C	cf:788A	CF 789 C · CF 788 A · Functions again
+cf:789D	cf:788B	CF 789 D · CF 788 B · Weird journey
+cf:789E	cf:788C	CF 789 E · CF 788 C · The Great Mixing
+cf:790A	cf:771B	CF 790 A · CF 771 B · Bear and Different Names
+cf:790B	cf:771C	CF 790 B · CF 771 C · Bear and Tree Jumps
+cf:790C	cf:771D	CF 790 C · CF 771 D · Bear and Company
+cf:790D	cf:771E	CF 790 D · CF 771 E · Bear and Rectangle Strips
+cf:790E	cf:771F	CF 790 E · CF 771 F · Bear and Isomorphic Points
+cf:791B	cf:771A	CF 791 B · CF 771 A · Bear and Friendship Condition
+cf:791C	cf:771B	CF 791 C · CF 771 B · Bear and Different Names
+cf:791D	cf:771C	CF 791 D · CF 771 C · Bear and Tree Jumps
+cf:791E	cf:771D	CF 791 E · CF 771 D · Bear and Company
+cf:795A	cf:774A	CF 795 A · CF 774 A · Amusement Park
+cf:795B	cf:774B	CF 795 B · CF 774 B · Significant Cups
+cf:795C	cf:774C	CF 795 C · CF 774 C · Maximum Number
+cf:795D	cf:774D	CF 795 D · CF 774 D · Lie or Truth
+cf:795E	cf:774E	CF 795 E · CF 774 E · Big Number and Remainder
+cf:795F	cf:774F	CF 795 F · CF 774 F · Pens And Days Of Week
+cf:795G	cf:774G	CF 795 G · CF 774 G · Perfectionist Arkadiy
+cf:795H	cf:774H	CF 795 H · CF 774 H · Repairing Of String
+cf:795I	cf:774I	CF 795 I · CF 774 I · Composing Of String
+cf:795J	cf:774J	CF 795 J · CF 774 J · Stepan's Series
+cf:795K	cf:774K	CF 795 K · CF 774 K · Stepan and Vowels
+cf:795L	cf:774L	CF 795 L · CF 774 L · Bars
+cf:800A	cf:772A	CF 800 A · CF 772 A · Voltage Keepsake
+cf:800B	cf:772B	CF 800 B · CF 772 B · Volatile Kite
+cf:800C	cf:772C	CF 800 C · CF 772 C · Vulnerable Kerbals
+cf:800D	cf:772D	CF 800 D · CF 772 D · Varying Kibibits
+cf:800E	cf:772E	CF 800 E · CF 772 E · Verifying Kingdom
+cf:801C	cf:772A	CF 801 C · CF 772 A · Voltage Keepsake
+cf:801D	cf:772B	CF 801 D · CF 772 B · Volatile Kite
+cf:801E	cf:772C	CF 801 E · CF 772 C · Vulnerable Kerbals
+cf:805C	cf:804A	CF 805 C · CF 804 A · Find Amir
+cf:805D	cf:804B	CF 805 D · CF 804 B · Minimum number of steps
+cf:805E	cf:804C	CF 805 E · CF 804 C · Ice cream coloring
+cf:805F	cf:804D	CF 805 F · CF 804 D · Expected diameter of a tree
+cf:806A	cf:773A	CF 806 A · CF 773 A · Success Rate
+cf:806B	cf:773B	CF 806 B · CF 773 B · Dynamic Problem Scoring
+cf:806C	cf:773C	CF 806 C · CF 773 C · Prairie Partition
+cf:806D	cf:773D	CF 806 D · CF 773 D · Perishable Roads
+cf:806E	cf:773E	CF 806 E · CF 773 E · Blog Post Rating
+cf:806F	cf:773F	CF 806 F · CF 773 F · Test Data Generation
+cf:807C	cf:773A	CF 807 C · CF 773 A · Success Rate
+cf:807D	cf:773B	CF 807 D · CF 773 B · Dynamic Problem Scoring
+cf:807E	cf:773C	CF 807 E · CF 773 C · Prairie Partition
+cf:807F	cf:773D	CF 807 F · CF 773 D · Perishable Roads
+cf:810C	cf:809A	CF 810 C · CF 809 A · Do you want a date?
+cf:810D	cf:809B	CF 810 D · CF 809 B · Glad to see you!
+cf:810E	cf:809C	CF 810 E · CF 809 C · Find a car
+cf:816C	cf:815A	CF 816 C · CF 815 A · Karen and Game
+cf:816D	cf:815B	CF 816 D · CF 815 B · Karen and Test
+cf:816E	cf:815C	CF 816 E · CF 815 C · Karen and Supermarket
+cf:819A	cf:820C	CF 819 A · Mister B and Boring Game
+cf:820D	cf:819B	CF 820 D · CF 819 B · Mister B and PR Shifts
+cf:820E	cf:819C	CF 820 E · CF 819 C · Mister B and Beacons on Field
+cf:828C	cf:827A	CF 828 C · CF 827 A · String Reconstruction
+cf:828D	cf:827B	CF 828 D · CF 827 B · High Load
+cf:828E	cf:827C	CF 828 E · CF 827 C · DNA Evolution
+cf:828F	cf:827D	CF 828 F · CF 827 D · Best Edge Weight
+cf:831D	cf:830A	CF 831 D · CF 830 A · Office Keys
+cf:831E	cf:830B	CF 831 E · CF 830 B · Cards Sorting
+cf:831F	cf:830C	CF 831 F · CF 830 C · Bamboo Partition
+cf:834C	cf:833A	CF 834 C · CF 833 A · The Meaningless Game
+cf:834D	cf:833B	CF 834 D · CF 833 B · The Bakery
+cf:834E	cf:833C	CF 834 E · CF 833 C · Ever-Hungry Krakozyabra
+cf:841C	cf:840A	CF 841 C · CF 840 A · Leha and Function
+cf:841D	cf:840B	CF 841 D · CF 840 B · Leha and another game about graph
+cf:841E	cf:840C	CF 841 E · CF 840 C · On the Bench
+cf:844C	cf:843A	CF 844 C · CF 843 A · Sorting by Subsequences
+cf:844D	cf:843B	CF 844 D · CF 843 B · Interactive LowerBound
+cf:844E	cf:843C	CF 844 E · CF 843 C · Upgrading Tree
+cf:849C	cf:848A	CF 849 C · CF 848 A · From Y to Y
+cf:849D	cf:848B	CF 849 D · CF 848 B · Rooter's Song
+cf:849E	cf:848C	CF 849 E · CF 848 C · Goodbye Souvenir
+cf:851C	cf:850A	CF 851 C · CF 850 A · Five Dimensional Points
+cf:851D	cf:850B	CF 851 D · CF 850 B · Arpa and a list of numbers
+cf:851E	cf:850C	CF 851 E · CF 850 C · Arpa and a game with Mojtaba
+cf:854C	cf:853A	CF 854 C · CF 853 A · Planning
+cf:854D	cf:853B	CF 854 D · CF 853 B · Jury Meeting
+cf:854E	cf:853C	CF 854 E · CF 853 C · Boredom
+cf:860A	cf:858C	CF 860 A · CF 858 C · Did you mean...
+cf:860B	cf:858D	CF 860 B · CF 858 D · Polycarp's phone book
+cf:860C	cf:858E	CF 860 C · CF 858 E · Tests Renumeration
+cf:860D	cf:858F	CF 860 D · CF 858 F · Wizard's Tour
+cf:861A	cf:858A	CF 861 A · CF 858 A · k-rounding
+cf:861B	cf:858B	CF 861 B · CF 858 B · Which floor?
+cf:861C	cf:858C	CF 861 C · CF 858 C · Did you mean...
+cf:861D	cf:858D	CF 861 D · CF 858 D · Polycarp's phone book
+cf:861E	cf:858E	CF 861 E · CF 858 E · Tests Renumeration
+cf:861F	cf:858F	CF 861 F · CF 858 F · Wizard's Tour
+cf:866A	cf:865A	CF 866 A · CF 865 A · Save the problem!
+cf:866B	cf:865B	CF 866 B · CF 865 B · Ordering Pizza
+cf:866C	cf:865C	CF 866 C · CF 865 C · Gotta Go Fast
+cf:866D	cf:865D	CF 866 D · CF 865 D · Buy Low Sell High
+cf:866E	cf:865E	CF 866 E · CF 865 E · Hex Dyslexia
+cf:866F	cf:865F	CF 866 F · CF 865 F · Egg Roulette
+cf:866G	cf:865G	CF 866 G · CF 865 G · Flowers and Chocolate
+cf:867B	cf:865A	CF 867 B · CF 865 A · Save the problem!
+cf:867C	cf:865B	CF 867 C · CF 865 B · Ordering Pizza
+cf:867D	cf:865C	CF 867 D · CF 865 C · Gotta Go Fast
+cf:867E	cf:865D	CF 867 E · CF 865 D · Buy Low Sell High
+cf:867F	cf:865E	CF 867 F · CF 865 E · Hex Dyslexia
+cf:871A	cf:870C	CF 871 A · CF 870 C · Maximum splitting
+cf:871B	cf:870D	CF 871 B · CF 870 D · Something with XOR Queries
+cf:871C	cf:870E	CF 871 C · CF 870 E · Points, Lines and Ready-made Titles
+cf:871D	cf:870F	CF 871 D · CF 870 F · Paths
+cf:872A	cf:870A	CF 872 A · CF 870 A · Search for Pretty Integers
+cf:872B	cf:870B	CF 872 B · CF 870 B · Maximum of Maximums of Minimums
+cf:872C	cf:870C	CF 872 C · CF 870 C · Maximum splitting
+cf:872D	cf:870D	CF 872 D · CF 870 D · Something with XOR Queries
+cf:872E	cf:870E	CF 872 E · CF 870 E · Points, Lines and Ready-made Titles
+cf:876C	cf:875A	CF 876 C · CF 875 A · Classroom Watch
+cf:876D	cf:875B	CF 876 D · CF 875 B · Sorting the Coins
+cf:876E	cf:875C	CF 876 E · CF 875 C · National Property
+cf:876F	cf:875D	CF 876 F · CF 875 D · High Cry
+cf:879C	cf:878A	CF 879 C · CF 878 A · Short Program
+cf:879D	cf:878B	CF 879 D · CF 878 B · Teams Formation
+cf:879E	cf:878C	CF 879 E · CF 878 C · Tournament
+cf:889A	cf:886C	CF 889 A · CF 886 C · Petya and Catacombs
+cf:889B	cf:886D	CF 889 B · CF 886 D · Restoration of string
+cf:889C	cf:886E	CF 889 C · CF 886 E · Maximum Element
+cf:889D	cf:886F	CF 889 D · CF 886 F · Symmetric Projections
+cf:890A	cf:886A	CF 890 A · CF 886 A · ACM ICPC
+cf:890B	cf:886B	CF 890 B · CF 886 B · Vlad and Cafes
+cf:890C	cf:886C	CF 890 C · CF 886 C · Petya and Catacombs
+cf:890D	cf:886D	CF 890 D · CF 886 D · Restoration of string
+cf:890E	cf:886E	CF 890 E · CF 886 E · Maximum Element
+cf:890F	cf:886F	CF 890 F · CF 886 F · Symmetric Projections
+cf:892C	cf:891A	CF 892 C · CF 891 A · Pride
+cf:892D	cf:891B	CF 892 D · CF 891 B · Gluttony
+cf:892E	cf:891C	CF 892 E · CF 891 C · Envy
+cf:897C	cf:896A	CF 897 C · CF 896 A · Nephren gives a riddle
+cf:897D	cf:896B	CF 897 D · CF 896 B · Ithea Plays With Chtholly
+cf:897E	cf:896C	CF 897 E · CF 896 C · Willem, Chtholly and Seniorious
+cf:902C	cf:901A	CF 902 C · CF 901 A · Hashing Trees
+cf:902D	cf:901B	CF 902 D · CF 901 B · GCD of Polynomials
+cf:902E	cf:901C	CF 902 E · CF 901 C · Bipartite Segments
+cf:907C	cf:906A	CF 907 C · CF 906 A · Shockers
+cf:907D	cf:906B	CF 907 D · CF 906 B · Seating of Students
+cf:907E	cf:906C	CF 907 E · CF 906 C · Party
+cf:907F	cf:906D	CF 907 F · CF 906 D · Power Tower
+cf:918C	cf:917A	CF 918 C · CF 917 A · The Monster
+cf:918D	cf:917B	CF 918 D · CF 917 B · MADMAX
+cf:918E	cf:917C	CF 918 E · CF 917 C · Pollywog
+cf:931D	cf:930A	CF 931 D · CF 930 A · Peculiar apple-tree
+cf:931E	cf:930B	CF 931 E · CF 930 B · Game with String
+cf:931F	cf:930C	CF 931 F · CF 930 C · Teodor is not a liar!
+cf:934C	cf:933A	CF 934 C · CF 933 A · A Twisty Movement
+cf:934D	cf:933B	CF 934 D · CF 933 B · A Determined Cleanup
+cf:934E	cf:933C	CF 934 E · CF 933 C · A Colourful Prospect
+cf:937C	cf:936A	CF 937 C · CF 936 A · Save Energy!
+cf:937D	cf:936B	CF 937 D · CF 936 B · Sleepy Game
+cf:937E	cf:936C	CF 937 E · CF 936 C · Lock Puzzle
+cf:947A	cf:923A	CF 947 A · CF 923 A · Primal Sport
+cf:947B	cf:923B	CF 947 B · CF 923 B · Producing Snow
+cf:947C	cf:923C	CF 947 C · CF 923 C · Perfect Security
+cf:947D	cf:923D	CF 947 D · CF 923 D · Picking Strings
+cf:947E	cf:923E	CF 947 E · CF 923 E · Perpetual Subtraction
+cf:947F	cf:923F	CF 947 F · CF 923 F · Public Service
+cf:948B	cf:923A	CF 948 B · CF 923 A · Primal Sport
+cf:948C	cf:923B	CF 948 C · CF 923 B · Producing Snow
+cf:948D	cf:923C	CF 948 D · CF 923 C · Perfect Security
+cf:948E	cf:923D	CF 948 E · CF 923 D · Picking Strings
+cf:950C	cf:949A	CF 950 C · CF 949 A · Zebras
+cf:950D	cf:949B	CF 950 D · CF 949 B · A Leapfrog in the Array
+cf:950E	cf:949C	CF 950 E · CF 949 C · Data Center Maintenance
+cf:950F	cf:949D	CF 950 F · CF 949 D · Curfew
+cf:953A	cf:926A	CF 953 A · CF 926 A · 2-3-numbers
+cf:953B	cf:926B	CF 953 B · CF 926 B · Add Points
+cf:953C	cf:926C	CF 953 C · CF 926 C · Is This a Zebra?
+cf:953D	cf:926D	CF 953 D · CF 926 D · Choose Place
+cf:953E	cf:926E	CF 953 E · CF 926 E · Merge Equal Elements
+cf:953F	cf:926F	CF 953 F · CF 926 F · Mobile Communications
+cf:953G	cf:926G	CF 953 G · CF 926 G · Large Bouquets
+cf:953H	cf:926H	CF 953 H · CF 926 H · Endless Roses Most Beautiful
+cf:953I	cf:926I	CF 953 I · CF 926 I · A Vital Problem
+cf:953J	cf:926J	CF 953 J · CF 926 J · Segments
+cf:956A	cf:924A	CF 956 A · CF 924 A · Mystical Mosaic
+cf:956B	cf:924B	CF 956 B · CF 924 B · Three-level Laser
+cf:956C	cf:924C	CF 956 C · CF 924 C · Riverside Curio
+cf:956D	cf:924D	CF 956 D · CF 924 D · Contact ATC
+cf:956E	cf:924E	CF 956 E · CF 924 E · Wardrobe
+cf:956F	cf:924F	CF 956 F · CF 924 F · Minimal Subset Difference
+cf:957B	cf:924A	CF 957 B · CF 924 A · Mystical Mosaic
+cf:957C	cf:924B	CF 957 C · CF 924 B · Three-level Laser
+cf:957D	cf:924C	CF 957 D · CF 924 C · Riverside Curio
+cf:957E	cf:924D	CF 957 E · CF 924 D · Contact ATC
+cf:964C	cf:963A	CF 964 C · CF 963 A · Alternating Sum
+cf:964D	cf:963B	CF 964 D · CF 963 B · Destruction of a Tree
+cf:964E	cf:963C	CF 964 E · CF 963 C · Cutting Rectangle
+cf:966A	cf:925A	CF 966 A · CF 925 A · Stairs and Elevators
+cf:966B	cf:925B	CF 966 B · CF 925 B · Resource Distribution
+cf:966C	cf:925C	CF 966 C · CF 925 C · Big Secret
+cf:966D	cf:925D	CF 966 D · CF 925 D · Aztec Catacombs
+cf:966E	cf:925E	CF 966 E · CF 925 E · May Holidays
+cf:966F	cf:925F	CF 966 F · CF 925 F · Parametric Circulation
+cf:967C	cf:925A	CF 967 C · CF 925 A · Stairs and Elevators
+cf:967D	cf:925B	CF 967 D · CF 925 B · Resource Distribution
+cf:967E	cf:925C	CF 967 E · CF 925 C · Big Secret
+cf:967F	cf:925D	CF 967 F · CF 925 D · Aztec Catacombs
+cf:984C	cf:983A	CF 984 C · CF 983 A · Finite or not?
+cf:984D	cf:983B	CF 984 D · CF 983 B · XOR-pyramid
+cf:984E	cf:983C	CF 984 E · CF 983 C · Elevator
+cf:987D	cf:986A	CF 987 D · CF 986 A · Fair
+cf:987E	cf:986B	CF 987 E · CF 986 B · Petr and Permutations
+cf:987F	cf:986C	CF 987 F · CF 986 C · AND Graph
+cf:994C	cf:993A	CF 994 C · CF 993 A · Two Squares
+cf:994D	cf:993B	CF 994 D · CF 993 B · Open Communication
+cf:994E	cf:993C	CF 994 E · CF 993 C · Careful Maneuvering
+cf:994F	cf:993D	CF 994 F · CF 993 D · Compute Power
+cf:996C	cf:995A	CF 996 C · CF 995 A · Tesla
+cf:996D	cf:995B	CF 996 D · CF 995 B · Suit and Tie
+cf:996E	cf:995C	CF 996 E · CF 995 C · Leaving the Bar
+cf:996F	cf:995D	CF 996 F · CF 995 D · Game
+cf:998C	cf:997A	CF 998 C · CF 997 A · Convert to Ones
+cf:998D	cf:997B	CF 998 D · CF 997 B · Roman Digits
+cf:998E	cf:997C	CF 998 E · CF 997 C · Sky Full of Stars
+cf:1008C	cf:1007A	CF 1008 C · Reorder the Array
+cf:1008D	cf:1007B	CF 1008 D · Pave the Parallelepiped
+cf:1008E	cf:1007C	CF 1008 E · Guess two numbers
+cf:1011C	cf:1010A	CF 1011 C · CF 1010 A · Fly
+cf:1011D	cf:1010B	CF 1011 D · CF 1010 B · Rocket
+cf:1011E	cf:1010C	CF 1011 E · CF 1010 C · Border
+cf:1011F	cf:1010D	CF 1011 F · CF 1010 D · Mars rover
+cf:1013C	cf:1012A	CF 1013 C · CF 1012 A · Photo of The Sky
+cf:1013D	cf:1012B	CF 1013 D · CF 1012 B · Chemical table
+cf:1013E	cf:1012C	CF 1013 E · CF 1012 C · Hills
+cf:1013F	cf:1012D	CF 1013 F · CF 1012 D · AB-Strings
+cf:1020C	cf:1019A	CF 1020 C · CF 1019 A · Elections
+cf:1020D	cf:1019B	CF 1020 D · CF 1019 B · The hat
+cf:1020E	cf:1019C	CF 1020 E · CF 1019 C · Sergey's problem
+cf:1040C	cf:1039A	CF 1040 C · CF 1039 A · Timetable
+cf:1040D	cf:1039B	CF 1040 D · CF 1039 B · Subway Pursuit
+cf:1040E	cf:1039C	CF 1040 E · CF 1039 C · Network Safety
+cf:1046A	cf:1045G	CF 1046 A · CF 1045 G · AI robots
+cf:1046B	cf:1045C	CF 1046 B · CF 1045 C · Hyperspace Highways
+cf:1046D	cf:1045D	CF 1046 D · CF 1045 D · Interstellar battle
+cf:1046E	cf:1045E	CF 1046 E · CF 1045 E · Ancient civilizations
+cf:1046G	cf:1045B	CF 1046 G · CF 1045 B · Space Isaac
+cf:1046H	cf:1045I	CF 1046 H · CF 1045 I · Palindrome Pairs
+cf:1046J	cf:1045H	CF 1046 J · CF 1045 H · Self-exploration
+cf:1047C	cf:1034A	CF 1047 C · CF 1034 A · Enlarge GCD
+cf:1047D	cf:1034B	CF 1047 D · CF 1034 B · Little C Loves 3 II
+cf:1047E	cf:1034C	CF 1047 E · CF 1034 C · Region Separation
+cf:1053A	cf:1030D	CF 1053 A · CF 1030 D · Vasya and Triangle
+cf:1053B	cf:1030E	CF 1053 B · CF 1030 E · Vasya and Good Sequences
+cf:1053C	cf:1030F	CF 1053 C · CF 1030 F · Putting Boxes Together
+cf:1053D	cf:1030G	CF 1053 D · CF 1030 G · Linear Congruential Generator
+cf:1058A	cf:1030A	CF 1058 A · CF 1030 A · In Search of an Easy Problem
+cf:1058B	cf:1030B	CF 1058 B · CF 1030 B · Vasya and Cornfield
+cf:1058C	cf:1030C	CF 1058 C · CF 1030 C · Vasya and Golden Ticket
+cf:1058D	cf:1030D	CF 1058 D · CF 1030 D · Vasya and Triangle
+cf:1058E	cf:1030E	CF 1058 E · CF 1030 E · Vasya and Good Sequences
+cf:1058F	cf:1030F	CF 1058 F · CF 1030 F · Putting Boxes Together
+cf:1058G	cf:1030G	CF 1058 G · CF 1030 G · Linear Congruential Generator
+cf:1064C	cf:1063A	CF 1064 C · CF 1063 A · Oh Those Palindromes
+cf:1064D	cf:1063B	CF 1064 D · CF 1063 B · Labyrinth
+cf:1064E	cf:1063C	CF 1064 E · CF 1063 C · Dwarves, Hats and Extrasensory Abilities
+cf:1064F	cf:1063D	CF 1064 F · CF 1063 D · Candies for Children
+cf:1068D	cf:1067A	CF 1068 D · CF 1067 A · Array Without Local Maximums
+cf:1068E	cf:1067B	CF 1068 E · CF 1067 B · Multihedgehog
+cf:1068F	cf:1067C	CF 1068 F · CF 1067 C · Knights
+cf:1071A	cf:1031C	CF 1071 A · CF 1031 C · Cram Time
+cf:1071B	cf:1031D	CF 1071 B · CF 1031 D · Minimum path
+cf:1071C	cf:1031E	CF 1071 C · CF 1031 E · Triple Flips
+cf:1071D	cf:1031F	CF 1071 D · CF 1031 F · Familiar Operations
+cf:1072A	cf:1031A	CF 1072 A · CF 1031 A · Golden Plate
+cf:1072B	cf:1031B	CF 1072 B · CF 1031 B · Curiosity Has No Limits
+cf:1072C	cf:1031C	CF 1072 C · CF 1031 C · Cram Time
+cf:1072D	cf:1031D	CF 1072 D · CF 1031 D · Minimum path
+cf:1072E	cf:1031E	CF 1072 E · CF 1031 E · Triple Flips
+cf:1072F	cf:1031F	CF 1072 F · CF 1031 F · Familiar Operations
+cf:1074A	cf:1044A	CF 1074 A · CF 1044 A · The Tower is Going Home
+cf:1074B	cf:1044B	CF 1074 B · CF 1044 B · Intersecting Subtrees
+cf:1074C	cf:1044C	CF 1074 C · CF 1044 C · Optimal Polygon Perimeter
+cf:1074D	cf:1044D	CF 1074 D · CF 1044 D · Deduction Queries
+cf:1074E	cf:1044E	CF 1074 E · CF 1044 E · Grid Sort
+cf:1074F	cf:1044F	CF 1074 F · CF 1044 F · DFS
+cf:1075C	cf:1044A	CF 1075 C · CF 1044 A · The Tower is Going Home
+cf:1075D	cf:1044B	CF 1075 D · CF 1044 B · Intersecting Subtrees
+cf:1075E	cf:1044C	CF 1075 E · CF 1044 C · Optimal Polygon Perimeter
+cf:1075F	cf:1044D	CF 1075 F · CF 1044 D · Deduction Queries
+cf:1078A	cf:1032D	CF 1078 A · CF 1032 D · Barcelonian Distance
+cf:1078B	cf:1032E	CF 1078 B · CF 1032 E · The Unbearable Lightness of Weights
+cf:1078C	cf:1032F	CF 1078 C · CF 1032 F · Vasya and Maximum Matching
+cf:1078D	cf:1032G	CF 1078 D · CF 1032 G · Chattering
+cf:1079A	cf:1032A	CF 1079 A · CF 1032 A · Kitchen Utensils
+cf:1079B	cf:1032B	CF 1079 B · CF 1032 B · Personalized Cup
+cf:1079C	cf:1032C	CF 1079 C · CF 1032 C · Playing Piano
+cf:1079D	cf:1032D	CF 1079 D · CF 1032 D · Barcelonian Distance
+cf:1079E	cf:1032E	CF 1079 E · CF 1032 E · The Unbearable Lightness of Weights
+cf:1079F	cf:1032F	CF 1079 F · CF 1032 F · Vasya and Maximum Matching
+cf:1079G	cf:1032G	CF 1079 G · CF 1032 G · Chattering
+cf:1084D	cf:1083A	CF 1084 D · CF 1083 A · The Fair Nut and the Best Path
+cf:1084E	cf:1083B	CF 1084 E · CF 1083 B · The Fair Nut and Strings
+cf:1084F	cf:1083C	CF 1084 F · CF 1083 C · Max Mex
+cf:1086A	cf:1085C	CF 1086 A · CF 1085 C · Connect Three
+cf:1086B	cf:1085D	CF 1086 B · CF 1085 D · Minimum Diameter Tree
+cf:1086C	cf:1085E	CF 1086 C · CF 1085 E · Vasya and Templates
+cf:1086D	cf:1085F	CF 1086 D · CF 1085 F · Rock-Paper-Scissors Champion
+cf:1086E	cf:1085G	CF 1086 E · CF 1085 G · Beautiful Matrix
+cf:1087A	cf:1085A	CF 1087 A · CF 1085 A · Right-Left Cipher
+cf:1087B	cf:1085B	CF 1087 B · CF 1085 B · Div Times Mod
+cf:1087C	cf:1085C	CF 1087 C · CF 1085 C · Connect Three
+cf:1087D	cf:1085D	CF 1087 D · CF 1085 D · Minimum Diameter Tree
+cf:1087E	cf:1085E	CF 1087 E · CF 1085 E · Vasya and Templates
+cf:1087F	cf:1085F	CF 1087 F · CF 1085 F · Rock-Paper-Scissors Champion
+cf:1099D	cf:1098A	CF 1099 D · CF 1098 A · Sum in the tree
+cf:1099E	cf:1098B	CF 1099 E · CF 1098 B · Nice table
+cf:1104C	cf:1103A	CF 1104 C · CF 1103 A · Grid game
+cf:1104D	cf:1103B	CF 1104 D · CF 1103 B · Game with modulo
+cf:1104E	cf:1103C	CF 1104 E · CF 1103 C · Johnny Solving
+cf:1113C	cf:1109A	CF 1113 C · CF 1109 A · Sasha and a Bit of Relax
+cf:1113D	cf:1109B	CF 1113 D · CF 1109 B · Sasha and One More Name
+cf:1113E	cf:1109C	CF 1113 E · CF 1109 C · Sasha and a Patient Friend
+cf:1113F	cf:1109D	CF 1113 F · CF 1109 D · Sasha and Interesting Fact from Graph Theory
+cf:1121D	cf:1120A	CF 1121 D · CF 1120 A · Diana and Liana
+cf:1121E	cf:1120B	CF 1121 E · CF 1120 B · Once in a casino
+cf:1121F	cf:1120C	CF 1121 F · CF 1120 C · Compress String
+cf:1130D1	cf:1129A1	CF 1130 D1 · CF 1129 A1 · Toy Train (Simplified)
+cf:1130D2	cf:1129A2	CF 1130 D2 · CF 1129 A2 · Toy Train
+cf:1130E	cf:1129B	CF 1130 E · CF 1129 B · Wrong Answer
+cf:1138C	cf:1137A	CF 1138 C · CF 1137 A · Skyscrapers
+cf:1138D	cf:1137B	CF 1138 D · CF 1137 B · Camp Schedule
+cf:1138E	cf:1137C	CF 1138 E · CF 1137 C · Museums Tour
+cf:1138F	cf:1137D	CF 1138 F · CF 1137 D · Cooperative Game
+cf:1143D	cf:1142A	CF 1143 D · CF 1142 A · The Beatles
+cf:1143E	cf:1142B	CF 1143 E · CF 1142 B · Lynyrd Skynyrd
+cf:1143F	cf:1142C	CF 1143 F · CF 1142 C · U2
+cf:1150C	cf:1149A	CF 1150 C · CF 1149 A · Prefix Sum Primes
+cf:1150D	cf:1149B	CF 1150 D · CF 1149 B · Three Religions
+cf:1150E	cf:1149C	CF 1150 E · CF 1149 C · Tree Generator™
+cf:1159C	cf:1158A	CF 1159 C · CF 1158 A · The Party and Sweets
+cf:1159D	cf:1158B	CF 1159 D · CF 1158 B · The minimal unique substring
+cf:1159E	cf:1158C	CF 1159 E · CF 1158 C · Permutation recovery
+cf:1159F	cf:1158D	CF 1159 F · CF 1158 D · Winding polygonal line
+cf:1161A	cf:1147A	CF 1161 A · CF 1147 A · Hide and Seek
+cf:1161B	cf:1147B	CF 1161 B · CF 1147 B · Chladni Figure
+cf:1161C	cf:1147C	CF 1161 C · CF 1147 C · Thanos Nim
+cf:1161D	cf:1147D	CF 1161 D · CF 1147 D · Palindrome XOR
+cf:1161E	cf:1147E	CF 1161 E · CF 1147 E · Rainbow Coins
+cf:1161F	cf:1147F	CF 1161 F · CF 1147 F · Zigzag Game
+cf:1162C	cf:1147A	CF 1162 C · CF 1147 A · Hide and Seek
+cf:1162D	cf:1147B	CF 1162 D · CF 1147 B · Chladni Figure
+cf:1162E	cf:1147C	CF 1162 E · CF 1147 C · Thanos Nim
+cf:1162F	cf:1147D	CF 1162 F · CF 1147 D · Palindrome XOR
+cf:1169C	cf:1168A	CF 1169 C · CF 1168 A · Increasing by Modulo
+cf:1169D	cf:1168B	CF 1169 D · CF 1168 B · Good Triple
+cf:1169E	cf:1168C	CF 1169 E · CF 1168 C · And Reachability
+cf:1173C	cf:1172A	CF 1173 C · CF 1172 A · Nauuo and Cards
+cf:1173D	cf:1172B	CF 1173 D · CF 1172 B · Nauuo and Circle
+cf:1173E1	cf:1172C1	CF 1173 E1 · CF 1172 C1 · Nauuo and Pictures (easy version)
+cf:1173E2	cf:1172C2	CF 1173 E2 · CF 1172 C2 · Nauuo and Pictures (hard version)
+cf:1173F	cf:1172D	CF 1173 F · CF 1172 D · Nauuo and Portals
+cf:1180C	cf:1179A	CF 1180 C · CF 1179 A · Valeriy and Deque
+cf:1180D	cf:1179B	CF 1180 D · CF 1179 B · Tolik and His Uncle
+cf:1180E	cf:1179C	CF 1180 E · CF 1179 C · Serge and Dining Room
+cf:1189D1	cf:1188A1	CF 1189 D1 · CF 1188 A1 · Add on a Tree
+cf:1189D2	cf:1188A2	CF 1189 D2 · CF 1188 A2 · Add on a Tree: Revolution
+cf:1189E	cf:1188B	CF 1189 E · CF 1188 B · Count Pairs
+cf:1189F	cf:1188C	CF 1189 F · CF 1188 C · Array Beauty
+cf:1191C	cf:1190A	CF 1191 C · CF 1190 A · Tokitsukaze and Discard Items
+cf:1191D	cf:1190B	CF 1191 D · CF 1190 B · Tokitsukaze, CSL and Stone Game
+cf:1191E	cf:1190C	CF 1191 E · CF 1190 C · Tokitsukaze and Duel
+cf:1191F	cf:1190D	CF 1191 F · CF 1190 D · Tokitsukaze and Strange Rectangle
+cf:1199C	cf:1198A	CF 1199 C · CF 1198 A · MP3
+cf:1199D	cf:1198B	CF 1199 D · CF 1198 B · Welfare State
+cf:1199E	cf:1198C	CF 1199 E · CF 1198 C · Matching vs Independent Set
+cf:1199F	cf:1198D	CF 1199 F · CF 1198 D · Rectangle Painting 1
+cf:1206C	cf:1205A	CF 1206 C · CF 1205 A · Almost Equal
+cf:1206D	cf:1205B	CF 1206 D · CF 1205 B · Shortest Cycle
+cf:1206E	cf:1205C	CF 1206 E · CF 1205 C · Palindromic Paths
+cf:1206F	cf:1205D	CF 1206 F · CF 1205 D · Almost All
+cf:1219A	cf:1218A	CF 1219 A · CF 1218 A · BubbleReactor
+cf:1219B	cf:1218D	CF 1219 B · CF 1218 D · Xor Spanning Tree
+cf:1219D	cf:1218F	CF 1219 D · CF 1218 F · Workout plan
+cf:1219E	cf:1218C	CF 1219 E · CF 1218 C · Jumping Transformers
+cf:1219F	cf:1218B	CF 1219 F · CF 1218 B · Guarding warehouses
+cf:1219H	cf:1218H	CF 1219 H · CF 1218 H · Function Composition
+cf:1219I	cf:1218I	CF 1219 I · CF 1218 I · The Light Square
+cf:1231D	cf:1210A	CF 1231 D · CF 1210 A · Anadi and Domino
+cf:1231F	cf:1210B	CF 1231 F · CF 1210 B · Marcin and Training Camp
+cf:1231G	cf:1210C	CF 1231 G · CF 1210 C · Kamil and Making a Stream
+cf:1240A	cf:1223C	CF 1240 A · CF 1223 C · Save the Nature
+cf:1240B	cf:1223D	CF 1240 B · CF 1223 D · Sequence Sorting
+cf:1240C	cf:1223E	CF 1240 C · CF 1223 E · Paint the Tree
+cf:1240D	cf:1223F	CF 1240 D · CF 1223 F · Stack Exterminable Arrays
+cf:1240E	cf:1223G	CF 1240 E · CF 1223 G · Wooden Raft
+cf:1241A	cf:1223A	CF 1241 A · CF 1223 A · CME
+cf:1241B	cf:1223B	CF 1241 B · CF 1223 B · Strings Equalization
+cf:1241C	cf:1223C	CF 1241 C · CF 1223 C · Save the Nature
+cf:1241D	cf:1223D	CF 1241 D · CF 1223 D · Sequence Sorting
+cf:1241E	cf:1223E	CF 1241 E · CF 1223 E · Paint the Tree
+cf:1241F	cf:1223F	CF 1241 F · CF 1223 F · Stack Exterminable Arrays
+cf:1243C	cf:1242A	CF 1243 C · CF 1242 A · Tile Painting
+cf:1243D	cf:1242B	CF 1243 D · CF 1242 B · 0-1 MST
+cf:1243E	cf:1242C	CF 1243 E · CF 1242 C · Sum Balance
+cf:1246A	cf:1225C	CF 1246 A · CF 1225 C · p-binary
+cf:1246B	cf:1225D	CF 1246 B · CF 1225 D · Power Products
+cf:1246C	cf:1225E	CF 1246 C · CF 1225 E · Rock Is Push
+cf:1246D	cf:1225F	CF 1246 D · CF 1225 F · Tree Factory
+cf:1246E	cf:1225G	CF 1246 E · CF 1225 G · To Make 1
+cf:1247A	cf:1225A	CF 1247 A · CF 1225 A · Forgetting Things
+cf:1247B1	cf:1225B1	CF 1247 B1 · CF 1225 B1 · TV Subscriptions (Easy Version)
+cf:1247B2	cf:1225B2	CF 1247 B2 · CF 1225 B2 · TV Subscriptions (Hard Version)
+cf:1247C	cf:1225C	CF 1247 C · CF 1225 C · p-binary
+cf:1247D	cf:1225D	CF 1247 D · CF 1225 D · Power Products
+cf:1247E	cf:1225E	CF 1247 E · CF 1225 E · Rock Is Push
+cf:1247F	cf:1225F	CF 1247 F · CF 1225 F · Tree Factory
+cf:1248C	cf:1239A	CF 1248 C · CF 1239 A · Ivan the Fool and the Probability Theory
+cf:1248D2	cf:1239B	CF 1248 D2 · CF 1239 B · The World Is Just a Programming Task (Hard Version)
+cf:1248E	cf:1239C	CF 1248 E · CF 1239 C · Queue in the Train
+cf:1248F	cf:1239D	CF 1248 F · CF 1239 D · Catowice City
+cf:1255D	cf:1254A	CF 1255 D · CF 1254 A · Feeding Chicken
+cf:1255E1	cf:1254B1	CF 1255 E1 · CF 1254 B1 · Send Boxes to Alice (Easy Version)
+cf:1255E2	cf:1254B2	CF 1255 E2 · CF 1254 B2 · Send Boxes to Alice (Hard Version)
+cf:1255F	cf:1254C	CF 1255 F · CF 1254 C · Point Ordering
+cf:1259A	cf:1277A	CF 1259 A · CF 1277 A · Happy Birthday, Polycarp!
+cf:1259B	cf:1277B	CF 1259 B · CF 1277 B · Make Them Odd
+cf:1259C	cf:1276A	CF 1259 C · CF 1276 A · As Simple as One and Two
+cf:1259D	cf:1277D	CF 1259 D · CF 1277 D · Let's Play the Words?
+cf:1259E	cf:1276B	CF 1259 E · CF 1276 B · Two Fairs
+cf:1259F	cf:1276C	CF 1259 F · CF 1276 C · Beautiful Rectangle
+cf:1259G	cf:1276D	CF 1259 G · CF 1276 D · Tree Elimination
+cf:1261A	cf:1227C	CF 1261 A · CF 1227 C · Messy
+cf:1261B1	cf:1227D1	CF 1261 B1 · CF 1227 D1 · Optimal Subsequences (Easy Version)
+cf:1261B2	cf:1227D2	CF 1261 B2 · CF 1227 D2 · Optimal Subsequences (Hard Version)
+cf:1261C	cf:1227E	CF 1261 C · CF 1227 E · Arson In Berland Forest
+cf:1261D1	cf:1227F1	CF 1261 D1 · CF 1227 F1 · Wrong Answer on test 233 (Easy Version)
+cf:1261D2	cf:1227F2	CF 1261 D2 · CF 1227 F2 · Wrong Answer on test 233 (Hard Version)
+cf:1261E	cf:1227G	CF 1261 E · CF 1227 G · Not Same
+cf:1262A	cf:1227A	CF 1262 A · CF 1227 A · Math Problem
+cf:1262B	cf:1227B	CF 1262 B · CF 1227 B · Box
+cf:1262C	cf:1227C	CF 1262 C · CF 1227 C · Messy
+cf:1262D1	cf:1227D1	CF 1262 D1 · CF 1227 D1 · Optimal Subsequences (Easy Version)
+cf:1262D2	cf:1227D2	CF 1262 D2 · CF 1227 D2 · Optimal Subsequences (Hard Version)
+cf:1262E	cf:1227E	CF 1262 E · CF 1227 E · Arson In Berland Forest
+cf:1262F1	cf:1227F1	CF 1262 F1 · CF 1227 F1 · Wrong Answer on test 233 (Easy Version)
+cf:1262F2	cf:1227F2	CF 1262 F2 · CF 1227 F2 · Wrong Answer on test 233 (Hard Version)
+cf:1265C	cf:1264A	CF 1265 C · CF 1264 A · Beautiful Regional Contest
+cf:1265D	cf:1264B	CF 1265 D · CF 1264 B · Beautiful Sequence
+cf:1265F	cf:1264D1	CF 1265 F · CF 1264 D1 · Beautiful Bracket Sequence (easy version)
+cf:1269C	cf:1268A	CF 1269 C · CF 1268 A · Long Beautiful Integer
+cf:1269D	cf:1268B	CF 1269 D · CF 1268 B · Domino for Young
+cf:1269E	cf:1268C	CF 1269 E · CF 1268 C · K Integers
+cf:1277C	cf:1276A	CF 1277 C · CF 1276 A · As Simple as One and Two
+cf:1277E	cf:1276B	CF 1277 E · CF 1276 B · Two Fairs
+cf:1277F	cf:1276C	CF 1277 F · CF 1276 C · Beautiful Rectangle
+cf:1281C	cf:1280A	CF 1281 C · CF 1280 A · Cut and Paste
+cf:1281D	cf:1280B	CF 1281 D · CF 1280 B · Beingawesomeism
+cf:1281E	cf:1280C	CF 1281 E · CF 1280 C · Jeremy Bearimy
+cf:1281F	cf:1280D	CF 1281 F · CF 1280 D · Miss Punyverse
+cf:1287C	cf:1286A	CF 1287 C · CF 1286 A · Garland
+cf:1287D	cf:1286B	CF 1287 D · CF 1286 B · Numbers on Tree
+cf:1287E1	cf:1286C1	CF 1287 E1 · CF 1286 C1 · Madhouse (Easy version)
+cf:1287E2	cf:1286C2	CF 1287 E2 · CF 1286 C2 · Madhouse (Hard version)
+cf:1287F	cf:1286D	CF 1287 F · CF 1286 D · LCC
+cf:1291C	cf:1290A	CF 1291 C · CF 1290 A · Mind Control
+cf:1291D	cf:1290B	CF 1291 D · CF 1290 B · Irreducible Anagrams
+cf:1291E	cf:1290C	CF 1291 E · CF 1290 C · Prefix Enlightenment
+cf:1293C	cf:1292A	CF 1293 C · CF 1292 A · NEKO's Maze Game
+cf:1293D	cf:1292B	CF 1293 D · CF 1292 B · Aroma's Search
+cf:1293E	cf:1292C	CF 1293 E · CF 1292 C · Xenon's Attack on the Gangs
+cf:1293F	cf:1292D	CF 1293 F · CF 1292 D · Chaotic V.
+cf:1300C	cf:1299A	CF 1300 C · CF 1299 A · Anu Has a Function
+cf:1300D	cf:1299B	CF 1300 D · CF 1299 B · Aerodynamic
+cf:1300E	cf:1299C	CF 1300 E · CF 1299 C · Water Balance
+cf:1314A	cf:1310A	CF 1314 A · CF 1310 A · Recommendations
+cf:1314B	cf:1310B	CF 1314 B · CF 1310 B · Double Elimination
+cf:1314C	cf:1310C	CF 1314 C · CF 1310 C · Au Pont Rouge
+cf:1314D	cf:1310D	CF 1314 D · CF 1310 D · Tourism
+cf:1314E	cf:1310E	CF 1314 E · CF 1310 E · Strange Function
+cf:1314F	cf:1310F	CF 1314 F · CF 1310 F · Bad Cryptography
+cf:1315D	cf:1310A	CF 1315 D · CF 1310 A · Recommendations
+cf:1315E	cf:1310B	CF 1315 E · CF 1310 B · Double Elimination
+cf:1315F	cf:1310C	CF 1315 F · CF 1310 C · Au Pont Rouge
+cf:1321B	cf:1320A	CF 1321 B · CF 1320 A · Journey Planning
+cf:1321D	cf:1320B	CF 1321 D · CF 1320 B · Navigation System
+cf:1321E	cf:1320C	CF 1321 E · CF 1320 C · World of Darkraft: Battle for Azathoth
+cf:1321F	cf:1320D	CF 1321 F · CF 1320 D · Reachable Strings
+cf:1323C	cf:1322A	CF 1323 C · CF 1322 A · Unusual Competitions
+cf:1323D	cf:1322B	CF 1323 D · CF 1322 B · Present
+cf:1323E	cf:1322C	CF 1323 E · CF 1322 C · Instant Noodles
+cf:1323F	cf:1322D	CF 1323 F · CF 1322 D · Reality Show
+cf:1330C	cf:1329A	CF 1330 C · CF 1329 A · Dreamoon Likes Coloring
+cf:1330D	cf:1329B	CF 1330 D · CF 1329 B · Dreamoon Likes Sequences
+cf:1330E	cf:1329C	CF 1330 E · CF 1329 C · Drazil Likes Heap
+cf:1337C	cf:1336A	CF 1337 C · CF 1336 A · Linova and Kingdom
+cf:1337D	cf:1336B	CF 1337 D · CF 1336 B · Xenia and Colorful Gems
+cf:1337E	cf:1336C	CF 1337 E · CF 1336 C · Kaavi and Magic Spell
+cf:1337F	cf:1336D	CF 1337 F · CF 1336 D · Yui and Mahjong Set
+cf:1339C	cf:1338A	CF 1339 C · CF 1338 A · Powered Addition
+cf:1339D	cf:1338B	CF 1339 D · CF 1338 B · Edge Weight Assignment
+cf:1339E	cf:1338C	CF 1339 E · CF 1338 C · Perfect Triples
+cf:1341C	cf:1340A	CF 1341 C · CF 1340 A · Nastya and Strange Generator
+cf:1341D	cf:1340B	CF 1341 D · CF 1340 B · Nastya and Scoreboard
+cf:1341E	cf:1340C	CF 1341 E · CF 1340 C · Nastya and Unexpected Guest
+cf:1341F	cf:1340D	CF 1341 F · CF 1340 D · Nastya and Time Machine
+cf:1345C	cf:1344A	CF 1345 C · CF 1344 A · Hilbert's Hotel
+cf:1345D	cf:1344B	CF 1345 D · CF 1344 B · Monopole Magnets
+cf:1345E	cf:1344C	CF 1345 E · CF 1344 C · Quantifier Question
+cf:1345F	cf:1344D	CF 1345 F · CF 1344 D · Résumé Review
+cf:1350C	cf:1349A	CF 1350 C · CF 1349 A · Orac and LCM
+cf:1350D	cf:1349B	CF 1350 D · CF 1349 B · Orac and Medians
+cf:1350E	cf:1349C	CF 1350 E · CF 1349 C · Orac and Game of Life
+cf:1350F	cf:1349F1	CF 1350 F · CF 1349 F1 · Slime and Sequences (Easy Version)
+cf:1362D	cf:1361A	CF 1362 D · CF 1361 A · Johnny and Contribution
+cf:1362E	cf:1361B	CF 1362 E · CF 1361 B · Johnny and Grandmaster
+cf:1362F	cf:1361C	CF 1362 F · CF 1361 C · Johnny and Megan's Necklace
+cf:1382C1	cf:1381A1	CF 1382 C1 · CF 1381 A1 · Prefix Flip (Easy Version)
+cf:1382C2	cf:1381A2	CF 1382 C2 · CF 1381 A2 · Prefix Flip (Hard Version)
+cf:1382D	cf:1381B	CF 1382 D · CF 1381 B · Unmerge
+cf:1382E	cf:1381C	CF 1382 E · CF 1381 C · Mastermind
+cf:1384C	cf:1383A	CF 1384 C · CF 1383 A · String Transformation 1
+cf:1384D	cf:1383B	CF 1384 D · CF 1383 B · GameGame
+cf:1384E	cf:1383C	CF 1384 E · CF 1383 C · String Transformation 2
+cf:1384F	cf:1383D	CF 1384 F · CF 1383 D · Rearrange
+cf:1395D	cf:1394A	CF 1395 D · CF 1394 A · Boboniu Chats with Du
+cf:1395E	cf:1394B	CF 1395 E · CF 1394 B · Boboniu Walks on Graph
+cf:1395F	cf:1394C	CF 1395 F · CF 1394 C · Boboniu and String
+cf:1397C	cf:1396A	CF 1397 C · CF 1396 A · Multiples of Length
+cf:1397D	cf:1396B	CF 1397 D · CF 1396 B · Stoned Game
+cf:1397E	cf:1396C	CF 1397 E · CF 1396 C · Monster Invaders
+cf:1405C	cf:1404A	CF 1405 C · CF 1404 A · Balanced Bitstring
+cf:1405D	cf:1404B	CF 1405 D · CF 1404 B · Tree Tag
+cf:1405E	cf:1404C	CF 1405 E · CF 1404 C · Fixed Point Removal
+cf:1417C	cf:1416A	CF 1417 C · CF 1416 A · k-Amazing Numbers
+cf:1417D	cf:1416B	CF 1417 D · CF 1416 B · Make Them Equal
+cf:1417E	cf:1416C	CF 1417 E · CF 1416 C · XOR Inverse
+cf:1417F	cf:1416D	CF 1417 F · CF 1416 D · Graph and Queries
+cf:1424A	cf:1423A	CF 1424 A · CF 1423 A · Wakanda Forever
+cf:1424B	cf:1423B	CF 1424 B · CF 1423 B · Valuable Paper
+cf:1424C	cf:1423C	CF 1424 C · CF 1423 C · Dušan's Railway
+cf:1424D	cf:1423D	CF 1424 D · CF 1423 D · Does anyone else hate the wind?
+cf:1424E	cf:1423E	CF 1424 E · CF 1423 E · 5G Antenna Towers
+cf:1424F	cf:1423F	CF 1424 F · CF 1423 F · Coins
+cf:1424H	cf:1423I	CF 1424 H · CF 1423 I · Lookup Tables
+cf:1424I	cf:1423J	CF 1424 I · CF 1423 J · Bubble Cup hypothesis
+cf:1424J	cf:1423K	CF 1424 J · CF 1423 K · Lonely Numbers
+cf:1424K	cf:1423L	CF 1424 K · CF 1423 L · Light switches
+cf:1424L	cf:1423M	CF 1424 L · CF 1423 M · Milutin's Plums
+cf:1424N	cf:1423N	CF 1424 N · CF 1423 N · BubbleSquare Tokens
+cf:1434A	cf:1413C	CF 1434 A · CF 1413 C · Perform Easily
+cf:1434B	cf:1413D	CF 1434 B · CF 1413 D · Shurikens
+cf:1434C	cf:1413E	CF 1434 C · CF 1413 E · Solo mid Oracle
+cf:1434D	cf:1413F	CF 1434 D · CF 1413 F · Roads and Ramen
+cf:1435A	cf:1413A	CF 1435 A · CF 1413 A · Finding Sasuke
+cf:1435B	cf:1413B	CF 1435 B · CF 1413 B · A New Technique
+cf:1435C	cf:1413C	CF 1435 C · CF 1413 C · Perform Easily
+cf:1435D	cf:1413D	CF 1435 D · CF 1413 D · Shurikens
+cf:1435E	cf:1413E	CF 1435 E · CF 1413 E · Solo mid Oracle
+cf:1440C1	cf:1439A1	CF 1440 C1 · CF 1439 A1 · Binary Table (Easy Version)
+cf:1440C2	cf:1439A2	CF 1440 C2 · CF 1439 A2 · Binary Table (Hard Version)
+cf:1440D	cf:1439B	CF 1440 D · CF 1439 B · Graph Subset Problem
+cf:1440E	cf:1439C	CF 1440 E · CF 1439 C · Greedy Shopping
+cf:1443D	cf:1442A	CF 1443 D · CF 1442 A · Extreme Subtraction
+cf:1443F	cf:1442B	CF 1443 F · CF 1442 B · Identify the Operations
+cf:1445C	cf:1444A	CF 1445 C · CF 1444 A · Division
+cf:1445D	cf:1444B	CF 1445 D · CF 1444 B · Divide and Sum
+cf:1445E	cf:1444C	CF 1445 E · CF 1444 C · Team-Building
+cf:1447C	cf:1446A	CF 1447 C · CF 1446 A · Knapsack
+cf:1447D	cf:1446B	CF 1447 D · CF 1446 B · Catching Cheaters
+cf:1447E	cf:1446C	CF 1447 E · CF 1446 C · Xor Tree
+cf:1447F1	cf:1446D1	CF 1447 F1 · CF 1446 D1 · Frequency Problem (Easy Version)
+cf:1447F2	cf:1446D2	CF 1447 F2 · CF 1446 D2 · Frequency Problem (Hard Version)
+cf:1456A	cf:1415C	CF 1456 A · CF 1415 C · Bouncing Ball
+cf:1456B	cf:1415D	CF 1456 B · CF 1415 D · XOR-gun
+cf:1456C	cf:1415E	CF 1456 C · CF 1415 E · New Game Plus!
+cf:1456D	cf:1415F	CF 1456 D · CF 1415 F · Cakes for Clones
+cf:1457A	cf:1415A	CF 1457 A · CF 1415 A · Prison Break
+cf:1457B	cf:1415B	CF 1457 B · CF 1415 B · Repainting Street
+cf:1457C	cf:1415C	CF 1457 C · CF 1415 C · Bouncing Ball
+cf:1457D	cf:1415D	CF 1457 D · CF 1415 D · XOR-gun
+cf:1457E	cf:1415E	CF 1457 E · CF 1415 E · New Game Plus!
+cf:1459C	cf:1458A	CF 1459 C · CF 1458 A · Row GCD
+cf:1459D	cf:1458B	CF 1459 D · CF 1458 B · Glass Half Spilled
+cf:1459E	cf:1458C	CF 1459 E · CF 1458 C · Latin Square
+cf:1459F	cf:1458D	CF 1459 F · CF 1458 D · Flip and Reverse
+cf:1464A	cf:1411C	CF 1464 A · CF 1411 C · Peaceful Rooks
+cf:1464B	cf:1411D	CF 1464 B · CF 1411 D · Grime Zoo
+cf:1464C	cf:1411E	CF 1464 C · CF 1411 E · Poman Numbers
+cf:1464D	cf:1411F	CF 1464 D · CF 1411 F · The Thorny Path
+cf:1464E	cf:1411G	CF 1464 E · CF 1411 G · No Game No Life
+cf:1465A	cf:1411A	CF 1465 A · CF 1411 A · In-game Chat
+cf:1465B	cf:1411B	CF 1465 B · CF 1411 B · Fair Numbers
+cf:1465C	cf:1411C	CF 1465 C · CF 1411 C · Peaceful Rooks
+cf:1465D	cf:1411D	CF 1465 D · CF 1411 D · Grime Zoo
+cf:1465E	cf:1411E	CF 1465 E · CF 1411 E · Poman Numbers
+cf:1465F	cf:1411F	CF 1465 F · CF 1411 F · The Thorny Path
+cf:1471C	cf:1470A	CF 1471 C · CF 1470 A · Strange Birthday Party
+cf:1471D	cf:1470B	CF 1471 D · CF 1470 B · Strange Definition
+cf:1471E	cf:1470C	CF 1471 E · CF 1470 C · Strange Shuffle
+cf:1471F	cf:1470D	CF 1471 F · CF 1470 D · Strange Housing
+cf:1478D	cf:1477A	CF 1478 D · CF 1477 A · Nezzar and Board
+cf:1478E	cf:1477B	CF 1478 E · CF 1477 B · Nezzar and Binary String
+cf:1478F	cf:1477C	CF 1478 F · CF 1477 C · Nezzar and Nice Beatmap
+cf:1480C	cf:1479A	CF 1480 C · CF 1479 A · Searching Local Minimum
+cf:1480D1	cf:1479B1	CF 1480 D1 · CF 1479 B1 · Painting the Array I
+cf:1480D2	cf:1479B2	CF 1480 D2 · CF 1479 B2 · Painting the Array II
+cf:1480E	cf:1479C	CF 1480 E · CF 1479 C · Continuous City
+cf:1483A	cf:1482C	CF 1483 A · CF 1482 C · Basic Diplomacy
+cf:1483B	cf:1482D	CF 1483 B · CF 1482 D · Playlist
+cf:1483C	cf:1482E	CF 1483 C · CF 1482 E · Skyline Photo
+cf:1483D	cf:1482F	CF 1483 D · CF 1482 F · Useful Edges
+cf:1483E	cf:1482G	CF 1483 E · CF 1482 G · Vabank
+cf:1483F	cf:1482H	CF 1483 F · CF 1482 H · Exam
+cf:1484A	cf:1482A	CF 1484 A · CF 1482 A · Prison Break
+cf:1484B	cf:1482B	CF 1484 B · CF 1482 B · Restore Modulo
+cf:1484C	cf:1482C	CF 1484 C · CF 1482 C · Basic Diplomacy
+cf:1484D	cf:1482D	CF 1484 D · CF 1482 D · Playlist
+cf:1484E	cf:1482E	CF 1484 E · CF 1482 E · Skyline Photo
+cf:1484F	cf:1482F	CF 1484 F · CF 1482 F · Useful Edges
+cf:1496C	cf:1495A	CF 1496 C · CF 1495 A · Diamond Miner
+cf:1496D	cf:1495B	CF 1496 D · CF 1495 B · Let's Go Hiking
+cf:1496E	cf:1495C	CF 1496 E · CF 1495 C · Garden of the Sun
+cf:1496F	cf:1495D	CF 1496 F · CF 1495 D · BFS Trees
+cf:1501C	cf:1500A	CF 1501 C · CF 1500 A · Going Home
+cf:1501D	cf:1500B	CF 1501 D · CF 1500 B · Two chandeliers
+cf:1501E	cf:1500C	CF 1501 E · CF 1500 C · Matrix Sorting
+cf:1501F	cf:1500D	CF 1501 F · CF 1500 D · Tiles for Bathroom
+cf:1504C	cf:1503A	CF 1504 C · CF 1503 A · Balance the Bits
+cf:1504D	cf:1503B	CF 1504 D · CF 1503 B · 3-Coloring
+cf:1504E	cf:1503C	CF 1504 E · CF 1503 C · Travelling Salesman Problem
+cf:1504F	cf:1503D	CF 1504 F · CF 1503 D · Flip the Cards
+cf:1509D	cf:1508A	CF 1509 D · CF 1508 A · Binary Literature
+cf:1509E	cf:1508B	CF 1509 E · CF 1508 B · Almost Sorted
+cf:1509F	cf:1508C	CF 1509 F · CF 1508 C · Complete the MST
+cf:1529C	cf:1528A	CF 1529 C · CF 1528 A · Parsa's Humongous Tree
+cf:1529D	cf:1528B	CF 1529 D · CF 1528 B · Kavi on Pairing Duty
+cf:1529E	cf:1528C	CF 1529 E · CF 1528 C · Trees of Tranquillity
+cf:1529F	cf:1528D	CF 1529 F · CF 1528 D · It's a bird! No, it's a plane! No, it's AaParsa!
+cf:1541C	cf:1540A	CF 1541 C · CF 1540 A · Great Graphs
+cf:1541D	cf:1540B	CF 1541 D · CF 1540 B · Tree Array
+cf:1541E1	cf:1540C1	CF 1541 E1 · CF 1540 C1 · Converging Array (Easy Version)
+cf:1541E2	cf:1540C2	CF 1541 E2 · CF 1540 C2 · Converging Array (Hard Version)
+cf:1544A	cf:1530A	CF 1544 A · CF 1530 A · Binary Decimal
+cf:1544B	cf:1530B	CF 1544 B · CF 1530 B · Putting Plates
+cf:1544C	cf:1530C	CF 1544 C · CF 1530 C · Pursuit
+cf:1544D	cf:1530D	CF 1544 D · CF 1530 D · Secret Santa
+cf:1544E	cf:1530E	CF 1544 E · CF 1530 E · Minimax
+cf:1544F	cf:1530F	CF 1544 F · CF 1530 F · Bingo
+cf:1544G	cf:1530G	CF 1544 G · CF 1530 G · What a Reversal
+cf:1544H	cf:1530H	CF 1544 H · CF 1530 H · Turing's Award
+cf:1546C	cf:1545A	CF 1546 C · CF 1545 A · AquaMoon and Strange Sort
+cf:1546D	cf:1545B	CF 1546 D · CF 1545 B · AquaMoon and Chess
+cf:1546E	cf:1545C	CF 1546 E · CF 1545 C · AquaMoon and Permutations
+cf:1546F	cf:1545D	CF 1546 F · CF 1545 D · AquaMoon and Wrong Coordinate
+cf:1549C	cf:1548A	CF 1549 C · CF 1548 A · Web of Lies
+cf:1549D	cf:1548B	CF 1549 D · CF 1548 B · Integers Have Friends
+cf:1549E	cf:1548C	CF 1549 E · CF 1548 C · The Three Little Pigs
+cf:1549F1	cf:1548D1	CF 1549 F1 · CF 1548 D1 · Gregor and the Odd Cows (Easy)
+cf:1549F2	cf:1548D2	CF 1549 F2 · CF 1548 D2 · Gregor and the Odd Cows (Hard)
+cf:1561B	cf:1558A	CF 1561 B · CF 1558 A · Charmed by the Game
+cf:1561D2	cf:1558B	CF 1561 D2 · CF 1558 B · Up the Strip
+cf:1561E	cf:1558C	CF 1561 E · CF 1558 C · Bottom-Tier Reversals
+cf:1561F	cf:1558D	CF 1561 F · CF 1558 D · Top-Notch Insertions
+cf:1573C	cf:1572A	CF 1573 C · CF 1572 A · Book
+cf:1573D	cf:1572B	CF 1573 D · CF 1572 B · Xor of 3
+cf:1573E	cf:1572C	CF 1573 E · CF 1572 C · Paint
+cf:1573F	cf:1572D	CF 1573 F · CF 1572 D · Bridge Club
+cf:1581C	cf:1580A	CF 1581 C · CF 1580 A · Portal
+cf:1581D	cf:1580B	CF 1581 D · CF 1580 B · Mathematics Curriculum
+cf:1581E	cf:1580C	CF 1581 E · CF 1580 C · Train Maintenance
+cf:1581F	cf:1580D	CF 1581 F · CF 1580 D · Subsequence
+cf:1586A	cf:1583A	CF 1586 A · CF 1583 A · Windblume Ode
+cf:1586B	cf:1583B	CF 1586 B · CF 1583 B · Omkar and Heavenly Tree
+cf:1586C	cf:1583C	CF 1586 C · CF 1583 C · Omkar and Determination
+cf:1586D	cf:1583D	CF 1586 D · CF 1583 D · Omkar and the Meaning of Life
+cf:1586E	cf:1583E	CF 1586 E · CF 1583 E · Moment of Bloom
+cf:1586F	cf:1583F	CF 1586 F · CF 1583 F · Defender of Childhood Dreams
+cf:1586G	cf:1583G	CF 1586 G · CF 1583 G · Omkar and Time Travel
+cf:1586H	cf:1583H	CF 1586 H · CF 1583 H · Omkar and Tours
+cf:1588A	cf:1584C	CF 1588 A · CF 1584 C · Two Arrays
+cf:1588B	cf:1584D	CF 1588 B · CF 1584 D · Guess the Permutation
+cf:1588C	cf:1584E	CF 1588 C · CF 1584 E · Game with Stones
+cf:1588D	cf:1584F	CF 1588 D · CF 1584 F · Strange LCS
+cf:1588E	cf:1584G	CF 1588 E · CF 1584 G · Eligible Segments
+cf:1589A	cf:1584A	CF 1589 A · CF 1584 A · Mathematical Addition
+cf:1589B	cf:1584B	CF 1589 B · CF 1584 B · Coloring Rectangles
+cf:1589C	cf:1584C	CF 1589 C · CF 1584 C · Two Arrays
+cf:1589D	cf:1584D	CF 1589 D · CF 1584 D · Guess the Permutation
+cf:1589E	cf:1584E	CF 1589 E · CF 1584 E · Game with Stones
+cf:1589F	cf:1584F	CF 1589 F · CF 1584 F · Strange LCS
+cf:1591A	cf:1585A	CF 1591 A · CF 1585 A · Life of a Flower
+cf:1591B	cf:1585B	CF 1591 B · CF 1585 B · Array Eversion
+cf:1591C	cf:1585C	CF 1591 C · CF 1585 C · Minimize Distance
+cf:1591D	cf:1585D	CF 1591 D · CF 1585 D · Yet Another Sorting Problem
+cf:1591E	cf:1585E	CF 1591 E · CF 1585 E · Frequency Queries
+cf:1591F	cf:1585F	CF 1591 F · CF 1585 F · Non-equal Neighbours
+cf:1600A	cf:1599A	CF 1600 A · CF 1599 A · Weights
+cf:1600B	cf:1599F	CF 1600 B · CF 1599 F · Mars
+cf:1600C	cf:1599B	CF 1600 C · CF 1599 B · Restaurant Game
+cf:1600D	cf:1599H	CF 1600 D · CF 1599 H · Hidden Fortress
+cf:1600G	cf:1599J	CF 1600 G · CF 1599 J · Bob's Beautiful Array
+cf:1600H	cf:1599G	CF 1600 H · CF 1599 G · Shortest path
+cf:1600I	cf:1599C	CF 1600 I · CF 1599 C · Bubble Strike
+cf:1602C	cf:1601A	CF 1602 C · CF 1601 A · Array Elimination
+cf:1602D	cf:1601B	CF 1602 D · CF 1601 B · Frog Traveler
+cf:1602E	cf:1601C	CF 1602 E · CF 1601 C · Optimal Insertion
+cf:1602F	cf:1601D	CF 1602 F · CF 1601 D · Difficult Mountain
+cf:1604C	cf:1603A	CF 1604 C · CF 1603 A · Di-visible Confusion
+cf:1604D	cf:1603B	CF 1604 D · CF 1603 B · Moderate Modular Mode
+cf:1604E	cf:1603C	CF 1604 E · CF 1603 C · Extreme Extension
+cf:1604F	cf:1603D	CF 1604 F · CF 1603 D · Artistic Partition
+cf:1629C	cf:1628A	CF 1629 C · CF 1628 A · Meximum Array
+cf:1629D	cf:1628B	CF 1629 D · CF 1628 B · Peculiar Movie Preferences
+cf:1629E	cf:1628C	CF 1629 E · CF 1628 C · Grid Xor
+cf:1629F1	cf:1628D1	CF 1629 F1 · CF 1628 D1 · Game on Sum (Easy Version)
+cf:1629F2	cf:1628D2	CF 1629 F2 · CF 1628 D2 · Game on Sum (Hard Version)
+cf:1631C	cf:1630A	CF 1631 C · CF 1630 A · And Matching
+cf:1631D	cf:1630B	CF 1631 D · CF 1630 B · Range and Partition
+cf:1631E	cf:1630C	CF 1631 E · CF 1630 C · Paint the Middle
+cf:1631F	cf:1630D	CF 1631 F · CF 1630 D · Flipping Range
+cf:1642C	cf:1641A	CF 1642 C · CF 1641 A · Great Sequence
+cf:1642D	cf:1641B	CF 1642 D · CF 1641 B · Repetitions Decoding
+cf:1642E	cf:1641C	CF 1642 E · CF 1641 C · Anonymity Is Important
+cf:1642F	cf:1641D	CF 1642 F · CF 1641 D · Two Arrays
+cf:1649C	cf:1648A	CF 1649 C · CF 1648 A · Weird Sum
+cf:1649D	cf:1648B	CF 1649 D · CF 1648 B · Integral Array
+cf:1649E	cf:1648C	CF 1649 E · CF 1648 C · Tyler and Strings
+cf:1649F	cf:1648D	CF 1649 F · CF 1648 D · Serious Business
+cf:1668C	cf:1667A	CF 1668 C · CF 1667 A · Make it Increasing
+cf:1668D	cf:1667B	CF 1668 D · CF 1667 B · Optimal Partition
+cf:1668E	cf:1667C	CF 1668 E · CF 1667 C · Half Queen Cover
+cf:1668F	cf:1667D	CF 1668 F · CF 1667 D · Edge Elimination
+cf:1678C	cf:1677A	CF 1678 C · CF 1677 A · Tokitsukaze and Strange Inequality
+cf:1678D	cf:1677B	CF 1678 D · CF 1677 B · Tokitsukaze and Meeting
+cf:1678E	cf:1677C	CF 1678 E · CF 1677 C · Tokitsukaze and Two Colorful Tapes
+cf:1678F	cf:1677D	CF 1678 F · CF 1677 D · Tokitsukaze and Permutations
+cf:1686C	cf:1685A	CF 1686 C · CF 1685 A · Circular Local MiniMax
+cf:1686D	cf:1685B	CF 1686 D · CF 1685 B · Linguistics
+cf:1686E	cf:1685C	CF 1686 E · CF 1685 C · Bring Balance
+cf:1686F	cf:1685D1	CF 1686 F · CF 1685 D1 · Permutation Weight (Easy Version)
+cf:1688D	cf:1687A	CF 1688 D · CF 1687 A · The Enchanted Forest
+cf:1688E	cf:1687B	CF 1688 E · CF 1687 B · Railway System
+cf:1688F	cf:1687C	CF 1688 F · CF 1687 C · Sanae and Giant Robot
+cf:1694C	cf:1693A	CF 1694 C · CF 1693 A · Directional Increase
+cf:1694D	cf:1693B	CF 1694 D · CF 1693 B · Fake Plastic Trees
+cf:1694E	cf:1693C	CF 1694 E · CF 1693 C · Keshi in Search of AmShZ
+cf:1694F	cf:1693D	CF 1694 F · CF 1693 D · Decinc Dividing
+cf:1708C	cf:1707A	CF 1708 C · CF 1707 A · Doremy's IQ
+cf:1708D	cf:1707B	CF 1708 D · CF 1707 B · Difference Array
+cf:1708E	cf:1707C	CF 1708 E · CF 1707 C · DFS Trees
+cf:1708F	cf:1707D	CF 1708 F · CF 1707 D · Partial Virtual Trees
+cf:1711C	cf:1710A	CF 1711 C · CF 1710 A · Color the Picture
+cf:1711D	cf:1710B	CF 1711 D · CF 1710 B · Rain
+cf:1711E	cf:1710C	CF 1711 E · CF 1710 C · XOR Triangle
+cf:1719D1	cf:1718A1	CF 1719 D1 · CF 1718 A1 · Burenka and Traditions (easy version)
+cf:1719D2	cf:1718A2	CF 1719 D2 · CF 1718 A2 · Burenka and Traditions (hard version)
+cf:1719E	cf:1718B	CF 1719 E · CF 1718 B · Fibonacci Strings
+cf:1719F	cf:1718C	CF 1719 F · CF 1718 C · Tonya and Burenka-179
+cf:1754C1	cf:1753A1	CF 1754 C1 · CF 1753 A1 · Make Nonzero Sum (easy version)
+cf:1754C2	cf:1753A2	CF 1754 C2 · CF 1753 A2 · Make Nonzero Sum (hard version)
+cf:1754D	cf:1753B	CF 1754 D · CF 1753 B · Factorial Divisibility
+cf:1754E	cf:1753C	CF 1754 E · CF 1753 C · Wish I Knew How to Sort
+cf:1754F	cf:1753D	CF 1754 F · CF 1753 D · The Beach
+cf:1782A	cf:1781A	CF 1782 A · CF 1781 A · Parallel Projection
+cf:1782B	cf:1781B	CF 1782 B · CF 1781 B · Going to the Cinema
+cf:1782C	cf:1781C	CF 1782 C · CF 1781 C · Equal Frequencies
+cf:1782D	cf:1781D	CF 1782 D · CF 1781 D · Many Perfect Squares
+cf:1782E	cf:1781E	CF 1782 E · CF 1781 E · Rectangle Shrinking
+cf:1782F	cf:1781F	CF 1782 F · CF 1781 F · Bracket Insertion
+cf:1782G	cf:1781G	CF 1782 G · CF 1781 G · Diverse Coloring
+cf:1782H1	cf:1781H1	CF 1782 H1 · CF 1781 H1 · Window Signals (easy version)
+cf:1782H2	cf:1781H2	CF 1782 H2 · CF 1781 H2 · Window Signals (hard version)
+cf:1785A	cf:1784A	CF 1785 A · CF 1784 A · Monsters (easy version)
+cf:1785B	cf:1784B	CF 1785 B · CF 1784 B · Letter Exchange
+cf:1785C	cf:1784C	CF 1785 C · CF 1784 C · Monsters (hard version)
+cf:1785D	cf:1784D	CF 1785 D · CF 1784 D · Wooden Spoon
+cf:1785E	cf:1784E	CF 1785 E · CF 1784 E · Infinite Game
+cf:1785F	cf:1784F	CF 1785 F · CF 1784 F · Minimums or Medians
+cf:1786C	cf:1784A	CF 1786 C · CF 1784 A · Monsters (easy version)
+cf:1786D	cf:1784B	CF 1786 D · CF 1784 B · Letter Exchange
+cf:1786E	cf:1784C	CF 1786 E · CF 1784 C · Monsters (hard version)
+cf:1786F	cf:1784D	CF 1786 F · CF 1784 D · Wooden Spoon
+cf:1802C	cf:1801A	CF 1802 C · CF 1801 A · The Very Beautiful Blanket
+cf:1802D	cf:1801B	CF 1802 D · CF 1801 B · Buying gifts
+cf:1802E	cf:1801C	CF 1802 E · CF 1801 C · Music Festival
+cf:1802F	cf:1801D	CF 1802 F · CF 1801 D · The way home
+cf:1802G	cf:1801E	CF 1802 G · CF 1801 E · Gasoline prices
+cf:1816C	cf:1815A	CF 1816 C · CF 1815 A · Ian and Array Sorting
+cf:1816D	cf:1815B	CF 1816 D · CF 1815 B · Sum Graph
+cf:1816E	cf:1815C	CF 1816 E · CF 1815 C · Between
+cf:1816F	cf:1815D	CF 1816 F · CF 1815 D · XOR Counting
+cf:1818C	cf:1817A	CF 1818 C · CF 1817 A · Almost Increasing Subsequence
+cf:1818D	cf:1817B	CF 1818 D · CF 1817 B · Fish Graph
+cf:1818E	cf:1817C	CF 1818 E · CF 1817 C · Similar Polynomials
+cf:1818F	cf:1817D	CF 1818 F · CF 1817 D · Toy Machine
+cf:1820C	cf:1819A	CF 1820 C · CF 1819 A · Constructive Problem
+cf:1820D	cf:1819B	CF 1820 D · CF 1819 B · The Butcher
+cf:1820E	cf:1819C	CF 1820 E · CF 1819 C · The Fox and the Complete Tree Traversal
+cf:1820F	cf:1819D	CF 1820 F · CF 1819 D · Misha and Apples
+cf:1825C	cf:1824A	CF 1825 C · CF 1824 A · LuoTianyi and the Show
+cf:1825D1	cf:1824B1	CF 1825 D1 · CF 1824 B1 · LuoTianyi and the Floating Islands (Easy Version)
+cf:1825D2	cf:1824B2	CF 1825 D2 · CF 1824 B2 · LuoTianyi and the Floating Islands (Hard Version)
+cf:1825E	cf:1824C	CF 1825 E · CF 1824 C · LuoTianyi and XOR-Tree
+cf:1828C	cf:1827A	CF 1828 C · CF 1827 A · Counting Orders
+cf:1828D1	cf:1827B1	CF 1828 D1 · CF 1827 B1 · Range Sorting (Easy Version)
+cf:1828D2	cf:1827B2	CF 1828 D2 · CF 1827 B2 · Range Sorting (Hard Version)
+cf:1828E	cf:1827C	CF 1828 E · CF 1827 C · Palindrome Partition
+cf:1828F	cf:1827D	CF 1828 F · CF 1827 D · Two Centroids
+cf:1831C	cf:1830A	CF 1831 C · CF 1830 A · Copil Copac Draws Trees
+cf:1831D	cf:1830B	CF 1831 D · CF 1830 B · The BOSS Can Count Pairs
+cf:1831E	cf:1830C	CF 1831 E · CF 1830 C · Hyperregular Bracket Strings
+cf:1831F	cf:1830D	CF 1831 F · CF 1830 D · Mex Tree
+cf:1836C	cf:1835A	CF 1836 C · CF 1835 A · k-th equality
+cf:1836D	cf:1835B	CF 1836 D · CF 1835 B · Lottery
+cf:1836E	cf:1835C	CF 1836 E · CF 1835 C · Twin Clusters
+cf:1836F	cf:1835D	CF 1836 F · CF 1835 D · Doctor's Brown Hypothesis
+cf:1853C	cf:1852A	CF 1853 C · CF 1852 A · Ntarsis' Set
+cf:1853D	cf:1852B	CF 1853 D · CF 1852 B · Imbalanced Arrays
+cf:1853E	cf:1852C	CF 1853 E · CF 1852 C · Ina of the Mountain
+cf:1853F	cf:1852D	CF 1853 F · CF 1852 D · Miriany and Matchstick
+cf:1855C1	cf:1854A1	CF 1855 C1 · CF 1854 A1 · Dual (Easy Version)
+cf:1855C2	cf:1854A2	CF 1855 C2 · CF 1854 A2 · Dual (Hard Version)
+cf:1855D	cf:1854B	CF 1855 D · CF 1854 B · Earn or Unlock
+cf:1855E	cf:1854C	CF 1855 E · CF 1854 C · Expected Destruction
+cf:1855F	cf:1854D	CF 1855 F · CF 1854 D · Michael and Hotel
+cf:1869C	cf:1868A	CF 1869 C · CF 1868 A · Fill in the Matrix
+cf:1869D1	cf:1868B1	CF 1869 D1 · CF 1868 B1 · Candy Party (Easy Version)
+cf:1869D2	cf:1868B2	CF 1869 D2 · CF 1868 B2 · Candy Party (Hard Version)
+cf:1869E	cf:1868C	CF 1869 E · CF 1868 C · Travel Plan
+cf:1869F	cf:1868D	CF 1869 F · CF 1868 D · Flower-like Pseudotree
+cf:1875B	cf:1874A	CF 1875 B · CF 1874 A · Jellyfish and Game
+cf:1875E	cf:1874B	CF 1875 E · CF 1874 B · Jellyfish and Math
+cf:1875F	cf:1874C	CF 1875 F · CF 1874 C · Jellyfish and EVA
+cf:1875G	cf:1874D	CF 1875 G · CF 1874 D · Jellyfish and Miku
+cf:1877B	cf:1876A	CF 1877 B · CF 1876 A · Helmets in Night Light
+cf:1877D	cf:1876B	CF 1877 D · CF 1876 B · Effects of Anti Pimples
+cf:1877E	cf:1876C	CF 1877 E · CF 1876 C · Autosynthesis
+cf:1877F	cf:1876D	CF 1877 F · CF 1876 D · Lexichromatography
+cf:1877G	cf:1876E	CF 1877 G · CF 1876 E · Ball-Stackable
+cf:1888A	cf:1883B	CF 1888 A · CF 1883 B · Chemistry
+cf:1888B	cf:1883C	CF 1888 B · CF 1883 C · Raspberries
+cf:1888C	cf:1883F	CF 1888 C · CF 1883 F · You Are So Beautiful
+cf:1888D1	cf:1883G1	CF 1888 D1 · CF 1883 G1 · Dances (Easy version)
+cf:1888D2	cf:1883G2	CF 1888 D2 · CF 1883 G2 · Dances (Hard Version)
+cf:1888E	cf:1887B	CF 1888 E · CF 1887 B · Time Travel
+cf:1888F	cf:1887C	CF 1888 F · CF 1887 C · Minimum Array
+cf:1890C	cf:1889A	CF 1890 C · CF 1889 A · Qingshan Loves Strings 2
+cf:1890D	cf:1889B	CF 1890 D · CF 1889 B · Doremy's Connecting Plan
+cf:1890E1	cf:1889C1	CF 1890 E1 · CF 1889 C1 · Doremy's Drying Plan (Easy Version)
+cf:1890E2	cf:1889C2	CF 1890 E2 · CF 1889 C2 · Doremy's Drying Plan (Hard Version)
+cf:1890F	cf:1889D	CF 1890 F · CF 1889 D · Game of Stacks
+cf:1894C	cf:1893A	CF 1894 C · CF 1893 A · Anonymous Informant
+cf:1894D	cf:1893B	CF 1894 D · CF 1893 B · Neutral Tonality
+cf:1894E	cf:1893C	CF 1894 E · CF 1893 C · Freedom of Choice
+cf:1925C	cf:1924A	CF 1925 C · CF 1924 A · Did We Get Everything Covered?
+cf:1925E	cf:1924B	CF 1925 E · CF 1924 B · Space Harbour
+cf:1925F	cf:1924C	CF 1925 F · CF 1924 C · Fractal Origami
+cf:1937C	cf:1936A	CF 1937 C · CF 1936 A · Bitwise Operation Wizard
+cf:1937D	cf:1936B	CF 1937 D · CF 1936 B · Pinball
+cf:1937E	cf:1936C	CF 1937 E · CF 1936 C · Pokémon Arena
+cf:1937F	cf:1936D	CF 1937 F · CF 1936 D · Bitwise Paradox
+cf:1944C	cf:1943A	CF 1944 C · CF 1943 A · MEX Game 1
+cf:1944D	cf:1943B	CF 1944 D · CF 1943 B · Non-Palindromic Substring
+cf:1944E	cf:1943C	CF 1944 E · CF 1943 C · Tree Compass
+cf:1944F1	cf:1943D1	CF 1944 F1 · CF 1943 D1 · Counting Is Fun (Easy Version)
+cf:1944F2	cf:1943D2	CF 1944 F2 · CF 1943 D2 · Counting Is Fun (Hard Version)
+cf:1966C	cf:1965A	CF 1966 C · CF 1965 A · Everything Nim
+cf:1966D	cf:1965B	CF 1966 D · CF 1965 B · Missing Subsequence Sum
+cf:1966E	cf:1965C	CF 1966 E · CF 1965 C · Folding Strip
+cf:1966F	cf:1965D	CF 1966 F · CF 1965 D · Missing Subarray Sum
+cf:1972C	cf:1967A	CF 1972 C · CF 1967 A · Permutation Counting
+cf:1972D1	cf:1967B1	CF 1972 D1 · CF 1967 B1 · Reverse Card (Easy Version)
+cf:1972D2	cf:1967B2	CF 1972 D2 · CF 1967 B2 · Reverse Card (Hard Version)
+cf:1972E	cf:1967C	CF 1972 E · CF 1967 C · Fenwick Tree
+cf:1972F	cf:1967D	CF 1972 F · CF 1967 D · Long Way to be Non-decreasing
+cf:2007D	cf:2006A	CF 2007 D · CF 2006 A · Iris and Game on the Tree
+cf:2007E	cf:2006B	CF 2007 E · CF 2006 B · Iris and the Tree
+cf:2007F	cf:2006C	CF 2007 F · CF 2006 C · Eri and Expanded Sets
+cf:2019C	cf:2018A	CF 2019 C · CF 2018 A · Cards Partition
+cf:2019D	cf:2018B	CF 2019 D · CF 2018 B · Speedbreaker
+cf:2019E	cf:2018C	CF 2019 E · CF 2018 C · Tree Pruning
+cf:2019F	cf:2018D	CF 2019 F · CF 2018 D · Max Plus Min Plus Size
+cf:2024C	cf:2023A	CF 2024 C · CF 2023 A · Concatenation of Arrays
+cf:2024D	cf:2023B	CF 2024 D · CF 2023 B · Skipping
+cf:2024E	cf:2023C	CF 2024 E · CF 2023 C · C+K+S
+cf:2024F	cf:2023D	CF 2024 F · CF 2023 D · Many Games
+cf:2047C	cf:2046A	CF 2047 C · CF 2046 A · Swap Columns and Find a Path
+cf:2047D	cf:2046B	CF 2047 D · CF 2046 B · Move Back at a Cost
+cf:2047E	cf:2046C	CF 2047 E · CF 2046 C · Adventurers
+cf:2047F	cf:2046D	CF 2047 F · CF 2046 D · For the Emperor!
+cf:2067D	cf:2066A	CF 2067 D · CF 2066 A · Object Identification
+cf:2067E	cf:2066B	CF 2067 E · CF 2066 B · White Magic
+cf:2067F	cf:2066C	CF 2067 F · CF 2066 C · Bitwise Slides
+cf:2067G	cf:2066E	CF 2067 G · CF 2066 E · Tropical Season
+cf:2078C	cf:2077A	CF 2078 C · CF 2077 A · Breach of Faith
+cf:2078E	cf:2077B	CF 2078 E · CF 2077 B · Finding OR Sum
+cf:2078F	cf:2077C	CF 2078 F · CF 2077 C · Binary Subsequence Value Sum
+cf:2078G	cf:2077E	CF 2078 G · CF 2077 E · Another Folding Strip
+cf:2082C	cf:2081A	CF 2082 C · CF 2081 A · Math Division
+cf:2082D	cf:2081B	CF 2082 D · CF 2081 B · Balancing
+cf:2082E	cf:2081C	CF 2082 E · CF 2081 C · Quaternary Matrix
+cf:2082F	cf:2081D	CF 2082 F · CF 2081 D · MST in Modulo Graph
+cf:2090D	cf:2089A	CF 2090 D · CF 2089 A · Simple Permutation
+cf:2090E1	cf:2089B1	CF 2090 E1 · CF 2089 B1 · Canteen (Easy Version)
+cf:2090E2	cf:2089B2	CF 2090 E2 · CF 2089 B2 · Canteen (Hard Version)
+cf:2090F1	cf:2089C1	CF 2090 F1 · CF 2089 C1 · Key of Like (Easy Version)
+cf:2090F2	cf:2089C2	CF 2090 F2 · CF 2089 C2 · Key of Like (Hard Version)
+cf:2098C	cf:2097A	CF 2098 C · CF 2097 A · Sports Betting
+cf:2098D	cf:2097B	CF 2098 D · CF 2097 B · Baggage Claim
+cf:2098E	cf:2097C	CF 2098 E · CF 2097 C · Bermuda Triangle
+cf:2098F	cf:2097D	CF 2098 F · CF 2097 D · Homework
+cf:2102C	cf:2101A	CF 2102 C · CF 2101 A · Mex in the Grid
+cf:2102D	cf:2101B	CF 2102 D · CF 2101 B · Quartet Swapping
+cf:2102E	cf:2101C	CF 2102 E · CF 2101 C · 23 Kingdom
+cf:2102F	cf:2101D	CF 2102 F · CF 2101 D · Mani and Segments
+cf:2116C	cf:2115A	CF 2116 C · CF 2115 A · Gellyfish and Flaming Peony
+cf:2116D	cf:2115B	CF 2116 D · CF 2115 B · Gellyfish and Camellia Japonica
+cf:2116E	cf:2115C	CF 2116 E · CF 2115 C · Gellyfish and Eternal Violet
+cf:2116F	cf:2115D	CF 2116 F · CF 2115 D · Gellyfish and Forget-Me-Not
+cf:2130C	cf:2129A	CF 2130 C · CF 2129 A · Double Perspective
+cf:2130D	cf:2129B	CF 2130 D · CF 2129 B · Stay or Mirror
+cf:2130E1	cf:2129C1	CF 2130 E1 · CF 2129 C1 · Interactive RBS (Easy Version)
+cf:2130E2	cf:2129C2	CF 2130 E2 · CF 2129 C2 · Interactive RBS (Medium Version)
+cf:2130E3	cf:2129C3	CF 2130 E3 · CF 2129 C3 · Interactive RBS (Hard Version)
+cf:2130F	cf:2129D	CF 2130 F · CF 2129 D · Permutation Blackhole
+cf:2136C	cf:2135A	CF 2136 C · CF 2135 A · Against the Difference
+cf:2136D	cf:2135B	CF 2136 D · CF 2135 B · For the Champion
+cf:2136E	cf:2135C	CF 2136 E · CF 2135 C · By the Assignment
+cf:2136F1	cf:2135D1	CF 2136 F1 · CF 2135 D1 · From the Unknown (Easy Version)
+cf:2136F2	cf:2135D2	CF 2136 F2 · CF 2135 D2 · From the Unknown (Hard Version)
+cf:2139C	cf:2138A	CF 2139 C · CF 2138 A · Cake Assignment
+cf:2139D	cf:2138B	CF 2139 D · CF 2138 B · Antiamuny Wants to Learn Swap
+cf:2139E1	cf:2138C1	CF 2139 E1 · CF 2138 C1 · Maple and Tree Beauty (Easy Version)
+cf:2139E2	cf:2138C2	CF 2139 E2 · CF 2138 C2 · Maple and Tree Beauty (Hard Version)
+cf:2139F	cf:2138D	CF 2139 F · CF 2138 D · Antiamuny and Slider Movement
+cf:2151B	cf:2150A	CF 2151 B · CF 2150 A · Incremental Path
+cf:2151D	cf:2150B	CF 2151 D · CF 2150 B · Grid Counting
+cf:2151E	cf:2150C	CF 2151 E · CF 2150 C · Limited Edition Shop
+cf:2151F	cf:2150D	CF 2151 F · CF 2150 D · Attraction Theory
+cf:2151G1	cf:2150E1	CF 2151 G1 · CF 2150 E1 · Hidden Single (Version 1)
+cf:2151G2	cf:2150E2	CF 2151 G2 · CF 2150 E2 · Hidden Single (Version 2)
+cf:2160D	cf:2159A	CF 2160 D · CF 2159 A · MAD Interactive Problem
+cf:2160E	cf:2159B	CF 2160 E · CF 2159 B · Rectangles
+cf:2160F	cf:2159C	CF 2160 F · CF 2159 C · Twin Polynomials
+cf:2160G1	cf:2159D1	CF 2160 G1 · CF 2159 D1 · Inverse Minimum Partition (Easy Version)
+cf:2160G2	cf:2159D2	CF 2160 G2 · CF 2159 D2 · Inverse Minimum Partition (Hard Version)
+cf:2166C	cf:2165A	CF 2166 C · CF 2165 A · Cyclic Merging
+cf:2166D	cf:2165B	CF 2166 D · CF 2165 B · Marble Council
+cf:2166E	cf:2165C	CF 2166 E · CF 2165 C · Binary Wine
+cf:2166F	cf:2165D	CF 2166 F · CF 2165 D · Path Split
+cf:2175C	cf:2174A	CF 2175 C · CF 2174 A · Needle in a Haystack
+cf:2175D	cf:2174B	CF 2175 D · CF 2174 B · Wishing Cards
+cf:2175E1	cf:2174C1	CF 2175 E1 · CF 2174 C1 · Beautiful Patterns (Easy Version)
+cf:2175E2	cf:2174C2	CF 2175 E2 · CF 2174 C2 · Beautiful Patterns (Hard Version)
+cf:2175F	cf:2174D	CF 2175 F · CF 2174 D · Secret Message
+cf:2188C	cf:2187A	CF 2188 C · CF 2187 A · Restricted Sorting
+cf:2188D	cf:2187B	CF 2188 D · CF 2187 B · Shortest Statement Ever
+cf:2188E	cf:2187C	CF 2188 E · CF 2187 C · Jerry and Tom
+cf:2188F	cf:2187D	CF 2188 F · CF 2187 D · Cool Problem
+cf:2188G	cf:2187E	CF 2188 G · CF 2187 E · Doors and Keys
+cf:2191C	cf:2190A	CF 2191 C · CF 2190 A · Sorting Game
+cf:2191D1	cf:2190B1	CF 2191 D1 · CF 2190 B1 · Sub-RBS (Easy Version)
+cf:2191D2	cf:2190B2	CF 2191 D2 · CF 2190 B2 · Sub-RBS (Hard Version)
+cf:2191E	cf:2190C	CF 2191 E · CF 2190 C · Comparable Permutations
+cf:2191F	cf:2190D	CF 2191 F · CF 2190 D · Prufer Vertex
+cf:2191G	cf:2190E	CF 2191 G · CF 2190 E · Median Permutation
+cf:2197C	cf:2196A	CF 2197 C · CF 2196 A · Game with a Fraction
+cf:2197D	cf:2196B	CF 2197 D · CF 2196 B · Another Problem about Beautiful Pairs
+cf:2197E1	cf:2196C1	CF 2197 E1 · CF 2196 C1 · Interactive Graph (Simple Version)
+cf:2197E2	cf:2196C2	CF 2197 E2 · CF 2196 C2 · Interactive Graph (Hard Version)
+cf:2197F	cf:2196D	CF 2197 F · CF 2196 D · Double Bracket Sequence
+cf:2202C1	cf:2201A1	CF 2202 C1 · CF 2201 A1 · Lost Civilization (Easy Version)
+cf:2202C2	cf:2201A2	CF 2202 C2 · CF 2201 A2 · Lost Civilization (Hard Version)
+cf:2202D	cf:2201B	CF 2202 D · CF 2201 B · Recollect Numbers
+cf:2202E	cf:2201C	CF 2202 E · CF 2201 C · Rigged Bracket Sequence
+cf:2202F	cf:2201D	CF 2202 F · CF 2201 D · Binary Not Search and Queries
+cf:2202G2	cf:2201F2	CF 2202 G2 · CF 2201 F2 · Monotone Monochrome Matrices (Hard Version)
+cf:2216C	cf:2215A	CF 2216 C · CF 2215 A · Interval Mod
+cf:2216D	cf:2215B	CF 2216 D · CF 2215 B · RReeppeettiittiioonn
+cf:2216E	cf:2215C	CF 2216 E · CF 2215 C · Oriented Journey
+cf:2216F	cf:2215E	CF 2216 F · CF 2215 E · Star Map
+cf:2220C	cf:2219A	CF 2220 C · CF 2219 A · Grid L
+cf:2220D1	cf:2219B1	CF 2220 D1 · CF 2219 B1 · Unique Values (Easy version)
+cf:2220D2	cf:2219B2	CF 2220 D2 · CF 2219 B2 · Unique Values (Hard version)
+cf:2220E	cf:2219C	CF 2220 E · CF 2219 C · Coloring a Red Black Tree
+cf:2220F	cf:2219D	CF 2220 F · CF 2219 D · MEX Replacement on Tree
+cf:2224C	cf:2223A	CF 2224 C · CF 2223 A · Zhily and Bracket Swapping
+cf:2224D	cf:2223B	CF 2224 D · CF 2223 B · Zhily and Barknights
+cf:2224E	cf:2223C	CF 2224 E · CF 2223 C · Zhily and Signpost
+cf:2224F	cf:2223D	CF 2224 F · CF 2223 D · Zhily and Cycle
+cf:2240C	cf:2239A	CF 2240 C · CF 2239 A · Nim Game Is XOR Game
+cf:2240D	cf:2239B	CF 2240 D · CF 2239 B · Decidophobia
+cf:2240E	cf:2239C	CF 2240 E · CF 2239 C · Revival
+cf:2240F	cf:2239D	CF 2240 F · CF 2239 D · Hunting the Beast
+cf:2250C	cf:2249A	CF 2250 C · CF 2249 A · Rank Subsequence
+cf:2250D	cf:2249B	CF 2250 D · CF 2249 B · Permutation Cuts
+cf:2250E	cf:2249C	CF 2250 E · CF 2249 C · Double-Rift Dial
+cf:2250F	cf:2249D	CF 2250 F · CF 2249 D · Xor Permutation Matrix
+cf:2256C	cf:2255A	CF 2256 C · CF 2255 A · Hot Potatoes at the Fairy Warehouse
+cf:2256D	cf:2255B	CF 2256 D · CF 2255 B · A Ribbon for Tomorrow
+cf:2256E	cf:2255C	CF 2256 E · CF 2255 C · Even If the World Turns
+cf:2256F	cf:2255D	CF 2256 F · CF 2255 D · How Long Until Nothing Remains?
+cf:2263C1	cf:2262A1	CF 2263 C1 · CF 2262 A1 · Floor of MEX (Easy Version)
+cf:2263C2	cf:2262A2	CF 2263 C2 · CF 2262 A2 · Floor of MEX (Hard Version)
+cf:2263D	cf:2262B	CF 2263 D · CF 2262 B · Culling Game
+cf:2263E	cf:2262C	CF 2263 E · CF 2262 C · Traveling the World
+cf:2263F	cf:2262D	CF 2263 F · CF 2262 D · PLUSworld
+cf:2269C	cf:2268A	CF 2269 C · CF 2268 A · K Is Important
+cf:2269D	cf:2268B	CF 2269 D · CF 2268 B · What a SauSaGe! It's All Meat
+cf:2269E	cf:2268C	CF 2269 E · CF 2268 C · KiaKio and Energy Intervals
+cf:2269F	cf:2268D	CF 2269 F · CF 2268 D · AghaBalaSar and Hamed
+cf:2274C	cf:2273A	CF 2274 C · CF 2273 A · Lavencia Oranges
+cf:2274D	cf:2273B	CF 2274 D · CF 2273 B · Robot Championship
+cf:2274E	cf:2273C	CF 2274 E · CF 2273 C · Matrix Puzzle
+cf:2274F	cf:2273D	CF 2274 F · CF 2273 D · Aura Battle
+cf:2280C	cf:2279A	CF 2280 C · CF 2279 A · Reverse and Double
+cf:2280D	cf:2279B	CF 2280 D · CF 2279 B · Balanced Subsets
+cf:2280E	cf:2279C	CF 2280 E · CF 2279 C · Anti-Productive
+cf:2280F	cf:2279D	CF 2280 F · CF 2279 D · Meta Graph
+cf:2288B1	cf:2287A1	CF 2288 B1 · CF 2287 A1 · Yukari Yakumo and the Boundary Stones (Easy Version)
+cf:2288B2	cf:2287A2	CF 2288 B2 · CF 2287 A2 · Yukari Yakumo and the Boundary Stones (Hard Version)
+cf:2288D	cf:2287B	CF 2288 D · CF 2287 B · Satori Komeiji and the Metro
+cf:2288E	cf:2287C	CF 2288 E · CF 2287 C · Cirno and the Math Problem
+luogu:CF642A	cf:642A	CF 642 A · Scheduler for Invokers
+luogu:CF1483A	cf:1482C	CF 1483 A · Basic Diplomacy
+luogu:CF1483B	cf:1482D	CF 1483 B · Playlist
+luogu:CF1483D	cf:1482F	CF 1483 D · Useful Edges
+luogu:CF1483E	cf:1482G	CF 1483 E · Vabank
+luogu:CF1483F	cf:1482H	CF 1483 F · Exam
+luogu:CF1484A	cf:1482A	CF 1484 A · Prison Break
+luogu:CF1484B	cf:1482B	CF 1484 B · Restore Modulo
+luogu:CF1591A	cf:1585A	CF 1591 A · Life of a Flower
+luogu:CF1591B	cf:1585B	CF 1591 B · Array Eversion
+luogu:CF1591C	cf:1585C	CF 1591 C · Minimize Distance
+luogu:CF1591D	cf:1585D	CF 1591 D · Yet Another Sorting Problem
+luogu:CF1591E	cf:1585E	CF 1591 E · Frequency Queries
+luogu:CF1591F	cf:1585F	CF 1591 F · Non-equal Neighbours

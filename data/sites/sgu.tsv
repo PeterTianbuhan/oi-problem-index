@@ -1,8 +1,454 @@
 handle	title	url
-sgu:101	SGU 101 Domino	https://codeforces.com/problemsets/acmsguru/problem/99999/101
-sgu:197	SGU 197. Nice Patterns Strike Back	https://codeforces.com/problemsets/acmsguru/problem/99999/197
-sgu:249	SGU #249 Matrix	http://codeforces.com/problemsets/acmsguru/problem/99999/249
-sgu:261	SGU261 Discrete Roots	https://codeforces.com/problemsets/acmsguru/problem/99999/261
-sgu:275	SGU 275 to xor or not xor	https://codeforces.com/problemsets/acmsguru/problem/99999/275
-sgu:282	「SGU 282. Isomorphism」Isomorphism	https://codeforces.com/problemsets/acmsguru/problem/99999/282
-sgu:383	SGU 383 Caravans	https://codeforces.com/problemsets/acmsguru/problem/99999/383
+sgu:100	A+B	https://codeforces.com/problemsets/acmsguru/problem/99999/100
+sgu:101	Domino	https://codeforces.com/problemsets/acmsguru/problem/99999/101
+sgu:102	Coprimes	https://codeforces.com/problemsets/acmsguru/problem/99999/102
+sgu:103	Traffic Lights	https://codeforces.com/problemsets/acmsguru/problem/99999/103
+sgu:104	Little Shop of Flowers	https://codeforces.com/problemsets/acmsguru/problem/99999/104
+sgu:105	Div 3	https://codeforces.com/problemsets/acmsguru/problem/99999/105
+sgu:106	The Equation	https://codeforces.com/problemsets/acmsguru/problem/99999/106
+sgu:107	987654321 problem	https://codeforces.com/problemsets/acmsguru/problem/99999/107
+sgu:108	Self-numbers II	https://codeforces.com/problemsets/acmsguru/problem/99999/108
+sgu:109	Magic of David Copperfield II	https://codeforces.com/problemsets/acmsguru/problem/99999/109
+sgu:110	Dungeon	https://codeforces.com/problemsets/acmsguru/problem/99999/110
+sgu:111	Very simple problem	https://codeforces.com/problemsets/acmsguru/problem/99999/111
+sgu:112	a^b - b^a	https://codeforces.com/problemsets/acmsguru/problem/99999/112
+sgu:113	Nearly prime numbers	https://codeforces.com/problemsets/acmsguru/problem/99999/113
+sgu:114	Telecasting station	https://codeforces.com/problemsets/acmsguru/problem/99999/114
+sgu:115	Calendar	https://codeforces.com/problemsets/acmsguru/problem/99999/115
+sgu:116	Index of super-prime	https://codeforces.com/problemsets/acmsguru/problem/99999/116
+sgu:117	Counting	https://codeforces.com/problemsets/acmsguru/problem/99999/117
+sgu:118	Digital root	https://codeforces.com/problemsets/acmsguru/problem/99999/118
+sgu:119	Magic pairs	https://codeforces.com/problemsets/acmsguru/problem/99999/119
+sgu:120	Arhipelago	https://codeforces.com/problemsets/acmsguru/problem/99999/120
+sgu:121	Bridges painting	https://codeforces.com/problemsets/acmsguru/problem/99999/121
+sgu:122	The book	https://codeforces.com/problemsets/acmsguru/problem/99999/122
+sgu:123	The sum	https://codeforces.com/problemsets/acmsguru/problem/99999/123
+sgu:124	Broken line	https://codeforces.com/problemsets/acmsguru/problem/99999/124
+sgu:125	Shtirlits	https://codeforces.com/problemsets/acmsguru/problem/99999/125
+sgu:126	Boxes	https://codeforces.com/problemsets/acmsguru/problem/99999/126
+sgu:127	Telephone directory	https://codeforces.com/problemsets/acmsguru/problem/99999/127
+sgu:128	Snake	https://codeforces.com/problemsets/acmsguru/problem/99999/128
+sgu:129	Inheritance	https://codeforces.com/problemsets/acmsguru/problem/99999/129
+sgu:130	Circle	https://codeforces.com/problemsets/acmsguru/problem/99999/130
+sgu:131	Hardwood floor	https://codeforces.com/problemsets/acmsguru/problem/99999/131
+sgu:132	Another Chocolate Maniac	https://codeforces.com/problemsets/acmsguru/problem/99999/132
+sgu:133	Border	https://codeforces.com/problemsets/acmsguru/problem/99999/133
+sgu:134	Centroid	https://codeforces.com/problemsets/acmsguru/problem/99999/134
+sgu:135	Drawing Lines	https://codeforces.com/problemsets/acmsguru/problem/99999/135
+sgu:136	Erasing Edges	https://codeforces.com/problemsets/acmsguru/problem/99999/136
+sgu:137	Funny Strings	https://codeforces.com/problemsets/acmsguru/problem/99999/137
+sgu:138	Games of Chess	https://codeforces.com/problemsets/acmsguru/problem/99999/138
+sgu:139	Help Needed!	https://codeforces.com/problemsets/acmsguru/problem/99999/139
+sgu:140	Integer Sequences	https://codeforces.com/problemsets/acmsguru/problem/99999/140
+sgu:141	Jumping Joe	https://codeforces.com/problemsets/acmsguru/problem/99999/141
+sgu:142	Keyword	https://codeforces.com/problemsets/acmsguru/problem/99999/142
+sgu:143	Long Live the Queen	https://codeforces.com/problemsets/acmsguru/problem/99999/143
+sgu:144	Meeting	https://codeforces.com/problemsets/acmsguru/problem/99999/144
+sgu:145	Strange People	https://codeforces.com/problemsets/acmsguru/problem/99999/145
+sgu:146	The Runner	https://codeforces.com/problemsets/acmsguru/problem/99999/146
+sgu:147	Black-white king	https://codeforces.com/problemsets/acmsguru/problem/99999/147
+sgu:148	B-Station	https://codeforces.com/problemsets/acmsguru/problem/99999/148
+sgu:149	Computer Network	https://codeforces.com/problemsets/acmsguru/problem/99999/149
+sgu:150	Mr. Beetle II	https://codeforces.com/problemsets/acmsguru/problem/99999/150
+sgu:151	Construct a triangle	https://codeforces.com/problemsets/acmsguru/problem/99999/151
+sgu:152	Making round	https://codeforces.com/problemsets/acmsguru/problem/99999/152
+sgu:153	Playing with matches	https://codeforces.com/problemsets/acmsguru/problem/99999/153
+sgu:154	Factorial	https://codeforces.com/problemsets/acmsguru/problem/99999/154
+sgu:155	Cartesian Tree	https://codeforces.com/problemsets/acmsguru/problem/99999/155
+sgu:156	Strange Graph	https://codeforces.com/problemsets/acmsguru/problem/99999/156
+sgu:157	Patience	https://codeforces.com/problemsets/acmsguru/problem/99999/157
+sgu:158	Commuter Train	https://codeforces.com/problemsets/acmsguru/problem/99999/158
+sgu:159	Self-Replicating Numbers	https://codeforces.com/problemsets/acmsguru/problem/99999/159
+sgu:160	Magic Multiplying Machine	https://codeforces.com/problemsets/acmsguru/problem/99999/160
+sgu:161	Intuitionistic Logic	https://codeforces.com/problemsets/acmsguru/problem/99999/161
+sgu:162	Pyramids	https://codeforces.com/problemsets/acmsguru/problem/99999/162
+sgu:163	Wise King	https://codeforces.com/problemsets/acmsguru/problem/99999/163
+sgu:164	Airlines	https://codeforces.com/problemsets/acmsguru/problem/99999/164
+sgu:165	Basketball	https://codeforces.com/problemsets/acmsguru/problem/99999/165
+sgu:166	Editor	https://codeforces.com/problemsets/acmsguru/problem/99999/166
+sgu:167	I-country	https://codeforces.com/problemsets/acmsguru/problem/99999/167
+sgu:168	Matrix	https://codeforces.com/problemsets/acmsguru/problem/99999/168
+sgu:169	Numbers	https://codeforces.com/problemsets/acmsguru/problem/99999/169
+sgu:170	Particles	https://codeforces.com/problemsets/acmsguru/problem/99999/170
+sgu:171	Sarov zones	https://codeforces.com/problemsets/acmsguru/problem/99999/171
+sgu:172	eXam	https://codeforces.com/problemsets/acmsguru/problem/99999/172
+sgu:173	Coins	https://codeforces.com/problemsets/acmsguru/problem/99999/173
+sgu:174	Walls	https://codeforces.com/problemsets/acmsguru/problem/99999/174
+sgu:175	Encoding	https://codeforces.com/problemsets/acmsguru/problem/99999/175
+sgu:176	Flow construction	https://codeforces.com/problemsets/acmsguru/problem/99999/176
+sgu:177	Square	https://codeforces.com/problemsets/acmsguru/problem/99999/177
+sgu:178	Chain	https://codeforces.com/problemsets/acmsguru/problem/99999/178
+sgu:179	Brackets light	https://codeforces.com/problemsets/acmsguru/problem/99999/179
+sgu:180	Inversions	https://codeforces.com/problemsets/acmsguru/problem/99999/180
+sgu:181	X-Sequence	https://codeforces.com/problemsets/acmsguru/problem/99999/181
+sgu:182	Open the brackets	https://codeforces.com/problemsets/acmsguru/problem/99999/182
+sgu:183	Painting the balls	https://codeforces.com/problemsets/acmsguru/problem/99999/183
+sgu:184	Patties	https://codeforces.com/problemsets/acmsguru/problem/99999/184
+sgu:185	Two shortest	https://codeforces.com/problemsets/acmsguru/problem/99999/185
+sgu:186	The chain	https://codeforces.com/problemsets/acmsguru/problem/99999/186
+sgu:187	Twist and whirl -- want to cheat	https://codeforces.com/problemsets/acmsguru/problem/99999/187
+sgu:188	Factory guard	https://codeforces.com/problemsets/acmsguru/problem/99999/188
+sgu:189	Perl-like Substr	https://codeforces.com/problemsets/acmsguru/problem/99999/189
+sgu:190	Dominoes	https://codeforces.com/problemsets/acmsguru/problem/99999/190
+sgu:191	Exhibition	https://codeforces.com/problemsets/acmsguru/problem/99999/191
+sgu:192	RGB	https://codeforces.com/problemsets/acmsguru/problem/99999/192
+sgu:193	Chinese Girls' Amusement	https://codeforces.com/problemsets/acmsguru/problem/99999/193
+sgu:194	Reactor Cooling	https://codeforces.com/problemsets/acmsguru/problem/99999/194
+sgu:195	New Year Bonus Grant	https://codeforces.com/problemsets/acmsguru/problem/99999/195
+sgu:196	Matrix Multiplication	https://codeforces.com/problemsets/acmsguru/problem/99999/196
+sgu:197	Nice Patterns Strike Back	https://codeforces.com/problemsets/acmsguru/problem/99999/197
+sgu:198	Get Out!	https://codeforces.com/problemsets/acmsguru/problem/99999/198
+sgu:199	Beautiful People	https://codeforces.com/problemsets/acmsguru/problem/99999/199
+sgu:200	Cracking RSA	https://codeforces.com/problemsets/acmsguru/problem/99999/200
+sgu:201	Non Absorbing DFA	https://codeforces.com/problemsets/acmsguru/problem/99999/201
+sgu:202	The Towers of Hanoi Revisited	https://codeforces.com/problemsets/acmsguru/problem/99999/202
+sgu:203	Hyperhuffman	https://codeforces.com/problemsets/acmsguru/problem/99999/203
+sgu:204	Little Jumper	https://codeforces.com/problemsets/acmsguru/problem/99999/204
+sgu:205	Quantization Problem	https://codeforces.com/problemsets/acmsguru/problem/99999/205
+sgu:206	Roads	https://codeforces.com/problemsets/acmsguru/problem/99999/206
+sgu:207	Robbers	https://codeforces.com/problemsets/acmsguru/problem/99999/207
+sgu:208	Toral Tickets	https://codeforces.com/problemsets/acmsguru/problem/99999/208
+sgu:209	Areas	https://codeforces.com/problemsets/acmsguru/problem/99999/209
+sgu:210	Beloved Sons	https://codeforces.com/problemsets/acmsguru/problem/99999/210
+sgu:211	Strange Counter	https://codeforces.com/problemsets/acmsguru/problem/99999/211
+sgu:212	Data Transmission	https://codeforces.com/problemsets/acmsguru/problem/99999/212
+sgu:213	Strong Defence	https://codeforces.com/problemsets/acmsguru/problem/99999/213
+sgu:214	Weird Dissimilarity	https://codeforces.com/problemsets/acmsguru/problem/99999/214
+sgu:215	PL/Cool	https://codeforces.com/problemsets/acmsguru/problem/99999/215
+sgu:216	Royal Federation	https://codeforces.com/problemsets/acmsguru/problem/99999/216
+sgu:217	Two Cylinders	https://codeforces.com/problemsets/acmsguru/problem/99999/217
+sgu:218	Unstable Systems	https://codeforces.com/problemsets/acmsguru/problem/99999/218
+sgu:219	Synchrograph	https://codeforces.com/problemsets/acmsguru/problem/99999/219
+sgu:220	Little Bishops	https://codeforces.com/problemsets/acmsguru/problem/99999/220
+sgu:221	Big Bishops	https://codeforces.com/problemsets/acmsguru/problem/99999/221
+sgu:222	Little Rooks	https://codeforces.com/problemsets/acmsguru/problem/99999/222
+sgu:223	Little Kings	https://codeforces.com/problemsets/acmsguru/problem/99999/223
+sgu:224	Little Queens	https://codeforces.com/problemsets/acmsguru/problem/99999/224
+sgu:225	Little Knights	https://codeforces.com/problemsets/acmsguru/problem/99999/225
+sgu:226	Colored graph	https://codeforces.com/problemsets/acmsguru/problem/99999/226
+sgu:227	The art to the broad masses!	https://codeforces.com/problemsets/acmsguru/problem/99999/227
+sgu:228	Archipelago	https://codeforces.com/problemsets/acmsguru/problem/99999/228
+sgu:229	Divide and conquer	https://codeforces.com/problemsets/acmsguru/problem/99999/229
+sgu:230	Weighings	https://codeforces.com/problemsets/acmsguru/problem/99999/230
+sgu:231	Prime Sum	https://codeforces.com/problemsets/acmsguru/problem/99999/231
+sgu:232	Infinite Fraction	https://codeforces.com/problemsets/acmsguru/problem/99999/232
+sgu:233	The Greatest Angle	https://codeforces.com/problemsets/acmsguru/problem/99999/233
+sgu:234	Black-White King Strikes Back	https://codeforces.com/problemsets/acmsguru/problem/99999/234
+sgu:235	The Queen	https://codeforces.com/problemsets/acmsguru/problem/99999/235
+sgu:236	Greedy Path	https://codeforces.com/problemsets/acmsguru/problem/99999/236
+sgu:237	Galaxy X: Episode I - Masters of Mind	https://codeforces.com/problemsets/acmsguru/problem/99999/237
+sgu:238	Uncle Vasya and Bags for Potatoes	https://codeforces.com/problemsets/acmsguru/problem/99999/238
+sgu:239	Minesweeper	https://codeforces.com/problemsets/acmsguru/problem/99999/239
+sgu:240	Runaway	https://codeforces.com/problemsets/acmsguru/problem/99999/240
+sgu:241	The United Fields of Chessboardia	https://codeforces.com/problemsets/acmsguru/problem/99999/241
+sgu:242	Student's Morning	https://codeforces.com/problemsets/acmsguru/problem/99999/242
+sgu:243	Broken Chessboard	https://codeforces.com/problemsets/acmsguru/problem/99999/243
+sgu:244	Height, Bisector and Median	https://codeforces.com/problemsets/acmsguru/problem/99999/244
+sgu:245	Black-White Army	https://codeforces.com/problemsets/acmsguru/problem/99999/245
+sgu:246	Black & White	https://codeforces.com/problemsets/acmsguru/problem/99999/246
+sgu:247	Difficult Choice	https://codeforces.com/problemsets/acmsguru/problem/99999/247
+sgu:248	Integer Linear Programming	https://codeforces.com/problemsets/acmsguru/problem/99999/248
+sgu:249	Matrix	https://codeforces.com/problemsets/acmsguru/problem/99999/249
+sgu:250	Constructive Plan	https://codeforces.com/problemsets/acmsguru/problem/99999/250
+sgu:251	Polymania	https://codeforces.com/problemsets/acmsguru/problem/99999/251
+sgu:252	Railway Communication	https://codeforces.com/problemsets/acmsguru/problem/99999/252
+sgu:253	Theodore Roosevelt	https://codeforces.com/problemsets/acmsguru/problem/99999/253
+sgu:254	Strange Random	https://codeforces.com/problemsets/acmsguru/problem/99999/254
+sgu:255	Winsock 3 Beta	https://codeforces.com/problemsets/acmsguru/problem/99999/255
+sgu:256	Balloons	https://codeforces.com/problemsets/acmsguru/problem/99999/256
+sgu:257	Debt	https://codeforces.com/problemsets/acmsguru/problem/99999/257
+sgu:258	Almost Lucky Numbers	https://codeforces.com/problemsets/acmsguru/problem/99999/258
+sgu:259	Printed PR	https://codeforces.com/problemsets/acmsguru/problem/99999/259
+sgu:260	Puzzle	https://codeforces.com/problemsets/acmsguru/problem/99999/260
+sgu:261	Discrete Roots	https://codeforces.com/problemsets/acmsguru/problem/99999/261
+sgu:262	Symbol Recognition	https://codeforces.com/problemsets/acmsguru/problem/99999/262
+sgu:263	Towers	https://codeforces.com/problemsets/acmsguru/problem/99999/263
+sgu:264	Travel	https://codeforces.com/problemsets/acmsguru/problem/99999/264
+sgu:265	Wizards	https://codeforces.com/problemsets/acmsguru/problem/99999/265
+sgu:266	Berlion	https://codeforces.com/problemsets/acmsguru/problem/99999/266
+sgu:267	Optimist vs. Pessimist	https://codeforces.com/problemsets/acmsguru/problem/99999/267
+sgu:268	Hyper Almost Permutative String	https://codeforces.com/problemsets/acmsguru/problem/99999/268
+sgu:269	Rooks	https://codeforces.com/problemsets/acmsguru/problem/99999/269
+sgu:270	Thimbles	https://codeforces.com/problemsets/acmsguru/problem/99999/270
+sgu:271	Book Pile	https://codeforces.com/problemsets/acmsguru/problem/99999/271
+sgu:272	Evacuation plan	https://codeforces.com/problemsets/acmsguru/problem/99999/272
+sgu:273	Game Po	https://codeforces.com/problemsets/acmsguru/problem/99999/273
+sgu:274	Spam-filter	https://codeforces.com/problemsets/acmsguru/problem/99999/274
+sgu:275	To xor or not to xor	https://codeforces.com/problemsets/acmsguru/problem/99999/275
+sgu:276	Andrew's Troubles	https://codeforces.com/problemsets/acmsguru/problem/99999/276
+sgu:277	Heroes	https://codeforces.com/problemsets/acmsguru/problem/99999/277
+sgu:278	Fuel	https://codeforces.com/problemsets/acmsguru/problem/99999/278
+sgu:279	Bipermutations	https://codeforces.com/problemsets/acmsguru/problem/99999/279
+sgu:280	Trade centers	https://codeforces.com/problemsets/acmsguru/problem/99999/280
+sgu:281	Championship	https://codeforces.com/problemsets/acmsguru/problem/99999/281
+sgu:282	Isomorphism	https://codeforces.com/problemsets/acmsguru/problem/99999/282
+sgu:283	Mechanics	https://codeforces.com/problemsets/acmsguru/problem/99999/283
+sgu:284	Grammar	https://codeforces.com/problemsets/acmsguru/problem/99999/284
+sgu:285	What? Where? When?	https://codeforces.com/problemsets/acmsguru/problem/99999/285
+sgu:286	Ancient decoration	https://codeforces.com/problemsets/acmsguru/problem/99999/286
+sgu:287	Amusing Qc Machine	https://codeforces.com/problemsets/acmsguru/problem/99999/287
+sgu:288	Best Tournament Schedule	https://codeforces.com/problemsets/acmsguru/problem/99999/288
+sgu:289	Challenging Tic-Tac-Toe	https://codeforces.com/problemsets/acmsguru/problem/99999/289
+sgu:290	Defend the Milky Way	https://codeforces.com/problemsets/acmsguru/problem/99999/290
+sgu:291	Evolution	https://codeforces.com/problemsets/acmsguru/problem/99999/291
+sgu:292	Field for the Cemetery	https://codeforces.com/problemsets/acmsguru/problem/99999/292
+sgu:293	Game with Q an C	https://codeforces.com/problemsets/acmsguru/problem/99999/293
+sgu:294	He's Circles	https://codeforces.com/problemsets/acmsguru/problem/99999/294
+sgu:295	Identifier Duplicated!	https://codeforces.com/problemsets/acmsguru/problem/99999/295
+sgu:296	Sasha vs. Kate	https://codeforces.com/problemsets/acmsguru/problem/99999/296
+sgu:297	Fair-play	https://codeforces.com/problemsets/acmsguru/problem/99999/297
+sgu:298	King Berl VI	https://codeforces.com/problemsets/acmsguru/problem/99999/298
+sgu:299	Triangle	https://codeforces.com/problemsets/acmsguru/problem/99999/299
+sgu:300	Train	https://codeforces.com/problemsets/acmsguru/problem/99999/300
+sgu:301	Boring. Hot. Summer...	https://codeforces.com/problemsets/acmsguru/problem/99999/301
+sgu:302	BHTML 1.0	https://codeforces.com/problemsets/acmsguru/problem/99999/302
+sgu:303	Great Berland Wall	https://codeforces.com/problemsets/acmsguru/problem/99999/303
+sgu:304	Mars Stomatology	https://codeforces.com/problemsets/acmsguru/problem/99999/304
+sgu:305	Exhibition	https://codeforces.com/problemsets/acmsguru/problem/99999/305
+sgu:306	Balance	https://codeforces.com/problemsets/acmsguru/problem/99999/306
+sgu:307	Cipher	https://codeforces.com/problemsets/acmsguru/problem/99999/307
+sgu:308	Hyperboloid Distance	https://codeforces.com/problemsets/acmsguru/problem/99999/308
+sgu:309	Real Fun	https://codeforces.com/problemsets/acmsguru/problem/99999/309
+sgu:310	Hippopotamus	https://codeforces.com/problemsets/acmsguru/problem/99999/310
+sgu:311	Ice-cream Tycoon	https://codeforces.com/problemsets/acmsguru/problem/99999/311
+sgu:312	4-3 King	https://codeforces.com/problemsets/acmsguru/problem/99999/312
+sgu:313	Circular Railway	https://codeforces.com/problemsets/acmsguru/problem/99999/313
+sgu:314	Shortest Paths	https://codeforces.com/problemsets/acmsguru/problem/99999/314
+sgu:315	The Highway Belt	https://codeforces.com/problemsets/acmsguru/problem/99999/315
+sgu:316	Code Tanks	https://codeforces.com/problemsets/acmsguru/problem/99999/316
+sgu:317	Fast Ride	https://codeforces.com/problemsets/acmsguru/problem/99999/317
+sgu:318	Grants	https://codeforces.com/problemsets/acmsguru/problem/99999/318
+sgu:319	Kalevich Strikes Back	https://codeforces.com/problemsets/acmsguru/problem/99999/319
+sgu:320	The Influence of the Mafia	https://codeforces.com/problemsets/acmsguru/problem/99999/320
+sgu:321	The Spy Network	https://codeforces.com/problemsets/acmsguru/problem/99999/321
+sgu:322	The Great Union	https://codeforces.com/problemsets/acmsguru/problem/99999/322
+sgu:323	Aviamachinations	https://codeforces.com/problemsets/acmsguru/problem/99999/323
+sgu:324	The Text Formatting	https://codeforces.com/problemsets/acmsguru/problem/99999/324
+sgu:325	Palindrome	https://codeforces.com/problemsets/acmsguru/problem/99999/325
+sgu:326	Perspective	https://codeforces.com/problemsets/acmsguru/problem/99999/326
+sgu:327	Yet Another Palindrome	https://codeforces.com/problemsets/acmsguru/problem/99999/327
+sgu:328	A Coloring Game	https://codeforces.com/problemsets/acmsguru/problem/99999/328
+sgu:329	Black-and-White Triangle	https://codeforces.com/problemsets/acmsguru/problem/99999/329
+sgu:330	Numbers	https://codeforces.com/problemsets/acmsguru/problem/99999/330
+sgu:331	Traffic Jam	https://codeforces.com/problemsets/acmsguru/problem/99999/331
+sgu:332	Largest Circle	https://codeforces.com/problemsets/acmsguru/problem/99999/332
+sgu:333	Random Shooting	https://codeforces.com/problemsets/acmsguru/problem/99999/333
+sgu:334	Tiny Puzzle	https://codeforces.com/problemsets/acmsguru/problem/99999/334
+sgu:335	Thiefs and Cops	https://codeforces.com/problemsets/acmsguru/problem/99999/335
+sgu:336	Elections	https://codeforces.com/problemsets/acmsguru/problem/99999/336
+sgu:337	Keven	https://codeforces.com/problemsets/acmsguru/problem/99999/337
+sgu:338	Casino	https://codeforces.com/problemsets/acmsguru/problem/99999/338
+sgu:339	Segments	https://codeforces.com/problemsets/acmsguru/problem/99999/339
+sgu:340	Tex2HTML	https://codeforces.com/problemsets/acmsguru/problem/99999/340
+sgu:341	Circuits	https://codeforces.com/problemsets/acmsguru/problem/99999/341
+sgu:342	Reihenfolge	https://codeforces.com/problemsets/acmsguru/problem/99999/342
+sgu:343	VaR	https://codeforces.com/problemsets/acmsguru/problem/99999/343
+sgu:344	Weed	https://codeforces.com/problemsets/acmsguru/problem/99999/344
+sgu:345	Revolution	https://codeforces.com/problemsets/acmsguru/problem/99999/345
+sgu:346	Snooker	https://codeforces.com/problemsets/acmsguru/problem/99999/346
+sgu:347	Join the Strings	https://codeforces.com/problemsets/acmsguru/problem/99999/347
+sgu:348	Twisting the Number	https://codeforces.com/problemsets/acmsguru/problem/99999/348
+sgu:349	Wolves and Sheep	https://codeforces.com/problemsets/acmsguru/problem/99999/349
+sgu:350	XOR-omania	https://codeforces.com/problemsets/acmsguru/problem/99999/350
+sgu:351	A Mission for a Scout	https://codeforces.com/problemsets/acmsguru/problem/99999/351
+sgu:352	Beerland Attacks	https://codeforces.com/problemsets/acmsguru/problem/99999/352
+sgu:353	Billing	https://codeforces.com/problemsets/acmsguru/problem/99999/353
+sgu:354	Just Matrix	https://codeforces.com/problemsets/acmsguru/problem/99999/354
+sgu:355	Numbers Painting	https://codeforces.com/problemsets/acmsguru/problem/99999/355
+sgu:356	Extrasensory Perception	https://codeforces.com/problemsets/acmsguru/problem/99999/356
+sgu:357	Remote Control	https://codeforces.com/problemsets/acmsguru/problem/99999/357
+sgu:358	Median of Medians	https://codeforces.com/problemsets/acmsguru/problem/99999/358
+sgu:359	Pointers	https://codeforces.com/problemsets/acmsguru/problem/99999/359
+sgu:360	B++ Interpreter	https://codeforces.com/problemsets/acmsguru/problem/99999/360
+sgu:361	National Flag	https://codeforces.com/problemsets/acmsguru/problem/99999/361
+sgu:362	Robot-Annihilator	https://codeforces.com/problemsets/acmsguru/problem/99999/362
+sgu:363	Baggage room	https://codeforces.com/problemsets/acmsguru/problem/99999/363
+sgu:364	Lemmings	https://codeforces.com/problemsets/acmsguru/problem/99999/364
+sgu:365	Ships of the Desert	https://codeforces.com/problemsets/acmsguru/problem/99999/365
+sgu:366	Computer Game	https://codeforces.com/problemsets/acmsguru/problem/99999/366
+sgu:367	Contest	https://codeforces.com/problemsets/acmsguru/problem/99999/367
+sgu:368	Tests	https://codeforces.com/problemsets/acmsguru/problem/99999/368
+sgu:369	Game	https://codeforces.com/problemsets/acmsguru/problem/99999/369
+sgu:370	Rifleman	https://codeforces.com/problemsets/acmsguru/problem/99999/370
+sgu:371	Subway	https://codeforces.com/problemsets/acmsguru/problem/99999/371
+sgu:372	Tea Party	https://codeforces.com/problemsets/acmsguru/problem/99999/372
+sgu:373	Carlsson vs. Winnie-the-Pooh	https://codeforces.com/problemsets/acmsguru/problem/99999/373
+sgu:374	Save Vasya	https://codeforces.com/problemsets/acmsguru/problem/99999/374
+sgu:375	Amplifiers	https://codeforces.com/problemsets/acmsguru/problem/99999/375
+sgu:376	Berland All-Round Competitions	https://codeforces.com/problemsets/acmsguru/problem/99999/376
+sgu:377	The Lesson of Physical Culture	https://codeforces.com/problemsets/acmsguru/problem/99999/377
+sgu:378	Save the Fisher	https://codeforces.com/problemsets/acmsguru/problem/99999/378
+sgu:379	Elevator	https://codeforces.com/problemsets/acmsguru/problem/99999/379
+sgu:380	Synchronised Alpinism	https://codeforces.com/problemsets/acmsguru/problem/99999/380
+sgu:381	Bidirected Graph	https://codeforces.com/problemsets/acmsguru/problem/99999/381
+sgu:382	Cantor Function	https://codeforces.com/problemsets/acmsguru/problem/99999/382
+sgu:383	Caravans	https://codeforces.com/problemsets/acmsguru/problem/99999/383
+sgu:384	Country	https://codeforces.com/problemsets/acmsguru/problem/99999/384
+sgu:385	Highlander	https://codeforces.com/problemsets/acmsguru/problem/99999/385
+sgu:386	Happy Birthday, Jedi Knight!	https://codeforces.com/problemsets/acmsguru/problem/99999/386
+sgu:387	Lazy Judges	https://codeforces.com/problemsets/acmsguru/problem/99999/387
+sgu:388	Soap Opera	https://codeforces.com/problemsets/acmsguru/problem/99999/388
+sgu:389	Strange Planet	https://codeforces.com/problemsets/acmsguru/problem/99999/389
+sgu:390	Tickets	https://codeforces.com/problemsets/acmsguru/problem/99999/390
+sgu:391	Mr. X	https://codeforces.com/problemsets/acmsguru/problem/99999/391
+sgu:392	Cyclic Troubles	https://codeforces.com/problemsets/acmsguru/problem/99999/392
+sgu:393	Bergamot Problem	https://codeforces.com/problemsets/acmsguru/problem/99999/393
+sgu:394	Berhatton	https://codeforces.com/problemsets/acmsguru/problem/99999/394
+sgu:395	"""Binary Cat"" Club"	https://codeforces.com/problemsets/acmsguru/problem/99999/395
+sgu:396	Dance it up!	https://codeforces.com/problemsets/acmsguru/problem/99999/396
+sgu:397	Text Editor	https://codeforces.com/problemsets/acmsguru/problem/99999/397
+sgu:398	Friends of Friends	https://codeforces.com/problemsets/acmsguru/problem/99999/398
+sgu:399	Berodoskar Development	https://codeforces.com/problemsets/acmsguru/problem/99999/399
+sgu:400	The last hour of the contest	https://codeforces.com/problemsets/acmsguru/problem/99999/400
+sgu:401	Geologist Dubrovsky	https://codeforces.com/problemsets/acmsguru/problem/99999/401
+sgu:402	Terrorists in Berland	https://codeforces.com/problemsets/acmsguru/problem/99999/402
+sgu:403	Scientific Problem	https://codeforces.com/problemsets/acmsguru/problem/99999/403
+sgu:404	Fotrune-telling with camomile	https://codeforces.com/problemsets/acmsguru/problem/99999/404
+sgu:405	Totalizator	https://codeforces.com/problemsets/acmsguru/problem/99999/405
+sgu:406	Goggle	https://codeforces.com/problemsets/acmsguru/problem/99999/406
+sgu:407	Number of Paths in the Empire	https://codeforces.com/problemsets/acmsguru/problem/99999/407
+sgu:408	Game with Points	https://codeforces.com/problemsets/acmsguru/problem/99999/408
+sgu:409	Berland Flag	https://codeforces.com/problemsets/acmsguru/problem/99999/409
+sgu:410	Galaxy in danger	https://codeforces.com/problemsets/acmsguru/problem/99999/410
+sgu:411	Petya the Hero	https://codeforces.com/problemsets/acmsguru/problem/99999/411
+sgu:412	Expedition	https://codeforces.com/problemsets/acmsguru/problem/99999/412
+sgu:413	Berland Division	https://codeforces.com/problemsets/acmsguru/problem/99999/413
+sgu:414	Orthogonal Circles	https://codeforces.com/problemsets/acmsguru/problem/99999/414
+sgu:415	Necessary Coins	https://codeforces.com/problemsets/acmsguru/problem/99999/415
+sgu:416	Optimal Dartboard	https://codeforces.com/problemsets/acmsguru/problem/99999/416
+sgu:417	Heavy Disc	https://codeforces.com/problemsets/acmsguru/problem/99999/417
+sgu:418	Deducing Grammar	https://codeforces.com/problemsets/acmsguru/problem/99999/418
+sgu:419	Hexagonal Walkaround	https://codeforces.com/problemsets/acmsguru/problem/99999/419
+sgu:420	Number Permutations	https://codeforces.com/problemsets/acmsguru/problem/99999/420
+sgu:421	k-th Product	https://codeforces.com/problemsets/acmsguru/problem/99999/421
+sgu:422	Fast Typing	https://codeforces.com/problemsets/acmsguru/problem/99999/422
+sgu:423	Battle	https://codeforces.com/problemsets/acmsguru/problem/99999/423
+sgu:424	Beautiful Graph	https://codeforces.com/problemsets/acmsguru/problem/99999/424
+sgu:425	Control Function	https://codeforces.com/problemsets/acmsguru/problem/99999/425
+sgu:426	Double Cyclic	https://codeforces.com/problemsets/acmsguru/problem/99999/426
+sgu:427	Hamiltonian Polyhedron	https://codeforces.com/problemsets/acmsguru/problem/99999/427
+sgu:428	Rebus	https://codeforces.com/problemsets/acmsguru/problem/99999/428
+sgu:429	Problem Stacks	https://codeforces.com/problemsets/acmsguru/problem/99999/429
+sgu:430	Unit-distance Graph	https://codeforces.com/problemsets/acmsguru/problem/99999/430
+sgu:431	Wildcards	https://codeforces.com/problemsets/acmsguru/problem/99999/431
+sgu:432	XYZX 2009	https://codeforces.com/problemsets/acmsguru/problem/99999/432
+sgu:433	Japhshan and Ramshut	https://codeforces.com/problemsets/acmsguru/problem/99999/433
+sgu:434	Chemists	https://codeforces.com/problemsets/acmsguru/problem/99999/434
+sgu:435	UFO Circles	https://codeforces.com/problemsets/acmsguru/problem/99999/435
+sgu:436	The Diputs notation	https://codeforces.com/problemsets/acmsguru/problem/99999/436
+sgu:437	Hexodoku	https://codeforces.com/problemsets/acmsguru/problem/99999/437
+sgu:438	The Glorious Karlutka River =)	https://codeforces.com/problemsets/acmsguru/problem/99999/438
+sgu:439	A Secret Book	https://codeforces.com/problemsets/acmsguru/problem/99999/439
+sgu:440	Moles and Holes	https://codeforces.com/problemsets/acmsguru/problem/99999/440
+sgu:441	Set Division	https://codeforces.com/problemsets/acmsguru/problem/99999/441
+sgu:442	X + R(X) = N	https://codeforces.com/problemsets/acmsguru/problem/99999/442
+sgu:443	Everlasting...?	https://codeforces.com/problemsets/acmsguru/problem/99999/443
+sgu:444	Headstrong Student	https://codeforces.com/problemsets/acmsguru/problem/99999/444
+sgu:445	Dig or Climb	https://codeforces.com/problemsets/acmsguru/problem/99999/445
+sgu:446	Rotation Estimation	https://codeforces.com/problemsets/acmsguru/problem/99999/446
+sgu:447	Optimal Rest	https://codeforces.com/problemsets/acmsguru/problem/99999/447
+sgu:448	Controlled Tournament	https://codeforces.com/problemsets/acmsguru/problem/99999/448
+sgu:449	Dendrograms	https://codeforces.com/problemsets/acmsguru/problem/99999/449
+sgu:450	Ramen Shop	https://codeforces.com/problemsets/acmsguru/problem/99999/450
+sgu:451	Cousin's Aunt	https://codeforces.com/problemsets/acmsguru/problem/99999/451
+sgu:452	Colony Maintenance	https://codeforces.com/problemsets/acmsguru/problem/99999/452
+sgu:453	Meetings	https://codeforces.com/problemsets/acmsguru/problem/99999/453
+sgu:454	Kakuro	https://codeforces.com/problemsets/acmsguru/problem/99999/454
+sgu:455	Sequence analysis	https://codeforces.com/problemsets/acmsguru/problem/99999/455
+sgu:456	Annuity Payment Scheme	https://codeforces.com/problemsets/acmsguru/problem/99999/456
+sgu:457	Snow in Berland	https://codeforces.com/problemsets/acmsguru/problem/99999/457
+sgu:458	The Monochrome Picture	https://codeforces.com/problemsets/acmsguru/problem/99999/458
+sgu:459	Choreographer Problem	https://codeforces.com/problemsets/acmsguru/problem/99999/459
+sgu:460	Plural Form of Nouns	https://codeforces.com/problemsets/acmsguru/problem/99999/460
+sgu:461	Wiki Lists	https://codeforces.com/problemsets/acmsguru/problem/99999/461
+sgu:462	Electrician	https://codeforces.com/problemsets/acmsguru/problem/99999/462
+sgu:463	Walking around Berhattan	https://codeforces.com/problemsets/acmsguru/problem/99999/463
+sgu:464	Optimal bribing	https://codeforces.com/problemsets/acmsguru/problem/99999/464
+sgu:465	Fire Station Building	https://codeforces.com/problemsets/acmsguru/problem/99999/465
+sgu:466	Parking at Secret Object	https://codeforces.com/problemsets/acmsguru/problem/99999/466
+sgu:467	Chessmaster	https://codeforces.com/problemsets/acmsguru/problem/99999/467
+sgu:468	A bit of classic	https://codeforces.com/problemsets/acmsguru/problem/99999/468
+sgu:469	Ghostbusters	https://codeforces.com/problemsets/acmsguru/problem/99999/469
+sgu:470	The Death Cube	https://codeforces.com/problemsets/acmsguru/problem/99999/470
+sgu:471	Funny Game	https://codeforces.com/problemsets/acmsguru/problem/99999/471
+sgu:472	Sokoban	https://codeforces.com/problemsets/acmsguru/problem/99999/472
+sgu:473	Droid formation	https://codeforces.com/problemsets/acmsguru/problem/99999/473
+sgu:474	All for Love	https://codeforces.com/problemsets/acmsguru/problem/99999/474
+sgu:475	Be a Smart Raftsman	https://codeforces.com/problemsets/acmsguru/problem/99999/475
+sgu:476	Coach`s trouble	https://codeforces.com/problemsets/acmsguru/problem/99999/476
+sgu:477	Doors	https://codeforces.com/problemsets/acmsguru/problem/99999/477
+sgu:478	Excursion	https://codeforces.com/problemsets/acmsguru/problem/99999/478
+sgu:479	Funny Feature	https://codeforces.com/problemsets/acmsguru/problem/99999/479
+sgu:480	Gena`s Soul Cakes	https://codeforces.com/problemsets/acmsguru/problem/99999/480
+sgu:481	Hero of Our Time	https://codeforces.com/problemsets/acmsguru/problem/99999/481
+sgu:482	Impudent Thief	https://codeforces.com/problemsets/acmsguru/problem/99999/482
+sgu:483	Jealous Cucumber	https://codeforces.com/problemsets/acmsguru/problem/99999/483
+sgu:484	Kola	https://codeforces.com/problemsets/acmsguru/problem/99999/484
+sgu:485	Arrays	https://codeforces.com/problemsets/acmsguru/problem/99999/485
+sgu:486	Bulls and Cows	https://codeforces.com/problemsets/acmsguru/problem/99999/486
+sgu:487	Courier	https://codeforces.com/problemsets/acmsguru/problem/99999/487
+sgu:488	Dales and Hills	https://codeforces.com/problemsets/acmsguru/problem/99999/488
+sgu:489	Extremal Permutations	https://codeforces.com/problemsets/acmsguru/problem/99999/489
+sgu:490	Figure and Spots	https://codeforces.com/problemsets/acmsguru/problem/99999/490
+sgu:491	Game for Little Johnny	https://codeforces.com/problemsets/acmsguru/problem/99999/491
+sgu:492	Hotel in Ves Lagos	https://codeforces.com/problemsets/acmsguru/problem/99999/492
+sgu:493	Illumination of Buildings	https://codeforces.com/problemsets/acmsguru/problem/99999/493
+sgu:494	Journal	https://codeforces.com/problemsets/acmsguru/problem/99999/494
+sgu:495	Kids and Prizes	https://codeforces.com/problemsets/acmsguru/problem/99999/495
+sgu:496	L-Shapes	https://codeforces.com/problemsets/acmsguru/problem/99999/496
+sgu:497	Abelian Groups	https://codeforces.com/problemsets/acmsguru/problem/99999/497
+sgu:498	Coins	https://codeforces.com/problemsets/acmsguru/problem/99999/498
+sgu:499	Greatest Greatest Common Divisor	https://codeforces.com/problemsets/acmsguru/problem/99999/499
+sgu:500	Circular Island	https://codeforces.com/problemsets/acmsguru/problem/99999/500
+sgu:501	Octahedron And Dominoes	https://codeforces.com/problemsets/acmsguru/problem/99999/501
+sgu:502	Digits Permutation	https://codeforces.com/problemsets/acmsguru/problem/99999/502
+sgu:503	Running City	https://codeforces.com/problemsets/acmsguru/problem/99999/503
+sgu:504	Square Palindrome	https://codeforces.com/problemsets/acmsguru/problem/99999/504
+sgu:505	Prefixes and suffixes	https://codeforces.com/problemsets/acmsguru/problem/99999/505
+sgu:506	Subsequences Of Substrings	https://codeforces.com/problemsets/acmsguru/problem/99999/506
+sgu:507	Treediff	https://codeforces.com/problemsets/acmsguru/problem/99999/507
+sgu:508	Black-White Balls	https://codeforces.com/problemsets/acmsguru/problem/99999/508
+sgu:509	Chameleons All Around	https://codeforces.com/problemsets/acmsguru/problem/99999/509
+sgu:510	Distinct Substrings	https://codeforces.com/problemsets/acmsguru/problem/99999/510
+sgu:511	Fermat's Last Theorem	https://codeforces.com/problemsets/acmsguru/problem/99999/511
+sgu:512	Friendly Points	https://codeforces.com/problemsets/acmsguru/problem/99999/512
+sgu:513	Maximal Clique	https://codeforces.com/problemsets/acmsguru/problem/99999/513
+sgu:514	Polygon	https://codeforces.com/problemsets/acmsguru/problem/99999/514
+sgu:515	Recover Path	https://codeforces.com/problemsets/acmsguru/problem/99999/515
+sgu:516	Schedule	https://codeforces.com/problemsets/acmsguru/problem/99999/516
+sgu:517	Cornerless Tiling	https://codeforces.com/problemsets/acmsguru/problem/99999/517
+sgu:518	Kidnapping	https://codeforces.com/problemsets/acmsguru/problem/99999/518
+sgu:519	3D City Model	https://codeforces.com/problemsets/acmsguru/problem/99999/519
+sgu:520	Fire in the Country	https://codeforces.com/problemsets/acmsguru/problem/99999/520
+sgu:521	"""North-East"""	https://codeforces.com/problemsets/acmsguru/problem/99999/521
+sgu:522	Oil Wells	https://codeforces.com/problemsets/acmsguru/problem/99999/522
+sgu:523	Elevator	https://codeforces.com/problemsets/acmsguru/problem/99999/523
+sgu:524	Buoys	https://codeforces.com/problemsets/acmsguru/problem/99999/524
+sgu:525	Revolutionary Roads	https://codeforces.com/problemsets/acmsguru/problem/99999/525
+sgu:526	Running Hero	https://codeforces.com/problemsets/acmsguru/problem/99999/526
+sgu:527	Explode 'Em All	https://codeforces.com/problemsets/acmsguru/problem/99999/527
+sgu:528	Bencoding	https://codeforces.com/problemsets/acmsguru/problem/99999/528
+sgu:529	It's Time to Repair the Roads	https://codeforces.com/problemsets/acmsguru/problem/99999/529
+sgu:530	Recruiting	https://codeforces.com/problemsets/acmsguru/problem/99999/530
+sgu:531	Bonnie and Clyde	https://codeforces.com/problemsets/acmsguru/problem/99999/531
+sgu:532	Building Foundation	https://codeforces.com/problemsets/acmsguru/problem/99999/532
+sgu:533	Dice Tower	https://codeforces.com/problemsets/acmsguru/problem/99999/533
+sgu:534	Computer Network	https://codeforces.com/problemsets/acmsguru/problem/99999/534
+sgu:535	Dirty Dishes	https://codeforces.com/problemsets/acmsguru/problem/99999/535
+sgu:536	Berland Chess	https://codeforces.com/problemsets/acmsguru/problem/99999/536
+sgu:537	Divisibility	https://codeforces.com/problemsets/acmsguru/problem/99999/537
+sgu:538	Emoticons	https://codeforces.com/problemsets/acmsguru/problem/99999/538
+sgu:539	Multiswap Sorting	https://codeforces.com/problemsets/acmsguru/problem/99999/539
+sgu:540	Traffic Lights	https://codeforces.com/problemsets/acmsguru/problem/99999/540
+sgu:541	BR Privatization	https://codeforces.com/problemsets/acmsguru/problem/99999/541
+sgu:542	Gena vs Petya	https://codeforces.com/problemsets/acmsguru/problem/99999/542
+sgu:543	Cafe	https://codeforces.com/problemsets/acmsguru/problem/99999/543
+sgu:544	Chess Championship	https://codeforces.com/problemsets/acmsguru/problem/99999/544
+sgu:545	Cut the rope, another rope and so on!	https://codeforces.com/problemsets/acmsguru/problem/99999/545
+sgu:546	Ternary Password	https://codeforces.com/problemsets/acmsguru/problem/99999/546
+sgu:547	Divide the Kingdom	https://codeforces.com/problemsets/acmsguru/problem/99999/547
+sgu:548	Dragons and Princesses	https://codeforces.com/problemsets/acmsguru/problem/99999/548
+sgu:549	Dumbbells	https://codeforces.com/problemsets/acmsguru/problem/99999/549
+sgu:551	Preparing Problem	https://codeforces.com/problemsets/acmsguru/problem/99999/551
+sgu:552	Database Optimization	https://codeforces.com/problemsets/acmsguru/problem/99999/552
+sgu:553	Sultan's Pearls	https://codeforces.com/problemsets/acmsguru/problem/99999/553

@@ -19,11 +19,26 @@
 - `lookup(term,id)` 支持题号和比赛位置的精确查找。`term` 以 Unicode NFKC 规范化，忽略大小写与空格。程序应保留所有候选。`show` 仅在能确定单条结果时成功，多条或零条时退出码为 `2`。
 - `appearances` 和 `bibliography` 是视图，分别在 `contest`、`citation` 的字段前增加题目 `id`。
 - `day` 中 `D1` 表示第一天，`-` 表示单日或未记。`task` 保留原题位符号，如 `2`、`C`、`D1` 或档案代码。`-` 表示顺序尚未确定。一场比赛内，同一题只记一次，已知题位只接受一道题。
-- `strengthened` 为加强版，`simplified` 为简化版，`part-1` 和 `part-2` 为拆题，`standard-io` 为改用标准输入输出的版本。索引中的同题指向共同的题目出处，不保证数据、时限或评测方式完全相同。
+- `strengthened` 为加强版，`simplified` 为简化版，`part-1` 和 `part-2` 为拆题，`subtask` 为独立收录的子任务，`standard-io` 为改用标准输入输出的版本。`modified-limits` 和 `modified-grader` 分别表示明确更改了限制或交互评测方式。索引中的同题指向共同的题目出处，不保证数据、时限或评测方式完全相同。
 
 常见的编号差异包括 `loj:180` 使用展示号，`usaco:837` 使用 `cpid`，`uva:455` 是题号而 `uva-internal:396` 是网址参数。`ch:6303` 是书中 CH 号，`acwing:` 和 `acwing-page:` 分别记录题号与页面编号。`ioi:2008/fsh` 沿用官方代码，`noi:` 与 `noip:` 可作没有在用题站的历史档案定位。
 
+`yukicoder:515` 与 `yukicoder-internal:1408` 指同一题。`timus:1283` 是普通题号，`timus-contest:10/1` 是比赛内号。`cses-poi:527` 与 `cses:527` 使用不同编号范围。显示号、内部号和历史号混用会导致查错题。
+
+`batch` 和 `show` 只接受精确标识。`search` 也可按题名寻找候选。若 AtCoder 的旧链接把题位误写为任务代码，搜索可以根据相符的比赛和题位给出候选。比如 ABC235 Ex 的实际任务代码是 `abc235_h`，旧写法 `abc235_Ex` 对应的 URL 不会被精确查询认作有效链接。
+
+`build --core` 省去 `oi-wiki.tsv` 和 `cp-algorithms.tsv`，其余公开表相同。`stats` 里的 `multiple_handles` 统计带多个编号的条目，同一题站的内部号也计入。跨版本关联请保存来源编号和所用版本，合并后重新解析题号可得到新的主键。
+
 ## 用 SQL 查询
+
+从一届 ICPC 决赛反查同题的全部总决赛位置。
+
+```sql
+SELECT event, task, id FROM appearances
+WHERE id = (SELECT id FROM site WHERE handle = 'icpc-wf:2022/W')
+  AND event LIKE 'ICPC World Finals %'
+ORDER BY event, task;
+```
 
 从一个外站号找其他站点的编号和链接。
 

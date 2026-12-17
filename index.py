@@ -85,7 +85,7 @@ def read_rows(folder, group, *, optional=(), core=False):
     files = sorted((folder / group).glob("*.tsv"))
     if group == "refs":
         if core:
-            files = [f for f in files if f.name != "oi-wiki.tsv"]
+            files = [f for f in files if f.name not in {"oi-wiki.tsv", "cp-algorithms.tsv"}]
         files += list(optional)
     for path in files:
         if path.is_symlink():
@@ -117,7 +117,8 @@ def read_rows(folder, group, *, optional=(), core=False):
                             raise ValueError("expected D1, D2, ... or -")
                         if not re.fullmatch(r"[A-Za-z0-9_-]+", row[2]):
                             raise ValueError("invalid task position")
-                    if group == "variants" and row[2] not in ("strengthened", "simplified", "part-1", "part-2", "standard-io"):
+                    if group == "variants" and row[2] not in ("strengthened", "simplified", "part-1", "part-2", "standard-io", "subtask",
+                                                              "modified-limits", "modified-grader"):
                         raise ValueError("unknown variant relation")
                 except ValueError as exc:
                     raise ValueError(f"{path}:{lineno}: {exc}") from exc
@@ -166,22 +167,71 @@ def keys(handle):
         yield "atcoder" + n.casefold()
         yield "at:" + n.casefold()
         yield n.casefold()
-    elif site in {"timus", "ch", "dmoj", "ioi", "ojuz", "yosupo"}:
+    elif site in {"timus", "ch", "dmoj", "ioi", "ojuz", "yosupo", "aoj", "tioj", "lightoj", "codechef", "sgu", "kattis", "yukicoder", "hkoi", "baekjoon", "topcoder", "leetcode", "uva-internal"}:
         yield site + n.casefold()
+    if site in {"biko", "cses-poi", "wzoi", "uvalive", "projecteuler", "kilonova"}:
+        yield site + n.casefold()
+    if site == "cf-gym":
+        yield "cfgym" + n.casefold()
+        yield "codeforcesgym" + n.casefold()
     if site == "ojuz":
         yield "oj.uz" + n.casefold()
         yield "oj.uz:" + n.casefold()
 
 
+def event_names(event):
+    """Shared spelling rules for whole contests and individual positions."""
+    prefix = normalize(event)
+    yield prefix
+    if prefix.startswith(("yukicoder#", "timus")) and "·" in prefix:
+        key, title = prefix.split("·", 1)
+        yield key
+        if title.startswith("yukicodercontest"):
+            match = re.match(r"yukicodercontest\d+", title)
+            if match:
+                yield match[0]
+    if prefix.startswith("joisc"):
+        yield "joist" + prefix[5:]
+    if prefix == "joi2026final":
+        yield from ("joisc2026", "joist2026", "joifinal2026")
+    if prefix == "joig2026final":
+        yield "joigst2026"
+    if prefix.startswith("联合省选"):
+        yield prefix.replace("联合省选", "省选联考")
+    if prefix == "noi春季测试2023":
+        yield "春季测试2023"
+    if re.fullmatch(r"joi\d{4}open", prefix):
+        yield "joiopen" + prefix[3:7]
+    if prefix.startswith("atcoder"):
+        yield prefix[7:]
+    if re.fullmatch(r"cf\d+", prefix):
+        yield "codeforces" + prefix[2:]
+    if re.fullmatch(r"icpcworldfinals\d{4}", prefix):
+        year = prefix[-4:]
+        yield from ("icpcwf" + year, "icpc" + year + "wf", "wf" + year)
+    m = re.fullmatch(r"(codejam|kickstart)(\d{4})-(?:round)?(\w+)", prefix)
+    if m:
+        short = "gcj" if m[1] == "codejam" else "gks"
+        phase = {"qualificationround": "qr", "worldfinals": "wf"}.get(m[3], m[3])
+        yield short + m[2] + phase
+        yield short + m[2] + "#" + phase
+        yield m[1] + m[2] + phase
+    m = re.fullmatch(r"gesp(\d{4})-(\d{2})([一二三四五六七八])级", prefix)
+    if m:
+        yield "gesp" + m[1] + m[2] + m[3] + "级"
+        yield f"gesp{m[1]}年{int(m[2])}月{m[3]}级"
+    m = re.fullmatch(r"(sdoi|jsoi|ktsc|pa)(\d{4})r(\d+)", prefix)
+    if m:
+        yield m[1] + m[2] + "round" + m[3]
+
+
 def event_keys(event, day, task):
     if task == "-":
         return
-    prefix = normalize(event)
-    names = [prefix]
-    if prefix.startswith("atcoder"):
-        names.append(prefix[7:])
-    for name in names:
+    for name in event_names(event):
         if day == "-":
+            if event.startswith("yukicoder #") and task.isdigit() and 1 <= int(task) <= 26:
+                yield name + chr(96 + int(task))
             if not (task.isdigit() and name[-1:].isdigit()):
                 yield name + task.casefold()
             yield name + "t" + task.casefold()
@@ -253,9 +303,11 @@ def counts(db):
     ret["namespaces"] = db.execute("SELECT count(DISTINCT substr(handle,1,instr(handle,':')-1)) FROM site").fetchone()[0]
     ret["events"] = db.execute("SELECT count(DISTINCT event) FROM contest").fetchone()[0]
     ret["positioned"] = db.execute("SELECT count(*) FROM contest WHERE task!='-'").fetchone()[0]
-    ret["multiple_handles"] = db.execute("SELECT count(*) FROM (SELECT id FROM site GROUP BY id HAVING count(*)>1)").fetchone()[0]
+    ret["multiple_handles"] = db.execute(
+        "SELECT count(*) FROM (SELECT id FROM site GROUP BY id HAVING count(*)>1)").fetchone()[0]
     ret["daily_training"] = db.execute(
         "SELECT count(*) FROM citation WHERE work='AtCoder' AND section GLOB 'adt_*'").fetchone()[0]
+    ret["cp_algorithms"] = db.execute("SELECT count(*) FROM citation WHERE work='CP-Algorithms'").fetchone()[0]
     ret["oi_wiki"] = db.execute("SELECT count(*) FROM citation WHERE work='OI Wiki'").fetchone()[0]
     return ret
 
@@ -329,17 +381,48 @@ def url_handle(text):
         "judge.yosupo.jp": (r"/problem/([\w-]+)", "yosupo:"),
         "codeforces.com": (r"/(?:contest/(\d+)/problem|problemset/problem/(\d+))/([A-Za-z][A-Za-z0-9]*)", "cf:"),
         "szkopul.edu.pl": (r"/problemset/problem/([\w-]+)/site", "szkopul:"),
-        "spoj.com": (r"/problems/([\w-]+)", "spoj:"),
+        "spoj.com": (r"/problems/([\w-]+)(?:/en)?", "spoj:"),
+        "wzoi.cn": (r"/s/28/(\d+)", "wzoi:"),
+        "tioj.ck.tp.edu.tw": (r"/problems/(\d+)", "tioj:"),
+        "yukicoder.me": (r"/problems/no/(\d+)", "yukicoder:"),
+        "biko.kr": (r"/problem/(\d+)", "biko:"),
+        "archive.topcoder.com": (r"/ProblemStatement/pm/(\d+)", "topcoder:"),
+        "kilonova.ro": (r"/problems/(\d+)", "kilonova:"),
+        "projecteuler.net": (r"/problem=(\d+)", "projecteuler:"),
+        "csacademy.com": (r"/contest/[\w-]+/task/([\w-]+)(?:/statement)?", "csacademy:"),
         "qoj.ac": (r"/(?:contest/\d+/)?problem/([0-9]+)", "qoj:"),
         "acmicpc.net": (r"/problem/(\d+)", "baekjoon:"),
         "leetcode.com": (r"/problems/([\w-]+)(?:/description)?", "leetcode:"),
         "stats.ioinformatics.org": (r"/tasks/(\d{4}/[\w-]+)", "ioi:"),
         "acwing.com": (r"/problem/content/(\d+)", "acwing-page:"),
-        "codechef.com": (r"/(?:[\w-]+/)?problems/([\w-]+)", "codechef:"),
-        "hackerrank.com": (r"/challenges/([\w-]+)(?:/problem)?", "hackerrank:"),
+        "codechef.com": (r"/(?:[\w-]+/|practice/course/[\w-]+/[\w-]+/)?problems/([\w-]+)", "codechef:"),
+        "github.com": (r"/google/coding-competitions-archive/blob/(?:main|[a-f0-9]{40})/"
+                       r"((?:(?:codejam|kickstart|codejam_to_io)/\d{4}|kickstart/coding_practice/\d{4}|farewell)"
+                       r"/[\w-]+/[\w-]+)/statement\.pdf", "google:"),
+        "codebreaker.xyz": (r"/problem/([\w-]+)", "codebreaker:"),
+        "tlx.toki.id": (r"/(?:contests/([\w-]+)/problems|problems/([\w-]+))/([A-Za-z0-9]+)", "tlx:"),
+        "orac2.info": (r"/problem/([\w-]+)", "orac:"),
+        "hackerearth.com": (r"/(?:practice/[\w/-]+/practice-problems|problem)/algorithm/([\w-]+)(?:/description)?", "hackerearth:"),
+        "eolymp.com": (r"/(?:[a-z]{2}/)?problems/(\d+)", "eolymp:"),
+        "basecamp.eolymp.com": (r"/(?:[a-z]{2}/)?problems/(\d+)", "eolymp:"),
+        "hackerrank.com": (r"/(?:contests/[\w-]+/)?challenges/([\w-]+)(?:/problem)?", "hackerrank:"),
     }
+    if host == "yukicoder.me" and not path.startswith("/problems/no/"):
+        paths[host] = (r"/problems/(\d+)", "yukicoder-internal:")
+    if host == "ioi.contest.codeforces.com":
+        paths[host] = (r"/group/32KGsXgiKA/contest/(\d+)/problem/([A-Za-z])", "cf-ioi:")
+    if host == "zibada.guru":
+        m = re.fullmatch(r"/gcj/([a-z0-9]+)/problems", path)
+        if m and re.fullmatch("[A-Z]", parsed.fragment):
+            return "zibada:" + m[1] + "/" + parsed.fragment
+    if host == "cses.fi" and path.startswith("/poi/task/"):
+        paths[host] = (r"/poi/task/(\d+)", "cses-poi:")
+    if host == "codeforces.com" and path.startswith("/problemsets/acmsguru/"):
+        paths[host] = (r"/problemsets/acmsguru/problem/99999/(\d+)", "sgu:")
+    if host == "onlinejudge.u-aizu.ac.jp":
+        paths[host] = (r"/(?:problems|challenges/sources/[\w/-]+|courses/(?:lesson|library)/[\w/-]+)/([\w-]+)", "aoj:")
     if host == "vjudge.net":
-        match = re.fullmatch(r"/problem/(Baekjoon|HDU|POJ|洛谷|UVA|CodeForces)-([A-Za-z0-9_]+)", unquote(path), re.I)
+        match = re.fullmatch(r"/problem/(Baekjoon|HDU|POJ|洛谷|UVA|CodeForces|UVALive|LightOJ|SPOJ|Kattis|AOJ|SGU|AtCoder)-([A-Za-z0-9_]+)", unquote(path), re.I)
         if match:
             names = {"洛谷": "luogu", "codeforces": "cf"}
             name = match[1].lower()
@@ -356,8 +439,28 @@ def url_handle(text):
         regex, prefix = paths[host]
         match = re.fullmatch(regex, path)
         if match:
-            return prefix + "".join(filter(None, match.groups()))
+            separator = "/" if prefix == "tlx:" else ""
+            return prefix + separator.join(filter(None, match.groups()))
+    if host in {"judge.u-aizu.ac.jp", "onlinejudge.u-aizu.ac.jp"} and path == "/onlinejudge/description.jsp":
+        ids = [v for k, v in parse_qsl(parsed.query, keep_blank_values=True) if k == "id"]
+        if len(ids) == 1 and re.fullmatch(r"[A-Za-z0-9_]+", ids[0]):
+            return "aoj:" + ids[0]
+        return None
+    if host == "acm.timus.ru" and path == "/problem.aspx":
+        params = parse_qsl(parsed.query, keep_blank_values=True)
+        spaces = [v for k, v in params if k == "space"]
+        if spaces and spaces != ["1"]:
+            nums = [v for k, v in params if k == "num"]
+            if len(spaces) == len(nums) == 1 and all(re.fullmatch("[0-9]+", x) for x in spaces + nums):
+                return "timus-contest:" + spaces[0] + "/" + nums[0]
+            return None
     by_query = {
+        ("icpcarchive.ecs.baylor.edu", "/index.php"): ("problem", "livearchive-internal:"),
+        ("livearchive.onlinejudge.org", "/index.php"): ("problem", "livearchive-internal:"),
+        ("lightoj.com", "/volume_showproblem.php"): ("problem", "lightoj:"),
+        ("acm.sgu.ru", "/problem.php"): ("problem", "sgu:"),
+        ("community.topcoder.com", "/stat"): ("pm", "topcoder:"),
+        ("topcoder.com", "/stat"): ("pm", "topcoder:"),
         ("usaco.org", "/index.php"): ("cpid", "usaco:"),
         ("onlinejudge.org", "/index.php"): ("problem", "uva-internal:"),
         ("uva.onlinejudge.org", "/index.php"): ("problem", "uva-internal:"),
@@ -392,7 +495,20 @@ def search(db, query, limit):
     ids = exact(db, query)
     if ids:
         return [{"id": i, "title": db.execute("SELECT title FROM problem WHERE id=?", (i,)).fetchone()[0]} for i in ids[:limit]]
-    if not query.strip() or re.match(r"^https?://", query, re.I):
+    if not query.strip():
+        return []
+    if re.match(r"^https?://", query, re.I):
+        # Old training notes sometimes put the displayed contest letter where a task code goes.
+        # Only search may suggest a problem by its declared contest position. Exact stays strict.
+        handle = url_handle(query)
+        if handle and handle.startswith("atcoder:"):
+            path = urlsplit(query).path.rstrip("/")
+            m = re.fullmatch(r"/contests/((?:abc|arc|agc)\d+)/tasks/\1_([a-z]|Ex)", path, re.I)
+            if m:
+                key = normalize(m[1] + m[2])
+                return [dict(r) for r in db.execute("""
+                    SELECT p.id, p.title FROM lookup l JOIN problem p USING(id)
+                    WHERE l.term=? ORDER BY p.id LIMIT ?""", (key, limit))]
         return []
     return [dict(row) for row in db.execute("""
         SELECT p.id,p.title FROM problem p JOIN site s ON p.id=s.id
@@ -403,13 +519,13 @@ def search(db, query, limit):
 
 def contest(db, event):
     key = normalize(event)
-    if re.fullmatch(r"(abc|arc|agc|ahc)\d+", key):
-        key = "atcoder" + key
-    if re.fullmatch(r"codeforces\d+", key):
-        key = "cf" + key[10:]
     # A full name wins. A family or year may expand to several divisions, e.g. NOIP 2016.
     names = [r[0] for r in db.execute("SELECT DISTINCT event FROM contest")]
     by_name = [n for n in names if normalize(n) == key]
+    if key and not by_name:
+        aliases = [n for n in names if key in event_names(n)]
+        # An official series and its AtCoder mirror may use the same short name.
+        by_name = [n for n in aliases if not n.startswith("AtCoder ")] or aliases
     if not by_name and key:
         by_name = [n for n in names if any(normalize(n[:i]) == key for i, c in enumerate(n) if c == " ")]
     matches = []
@@ -452,7 +568,7 @@ def main():
     parser.add_argument("--json", action="store_true", help="machine-readable output")
     cmds = parser.add_subparsers(dest="cmd", required=True)
     make = cmds.add_parser("build", help="compile and validate all tables locally")
-    make.add_argument("--core", action="store_true", help="omit the separately licensed OI Wiki reference table")
+    make.add_argument("--core", action="store_true", help="omit separately licensed reference tables")
     make.add_argument("--extra-refs", action="append", type=Path, default=[])
     cmds.add_parser("check", help="validate the source TSVs in memory")
     cmds.add_parser("stats", help="show counts for a compiled database")

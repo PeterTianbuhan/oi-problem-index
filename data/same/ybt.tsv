@@ -1,0 +1,181 @@
+handle	same_as	basis
+loj:10001	luogu:P1250	一本通 · 街道分区和至少种树的要求
+loj:10002	uva:10382	一本通 · 1.1 例 3 · 喷水装置
+loj:10003	luogu:P1248	一本通 · 两车间调度
+loj:10004	luogu:P1230	一本通 · 小伟的电视节目奖金调度
+loj:10006	luogu:P1181	一本通 · 数列分段 I
+loj:10009	luogu:P1717	一本通 · 佳佳的鱼塘
+loj:10010	luogu:P2512	一本通 · 1.1 练习 6 · 糖果传递
+loj:10011	poj:2456	一本通 · 1.2 例 1 · 愤怒的牛
+loj:10012	poj:2018	一本通 · 1.2 例 2 · Best Cow Fences
+loj:10014	luogu:P1182	一本通 · 数列分段 II
+loj:10015	luogu:P1661	一本通 · 点的四向扩散
+loj:10017	luogu:P2571	一本通 · 1.2 练习 4 · 传送带
+loj:10018	luogu:P1025	一本通 · 1.3 例 1 · 数的划分
+loj:10019	luogu:P1731	一本通 · 1.3 例 2 · 生日蛋糕
+loj:10020	luogu:P1120	一本通 · 1.3 例 3 · 小木棍
+loj:10021	poj:2248	一本通 · 1.3 例 4 · Addition Chains
+loj:10023	poj:1691	一本通 · 1.3 练习 2 · 平板涂色
+loj:10025	luogu:P1074	一本通 · 1.3 练习 4 · 靶形数独
+loj:10026	loj:2632	一本通 · 1.4 例 1 · 电路维修
+loj:10027	ioi:1996/magic	一本通 · 1.4 例 2 · 魔板
+loj:10028	poj:1915	一本通 · 1.4 例 3 · Knight Moves
+loj:10030	uva:1714	一本通 · 1.4 练习 2 · Keyboarding
+loj:10031	luogu:P4289	一本通 · 1.4 练习 3 · 移动玩具
+loj:10032	loj:2653	一本通 · 1.4 练习 4 · 山峰和山谷
+loj:10033	loj:103	一本通 · 一本通 2.1 题目转引 LOJ 103
+loj:10035	poj:2406	一本通 · 2.1 练习 1 · Power Strings
+loj:10036	poj:2752	一本通 · 2.1 练习 2 · Seek the Name, Seek the Fame
+loj:10037	loj:2823	一本通 · 2.1 练习 3 · Friends
+loj:10038	poi:19/okr	一本通 · 2.1 练习 4 · A Horrible Poem
+loj:10039	loj:2427	一本通 · 2.1 练习 5 · Beads
+loj:10040	loj:2452	一本通 · 2.1 练习 6 · Antisymmetry
+loj:10043	hdu:2087	一本通 · 2.2 例 1 · 剪花布条
+loj:10044	poj:2406	一本通 · 一本通 2.1 转引 LOJ 10035
+loj:10045	luogu:P4391	一本通 · 2.2 练习 1 · Radio Transmission
+loj:10046	poi:13/okr	一本通 · 2.2 练习 2 · OKR-Periods of Words
+loj:10047	bzoj:3620	一本通 · 2.2 练习 3 · 似乎在梦中见过的样子
+loj:10048	usaco:529	一本通 · 2.2 练习 4 · Censoring
+loj:10049	poj:3630	一本通 · 2.3 例 1 · Phone List
+loj:10050	luogu:P10471	一本通 · 整数对最大异或
+loj:10051	codechef:REBXOR	一本通 · 2.3 例 3 · Nikitosh 和异或
+loj:10052	uva:644	一本通 · 2.3 练习 1 · Immediate Decodability
+loj:10053	luogu:P2292	一本通 · 2.3 练习 2 · L 语言
+loj:10054	luogu:P2922	一本通 · 2.3 练习 3 · Secret Message 秘密信息
+loj:10055	luogu:P3294	一本通 · 2.3 练习 4 · 背单词
+loj:10056	poj:3764	一本通 · 2.3 练习 5 · The XOR-longest Path
+loj:10057	hdu:2222	一本通 · 2.4 例 1 · Keywords Search
+loj:10058	luogu:P5231	一本通 · 2.4 练习 1 · 玄武密码
+loj:10059	usaco:533	一本通 · 2.4 练习 2 · Censoring
+loj:10060	luogu:P3966	一本通 · 2.4 练习 3 · 单词
+loj:10061	luogu:P2322	一本通 · 2.4 练习 4 · 最短母串
+loj:10062	luogu:P2444	一本通 · 2.4 练习 5 · 病毒
+loj:10063	luogu:P4052	一本通 · 2.4 练习 6 · 文本生成器
+loj:10064	luogu:P10929	一本通 · 黑暗城堡 · 最短路树计数
+loj:10065	poj:2349	一本通 · 3.1 例 2 · 北极通讯网络
+loj:10070	luogu:P4208	一本通 · 3.1 练习 5 · 最小生成树计数
+loj:10071	loj:10133	一本通 · 3.1 练习 6 · 次小生成树
+loj:10072	poj:1734	一本通 · 3.2 例 1 · Sightseeing Trip
+loj:10073	loj:6121	一本通 · 3.2 例 2 · 拯救大兵瑞恩
+loj:10074	poj:3662	一本通 · 3.2 例 3 · 架设电话线
+loj:10075	poj:3268	一本通 · 3.2 练习 1 · 农场派对
+loj:10076	poj:3255	一本通 · 3.2 练习 2 · Roadblocks
+loj:10078	luogu:P5764	一本通 · 3.2 练习 4 · 新年好
+loj:10079	luogu:P1073	一本通 · 3.2 练习 5 · 最优贸易
+loj:10080	loj:6223	一本通 · 3.2 练习 6 · 汽车加油行驶
+loj:10081	luogu:P3008	一本通 · 3.2 练习 7 · 道路和航线
+loj:10082	poj:2949	一本通 · 3.3 例 1 · Word Rings
+loj:10083	luogu:P5530	一本通 · 3.3 例 2 · 双调路径
+loj:10084	luogu:P3199	一本通 · 3.3 练习 1 · 最小圈
+loj:10085	poj:3259	一本通 · 3.3 练习 2 · 虫洞 Wormholes
+loj:10087	poj:1201	一本通 · 3.4 例 1 · Intervals
+loj:10089	luogu:P3275	一本通 · 3.4 练习 1 · 糖果
+loj:10090	poj:3169	一本通 · 3.4 练习 2 · 布局 Layout
+loj:10091	luogu:P2341	一本通 · 3.5 例 1 · 受欢迎的牛
+loj:10092	luogu:P2272	一本通 · 3.5 例 2 · 最大半连通子图
+loj:10093	ioi:1996/network	一本通 · 3.5 练习 1 · 网络协议
+loj:10095	luogu:P1262	一本通 · 3.5 练习 3 · 间谍网络
+loj:10096	dmoj:apio09p3	一本通 · 3.5 练习 4 · 抢掠计划
+loj:10097	luogu:P5782	一本通 · 3.5 练习 5 · 和平委员会
+loj:10098	poj:3177	一本通 · 3.6 例 1 · 分离的路径
+loj:10099	luogu:P3225	一本通 · 3.6 例 2 · 矿场搭建
+loj:10101	luogu:P5058	一本通 · 3.6 练习 2 · 嗅探器
+loj:10103	poj:2117	一本通 · 3.6 练习 4 · 电力
+loj:10104	poi:15/blo	一本通 · 3.6 练习 5 · Blockade
+loj:10105	uoj:117	一本通 · 3.7 例 1 · 欧拉回路
+loj:10107	uoj:117	一本通 · 一本通转引 LOJ 10105
+loj:10109	poj:1041	一本通 · 3.7 练习 3 · John's Trip
+loj:10110	bzoj:3033	一本通 · 3.7 练习 4 · 太鼓达人
+loj:10111	bzoj:2503	一本通 · 3.7 练习 5 · 相框
+loj:10112	luogu:P5921	一本通 · 3.7 练习 6 · 原始生物
+loj:10113	loj:130	一本通 · 一本通转引 LOJ 130
+loj:10114	timus:1028	一本通 · 4.1 例 2 · 数星星 Stars
+loj:10117	luogu:P5057	一本通 · 4.1 练习 2 · 简单题
+loj:10118	loj:133	一本通 · 一本通转引 LOJ 133
+loj:10123	poj:3264	一本通 · 4.2 练习 2 · Balanced Lineup
+loj:10124	luogu:P1311	一本通 · 4.2 练习 3 · 选择客栈
+loj:10125	loj:130	一本通 · 一本通转引 LOJ 130
+loj:10126	poj:3468	一本通 · 4.3 例 2 · A Simple Problem with Integers
+loj:10127	luogu:P1198	一本通 · 4.3 练习 1 · 最大数
+loj:10128	bzoj:3211	一本通 · 4.3 练习 2 · 花神游历各国
+loj:10129	luogu:P2023	一本通 · 4.3 练习 3 · 维护序列
+loj:10131	poj:3417	一本通 · 4.4 例 2 · 暗的连锁
+loj:10132	luogu:P10930	一本通 · 4.4 例 3 · 异象石
+loj:10133	luogu:P4180	一本通 · 4.4 例 4 · 次小生成树
+loj:10136	luogu:P4281	一本通 · 4.4 练习 3 · 聚会
+loj:10137	bzoj:2144	一本通 · 4.4 练习 4 · 跳跳棋
+loj:10138	luogu:P2590	一本通 · 4.5 例 1 · 树的统计
+loj:10139	luogu:P3178	一本通 · 4.5 练习 1 · 树上操作
+loj:10140	uoj:128	一本通 · 4.5 练习 2 · 软件包管理器
+loj:10141	luogu:P2486	一本通 · 4.5 练习 3 · 染色
+loj:10142	luogu:P3313	一本通 · 4.5 练习 4 · 旅行
+loj:10143	luogu:P2234	一本通 · 4.6 例 1 · 营业额统计
+loj:10144	luogu:P2286	一本通 · 4.6 练习 1 · 宠物收养所
+loj:10145	luogu:P1486	一本通 · 4.6 练习 2 · 郁闷的出纳员
+loj:10146	loj:104	一本通 · 4.6 练习 3 · 普通平衡树
+loj:10148	luogu:P1063	一本通 · 5.1 例 2 · 能量项链
+loj:10152	luogu:P1005	一本通 · 5.1 练习 3 · 矩阵取数游戏
+loj:10154	luogu:P2014	一本通 · 5.2 例 2 · 选课
+loj:10158	luogu:P1040	一本通 · 5.2 练习 1 · 加分二叉树
+loj:10161	luogu:P3155	一本通 · 5.2 练习 4 · 叶子的染色
+loj:10162	luogu:P2607	一本通 · 5.2 练习 5 · 骑士
+loj:10163	timus:1057	一本通 · 5.3 例 1 · Amount of Degrees
+loj:10165	luogu:P2657	一本通 · 5.3 例 3 · Windy 数
+loj:10167	hdu:2089	一本通 · 5.3 练习 2 · 不要 62
+loj:10168	hdu:4507	一本通 · 5.3 练习 3 · 恨 7 不成妻
+loj:10169	luogu:P2602	一本通 · 5.3 练习 4 · 数字计数
+loj:10170	sgu:223	一本通 · 5.4 例 1 · 国王
+loj:10171	poj:3254	一本通 · 5.4 例 2 · 牧场的安排
+loj:10173	luogu:P2704	一本通 · 5.4 练习 2 · 炮兵阵地
+loj:10174	dmoj:apio07p3	一本通 · 5.4 练习 3 · 动物园
+loj:10175	poj:2823	一本通 · 5.5 例 1 · 滑动窗口
+loj:10177	luogu:P2627	一本通 · 5.5 例 3 · 修剪草坪
+loj:10179	poi:12/ban	一本通 · POI 2005 · Banknoty
+loj:10182	luogu:P2216	一本通 · 5.5 练习 3 · 理想的正方形
+loj:10183	luogu:P2569	一本通 · 5.5 练习 4 · 股票交易
+loj:10184	ioi:2002/batch	IOI 2002 · Batch Scheduling · N ≤ 5000
+loj:10187	cf:311B	一本通 · 5.6 例 4 · Cats Transport
+loj:10188	luogu:P3195	一本通 · 5.6 练习 1 · 玩具装箱
+loj:10189	luogu:P2120	一本通 · 5.6 练习 2 · 仓库建设
+loj:10190	dmoj:apio10p1	一本通 · 5.6 练习 3 · 特别行动队
+loj:10191	hdu:3507	一本通 · 5.6 练习 4 · 打印文章
+loj:10192	luogu:P4360	一本通 · 5.6 练习 5 · 锯木厂选址
+loj:10195	luogu:P1965	一本通 · 6.1 练习 2 · 转圈游戏
+loj:10196	luogu:P3197	一本通 · 6.1 练习 3 · 越狱
+loj:10197	poj:2689	一本通 · 6.2 例 1 · Prime Distance
+loj:10198	luogu:P1075	一本通 · 6.2 练习 1 · 质因数分解
+loj:10199	luogu:P2926	一本通 · 6.2 练习 2 · 轻拍牛头
+loj:10200	poj:2262	一本通 · 6.2 练习 3 · Goldbach's Conjecture
+loj:10201	cf:776B	一本通 · 6.2 练习 4 · Sherlock and His Girlfriend
+loj:10203	luogu:P1463	一本通 · 6.3 例 1 · 反素数 Antiprime
+loj:10204	luogu:P1072	一本通 · 6.3 例 2 · Hankson 的趣味题
+loj:10206	poj:3421	一本通 · 6.3 练习 1 · X-factor Chain
+loj:10207	luogu:P4397	一本通 · 6.3 练习 2 · 聪明的燕姿
+loj:10208	luogu:P2152	一本通 · 6.3 练习 3 · SuperGCD
+loj:10209	luogu:P1516	一本通 · 6.4 例 1 · 青蛙的约会
+loj:10210	luogu:P1082	一本通 · 6.4 例 2 · 同余方程
+loj:10211	poj:1845	一本通 · 6.4 例 3 · Sumdiv
+loj:10213	poj:2891	一本通 · 6.4 例 5 · Strange Way to Express Integers
+loj:10214	luogu:P2485	一本通 · 6.4 例 6 · 计算器
+loj:10215	luogu:P2421	一本通 · 6.4 练习 1 · 荒岛野人
+loj:10217	poj:1006	一本通 · 6.4 练习 3 · Biorhythms
+loj:10218	poj:2115	一本通 · CTU Open 2004 · C Looooops
+loj:10223	poj:3070	一本通 · 6.5 练习 1 · Fibonacci
+loj:10224	luogu:P3193	一本通 · 6.5 练习 2 · GT 考试
+loj:10225	luogu:P4159	一本通 · 6.5 练习 3 · 迷路
+loj:10226	luogu:P1313	一本通 · 6.6 例 1 · 计算系数
+loj:10227	luogu:P1066	一本通 · 6.6 例 2 · 2^k 进制数
+loj:10229	luogu:P2480	一本通 · 6.6 例 4 · 古代猪文
+loj:10230	luogu:P6191	一本通 · 6.6 练习 1 · 牡牛和牝牛
+loj:10231	luogu:P1771	一本通 · 6.6 练习 2 · 方程的解
+loj:10232	luogu:P1350	一本通 · 6.6 练习 3 · 车的放置
+loj:10233	luogu:P3166	一本通 · 6.6 练习 4 · 数三角形
+loj:10234	bzoj:2982	一本通 · 6.6 练习 5 · Combination
+loj:10235	bzoj:4403	一本通 · 6.6 练习 6 · 序列统计
+loj:10236	luogu:P4345	一本通 · 6.6 练习 7 · 超能粒子炮 · 改
+loj:10237	bzoj:2142	一本通 · 6.6 练习 8 · 礼物
+loj:10238	bzoj:3907	一本通 · 6.6 练习 9 · 网格
+loj:10239	luogu:P3200	一本通 · 6.6 练习 10 · 有趣的数列
+loj:10240	luogu:P2532	一本通 · 6.6 练习 11 · 树屋阶梯
+loj:10245	bzoj:1299	一本通 · 6.7 练习 2 · 巧克力棒
+loj:10247	hdu:1536	一本通 · 6.7 练习 4 · S-Nim

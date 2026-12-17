@@ -1,0 +1,172 @@
+handle	same_as	basis
+atcoder:joi2013ho1	loj:2761	JOI 2013 Final T1 · 電飾 (Illumination)
+atcoder:joi2013ho2	luogu:P15807	JOI 2013 Final T2 · IOI 列車で行こう (Take the 'IOI' train)
+atcoder:joi2013ho3	luogu:P15808	JOI 2013 Final T3 · 現代的な屋敷 (Modern Mansion)
+atcoder:joi2013ho4	luogu:P15809	JOI 2013 Final T4 · JOIOI の塔 (Tower of JOIOI)
+atcoder:joi2013ho5	luogu:P15810	JOI 2013 Final T5 · バブルソート (Bubble Sort)
+atcoder:joi2014ho1	ojuz:JOI14_ho_t1	JOI 2014 Final T1 · JOI 紋章 (JOI Emblem)
+atcoder:joi2014ho2	ojuz:JOI14_ho_t2	JOI 2014 Final T2 · IOI 饅頭 (IOI Manju)
+atcoder:joi2014ho3	ojuz:JOI14_ho_t3	JOI 2014 Final T3 · バームクーヘン (Baumkuchen)
+atcoder:joi2014ho4	ojuz:JOI14_ho_t4	JOI 2014 Final T4 · フクロモモンガ (Sugar Glider)
+atcoder:joi2014ho5	ojuz:JOI14_ho_t5	JOI 2014 Final T5 · 切り取り線 (Cutting)
+atcoder:joi2015ho_a	luogu:P15816	JOI 2015 Final T1 · 鉄道旅行 (Railroad Trip)
+atcoder:joi2015ho_b	luogu:P15817	JOI 2015 Final T2 · ケーキの切り分け２ (Cake 2)
+atcoder:joi2015ho_c	luogu:P15818	JOI 2015 Final T3 · JOI 公園 (JOI Park)
+atcoder:joi2015ho_d	loj:2727	JOI 2015 Final T4 · 舞踏会 (Ball)
+atcoder:joi2015ho_e	loj:2728	JOI 2015 Final T5 · 城壁 (Rampart)
+atcoder:joi2016ho_a	ojuz:JOI16_ho_t1	JOI 2016 Final T1 · オレンジの出荷 (Oranges)
+atcoder:joi2016ho_b	ojuz:JOI16_ho_t2	JOI 2016 Final T2 · スタンプラリー 2 (Collecting Stamps 2)
+atcoder:joi2016ho_c	ojuz:JOI16_ho_t3	JOI 2016 Final T3 · 鉄道運賃 (Train Fare)
+atcoder:joi2016ho_d	ojuz:JOI16_ho_t4	JOI 2016 Final T4 · 縄張り (Territory)
+atcoder:joi2016ho_e	ojuz:JOI16_ho_t5	JOI 2016 Final T5 · 断層 (Geologic Fault)
+atcoder:joi2017ho_a	ojuz:JOI17_foehn_phenomena	JOI 2017 Final T1 · フェーン現象 (Foehn Phenomena)
+atcoder:joi2017ho_b	ojuz:JOI17_semiexpress	JOI 2017 Final T2 · 準急電車 (Semiexpress)
+atcoder:joi2017ho_c	ojuz:JOI17_joioi	JOI 2017 Final T3 · JOIOI 王国 (Kingdom of JOIOI)
+atcoder:joi2017ho_d	ojuz:JOI17_soccer	JOI 2017 Final T4 · サッカー (Soccer)
+atcoder:joi2017ho_e	ojuz:JOI17_rope	JOI 2017 Final T5 · 縄 (Rope)
+atcoder:joi2018ho_a	ojuz:JOI18_stove	JOI 2018 Final T1 · ストーブ (Stove)
+atcoder:joi2018ho_b	ojuz:JOI18_art	JOI 2018 Final T2 · 美術展 (Art Exhibition)
+atcoder:joi2018ho_c	ojuz:JOI18_dango_maker	JOI 2018 Final T3 · 団子職人 (Dango Maker)
+atcoder:joi2018ho_d	ojuz:JOI18_commuter_pass	JOI 2018 Final T4 · 定期券 (Commuter Pass)
+atcoder:joi2018ho_e	ojuz:JOI18_snake_escaping	JOI 2018 Final T5 · 毒蛇の脱走 (Snake Escaping)
+atcoder:joi2019ho_a	ojuz:JOI19_ho_t1	JOI 2019 Final T1 · 勇者ビ太郎 (Bitaro the Brave)
+atcoder:joi2019ho_b	ojuz:JOI19_ho_t2	JOI 2019 Final T2 · 展覧会 (Exhibition)
+atcoder:joi2019ho_c	ojuz:JOI19_ho_t3	JOI 2019 Final T3 · たのしいたのしいたのしい家庭菜園 (Growing Vegetables is Fun 3)
+atcoder:joi2019ho_d	ojuz:JOI19_ho_t4	JOI 2019 Final T4 · コイン集め (Coin Collecting)
+atcoder:joi2019ho_e	ojuz:JOI19_ho_t5	JOI 2019 Final T5 · 珍しい都市 (Unique Cities)
+atcoder:joi2020ho_a	ojuz:JOI20_ho_t1	JOI 2020 Final T1 · 長いだけのネクタイ (Just Long Neckties)
+atcoder:joi2020ho_b	ojuz:JOI20_ho_t2	JOI 2020 Final T2 · JJOOII 2 (JJOOII 2)
+atcoder:joi2020ho_c	ojuz:JOI20_ho_t3	JOI 2020 Final T3 · スタンプラリー 3 (Collecting Stamps 3)
+atcoder:joi2020ho_d	ojuz:JOI20_ho_t4	JOI 2020 Final T4 · オリンピックバス (Olympic Bus)
+atcoder:joi2020ho_e	ojuz:JOI20_ho_t5	JOI 2020 Final T5 · 火事 (Fire)
+atcoder:joi2021ho_a	ojuz:JOI21_ho_t1	JOI 2021 Final T1 · とてもたのしい家庭菜園 (Growing Vegetables is Fun 4)
+atcoder:joi2021ho_b	ojuz:JOI21_ho_t2	JOI 2021 Final T2 · 雪玉 (Snowball)
+atcoder:joi2021ho_c	ojuz:JOI21_ho_t3	JOI 2021 Final T3 · 集合写真 (Group Photo)
+atcoder:joi2021ho_d	ojuz:JOI21_ho_t4	JOI 2021 Final T4 · ロボット (Robot)
+atcoder:joi2021ho_e	ojuz:JOI21_ho_t5	JOI 2021 Final T5 · ダンジョン 3 (Dungeon 3)
+atcoder:joi2022ho_a	ojuz:JOI22_ho_t1	JOI 2022 Final T1 · インターカステラー (Intercastellar)
+atcoder:joi2022ho_b	ojuz:JOI22_ho_t2	JOI 2022 Final T2 · 自習 (Self Study)
+atcoder:joi2022ho_c	ojuz:JOI22_ho_t3	JOI 2022 Final T3 · 選挙で勝とう (Let's Win the Election)
+atcoder:joi2022ho_d	ojuz:JOI22_ho_t4	JOI 2022 Final T4 · 鉄道旅行 2 (Railway Trip 2)
+atcoder:joi2022ho_e	ojuz:JOI22_ho_t5	JOI 2022 Final T5 · 砂の城 2 (Sandcastle 2)
+atcoder:joi2023ho_a	ojuz:JOI23_ho_t1	JOI 2023 Final T1 · 碁石ならべ 2 (Stone Arranging 2)
+atcoder:joi2023ho_b	ojuz:JOI23_ho_t2	JOI 2023 Final T2 · 宣伝 2 (Advertisement 2)
+atcoder:joi2023ho_c	ojuz:JOI23_ho_t3	JOI 2023 Final T3 · 迷路 (Maze)
+atcoder:joi2023ho_d	ojuz:JOI23_ho_t4	JOI 2023 Final T4 · キャットエクササイズ (Cat Exercise)
+atcoder:joi2023ho_e	ojuz:JOI23_ho_t5	JOI 2023 Final T5 · 現代的な機械 (Modern Machine)
+atcoder:joi2024ho_a	ojuz:JOI24_ho_t1	JOI 2024 Final T1 · 室温 (Room Temperature)
+atcoder:joi2024ho_b	ojuz:JOI24_ho_t2	JOI 2024 Final T2 · 建設事業 2 (Construction Project 2)
+atcoder:joi2024ho_c	ojuz:JOI24_ho_t3	JOI 2024 Final T3 · マラソン大会 2 (Marathon Race 2)
+atcoder:joi2024ho_d	ojuz:JOI24_ho_t4	JOI 2024 Final T4 · プレゼント交換 (Gift Exchange)
+atcoder:joi2024ho_e	ojuz:JOI24_ho_t5	JOI 2024 Final T5 · 道路網の整備 2 (Road Service 2)
+atcoder:joi2025ho_a	ojuz:JOI25_ho_t1	JOI 2025 Final T1 · 色塗り (Grid Coloring)
+atcoder:joi2025ho_b	ojuz:JOI25_ho_t2	JOI 2025 Final T2 · 勇者ビ太郎 2 (Bitaro the Brave 2)
+atcoder:joi2025ho_c	ojuz:JOI25_ho_t3	JOI 2025 Final T3 · ミ・テレフェリコ (Mi Teleférico)
+atcoder:joi2025ho_d	ojuz:JOI25_ho_t4	JOI 2025 Final T4 · 長いだけのネクタイ 2 (Just Long Neckties 2)
+atcoder:joi2025ho_e	ojuz:JOI25_ho_t5	JOI 2025 Final T5 · 郵便局 (Post Office)
+atcoder:joiopen2020_a	ojuz:JOI20_furniture	JOI 2020 Open T1 · JOI '20 Open P1 - Furniture
+atcoder:joiopen2020_b	ojuz:JOI20_monochrome	JOI 2020 Open T2 · JOI '20 Open P2 - Monochrome Points
+atcoder:joiopen2020_c	ojuz:JOI20_power	JOI 2020 Open T3 · JOI '20 Open P3 - Power Plant
+atcoder:joiopen2021_a	ojuz:JOI21_crossing	JOI 2021 Open T1 · JOI '21 Open P1 - Crossing
+atcoder:joiopen2021_b	ojuz:JOI21_financial	JOI 2021 Open T2 · JOI '21 Open P2 - Financial Report
+atcoder:joiopen2021_c	ojuz:JOI21_monster	JOI 2021 Open T3 · Monster Game
+atcoder:joiopen2022_a	ojuz:JOI22_seesaw	JOI 2022 Open T1 · JOI '22 Open P1 - Seesaw
+atcoder:joiopen2022_b	ojuz:JOI22_giraffes	JOI 2022 Open T2 · JOI '22 Open P2 - Giraffes
+atcoder:joiopen2022_c	dmoj:joi22op3	JOI 2022 Open T3 · JOI '22 Open P3 - School Road
+atcoder:joiopen2023_a	ojuz:JOI23_ancient2	JOI 2023 Open T1 · JOI '23 Open P1 - Ancient Machine 2
+atcoder:joiopen2023_b	ojuz:JOI23_cell	JOI 2023 Open T2 · JOI '23 Open P2 - Cell Automaton
+atcoder:joiopen2023_c	ojuz:JOI23_garden	JOI 2023 Open T3 · JOI '23 Open P3 - Garden
+atcoder:joiopen2024_a	ojuz:JOI24_examination2	JOI 2024 Open T1 · Examination 2
+atcoder:joiopen2024_b	ojuz:JOI24_heat	JOI 2024 Open T2 · Heat Stroke
+atcoder:joiopen2024_c	ojuz:JOI24_library3	JOI 2024 Open T3 · Library 3
+atcoder:joiopen2025_a	ojuz:JOI25_bubble	JOI 2025 Open T1 · Bubble Sort Machine
+atcoder:joiopen2025_b	ojuz:JOI25_lottery	JOI 2025 Open T2 · Lottery
+atcoder:joiopen2025_c	ojuz:JOI25_telepathy	JOI 2025 Open T3 · Telepathy
+loj:2413	ojuz:JOI17_bulldozer	JOI 2017 Open T2 · Bulldozer
+loj:2414	ojuz:JOI17_golf	JOI 2017 Open T3 · Golf
+loj:2741	ojuz:JOI16_joiris	JOI 2016 Open T1 · JOIRIS
+loj:2742	ojuz:JOI16_selling_rna	JOI 2016 Open T2 · JOI '16 Open P2 - Selling RNA Strands
+loj:2743	ojuz:JOI16_skyscraper	JOI 2016 Open T3 · JOI '16 Open P3 - Skyscraper
+loj:3153	ojuz:JOI19_jumps	JOI 2019 Open T1 · JOI '19 Open P1 - Triple Jump
+loj:3154	ojuz:JOI19_remittance	JOI 2019 Open T2 · JOI '19 Open P2 - Remittance
+loj:3155	ojuz:JOI19_virus	JOI 2019 Open T3 · JOI '19 Open P3 - Virus Experiment
+loj:3361	ojuz:JOI20_furniture	JOI 2020 Open T1 · JOI '20 Open P1 - Furniture
+loj:3362	ojuz:JOI20_monochrome	JOI 2020 Open T2 · JOI '20 Open P2 - Monochrome Points
+loj:3363	ojuz:JOI20_power	JOI 2020 Open T3 · JOI '20 Open P3 - Power Plant
+loj:3520	ojuz:JOI21_crossing	JOI 2021 Open T1 · JOI '21 Open P1 - Crossing
+loj:3521	ojuz:JOI21_financial	JOI 2021 Open T2 · JOI '21 Open P2 - Financial Report
+loj:3522	ojuz:JOI21_monster	JOI 2021 Open T3 · Monster Game
+loj:3538	ojuz:JOI18_bubblesort2	JOI 2018 Open T1 · JOI '18 Open P1 - Bubble Sort 2
+loj:3539	ojuz:JOI18_catdog	JOI 2018 Open T2 · Cats or Dogs
+loj:3540	ojuz:JOI18_collapse	JOI 2018 Open T3 · Collapse
+loj:3541	ojuz:JOI18_xylophone	JOI 2018 Open T4 · Xylophone
+loj:3804	ojuz:JOI22_seesaw	JOI 2022 Open T1 · JOI '22 Open P1 - Seesaw
+loj:3805	ojuz:JOI22_giraffes	JOI 2022 Open T2 · JOI '22 Open P2 - Giraffes
+loj:3806	dmoj:joi22op3	JOI 2022 Open T3 · JOI '22 Open P3 - School Road
+loj:3985	ojuz:JOI23_ancient2	JOI 2023 Open T1 · JOI '23 Open P1 - Ancient Machine 2
+loj:3986	ojuz:JOI23_cell	JOI 2023 Open T2 · JOI '23 Open P2 - Cell Automaton
+loj:3987	ojuz:JOI23_garden	JOI 2023 Open T3 · JOI '23 Open P3 - Garden
+loj:4045	ojuz:JOI15_election_campaign	JOI 2015 Open T2 · Election Campaign
+loj:4046	ojuz:JOI15_sterilizing	JOI 2015 Open T3 · Sterilizing Spray
+loj:4058	ojuz:JOI14_factories	JOI 2014 Open D1 T1 · Factories
+loj:4059	ojuz:JOI14_fortune_telling2	JOI 2014 Open D1 T2 · Fortune Telling 2
+loj:4060	ojuz:JOI14_space_pirate	JOI 2014 Open D1 T3 · Space Pirate
+loj:4061	ojuz:JOI14_migration	JOI 2014 Open D2 T1 · Project of Migration
+loj:4062	ojuz:JOI14_pinball	JOI 2014 Open D2 T2 · Pinball
+loj:4063	ojuz:JOI14_secret	JOI 2014 Open D2 T3 · Secret
+loj:4065	ojuz:JOI13_watching	JOI 2013 Open T3 · JOI '13 Open P3 - Watching
+loj:4066	ojuz:JOI13_synchronization	JOI 2013 Open T2 · JOI '13 Open P2 - Synchronization
+loj:4163	ojuz:JOI24_examination2	JOI 2024 Open T1 · Examination 2
+loj:4164	ojuz:JOI24_heat	JOI 2024 Open T2 · Heat Stroke
+loj:4165	ojuz:JOI24_library3	JOI 2024 Open T3 · Library 3
+loj:5130	ojuz:JOI25_bubble	JOI 2025 Open T1 · Bubble Sort Machine
+loj:5131	ojuz:JOI25_lottery	JOI 2025 Open T2 · Lottery
+luogu:P5102	ojuz:JOI16_ho_t4	JOI 2016 Final T4 · 縄張り (Territory)
+luogu:P5103	ojuz:JOI16_ho_t5	JOI 2016 Final T5 · 断層 (Geologic Fault)
+luogu:P7803	ojuz:JOI21_crossing	JOI 2021 Open T1 · JOI '21 Open P1 - Crossing
+luogu:P7804	ojuz:JOI21_financial	JOI 2021 Open T2 · JOI '21 Open P2 - Financial Report
+luogu:P7805	ojuz:JOI21_monster	JOI 2021 Open T3 · Monster Game
+luogu:P8424	ojuz:JOI22_seesaw	JOI 2022 Open T1 · JOI '22 Open P1 - Seesaw
+luogu:P8425	ojuz:JOI22_giraffes	JOI 2022 Open T2 · JOI '22 Open P2 - Giraffes
+luogu:P8426	dmoj:joi22op3	JOI 2022 Open T3 · JOI '22 Open P3 - School Road
+luogu:P9195	ojuz:JOI16_joiris	JOI 2016 Open T1 · JOIRIS
+luogu:P9196	ojuz:JOI16_selling_rna	JOI 2016 Open T2 · JOI '16 Open P2 - Selling RNA Strands
+luogu:P9197	ojuz:JOI16_skyscraper	JOI 2016 Open T3 · JOI '16 Open P3 - Skyscraper
+luogu:P9512	ojuz:JOI23_ancient2	JOI 2023 Open T1 · JOI '23 Open P1 - Ancient Machine 2
+luogu:P9513	ojuz:JOI23_cell	JOI 2023 Open T2 · JOI '23 Open P2 - Cell Automaton
+luogu:P9514	ojuz:JOI23_garden	JOI 2023 Open T3 · JOI '23 Open P3 - Garden
+luogu:P9596	ojuz:JOI18_bubblesort2	JOI 2018 Open T1 · JOI '18 Open P1 - Bubble Sort 2
+luogu:P9597	ojuz:JOI18_catdog	JOI 2018 Open T2 · Cats or Dogs
+luogu:P9598	ojuz:JOI18_collapse	JOI 2018 Open T3 · Collapse
+luogu:P9599	ojuz:JOI18_xylophone	JOI 2018 Open T4 · Xylophone
+luogu:P10626	ojuz:JOI24_examination2	JOI 2024 Open T1 · Examination 2
+luogu:P10627	ojuz:JOI24_heat	JOI 2024 Open T2 · Heat Stroke
+luogu:P10628	ojuz:JOI24_library3	JOI 2024 Open T3 · Library 3
+luogu:P10630	ojuz:JOI17_bulldozer	JOI 2017 Open T2 · Bulldozer
+luogu:P10631	ojuz:JOI17_golf	JOI 2017 Open T3 · Golf
+luogu:P11392	ojuz:JOI19_jumps	JOI 2019 Open T1 · JOI '19 Open P1 - Triple Jump
+luogu:P11393	ojuz:JOI19_remittance	JOI 2019 Open T2 · JOI '19 Open P2 - Remittance
+luogu:P11394	ojuz:JOI19_virus	JOI 2019 Open T3 · JOI '19 Open P3 - Virus Experiment
+luogu:P11794	ojuz:JOI16_ho_t2	JOI 2016 Final T2 · スタンプラリー 2 (Collecting Stamps 2)
+luogu:P11972	ojuz:JOI20_furniture	JOI 2020 Open T1 · JOI '20 Open P1 - Furniture
+luogu:P11973	ojuz:JOI20_monochrome	JOI 2020 Open T2 · JOI '20 Open P2 - Monochrome Points
+luogu:P11974	ojuz:JOI20_power	JOI 2020 Open T3 · JOI '20 Open P3 - Power Plant
+luogu:P12865	ojuz:JOI25_bubble	JOI 2025 Open T1 · Bubble Sort Machine
+luogu:P12866	ojuz:JOI25_lottery	JOI 2025 Open T2 · Lottery
+luogu:P12867	ojuz:JOI25_telepathy	JOI 2025 Open T3 · Telepathy
+luogu:P15806	loj:2761	JOI 2013 Final T1 · 電飾 (Illumination)
+luogu:P15814	ojuz:JOI14_ho_t4	JOI 2014 Final T4 · フクロモモンガ (Sugar Glider)
+luogu:P15819	loj:2727	JOI 2015 Final T4 · 舞踏会 (Ball)
+luogu:P15820	loj:2728	JOI 2015 Final T5 · 城壁 (Rampart)
+luogu:P15821	loj:4064	JOI 2013 Open T1 · 一票的差距
+luogu:P15822	ojuz:JOI13_synchronization	JOI 2013 Open T2 · JOI '13 Open P2 - Synchronization
+luogu:P15823	ojuz:JOI13_watching	JOI 2013 Open T3 · JOI '13 Open P3 - Watching
+luogu:P15824	ojuz:JOI14_factories	JOI 2014 Open D1 T1 · Factories
+luogu:P15825	ojuz:JOI14_fortune_telling2	JOI 2014 Open D1 T2 · Fortune Telling 2
+luogu:P15826	ojuz:JOI14_space_pirate	JOI 2014 Open D1 T3 · Space Pirate
+luogu:P15827	ojuz:JOI14_migration	JOI 2014 Open D2 T1 · Project of Migration
+luogu:P15828	ojuz:JOI14_pinball	JOI 2014 Open D2 T2 · Pinball
+luogu:P15829	ojuz:JOI14_secret	JOI 2014 Open D2 T3 · Secret
+luogu:P15830	loj:4044	JOI 2015 Open T1 · 彩色瓷砖
+luogu:P15831	ojuz:JOI15_election_campaign	JOI 2015 Open T2 · Election Campaign
+luogu:P15832	ojuz:JOI15_sterilizing	JOI 2015 Open T3 · Sterilizing Spray

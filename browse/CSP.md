@@ -1,6 +1,6 @@
 # CSP
 
-[首页](../README.md) · [IOI](IOI.md) · [NOI](NOI.md) · [NOIP](NOIP.md) · [CSP](CSP.md) · [APIO](APIO.md) · [USACO](USACO.md) · [联合省选](联合省选.md)
+[首页与全部赛事](../README.md#按年份翻比赛)
 
 点题名看出处，点题号去对应站点或存档。横线表示暂未确定题序，收录可能不全。
 

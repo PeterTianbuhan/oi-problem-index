@@ -1,0 +1,737 @@
+handle	same_as	basis
+icpc-wf:1990/A	uva:200	ICPC WF 1990 A · Rare Order
+icpc-wf:1990/B	uva:201	ICPC WF 1990 B · Squares
+icpc-wf:1990/C	uva:202	ICPC WF 1990 C · Repeating Decimals
+icpc-wf:1990/D	uva:203	ICPC WF 1990 D · Running Lights Visibility Calculator
+icpc-wf:1990/E	uva:204	ICPC WF 1990 E · Robot Crash
+icpc-wf:1990/F	uva:205	ICPC WF 1990 F · Getting There
+icpc-wf:1990/G	uva:206	ICPC WF 1990 G · Meals on Wheels Routing System
+icpc-wf:1990/H	uva:207	ICPC WF 1990 H · PGA Tou r Prize Money
+icpc-wf:1991/A	uva:208	ICPC WF 1991 A · Firetruck
+icpc-wf:1991/B	uva:209	ICPC WF 1991 B · Triangular Vertices
+icpc-wf:1991/C	uva:210	ICPC WF 1991 C · Concurrency Simulator
+icpc-wf:1991/D	uva:211	ICPC WF 1991 D · The Domino Effect
+icpc-wf:1991/E	uva:212	ICPC WF 1991 E · Use of Hospital Facilities
+icpc-wf:1991/F	uva:213	ICPC WF 1991 F · Message Decoding
+icpc-wf:1991/G	uva:214	ICPC WF 1991 G · Code Generation
+icpc-wf:1992/A	uva:215	ICPC WF 1992 A · Spreadsheet Calculator
+icpc-wf:1992/B	uva:216	ICPC WF 1992 B · Getting in Line
+icpc-wf:1992/C	uva:217	ICPC WF 1992 C · Radio Direction Finder
+icpc-wf:1992/D	uva:218	ICPC WF 1992 D · Moth Eradication
+icpc-wf:1992/E	uva:219	ICPC WF 1992 E · Department of Redundancy Department
+icpc-wf:1992/F	uva:220	ICPC WF 1992 F · Othello
+icpc-wf:1992/G	uva:221	ICPC WF 1992 G · Urban Elevations
+icpc-wf:1993/A	uva:222	ICPC WF 1993 A · Budget Travel
+icpc-wf:1993/B	uva:223	ICPC WF 1993 B · Classifying Lots in a Subdivision
+icpc-wf:1993/C	uva:224	ICPC WF 1993 C · Kissin’ Cousins
+icpc-wf:1993/D	uva:225	ICPC WF 1993 D · Golygons
+icpc-wf:1993/E	uva:226	ICPC WF 1993 E · MIDI Preprocessing
+icpc-wf:1993/F	uva:227	ICPC WF 1993 F · Puzzle
+icpc-wf:1993/G	uva:228	ICPC WF 1993 G · Resource Allocation
+icpc-wf:1993/H	uva:229	ICPC WF 1993 H · Scanner
+icpc-wf:1994/A	uva:230	ICPC WF 1994 A · Borrowers
+icpc-wf:1994/B	uva:231	ICPC WF 1994 B · Testing the CATCHER
+icpc-wf:1994/C	uva:232	ICPC WF 1994 C · Crossword Answers
+icpc-wf:1994/D	uva:233	ICPC WF 1994 D · Package Pricing
+icpc-wf:1994/E	uva:234	ICPC WF 1994 E · Switching Channels
+icpc-wf:1994/F	uva:235	ICPC WF 1994 F · Typesetting
+icpc-wf:1994/G	uva:236	ICPC WF 1994 G · VTAS - Vessel Traffic Advisory Service
+icpc-wf:1994/H	uva:237	ICPC WF 1994 H · Monitoring Wheelchair Patients
+icpc-wf:1995/A	uva:238	ICPC WF 1995 A · Jill’s Bike
+icpc-wf:1995/B	uva:239	ICPC WF 1995 B · Tempus et mobilius. Time and motion
+icpc-wf:1995/C	uva:240	ICPC WF 1995 C · Variable Radix Huffman Encoding
+icpc-wf:1995/D	uva:241	ICPC WF 1995 D · Sail Race
+icpc-wf:1995/E	uva:242	ICPC WF 1995 E · Stamps and Envelope Size
+icpc-wf:1995/F	uva:243	ICPC WF 1995 F · Theseus and the Minotaur (II)
+icpc-wf:1995/G	uva:244	ICPC WF 1995 G · Train Time
+icpc-wf:1995/H	uva:245	ICPC WF 1995 H · Uncompress
+icpc-wf:1996/A	uva:246	ICPC WF 1996 A · 10-20-30
+icpc-wf:1996/B	uva:247	ICPC WF 1996 B · Calling Circles
+icpc-wf:1996/C	uva:248	ICPC WF 1996 C · Cutting Corners
+icpc-wf:1996/D	uva:249	ICPC WF 1996 D · Bang the Drum Slowly
+icpc-wf:1996/E	uva:250	ICPC WF 1996 E · Pattern Matching Prelims
+icpc-wf:1996/F	uva:251	ICPC WF 1996 F · Nondeterministic Trellis Automata
+icpc-wf:1996/G	uva:252	ICPC WF 1996 G · Trucking
+icpc-wf:1997/A	uva:506	ICPC WF 1997 A · System Dependencies
+icpc-wf:1997/B	uva:507	ICPC WF 1997 B · Jill Rides Again
+icpc-wf:1997/C	uva:508	ICPC WF 1997 C · Morse Mismatches
+icpc-wf:1997/D	uva:509	ICPC WF 1997 D · RAID!
+icpc-wf:1997/E	uva:510	ICPC WF 1997 E · Optimal Routing
+icpc-wf:1997/F	uva:511	ICPC WF 1997 F · Do You Know the Way to San Jose?
+icpc-wf:1997/G	uva:512	ICPC WF 1997 G · Spreadsheet Tracking
+icpc-wf:1997/H	uva:513	ICPC WF 1997 H · Window Frames
+icpc-wf:1998/A	uva:800	ICPC WF 1998 A · Crystal Clear
+icpc-wf:1998/B	uva:801	ICPC WF 1998 B · Flight Planning
+icpc-wf:1998/C	uva:802	ICPC WF 1998 C · Lead or Gold
+icpc-wf:1998/D	uva:803	ICPC WF 1998 D · Page Selection by Keyword Matching
+icpc-wf:1998/E	uva:804	ICPC WF 1998 E · Petri Net Simulation
+icpc-wf:1998/F	uva:805	ICPC WF 1998 F · Polygon Intersections
+icpc-wf:1998/G	uva:806	ICPC WF 1998 G · Spatial Structures
+icpc-wf:1998/H	uva:807	ICPC WF 1998 H · Towers of Powers
+icpc-wf:1999/A	uva:808	ICPC WF 1999 A · Bee Breeding
+icpc-wf:1999/B	uva:809	ICPC WF 1999 B · Bullet Hole
+icpc-wf:1999/C	uva:810	ICPC WF 1999 C · A Dicey Problem
+icpc-wf:1999/D	uva:811	ICPC WF 1999 D · The Fortified Forest
+icpc-wf:1999/E	uva:812	ICPC WF 1999 E · Trade on Verweggistan
+icpc-wf:1999/F	uva:813	ICPC WF 1999 F · Robot
+icpc-wf:1999/G	uva:814	ICPC WF 1999 G · The Letter Carrier’s Rounds
+icpc-wf:1999/H	uva:815	ICPC WF 1999 H · Flooded!
+icpc-wf:2000/A	uva:816	ICPC WF 2000 A · Abbott’s Revenge
+icpc-wf:2000/B	uva:817	ICPC WF 2000 B · According to Bartjens
+icpc-wf:2000/C	uva:818	ICPC WF 2000 C · Cutting Chains
+icpc-wf:2000/D	uva:819	ICPC WF 2000 D · Gifts Large and Small
+icpc-wf:2000/E	uva:820	ICPC WF 2000 E · Internet Bandwidth
+icpc-wf:2000/F	uva:821	ICPC WF 2000 F · Page Hopping
+icpc-wf:2000/G	uva:822	ICPC WF 2000 G · Queue and A
+icpc-wf:2000/H	uva:823	ICPC WF 2000 H · Stopper Stumper
+icpc-wf:2001/A	uva:1000	ICPC WF 2001 A · Airport Configuration
+icpc-wf:2001/B	uva:1001	ICPC WF 2001 B · Say Cheese
+icpc-wf:2001/C	uva:1002	ICPC WF 2001 C · Crossword Puzzle
+icpc-wf:2001/D	uva:1003	ICPC WF 2001 D · Can’t Cut Down the Forest for the Trees
+icpc-wf:2001/E	uva:1004	ICPC WF 2001 E · The Geoduck GUI
+icpc-wf:2001/F	uva:1005	ICPC WF 2001 F · A Major Problem
+icpc-wf:2001/G	uva:1006	ICPC WF 2001 G · Fixed Partition Memory Management
+icpc-wf:2001/H	uva:1007	ICPC WF 2001 H · Professor Monotonic’s Networks
+icpc-wf:2001/I	uva:1008	ICPC WF 2001 I · A Vexing Problem
+icpc-wf:2002/A	uva:1009	ICPC WF 2002 A · Balloons in a Box
+icpc-wf:2002/B	uva:1010	ICPC WF 2002 B · Undecodable Codes
+icpc-wf:2002/C	uva:1011	ICPC WF 2002 C · Crossing the Desert
+icpc-wf:2002/D	uva:1012	ICPC WF 2002 D · Ferries
+icpc-wf:2002/E	uva:1013	ICPC WF 2002 E · Island Hopping
+icpc-wf:2002/F	uva:1014	ICPC WF 2002 F · Toil for Oil
+icpc-wf:2002/G	uva:1015	ICPC WF 2002 G · Partitions
+icpc-wf:2002/H	uva:1016	ICPC WF 2002 H · Silly Sort
+icpc-wf:2002/I	uva:1017	ICPC WF 2002 I · Merrily, We Roll Along!
+icpc-wf:2003/A	uva:1018	ICPC WF 2003 A · Building Bridges
+icpc-wf:2003/B	uva:1019	ICPC WF 2003 B · Light Bulbs
+icpc-wf:2003/C	uva:1020	ICPC WF 2003 C · Riding the Bus
+icpc-wf:2003/D	uva:1021	ICPC WF 2003 D · Eurodiffusion
+icpc-wf:2003/E	uva:1022	ICPC WF 2003 E · Covering Whole Holes
+icpc-wf:2003/F	uva:1023	ICPC WF 2003 F · Combining Images
+icpc-wf:2003/G	uva:1024	ICPC WF 2003 G · A Linking Loader
+icpc-wf:2003/H	uva:1025	ICPC WF 2003 H · A Spy in the Metro
+icpc-wf:2003/I	uva:1026	ICPC WF 2003 I · The Solar System
+icpc-wf:2003/J	uva:1027	ICPC WF 2003 J · Toll
+icpc-wf:2004/A	uva:1028	ICPC WF 2004 A · Carl the Ant
+icpc-wf:2004/B	uva:1029	ICPC WF 2004 B · Heliport
+icpc-wf:2004/C	uva:1030	ICPC WF 2004 C · Image Is Everything
+icpc-wf:2004/D	uva:1031	ICPC WF 2004 D · Insecure in Prague
+icpc-wf:2004/E	uva:1032	ICPC WF 2004 E · Intersecting Dates
+icpc-wf:2004/F	uva:1033	ICPC WF 2004 F · Merging Maps
+icpc-wf:2004/G	uva:1034	ICPC WF 2004 G · Navigation
+icpc-wf:2004/H	uva:1035	ICPC WF 2004 H · Tree-Lined Streets
+icpc-wf:2004/I	uva:1036	ICPC WF 2004 I · Suspense!
+icpc-wf:2004/J	uva:1037	ICPC WF 2004 J · Air Traffic Control
+icpc-wf:2005/A	uva:1038	ICPC WF 2005 A · Eyeball Benders
+icpc-wf:2005/B	uva:1039	ICPC WF 2005 B · Simplified GSM Network
+icpc-wf:2005/C	uva:1040	ICPC WF 2005 C · The Traveling Judges Problem
+icpc-wf:2005/D	uva:1041	ICPC WF 2005 D · cNteSahruPfefrlefe
+icpc-wf:2005/E	uva:1042	ICPC WF 2005 E · Lots of Sunlight
+icpc-wf:2005/F	uva:1043	ICPC WF 2005 F · Crossing Streets
+icpc-wf:2005/G	uva:1044	ICPC WF 2005 G · Tiling the Plane
+icpc-wf:2005/H	uva:1045	ICPC WF 2005 H · The Great Wall Game
+icpc-wf:2005/I	uva:1046	ICPC WF 2005 I · Workshops
+icpc-wf:2005/J	uva:1047	ICPC WF 2005 J · Zones
+icpc-wf:2006/A	uva:1048	ICPC WF 2006 A · Low Cost Air Travel
+icpc-wf:2006/B	uva:1049	ICPC WF 2006 B · Remember the A La Mode!
+icpc-wf:2006/C	uva:1050	ICPC WF 2006 C · Ars Longa
+icpc-wf:2006/D	uva:1051	ICPC WF 2006 D · Bipartite Numbers
+icpc-wf:2006/E	uva:1052	ICPC WF 2006 E · Bit Compressor
+icpc-wf:2006/F	uva:1053	ICPC WF 2006 F · Building a Clock
+icpc-wf:2006/G	uva:1054	ICPC WF 2006 G · Pilgrimage
+icpc-wf:2006/H	uva:1055	ICPC WF 2006 H · Pockets
+icpc-wf:2006/I	uva:1056	ICPC WF 2006 I · Degrees of Separation
+icpc-wf:2006/J	uva:1057	ICPC WF 2006 J · Routing
+icpc-wf:2007/A	uva:1061	ICPC WF 2007 A · Consanguine Calculations
+icpc-wf:2007/B	uva:1062	ICPC WF 2007 B · Containers
+icpc-wf:2007/C	uva:1058	ICPC WF 2007 C · Grand Prix
+icpc-wf:2007/D	uva:1059	ICPC WF 2007 D · Jacquard Circuits
+icpc-wf:2007/E	uva:1060	ICPC WF 2007 E · Collecting Luggage
+icpc-wf:2007/F	uva:1063	ICPC WF 2007 F · Marble Game
+icpc-wf:2007/G	uva:1064	ICPC WF 2007 G · Network
+icpc-wf:2007/H	uva:1065	ICPC WF 2007 H · Raising the Roof
+icpc-wf:2007/I	uva:1066	ICPC WF 2007 I · Problem: Water Tanks
+icpc-wf:2007/J	uva:1067	ICPC WF 2007 J · Tunnels
+icpc-wf:2008/A	uva:1068	ICPC WF 2008 A · Air Conditioning Machinery
+icpc-wf:2008/B	uva:1069	ICPC WF 2008 B · Always an Integer
+icpc-wf:2008/C	uva:1070	ICPC WF 2008 C · Conveyor Belt
+icpc-wf:2008/D	uva:1071	ICPC WF 2008 D · The Hare and the Hounds
+icpc-wf:2008/E	uva:1072	ICPC WF 2008 E · Huffman Codes
+icpc-wf:2008/F	uva:1073	ICPC WF 2008 F · Glenbow Museum
+icpc-wf:2008/G	uva:1074	ICPC WF 2008 G · Net Loss
+icpc-wf:2008/H	uva:1075	ICPC WF 2008 H · Painter
+icpc-wf:2008/I	uva:1076	ICPC WF 2008 I · Password Suspects
+icpc-wf:2008/J	uva:1077	ICPC WF 2008 J · The Sky is the Limit
+icpc-wf:2008/K	uva:1078	ICPC WF 2008 K · Steam Roller
+icpc-wf:2009/A	uva:1079	ICPC WF 2009 A · A Careful Approach
+icpc-wf:2009/B	uva:1080	ICPC WF 2009 B · My Bad
+icpc-wf:2009/C	uva:1081	ICPC WF 2009 C · The Return of Carl
+icpc-wf:2009/D	uva:1082	ICPC WF 2009 D · Conduit Packing
+icpc-wf:2009/E	uva:1083	ICPC WF 2009 E · Fare and Balanced
+icpc-wf:2009/F	uva:1084	ICPC WF 2009 F · Deer-Proof Fence
+icpc-wf:2009/G	uva:1085	ICPC WF 2009 G · House of Cards
+icpc-wf:2009/H	uva:1086	ICPC WF 2009 H · The Ministers’ Major Mess
+icpc-wf:2009/I	uva:1087	ICPC WF 2009 I · Struts and Springs
+icpc-wf:2009/J	uva:1088	ICPC WF 2009 J · Subway Timing
+icpc-wf:2009/K	uva:1089	ICPC WF 2009 K · Suffix-Replacement Grammars
+icpc-wf:2010/A	uva:1090	ICPC WF 2010 A · APL Lives!
+icpc-wf:2010/B	uva:1091	ICPC WF 2010 B · Barcodes
+icpc-wf:2010/C	uva:1092	ICPC WF 2010 C · Tracking Bio-bots
+icpc-wf:2010/D	uva:1093	ICPC WF 2010 D · Castles
+icpc-wf:2010/E	uva:1094	ICPC WF 2010 E · Channel
+icpc-wf:2010/F	uva:1095	ICPC WF 2010 F · Contour Mapping
+icpc-wf:2010/G	uva:1096	ICPC WF 2010 G · The Islands
+icpc-wf:2010/H	uva:1097	ICPC WF 2010 H · Rain
+icpc-wf:2010/I	uva:1098	ICPC WF 2010 I · Robots on Ice
+icpc-wf:2010/J	uva:1099	ICPC WF 2010 J · Sharing Chocolate
+icpc-wf:2010/K	uva:1100	ICPC WF 2010 K · Paperweight
+icpc-wf:2011/A	uva:1101	ICPC WF 2011 A · To Add or to Multiply
+icpc-wf:2011/B	uva:1102	ICPC WF 2011 B · Affine Mess
+icpc-wf:2011/C	uva:1103	ICPC WF 2011 C · Ancient Messages
+icpc-wf:2011/D	uva:1104	ICPC WF 2011 D · Chips Challenge
+icpc-wf:2011/E	uva:1105	ICPC WF 2011 E · Coffee Central
+icpc-wf:2011/F	uva:1106	ICPC WF 2011 F · Machine Works
+icpc-wf:2011/G	uva:1107	ICPC WF 2011 G · Magic Sticks
+icpc-wf:2011/H	uva:1108	ICPC WF 2011 H · Mining Your Own Business
+icpc-wf:2011/I	uva:1109	ICPC WF 2011 I · Mummy Madness
+icpc-wf:2011/J	uva:1110	ICPC WF 2011 J · Pyramids
+icpc-wf:2011/K	uva:1111	ICPC WF 2011 K · Trash Removal
+icpc-wf:2012/A	uva:1279	ICPC WF 2012 A · Asteroid Rangers
+icpc-wf:2012/B	uva:1280	ICPC WF 2012 B · Curvy Little Bottles
+icpc-wf:2012/C	uva:1281	ICPC WF 2012 C · Bus Tour
+icpc-wf:2012/D	uva:1282	ICPC WF 2012 D · Fibonacci Words
+icpc-wf:2012/E	uva:1283	ICPC WF 2012 E · Infiltration
+icpc-wf:2012/F	uva:1284	ICPC WF 2012 F · Keys
+icpc-wf:2012/G	uva:1285	ICPC WF 2012 G · Minimum Cost Flow
+icpc-wf:2012/H	uva:1286	ICPC WF 2012 H · Room Service
+icpc-wf:2012/I	uva:1287	ICPC WF 2012 I · A Safe Bet
+icpc-wf:2012/J	uva:1288	ICPC WF 2012 J · Shortest Flight Path
+icpc-wf:2012/K	uva:1289	ICPC WF 2012 K · Stacking Plates
+icpc-wf:2012/L	uva:1290	ICPC WF 2012 L · Takeover Wars
+icpc-wf:2013/A	uva:1572	ICPC WF 2013 A · Self-Assembly
+icpc-wf:2013/B	uva:1573	ICPC WF 2013 B · Hey, Better Bettor
+icpc-wf:2013/C	uva:1574	ICPC WF 2013 C · Surely You Congest
+icpc-wf:2013/D	uva:1575	ICPC WF 2013 D · Factors
+icpc-wf:2013/E	uva:1576	ICPC WF 2013 E · Harvard
+icpc-wf:2013/F	uva:1577	ICPC WF 2013 F · Low Power
+icpc-wf:2013/G	uva:1578	ICPC WF 2013 G · Map Tiles
+icpc-wf:2013/H	uva:1579	ICPC WF 2013 H · Matryoshka
+icpc-wf:2013/I	uva:1580	ICPC WF 2013 I · Pirate Chest
+icpc-wf:2013/J	uva:1581	ICPC WF 2013 J · Pollution Solution
+icpc-wf:2013/K	uva:1582	ICPC WF 2013 K · Up a Tree
+icpc-wf:2014/A	uva:1697	ICPC WF 2014 A · Baggage
+icpc-wf:2014/B	uva:1698	ICPC WF 2014 B · Buffed Buffet
+icpc-wf:2014/C	uva:1699	ICPC WF 2014 C · Crane Balancing
+icpc-wf:2014/D	uva:1700	ICPC WF 2014 D · Game Strategy
+icpc-wf:2014/E	uva:1701	ICPC WF 2014 E · Maze Reduction
+icpc-wf:2014/F	uva:1702	ICPC WF 2014 F · Messenger
+icpc-wf:2014/G	uva:1703	ICPC WF 2014 G · Metal Processing Plant
+icpc-wf:2014/H	uva:1704	ICPC WF 2014 H · Pachinko
+icpc-wf:2014/I	uva:1705	ICPC WF 2014 I · Sensor Network
+icpc-wf:2014/J	uva:1706	ICPC WF 2014 J · Skiing
+icpc-wf:2014/K	uva:1707	ICPC WF 2014 K · Surveillance
+icpc-wf:2014/L	uva:1708	ICPC WF 2014 L · Wire Crossing
+icpc-wf:2015/A	uva:1709	ICPC WF 2015 A · Amalgamated Artichokes
+icpc-wf:2015/B	uva:1710	ICPC WF 2015 B · Asteroids
+icpc-wf:2015/C	uva:1711	ICPC WF 2015 C · Catering
+icpc-wf:2015/D	uva:1712	ICPC WF 2015 D · Cutting Cheese
+icpc-wf:2015/E	uva:1713	ICPC WF 2015 E · Evolution in Parallel
+icpc-wf:2015/F	luogu:P6909	ICPC WF 2015 F · Keyboarding
+icpc-wf:2015/G	uva:1715	ICPC WF 2015 G · Pipe Stream
+icpc-wf:2015/H	uva:1716	ICPC WF 2015 H · Qanat
+icpc-wf:2015/I	uva:1717	ICPC WF 2015 I · Ship Traffic
+icpc-wf:2015/J	uva:1718	ICPC WF 2015 J · Tile Cutting
+icpc-wf:2015/K	uva:1719	ICPC WF 2015 K · Tours
+icpc-wf:2015/L	uva:1720	ICPC WF 2015 L · Weather Report
+icpc-wf:2015/M	uva:1721	ICPC WF 2015 M · Window Manager
+icpc-wf:2016/A	uva:1736	ICPC WF 2016 A · Balanced Diet
+icpc-wf:2016/B	uva:1737	ICPC WF 2016 B · Branch Assignment
+icpc-wf:2016/C	uva:1738	ICPC WF 2016 C · Ceiling Function
+icpc-wf:2016/D	uva:1739	ICPC WF 2016 D · Clock Breaking
+icpc-wf:2016/E	uva:1740	ICPC WF 2016 E · Forever Young
+icpc-wf:2016/F	uva:1741	ICPC WF 2016 F · Longest Rivers
+icpc-wf:2016/G	uva:1742	ICPC WF 2016 G · Oil
+icpc-wf:2016/H	uva:1743	ICPC WF 2016 H · Polygonal Puzzle
+icpc-wf:2016/I	uva:1744	ICPC WF 2016 I · Road Times
+icpc-wf:2016/J	uva:1745	ICPC WF 2016 J · Spin Doctor
+icpc-wf:2016/K	uva:1746	ICPC WF 2016 K · String Theory
+icpc-wf:2016/L	uva:1747	ICPC WF 2016 L · Swap Space
+icpc-wf:2016/M	uva:1748	ICPC WF 2016 M · What Really Happened on Mars?
+icpc-wf:2017/A	uva:1749	ICPC WF 2017 A · Airport Construction
+icpc-wf:2017/B	uva:1750	ICPC WF 2017 B · Get a Clue!
+icpc-wf:2017/C	uva:1751	ICPC WF 2017 C · Mission Improbable
+icpc-wf:2017/D	uva:1752	ICPC WF 2017 D · Money for Nothing
+icpc-wf:2017/E	uva:1753	ICPC WF 2017 E · Need for Speed
+icpc-wf:2017/F	uva:1754	ICPC WF 2017 F · Posterize
+icpc-wf:2017/G	uva:1755	ICPC WF 2017 G · Replicate Replicate Rfplicbte
+icpc-wf:2017/H	uva:1756	ICPC WF 2017 H · Scenery
+icpc-wf:2017/I	uva:1757	ICPC WF 2017 I · Secret Chamber at Mount Rushmore
+icpc-wf:2017/J	uva:1758	ICPC WF 2017 J · Son of Pipe Stream
+icpc-wf:2017/K	uva:1759	ICPC WF 2017 K · Tarot Sham Boast
+icpc-wf:2017/L	uva:1760	ICPC WF 2017 L · Visual Python++
+icpc-wf:2018/A	kattis:catch	ICPC WF 2018 A · Catch the Plane
+icpc-wf:2018/B	kattis:comma	ICPC WF 2018 B · Comma Sprinkler
+icpc-wf:2018/C	kattis:conquertheworld	ICPC WF 2018 C · Conquer The World
+icpc-wf:2018/D	kattis:gemisland	ICPC WF 2018 D · Gem Island
+icpc-wf:2018/E	kattis:gettingjump	ICPC WF 2018 E · Getting a Jump on Crime
+icpc-wf:2018/F	kattis:gowithflow	ICPC WF 2018 F · Go with the Flow
+icpc-wf:2018/G	kattis:pandapreserve	ICPC WF 2018 G · Panda Preserve
+icpc-wf:2018/H	kattis:single	ICPC WF 2018 H · Single Cut of Failure
+icpc-wf:2018/I	kattis:triangles3	ICPC WF 2018 I · Triangles
+icpc-wf:2018/J	kattis:uncrossedknights	ICPC WF 2018 J · Uncrossed Knight’s Tour
+icpc-wf:2018/K	kattis:newfiber	ICPC WF 2018 K · Wireless is the New Fiber
+icpc-wf:2019/A	kattis:azulejos	ICPC WF 2019 A · Azulejos
+icpc-wf:2019/B	kattis:beautifulbridges	ICPC WF 2019 B · Beautiful Bridges
+icpc-wf:2019/C	kattis:checks	ICPC WF 2019 C · Checks Post Facto
+icpc-wf:2019/D	kattis:circular	ICPC WF 2019 D · Circular DNA
+icpc-wf:2019/E	kattis:deadend	ICPC WF 2019 E · Dead-End Detector
+icpc-wf:2019/F	kattis:directingrainfall	ICPC WF 2019 F · Directing Rainfall
+icpc-wf:2019/G	kattis:firstofhername	ICPC WF 2019 G · First of Her Name
+icpc-wf:2019/H	kattis:hobsonstrains	ICPC WF 2019 H · Hobson’s Trains
+icpc-wf:2019/I	kattis:karel	ICPC WF 2019 I · Karel the Robot
+icpc-wf:2019/J	kattis:minigolf	ICPC WF 2019 J · Miniature Golf
+icpc-wf:2019/K	kattis:trafficblights	ICPC WF 2019 K · Traffic Blights
+icpc-wf:2020/A	kattis:cardiology	ICPC WF 2020 A · Cardiology
+icpc-wf:2020/B	kattis:speedlimit2	ICPC WF 2020 B · The Cost of Speed Limits
+icpc-wf:2020/C	kattis:domes	ICPC WF 2020 C · Domes
+icpc-wf:2020/D	kattis:genefolding	ICPC WF 2020 D · Gene Folding
+icpc-wf:2020/E	kattis:landscape	ICPC WF 2020 E · Landscape Generator
+icpc-wf:2020/F	kattis:leylines	ICPC WF 2020 F · Ley Lines
+icpc-wf:2020/G	kattis:opportunity	ICPC WF 2020 G · Opportunity Cost
+icpc-wf:2020/H	kattis:qcqc	ICPC WF 2020 H · QC QC
+icpc-wf:2020/I	kattis:quests	ICPC WF 2020 I · Quests
+icpc-wf:2020/J	kattis:snoproblem	ICPC WF 2020 J · ’S No Problem
+icpc-wf:2020/K	kattis:space	ICPC WF 2020 K · Space Walls
+icpc-wf:2020/L	kattis:sweepstakes	ICPC WF 2020 L · Sweep Stakes
+icpc-wf:2020/M	kattis:trailingdigits	ICPC WF 2020 M · Trailing Digits
+icpc-wf:2020/N	kattis:vector	ICPC WF 2020 N · What’s Our Vector, Victor?
+icpc-wf:2020/O	kattis:planets	ICPC WF 2020 O · Which Planet is This?!
+icpc-wf:2021/A	kattis:crystalcrosswind	ICPC WF 2021 A · Crystal Crosswind
+icpc-wf:2021/B	kattis:dungeoncrawler	ICPC WF 2021 B · Dungeon Crawler
+icpc-wf:2021/C	kattis:fairdivision2	ICPC WF 2021 C · Fair Division
+icpc-wf:2021/D	kattis:guardiansofthegallery	ICPC WF 2021 D · Guardians of the Gallery
+icpc-wf:2021/E	kattis:handofthefreemarked	ICPC WF 2021 E · Hand of the Free Marked
+icpc-wf:2021/F	kattis:islandsfromthesky	ICPC WF 2021 F · Islands from the Sky
+icpc-wf:2021/G	kattis:mosaicbrowsing	ICPC WF 2021 G · Mosaic Browsing
+icpc-wf:2021/H	kattis:prehistoricprograms	ICPC WF 2021 H · Prehistoric Programs
+icpc-wf:2021/I	kattis:spiderwalk	ICPC WF 2021 I · Spider Walk
+icpc-wf:2021/J	kattis:splitstream	ICPC WF 2021 J · Splitstream
+icpc-wf:2021/K	kattis:takeonmeme	ICPC WF 2021 K · Take On Meme
+icpc-wf:2021/L	kattis:whereami	ICPC WF 2021 L · Where Am I?
+icpc-wf:2022/P	kattis:turningred	ICPC WF 2022 P · Turning Red
+icpc-wf:2022/R	kattis:zoomanagement	ICPC WF 2022 R · Zoo Management
+icpc-wf:2022/S	kattis:bridgingthegap	ICPC WF 2022 S · Bridging the Gap
+icpc-wf:2022/T	kattis:carlsvacation	ICPC WF 2022 T · Carl’s Vacation
+icpc-wf:2022/V	kattis:threekindsofdice	ICPC WF 2022 V · Three Kinds of Dice
+icpc-wf:2022/W	kattis:riddleofthesphinx	ICPC WF 2022 W · Riddle of the Sphinx
+icpc-wf:2023/A	kattis:riddleofthesphinx	ICPC WF 2023 A · Riddle of the Sphinx
+icpc-wf:2023/B	kattis:schedule	ICPC WF 2023 B · Schedule
+icpc-wf:2023/C	kattis:threekindsofdice	ICPC WF 2023 C · Three Kinds of Dice
+icpc-wf:2023/D	kattis:carlsvacation	ICPC WF 2023 D · Carl’s Vacation
+icpc-wf:2023/E	kattis:arecurringproblem	ICPC WF 2023 E · A Recurring Problem
+icpc-wf:2023/F	kattis:tiltingtiles	ICPC WF 2023 F · Tilting Tiles
+icpc-wf:2023/G	kattis:turningred	ICPC WF 2023 G · Turning Red
+icpc-wf:2023/H	kattis:jetlag	ICPC WF 2023 H · Jet Lag
+icpc-wf:2023/I	kattis:waterworld	ICPC WF 2023 I · Waterworld
+icpc-wf:2023/J	kattis:bridgingthegap	ICPC WF 2023 J · Bridging the Gap
+icpc-wf:2023/K	kattis:aleaiactaest	ICPC WF 2023 K · Alea Iacta Est
+icpc-wf:2024/A	kattis:billboards	ICPC WF 2024 A · Billboards
+icpc-wf:2024/B	kattis:bingoforthewin	ICPC WF 2024 B · Bingo for the Win!
+icpc-wf:2024/C	kattis:citizenship	ICPC WF 2024 C · Citizenship
+icpc-wf:2024/D	kattis:doubleshorsebackwrestling	ICPC WF 2024 D · Doubles Horseback Wrestling
+icpc-wf:2024/E	kattis:flippingcontainer	ICPC WF 2024 E · Flipping Container
+icpc-wf:2024/F	kattis:friendlyrivalry	ICPC WF 2024 F · Friendly Rivalry
+icpc-wf:2024/G	kattis:kindergarten2	ICPC WF 2024 G · Kindergarten
+icpc-wf:2024/H	kattis:maxwellsdemon	ICPC WF 2024 H · Maxwell’s Demon
+icpc-wf:2024/I	kattis:steppeonit	ICPC WF 2024 I · Steppe on It
+icpc-wf:2024/J	kattis:thesilkroad	ICPC WF 2024 J · The Silk Road . . . with Robots!
+icpc-wf:2024/K	kattis:towerofnoiha	ICPC WF 2024 K · Tower of noiHa
+icpc-wf:2024/L	kattis:whereaminow	ICPC WF 2024 L · Where Am I Now?
+kattis:airport	uva:1749	ICPC WF 2017 A · Airport Construction
+kattis:archaeologicalrecovery	icpc-wf:2022/Z	ICPC WF 2022 · Archaeological Recovery
+kattis:artichoke	uva:1709	ICPC WF 2015 A · Amalgamated Artichokes
+kattis:askewedreasoning	icpc-wf:2025/A	ICPC WF 2025 · A-Skew-ed Reasoning
+kattis:assembly	uva:1572	ICPC WF 2013 A · Self-Assembly
+kattis:asteroids	uva:1710	ICPC WF 2015 B · Asteroids
+kattis:baggage	uva:1697	ICPC WF 2014 A · Baggage
+kattis:balanceddiet2	uva:1736	ICPC WF 2016 A · Balanced Diet
+kattis:bettor	uva:1573	ICPC WF 2013 B · Hey, Better Bettor
+kattis:blackboardgame	icpc-wf:2025/B	ICPC WF 2025 · Blackboard Game
+kattis:bottles	uva:1280	ICPC WF 2012 B · Curvy Little Bottles
+kattis:branch	uva:1737	ICPC WF 2016 B · Branch Assignment
+kattis:brideofpipestream	icpc-wf:2025/C	ICPC WF 2025 · Bride of Pipe Stream
+kattis:buffet	uva:1698	ICPC WF 2014 B · Buffed Buffet
+kattis:buggyrover	icpc-wf:2025/D	ICPC WF 2025 · Buggy Rover
+kattis:bustour	uva:1281	ICPC WF 2012 C · Bus Tour
+kattis:catering	uva:1711	ICPC WF 2015 C · Catering
+kattis:ceiling	uva:1738	ICPC WF 2016 C · Ceiling Function
+kattis:cheese	uva:1712	ICPC WF 2015 D · Cutting Cheese
+kattis:clock	uva:1739	ICPC WF 2016 D · Clock Breaking
+kattis:clue	uva:1750	ICPC WF 2017 B · Get a Clue!
+kattis:compression2	icpc-wf:2022/Y	ICPC WF 2022 · Compression
+kattis:congest	uva:1574	ICPC WF 2013 C · Surely You Congest
+kattis:crane	uva:1699	ICPC WF 2014 C · Crane Balancing
+kattis:deliveryservice	icpc-wf:2025/E	ICPC WF 2025 · Delivery Service
+kattis:doingthecontainershuffle	icpc-wf:2022/Q	ICPC WF 2022 · Doing the Container Shuffle
+kattis:evolution	uva:1713	ICPC WF 2015 E · Evolution in Parallel
+kattis:factors	uva:1575	ICPC WF 2013 D · Factors
+kattis:fibonacci	uva:1282	ICPC WF 2012 D · Fibonacci Words
+kattis:flightpath	uva:1288	ICPC WF 2012 J · Shortest Flight Path
+kattis:foreveryoung	uva:1740	ICPC WF 2016 E · Forever Young
+kattis:game	uva:1700	ICPC WF 2014 D · Game Strategy
+kattis:harvard	uva:1576	ICPC WF 2013 E · Harvard
+kattis:herdingcats	icpc-wf:2025/F	ICPC WF 2025 · Herding Cats
+kattis:improbable	uva:1751	ICPC WF 2017 C · Mission Improbable
+kattis:infiltration2	uva:1283	ICPC WF 2012 E · Infiltration
+kattis:keyboard	luogu:P6909	ICPC WF 2015 F · Keyboarding
+kattis:keys	uva:1284	ICPC WF 2012 F · Keys
+kattis:lavamoat	icpc-wf:2025/G	ICPC WF 2025 · Lava Moat
+kattis:low	uva:1577	ICPC WF 2013 F · Low Power
+kattis:maptiles	uva:1578	ICPC WF 2013 G · Map Tiles
+kattis:mars	uva:1748	ICPC WF 2016 M · What Really Happened on Mars?
+kattis:matryoshka	uva:1579	ICPC WF 2013 H · Matryoshka
+kattis:maze	uva:1701	ICPC WF 2014 E · Maze Reduction
+kattis:messenger	uva:1702	ICPC WF 2014 F · Messenger
+kattis:metal	uva:1703	ICPC WF 2014 G · Metal Processing Plant
+kattis:minflow	uva:1285	ICPC WF 2012 G · Minimum Cost Flow
+kattis:money	uva:1752	ICPC WF 2017 D · Money for Nothing
+kattis:oil2	uva:1742	ICPC WF 2016 G · Oil
+kattis:pachinko	uva:1704	ICPC WF 2014 H · Pachinko
+kattis:pipe	uva:1715	ICPC WF 2015 G · Pipe Stream
+kattis:pirate	uva:1580	ICPC WF 2013 I · Pirate Chest
+kattis:pollution	uva:1581	ICPC WF 2013 J · Pollution Solution
+kattis:posterize	uva:1754	ICPC WF 2017 F · Posterize
+kattis:puzzle2	uva:1743	ICPC WF 2016 H · Polygonal Puzzle
+kattis:qanat	uva:1716	ICPC WF 2015 H · Qanat
+kattis:quartets	icpc-wf:2022/X	ICPC WF 2022 · Quartets
+kattis:rangers	uva:1279	ICPC WF 2012 A · Asteroid Rangers
+kattis:replicate	uva:1755	ICPC WF 2017 G · Replicate Replicate Rfplicbte
+kattis:rivers	uva:1741	ICPC WF 2016 F · Longest Rivers
+kattis:roadtimes	uva:1744	ICPC WF 2016 I · Road Times
+kattis:roomservice	uva:1286	ICPC WF 2012 H · Room Service
+kattis:safebet	uva:1287	ICPC WF 2012 I · A Safe Bet
+kattis:scenery	uva:1756	ICPC WF 2017 H · Scenery
+kattis:scorevalues	icpc-wf:2025/H	ICPC WF 2025 · Score Values
+kattis:secretchamber	uva:1757	ICPC WF 2017 I · Secret Chamber at Mount Rushmore
+kattis:sensor	uva:1705	ICPC WF 2014 I · Sensor Network
+kattis:ship	uva:1717	ICPC WF 2015 I · Ship Traffic
+kattis:skiing	uva:1706	ICPC WF 2014 J · Skiing
+kattis:slotmachine	icpc-wf:2025/I	ICPC WF 2025 · Slot Machine
+kattis:sonofpipestream	uva:1758	ICPC WF 2017 J · Son of Pipe Stream
+kattis:speed	uva:1753	ICPC WF 2017 E · Need for Speed
+kattis:spin	uva:1745	ICPC WF 2016 J · Spin Doctor
+kattis:stacking	uva:1289	ICPC WF 2012 K · Stacking Plates
+kattis:stackingcups	icpc-wf:2025/J	ICPC WF 2025 · Stacking Cups
+kattis:string	uva:1746	ICPC WF 2016 K · String Theory
+kattis:surveillance	uva:1707	ICPC WF 2014 K · Surveillance
+kattis:swapspace	uva:1747	ICPC WF 2016 L · Swap Space
+kattis:takeover	uva:1290	ICPC WF 2012 L · Takeover Wars
+kattis:tarotshamboast	uva:1759	ICPC WF 2017 K · Tarot Sham Boast
+kattis:tiles	uva:1718	ICPC WF 2015 J · Tile Cutting
+kattis:tours	uva:1719	ICPC WF 2015 K · Tours
+kattis:toytraintracks	icpc-wf:2022/U	ICPC WF 2022 · Toy Train Tracks
+kattis:treasuremap2	icpc-wf:2025/K	ICPC WF 2025 · Treasure Map
+kattis:tree	uva:1582	ICPC WF 2013 K · Up a Tree
+kattis:visual	uva:1760	ICPC WF 2017 L · Visual Python++
+kattis:walkingonsunshine	icpc-wf:2025/L	ICPC WF 2025 · Walking on Sunshine
+kattis:weather	uva:1720	ICPC WF 2015 L · Weather Report
+kattis:windows	uva:1721	ICPC WF 2015 M · Window Manager
+kattis:wire	uva:1708	ICPC WF 2014 L · Wire Crossing
+loj:6403	kattis:catch	ICPC WF 2018 · Catch the Plane · 6403
+loj:6404	kattis:comma	ICPC WF 2018 · Comma Sprinkler · 6404
+loj:6405	kattis:conquertheworld	ICPC WF 2018 · Conquer The World · 6405
+loj:6406	kattis:gemisland	ICPC WF 2018 · Gem Island · 6406
+loj:6407	kattis:gettingjump	ICPC WF 2018 · Getting a Jump on Crime · 6407
+loj:6408	kattis:gowithflow	ICPC WF 2018 · Go with the Flow · 6408
+loj:6409	kattis:pandapreserve	ICPC WF 2018 · Panda Preserve · 6409
+loj:6410	kattis:single	ICPC WF 2018 · Single Cut of Failure · 6410
+loj:6411	kattis:triangles3	ICPC WF 2018 · Triangles · 6411
+loj:6412	kattis:uncrossedknights	ICPC WF 2018 · Uncrossed Knight's Tour · 6412
+loj:6413	kattis:newfiber	ICPC WF 2018 · Wireless is the New Fiber · 6413
+loj:6470	uva:1749	ICPC WF 2017 · Airport Construction · 6470
+loj:6471	uva:1750	ICPC WF 2017 · Get a Clue! · 6471
+loj:6472	uva:1751	ICPC WF 2017 · Mission Improbable · 6472
+loj:6473	uva:1752	ICPC WF 2017 · Money for Nothing · 6473
+loj:6474	uva:1753	ICPC WF 2017 · Need for Speed · 6474
+loj:6475	uva:1754	ICPC WF 2017 · Posterize · 6475
+loj:6476	uva:1755	ICPC WF 2017 · Replicate Replicate Rfplicbte · 6476
+loj:6477	uva:1756	ICPC WF 2017 · Scenery · 6477
+loj:6478	uva:1757	ICPC WF 2017 · Secret Chamber at Mount Rushmore · 6478
+loj:6479	uva:1758	ICPC WF 2017 · Son of Pipe Stream · 6479
+loj:6480	uva:1759	ICPC WF 2017 · Tarot Sham Boast · 6480
+loj:6481	uva:1760	ICPC WF 2017 · Visual Python++ · 6481
+loj:6577	kattis:azulejos	ICPC WF 2019 · Azulejos · 6577
+loj:6578	kattis:beautifulbridges	ICPC WF 2019 · Beautiful Bridges · 6578
+loj:6579	kattis:checks	ICPC WF 2019 · Checks Post Facto · 6579
+loj:6580	kattis:circular	ICPC WF 2019 · Circular DNA · 6580
+loj:6581	kattis:deadend	ICPC WF 2019 · Dead-End Detector · 6581
+loj:6582	kattis:directingrainfall	ICPC WF 2019 · Directing Rainfall · 6582
+loj:6583	kattis:firstofhername	ICPC WF 2019 · First of Her Name · 6583
+loj:6584	kattis:hobsonstrains	ICPC WF 2019 · Hobson's Trains · 6584
+loj:6585	kattis:karel	ICPC WF 2019 · Karel the Robot · 6585
+loj:6586	kattis:minigolf	ICPC WF 2019 · Miniature Golf · 6586
+loj:6587	kattis:trafficblights	ICPC WF 2019 · Traffic Blights · 6587
+loj:6790	kattis:cardiology	ICPC WF 2020 · Cardiology · 6790
+loj:6791	kattis:speedlimit2	ICPC WF 2020 · The Cost of Speed Limits · 6791
+loj:6792	kattis:domes	ICPC WF 2020 · Domes · 6792
+loj:6793	kattis:genefolding	ICPC WF 2020 · Gene Folding · 6793
+loj:6794	kattis:landscape	ICPC WF 2020 · Landscape Generator · 6794
+loj:6795	kattis:leylines	ICPC WF 2020 · Ley Lines · 6795
+loj:6796	kattis:opportunity	ICPC WF 2020 · Opportunity Cost · 6796
+loj:6797	kattis:qcqc	ICPC WF 2020 · QC QC · 6797
+loj:6798	kattis:quests	ICPC WF 2020 · Quests · 6798
+loj:6799	kattis:snoproblem	ICPC WF 2020 · 'S No Problem · 6799
+loj:6800	kattis:space	ICPC WF 2020 · Space Walls · 6800
+loj:6801	kattis:sweepstakes	ICPC WF 2020 · Sweep Stakes · 6801
+loj:6802	kattis:trailingdigits	ICPC WF 2020 · Trailing Digits · 6802
+loj:6803	kattis:vector	ICPC WF 2020 · What's Our Vector, Victor? · 6803
+loj:6804	kattis:planets	ICPC WF 2020 · Which Planet is This?! · 6804
+loj:6852	kattis:crystalcrosswind	ICPC WF 2021 · Crystal Crosswind · 6852
+loj:6853	kattis:dungeoncrawler	ICPC WF 2021 · Dungeon Crawler · 6853
+loj:6854	kattis:fairdivision2	ICPC WF 2021 · Fair Division · 6854
+loj:6855	kattis:guardiansofthegallery	ICPC WF 2021 · Guardians of the Gallery · 6855
+loj:6856	kattis:handofthefreemarked	ICPC WF 2021 · Hand of the Free Marked · 6856
+loj:6857	kattis:islandsfromthesky	ICPC WF 2021 · Islands from the Sky · 6857
+loj:6858	kattis:mosaicbrowsing	ICPC WF 2021 · Mosaic Browsing · 6858
+loj:6859	kattis:prehistoricprograms	ICPC WF 2021 · Prehistoric Programs · 6859
+loj:6860	kattis:spiderwalk	ICPC WF 2021 · Spider Walk · 6860
+loj:6861	kattis:splitstream	ICPC WF 2021 · Splitstream · 6861
+loj:6862	kattis:takeonmeme	ICPC WF 2021 · Take On Meme · 6862
+loj:6863	kattis:whereami	ICPC WF 2021 · Where Am I? · 6863
+loj:6928	kattis:riddleofthesphinx	ICPC WF 2022 · Riddle of the Sphinx · 6928
+loj:6929	kattis:schedule	ICPC WF 2023 · Schedule · 6929
+loj:6930	kattis:threekindsofdice	ICPC WF 2022 · Three Kinds of Dice · 6930
+loj:6931	kattis:carlsvacation	ICPC WF 2022 · Carl's Vacation · 6931
+loj:6932	kattis:arecurringproblem	ICPC WF 2023 · A Recurring Problem · 6932
+loj:6933	kattis:tiltingtiles	ICPC WF 2023 · Tilting Tiles · 6933
+loj:6934	kattis:turningred	ICPC WF 2022 · Turning Red · 6934
+loj:6935	kattis:jetlag	ICPC WF 2023 · Jet Lag · 6935
+loj:6936	kattis:waterworld	ICPC WF 2023 · Waterworld · 6936
+loj:6937	kattis:bridgingthegap	ICPC WF 2022 · Bridging the Gap · 6937
+loj:6938	kattis:aleaiactaest	ICPC WF 2023 · Alea Iacta Est · 6938
+loj:6939	icpc-wf:2022/Q	ICPC WF 2022 · Doing the Container Shuffle · 6939
+loj:6940	kattis:zoomanagement	ICPC WF 2022 · Zoo Management · 6940
+loj:6941	icpc-wf:2022/U	ICPC WF 2022 · Toy Train Tracks · 6941
+loj:6942	icpc-wf:2022/X	ICPC WF 2022 · Quartets · 6942
+loj:6943	icpc-wf:2022/Y	ICPC WF 2022 · Compression · 6943
+loj:6944	icpc-wf:2022/Z	ICPC WF 2022 · Archaeological Recovery · 6944
+loj:6971	kattis:billboards	ICPC WF 2024 · Billboards · 6971
+loj:6972	kattis:bingoforthewin	ICPC WF 2024 · Bingo for the Win! · 6972
+loj:6973	kattis:citizenship	ICPC WF 2024 · Citizenship · 6973
+loj:6974	kattis:doubleshorsebackwrestling	ICPC WF 2024 · Doubles Horseback Wrestling · 6974
+loj:6975	kattis:flippingcontainer	ICPC WF 2024 · Flipping Container · 6975
+loj:6976	kattis:friendlyrivalry	ICPC WF 2024 · Friendly Rivalry · 6976
+loj:6977	kattis:kindergarten2	ICPC WF 2024 · Kindergarten · 6977
+loj:6978	kattis:maxwellsdemon	ICPC WF 2024 · Maxwell's Demon · 6978
+loj:6979	kattis:steppeonit	ICPC WF 2024 · Steppe on It · 6979
+loj:6980	kattis:thesilkroad	ICPC WF 2024 · The Silk Road ... with Robots! · 6980
+loj:6981	kattis:towerofnoiha	ICPC WF 2024 · Tower of noiHa · 6981
+loj:6982	kattis:whereaminow	ICPC WF 2024 · Where Am I Now? · 6982
+loj:6983	icpc-wf:2025/A	ICPC WF 2025 · A-Skew-ed Reasoning · 6983
+loj:6984	icpc-wf:2025/B	ICPC WF 2025 · Blackboard Game · 6984
+loj:6985	icpc-wf:2025/C	ICPC WF 2025 · Bride of Pipe Stream · 6985
+loj:6986	icpc-wf:2025/D	ICPC WF 2025 · Buggy Rover · 6986
+loj:6987	icpc-wf:2025/E	ICPC WF 2025 · Delivery Service · 6987
+loj:6988	icpc-wf:2025/F	ICPC WF 2025 · Herding Cats · 6988
+loj:6989	icpc-wf:2025/G	ICPC WF 2025 · Lava Moat · 6989
+loj:6990	icpc-wf:2025/H	ICPC WF 2025 · Score Values · 6990
+loj:6991	icpc-wf:2025/I	ICPC WF 2025 · Slot Machine · 6991
+loj:6992	icpc-wf:2025/J	ICPC WF 2025 · Stacking Cups · 6992
+loj:6993	icpc-wf:2025/K	ICPC WF 2025 · Treasure Map · 6993
+loj:6994	icpc-wf:2025/L	ICPC WF 2025 · Walking on Sunshine · 6994
+luogu:P1237	uva:219	ICPC WF 1992 E · Department of Redundancy Department
+luogu:P1691	uva:1742	ICPC WF 2016 G · Oil
+luogu:P2583	uva:1025	ICPC WF 2003 H · A Spy in the Metro
+luogu:P2836	uva:222	ICPC WF 1993 A · Budget Travel
+luogu:P6251	kattis:azulejos	ICPC WF 2019 A · Azulejos
+luogu:P6252	kattis:beautifulbridges	ICPC WF 2019 B · Beautiful Bridges
+luogu:P6253	kattis:checks	ICPC WF 2019 C · Checks Post Facto
+luogu:P6254	kattis:circular	ICPC WF 2019 D · Circular DNA
+luogu:P6255	kattis:deadend	ICPC WF 2019 E · Dead-End Detector
+luogu:P6256	kattis:directingrainfall	ICPC WF 2019 F · Directing Rainfall
+luogu:P6257	kattis:firstofhername	ICPC WF 2019 G · First of Her Name
+luogu:P6258	kattis:hobsonstrains	ICPC WF 2019 H · Hobson’s Trains
+luogu:P6259	kattis:karel	ICPC WF 2019 I · Karel the Robot
+luogu:P6260	kattis:minigolf	ICPC WF 2019 J · Miniature Golf
+luogu:P6261	kattis:trafficblights	ICPC WF 2019 K · Traffic Blights
+luogu:P6892	uva:1697	ICPC WF 2014 A · Baggage
+luogu:P6893	uva:1698	ICPC WF 2014 B · Buffed Buffet
+luogu:P6894	uva:1699	ICPC WF 2014 C · Crane Balancing
+luogu:P6895	uva:1700	ICPC WF 2014 D · Game Strategy
+luogu:P6896	uva:1701	ICPC WF 2014 E · Maze Reduction
+luogu:P6897	uva:1702	ICPC WF 2014 F · Messenger
+luogu:P6898	uva:1703	ICPC WF 2014 G · Metal Processing Plant
+luogu:P6899	uva:1704	ICPC WF 2014 H · Pachinko
+luogu:P6900	uva:1705	ICPC WF 2014 I · Sensor Network
+luogu:P6901	uva:1706	ICPC WF 2014 J · Skiing
+luogu:P6902	uva:1707	ICPC WF 2014 K · Surveillance
+luogu:P6903	uva:1708	ICPC WF 2014 L · Wire Crossing
+luogu:P6904	uva:1709	ICPC WF 2015 A · Amalgamated Artichokes
+luogu:P6905	uva:1710	ICPC WF 2015 B · Asteroids
+luogu:P6906	uva:1711	ICPC WF 2015 C · Catering
+luogu:P6907	uva:1712	ICPC WF 2015 D · Cutting Cheese
+luogu:P6908	uva:1713	ICPC WF 2015 E · Evolution in Parallel
+luogu:P6910	uva:1715	ICPC WF 2015 G · Pipe Stream
+luogu:P6911	uva:1716	ICPC WF 2015 H · Qanat
+luogu:P6912	uva:1717	ICPC WF 2015 I · Ship Traffic
+luogu:P6913	uva:1718	ICPC WF 2015 J · Tile Cutting
+luogu:P6914	uva:1719	ICPC WF 2015 K · Tours
+luogu:P6915	uva:1720	ICPC WF 2015 L · Weather Report
+luogu:P6916	uva:1721	ICPC WF 2015 M · Window Manager
+luogu:P6917	uva:1736	ICPC WF 2016 A · Balanced Diet
+luogu:P6918	uva:1737	ICPC WF 2016 B · Branch Assignment
+luogu:P6919	uva:1738	ICPC WF 2016 C · Ceiling Function
+luogu:P6920	uva:1739	ICPC WF 2016 D · Clock Breaking
+luogu:P6921	uva:1740	ICPC WF 2016 E · Forever Young
+luogu:P6922	uva:1741	ICPC WF 2016 F · Longest Rivers
+luogu:P6923	uva:1743	ICPC WF 2016 H · Polygonal Puzzle
+luogu:P6924	uva:1744	ICPC WF 2016 I · Road Times
+luogu:P6925	uva:1745	ICPC WF 2016 J · Spin Doctor
+luogu:P6926	uva:1746	ICPC WF 2016 K · String Theory
+luogu:P6927	uva:1747	ICPC WF 2016 L · Swap Space
+luogu:P6928	uva:1748	ICPC WF 2016 M · What Really Happened on Mars?
+luogu:P6929	uva:1749	ICPC WF 2017 A · Airport Construction
+luogu:P6930	uva:1750	ICPC WF 2017 B · Get a Clue!
+luogu:P6931	uva:1751	ICPC WF 2017 C · Mission Improbable
+luogu:P6932	uva:1752	ICPC WF 2017 D · Money for Nothing
+luogu:P6933	uva:1753	ICPC WF 2017 E · Need for Speed
+luogu:P6934	uva:1754	ICPC WF 2017 F · Posterize
+luogu:P6935	uva:1755	ICPC WF 2017 G · Replicate Replicate Rfplicbte
+luogu:P6936	uva:1756	ICPC WF 2017 H · Scenery
+luogu:P6937	uva:1757	ICPC WF 2017 I · Secret Chamber at Mount Rushmore
+luogu:P6938	uva:1758	ICPC WF 2017 J · Son of Pipe Stream
+luogu:P6939	uva:1759	ICPC WF 2017 K · Tarot Sham Boast
+luogu:P6940	uva:1760	ICPC WF 2017 L · Visual Python++
+luogu:P6941	kattis:catch	ICPC WF 2018 A · Catch the Plane
+luogu:P6942	kattis:comma	ICPC WF 2018 B · Comma Sprinkler
+luogu:P6943	kattis:conquertheworld	ICPC WF 2018 C · Conquer The World
+luogu:P6944	kattis:gemisland	ICPC WF 2018 D · Gem Island
+luogu:P6945	kattis:gettingjump	ICPC WF 2018 E · Getting a Jump on Crime
+luogu:P6946	kattis:gowithflow	ICPC WF 2018 F · Go with the Flow
+luogu:P6947	kattis:pandapreserve	ICPC WF 2018 G · Panda Preserve
+luogu:P6948	kattis:single	ICPC WF 2018 H · Single Cut of Failure
+luogu:P6949	kattis:triangles3	ICPC WF 2018 I · Triangles
+luogu:P6950	kattis:uncrossedknights	ICPC WF 2018 J · Uncrossed Knight’s Tour
+luogu:P6951	kattis:newfiber	ICPC WF 2018 K · Wireless is the New Fiber
+luogu:P8128	kattis:cardiology	ICPC WF 2020 A · Cardiology
+luogu:P8129	kattis:speedlimit2	ICPC WF 2020 B · The Cost of Speed Limits
+luogu:P8130	kattis:domes	ICPC WF 2020 C · Domes
+luogu:P8131	kattis:genefolding	ICPC WF 2020 D · Gene Folding
+luogu:P8132	kattis:landscape	ICPC WF 2020 E · Landscape Generator
+luogu:P8133	kattis:leylines	ICPC WF 2020 F · Ley Lines
+luogu:P8134	kattis:opportunity	ICPC WF 2020 G · Opportunity Cost
+luogu:P8135	kattis:qcqc	ICPC WF 2020 H · QC QC
+luogu:P8136	kattis:quests	ICPC WF 2020 I · Quests
+luogu:P8137	kattis:snoproblem	ICPC WF 2020 J · ’S No Problem
+luogu:P8138	kattis:space	ICPC WF 2020 K · Space Walls
+luogu:P8139	kattis:sweepstakes	ICPC WF 2020 L · Sweep Stakes
+luogu:P8140	kattis:trailingdigits	ICPC WF 2020 M · Trailing Digits
+luogu:P8141	kattis:vector	ICPC WF 2020 N · What’s Our Vector, Victor?
+luogu:P8142	kattis:planets	ICPC WF 2020 O · Which Planet is This?!
+luogu:P9439	kattis:crystalcrosswind	ICPC WF 2021 A · Crystal Crosswind
+luogu:P9440	kattis:dungeoncrawler	ICPC WF 2021 B · Dungeon Crawler
+luogu:P9441	kattis:fairdivision2	ICPC WF 2021 C · Fair Division
+luogu:P9442	kattis:guardiansofthegallery	ICPC WF 2021 D · Guardians of the Gallery
+luogu:P9443	kattis:handofthefreemarked	ICPC WF 2021 E · Hand of the Free Marked
+luogu:P9444	kattis:islandsfromthesky	ICPC WF 2021 F · Islands from the Sky
+luogu:P9445	kattis:mosaicbrowsing	ICPC WF 2021 G · Mosaic Browsing
+luogu:P9446	kattis:prehistoricprograms	ICPC WF 2021 H · Prehistoric Programs
+luogu:P9447	kattis:spiderwalk	ICPC WF 2021 I · Spider Walk
+luogu:P9448	kattis:splitstream	ICPC WF 2021 J · Splitstream
+luogu:P9449	kattis:takeonmeme	ICPC WF 2021 K · Take On Meme
+luogu:P9450	kattis:whereami	ICPC WF 2021 L · Where Am I?
+luogu:P10615	uva:1572	ICPC WF 2013 A · Self-Assembly
+luogu:P10616	uva:1573	ICPC WF 2013 B · Hey, Better Bettor
+luogu:P10617	uva:1574	ICPC WF 2013 C · Surely You Congest
+luogu:P10618	uva:1575	ICPC WF 2013 D · Factors
+luogu:P10619	uva:1576	ICPC WF 2013 E · Harvard
+luogu:P10620	uva:1577	ICPC WF 2013 F · Low Power
+luogu:P10621	uva:1578	ICPC WF 2013 G · Map Tiles
+luogu:P10622	uva:1579	ICPC WF 2013 H · Matryoshka
+luogu:P10623	uva:1580	ICPC WF 2013 I · Pirate Chest
+luogu:P10624	uva:1581	ICPC WF 2013 J · Pollution Solution
+luogu:P10625	uva:1582	ICPC WF 2013 K · Up a Tree
+luogu:P12295	kattis:riddleofthesphinx	ICPC WF 2022 W · Riddle of the Sphinx
+luogu:P12296	kattis:schedule	ICPC WF 2023 B · Schedule
+luogu:P12297	kattis:threekindsofdice	ICPC WF 2022 V · Three Kinds of Dice
+luogu:P12298	kattis:carlsvacation	ICPC WF 2022 T · Carl’s Vacation
+luogu:P12299	kattis:arecurringproblem	ICPC WF 2023 E · A Recurring Problem
+luogu:P12300	kattis:tiltingtiles	ICPC WF 2023 F · Tilting Tiles
+luogu:P12301	kattis:turningred	ICPC WF 2022 P · Turning Red
+luogu:P12302	kattis:jetlag	ICPC WF 2023 H · Jet Lag
+luogu:P12303	kattis:waterworld	ICPC WF 2023 I · Waterworld
+luogu:P12304	kattis:bridgingthegap	ICPC WF 2022 S · Bridging the Gap
+luogu:P12305	kattis:aleaiactaest	ICPC WF 2023 K · Alea Iacta Est
+luogu:P12306	icpc-wf:2022/Q	ICPC WF 2022 Q · Doing the Container Shuffle
+luogu:P12307	kattis:zoomanagement	ICPC WF 2022 R · Zoo Management
+luogu:P12308	icpc-wf:2022/U	ICPC WF 2022 U · Toy Train Tracks
+luogu:P12309	icpc-wf:2022/X	ICPC WF 2022 X · Quartets
+luogu:P12310	icpc-wf:2022/Y	ICPC WF 2022 Y · Compression
+luogu:P12311	icpc-wf:2022/Z	ICPC WF 2022 Z · Archaeological Recovery
+luogu:P14280	icpc-wf:2025/A	ICPC WF 2025 A · A-Skew-ed Reasoning
+luogu:P14281	icpc-wf:2025/B	ICPC WF 2025 B · Blackboard Game
+luogu:P14282	icpc-wf:2025/C	ICPC WF 2025 C · Bride of Pipe Stream
+luogu:P14283	icpc-wf:2025/D	ICPC WF 2025 D · Buggy Rover
+luogu:P14284	icpc-wf:2025/E	ICPC WF 2025 E · Delivery Service
+luogu:P14285	icpc-wf:2025/F	ICPC WF 2025 F · Herding Cats
+luogu:P14286	icpc-wf:2025/G	ICPC WF 2025 G · Lava Moat
+luogu:P14287	icpc-wf:2025/H	ICPC WF 2025 H · Score Values
+luogu:P14288	icpc-wf:2025/I	ICPC WF 2025 I · Slot Machine
+luogu:P14289	icpc-wf:2025/J	ICPC WF 2025 J · Stacking Cups
+luogu:P14290	icpc-wf:2025/K	ICPC WF 2025 K · Treasure Map
+luogu:P14291	icpc-wf:2025/L	ICPC WF 2025 L · Walking on Sunshine
+luogu:P15464	kattis:billboards	ICPC WF 2024 A · Billboards
+luogu:P15465	kattis:bingoforthewin	ICPC WF 2024 B · Bingo for the Win!
+luogu:P15466	kattis:citizenship	ICPC WF 2024 C · Citizenship
+luogu:P15467	kattis:doubleshorsebackwrestling	ICPC WF 2024 D · Doubles Horseback Wrestling
+luogu:P15468	kattis:flippingcontainer	ICPC WF 2024 E · Flipping Container
+luogu:P15469	kattis:friendlyrivalry	ICPC WF 2024 F · Friendly Rivalry
+luogu:P15470	kattis:kindergarten2	ICPC WF 2024 G · Kindergarten
+luogu:P15471	kattis:maxwellsdemon	ICPC WF 2024 H · Maxwell’s Demon
+luogu:P15472	kattis:steppeonit	ICPC WF 2024 I · Steppe on It
+luogu:P15473	kattis:thesilkroad	ICPC WF 2024 J · The Silk Road . . . with Robots!
+luogu:P15474	kattis:towerofnoiha	ICPC WF 2024 K · Tower of noiHa
+luogu:P15475	kattis:whereaminow	ICPC WF 2024 L · Where Am I Now?
+poj:1870	uva:808	ICPC WF 1999 · Bee Breeding
+poj:1871	uva:809	ICPC WF 1999 · Bullet Hole
+poj:1872	uva:810	ICPC WF 1999 · A Dicey Problem
+poj:1873	uva:811	ICPC WF 1999 · The Fortified Forest
+poj:1874	uva:812	ICPC WF 1999 · Trade on Verweggistan
+poj:1876	uva:814	ICPC WF 1999 · The Letter Carrier's Rounds
+poj:1877	uva:815	ICPC WF 1999 · Flooded!
+poj:1878	uva:238	ICPC WF 1995 · Jill's Bike
+poj:1880	uva:240	ICPC WF 1995 · Variable Radix Huffman Encoding
+poj:1881	uva:241	ICPC WF 1995 · Sail Race
+poj:1884	uva:244	ICPC WF 1995 · Train Time
+poj:1885	uva:245	ICPC WF 1995 · Uncompress
+poj:1886	uva:230	ICPC WF 1994 · Borrowers
+poj:1887	uva:231	ICPC WF 1994 · Testing the CATCHER
+poj:1888	uva:232	ICPC WF 1994 · Crossword Answers
+poj:1889	uva:233	ICPC WF 1994 · Package Pricing
+poj:1890	uva:234	ICPC WF 1994 · Switching Channels
+poj:1891	uva:235	ICPC WF 1994 · Typesetting
+poj:1893	uva:237	ICPC WF 1994 · Monitoring Wheelchair Patients
+spoj:ADDMUL	uva:1101	ICPC WF 2011 · To Add or to Multiply
+spoj:BALLOON	uva:1009	ICPC WF 2002 · Balloons in a Box
+spoj:BUSINESS	uva:1108	ICPC WF 2011 · Mining Your Own Business
+spoj:DESERT	uva:1011	ICPC WF 2002 · Crossing the Desert
+spoj:FERRY	uva:1012	ICPC WF 2002 · Ferries
+spoj:FN16ASGN	uva:1737	ICPC WF 2016 · Branch Assignment
+spoj:FN16BASE	uva:1740	ICPC WF 2016 · Forever Young
+spoj:FN16CEIL	uva:1738	ICPC WF 2016 · Ceiling Function
+spoj:FN16CLK	uva:1739	ICPC WF 2016 · Clock Breaking
+spoj:FN16DIET	uva:1736	ICPC WF 2016 · Balanced Diet
+spoj:FN16MARS	uva:1748	ICPC WF 2016 · What Really Happened on Mars?
+spoj:FN16QUOT	uva:1746	ICPC WF 2016 · String Theory
+spoj:FN16RIVER	uva:1741	ICPC WF 2016 · Longest Rivers
+spoj:FN16ROAD	uva:1744	ICPC WF 2016 · Road Times
+spoj:FN16SWAP	uva:1747	ICPC WF 2016 · Swap Space
+spoj:HOSPITAL	uva:212	ICPC WF 1991 · Use of Hospital Facilities
+spoj:ISLHOP	uva:1013	ICPC WF 2002 · Island Hopping
+spoj:OIL	uva:1014	ICPC WF 2002 · Toil for Oil
+spoj:RECTNG2	uva:1015	ICPC WF 2002 · Partitions
+spoj:SCANNER	uva:229	ICPC WF 1993 · Scanner
+spoj:SSORT	uva:1016	ICPC WF 2002 · Silly Sort
+spoj:TOWER	uva:807	ICPC WF 1998 · Towers of Powers
+spoj:UCODES	uva:1010	ICPC WF 2002 · Undecodable Codes
+spoj:VHUFFM	uva:240	ICPC WF 1995 · Variable Radix Huffman Encoding

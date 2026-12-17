@@ -1,6 +1,6 @@
 # NOIP
 
-[首页](../README.md) · [IOI](IOI.md) · [NOI](NOI.md) · [NOIP](NOIP.md) · [CSP](CSP.md) · [APIO](APIO.md) · [USACO](USACO.md) · [联合省选](联合省选.md)
+[首页与全部赛事](../README.md#按年份翻比赛)
 
 点题名看出处，点题号去对应站点或存档。横线表示暂未确定题序，收录可能不全。
 
@@ -205,7 +205,7 @@ T4 | [子矩阵](https://www.noi.cn/zxzy/lnzl/jszl/2014-11-17/710417.shtml) | [�
 
 位置 | 题目 | 题号
 --- | --- | ---
-D1 T1 | [转圈游戏](https://www.noi.cn/zxzy/lnzl/jszl/2013-11-18/710416.shtml) | [洛谷 P1965](https://www.luogu.com.cn/problem/P1965) · [LOJ 2608](https://loj.ac/p/2608)
+D1 T1 | [转圈游戏](https://www.noi.cn/zxzy/lnzl/jszl/2013-11-18/710416.shtml) | [洛谷 P1965](https://www.luogu.com.cn/problem/P1965) · [LOJ 10195](https://loj.ac/p/10195) · [LOJ 2608](https://loj.ac/p/2608)
 D1 T2 | [火柴排队](https://www.noi.cn/zxzy/lnzl/jszl/2013-11-18/710416.shtml) | [洛谷 P1966](https://www.luogu.com.cn/problem/P1966) · [LOJ 2609](https://loj.ac/p/2609)
 D1 T3 | [货车运输](https://www.noi.cn/zxzy/lnzl/jszl/2013-11-18/710416.shtml) | [洛谷 P1967](https://www.luogu.com.cn/problem/P1967) · [LOJ 2610](https://loj.ac/p/2610)
 D2 T1 | [积木大赛](https://www.noi.cn/zxzy/lnzl/jszl/2013-11-18/710416.shtml) | [洛谷 P1969](https://www.luogu.com.cn/problem/P1969) · [LOJ 2611](https://loj.ac/p/2611)
@@ -230,7 +230,7 @@ T4 | [车站分级](https://www.noi.cn/zxzy/lnzl/jszl/2013-11-18/710416.shtml) |
 D1 T1 | [Vigenère 密码](https://www.noi.cn/zxzy/lnzl/jszl/2012-11-19/710415.shtml) | [洛谷 P1079](https://www.luogu.com.cn/problem/P1079) · [LOJ 2602](https://loj.ac/p/2602)
 D1 T2 | [国王游戏](https://www.noi.cn/zxzy/lnzl/jszl/2012-11-19/710415.shtml) | [洛谷 P1080](https://www.luogu.com.cn/problem/P1080) · [LOJ 2603](https://loj.ac/p/2603) · [CH 0701](https://github.com/lydrainbowcat/tedukuri/blob/b0471bb0bcf6216a45b818d6be2288e23a02347c/%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95%2B%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%E3%80%90%E7%AC%AC6%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%88%E7%AC%AC1%E7%89%88%E7%AC%AC6%E6%AC%A1%E5%8D%B0%E5%88%B7%EF%BC%89%E3%80%91.pdf#page=6)
 D1 T3 | [开车旅行](https://www.noi.cn/zxzy/lnzl/jszl/2012-11-19/710415.shtml) | [洛谷 P1081](https://www.luogu.com.cn/problem/P1081) · [LOJ 2604](https://loj.ac/p/2604) · [CH 5701](https://github.com/lydrainbowcat/tedukuri/blob/b0471bb0bcf6216a45b818d6be2288e23a02347c/%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95%2B%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%E3%80%90%E7%AC%AC6%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%88%E7%AC%AC1%E7%89%88%E7%AC%AC6%E6%AC%A1%E5%8D%B0%E5%88%B7%EF%BC%89%E3%80%91.pdf#page=13)
-D2 T1 | [同余方程](https://www.noi.cn/zxzy/lnzl/jszl/2012-11-19/710415.shtml) | [洛谷 P1082](https://www.luogu.com.cn/problem/P1082) · [LOJ 2605](https://loj.ac/p/2605) · [CH 3301](https://github.com/lydrainbowcat/tedukuri/blob/b0471bb0bcf6216a45b818d6be2288e23a02347c/%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95%2B%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%E3%80%90%E7%AC%AC6%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%88%E7%AC%AC1%E7%89%88%E7%AC%AC6%E6%AC%A1%E5%8D%B0%E5%88%B7%EF%BC%89%E3%80%91.pdf#page=9)
+D2 T1 | [同余方程](https://www.noi.cn/zxzy/lnzl/jszl/2012-11-19/710415.shtml) | [洛谷 P1082](https://www.luogu.com.cn/problem/P1082) · [LOJ 10210](https://loj.ac/p/10210) · [LOJ 2605](https://loj.ac/p/2605) · [CH 3301](https://github.com/lydrainbowcat/tedukuri/blob/b0471bb0bcf6216a45b818d6be2288e23a02347c/%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95%2B%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%E3%80%90%E7%AC%AC6%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%88%E7%AC%AC1%E7%89%88%E7%AC%AC6%E6%AC%A1%E5%8D%B0%E5%88%B7%EF%BC%89%E3%80%91.pdf#page=9)
 D2 T2 | [借教室](https://www.noi.cn/zxzy/lnzl/jszl/2012-11-19/710415.shtml) | [洛谷 P1083](https://www.luogu.com.cn/problem/P1083) · [LOJ 2606](https://loj.ac/p/2606)
 D2 T3 | [疫情控制](https://www.noi.cn/zxzy/lnzl/jszl/2012-11-19/710415.shtml) | [洛谷 P1084](https://www.luogu.com.cn/problem/P1084) · [LOJ 2607](https://loj.ac/p/2607) · [CH 6301](https://github.com/lydrainbowcat/tedukuri/blob/b0471bb0bcf6216a45b818d6be2288e23a02347c/%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95%2B%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%E3%80%90%E7%AC%AC6%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%88%E7%AC%AC1%E7%89%88%E7%AC%AC6%E6%AC%A1%E5%8D%B0%E5%88%B7%EF%BC%89%E3%80%91.pdf#page=16)
 
@@ -238,7 +238,7 @@ D2 T3 | [疫情控制](https://www.noi.cn/zxzy/lnzl/jszl/2012-11-19/710415.shtml
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [质因数分解](https://www.noi.cn/zxzy/lnzl/jszl/2012-11-19/710415.shtml) | [洛谷 P1075](https://www.luogu.com.cn/problem/P1075)
+T1 | [质因数分解](https://www.noi.cn/zxzy/lnzl/jszl/2012-11-19/710415.shtml) | [洛谷 P1075](https://www.luogu.com.cn/problem/P1075) · [LOJ 10198](https://loj.ac/p/10198)
 T2 | [寻宝](https://www.noi.cn/zxzy/lnzl/jszl/2012-11-19/710415.shtml) | [洛谷 P1076](https://www.luogu.com.cn/problem/P1076)
 T3 | [摆花](https://www.noi.cn/zxzy/lnzl/jszl/2012-11-19/710415.shtml) | [洛谷 P1077](https://www.luogu.com.cn/problem/P1077)
 T4 | [文化之旅（疑似错题）](https://www.noi.cn/zxzy/lnzl/jszl/2012-11-19/710415.shtml) | [洛谷 P1078](https://www.luogu.com.cn/problem/P1078)
@@ -250,9 +250,9 @@ T4 | [文化之旅（疑似错题）](https://www.noi.cn/zxzy/lnzl/jszl/2012-11-
 位置 | 题目 | 题号
 --- | --- | ---
 D1 T1 | [铺地毯](https://www.luogu.com.cn/problem/P1003) | [洛谷 P1003](https://www.luogu.com.cn/problem/P1003) · [LOJ 2596](https://loj.ac/p/2596)
-D1 T2 | [选择客栈](https://www.luogu.com.cn/problem/P1311) | [洛谷 P1311](https://www.luogu.com.cn/problem/P1311) · [LOJ 2597](https://loj.ac/p/2597)
+D1 T2 | [选择客栈](https://www.luogu.com.cn/problem/P1311) | [洛谷 P1311](https://www.luogu.com.cn/problem/P1311) · [LOJ 10124](https://loj.ac/p/10124) · [LOJ 2597](https://loj.ac/p/2597)
 D1 T3 | [Mayan 游戏](https://www.luogu.com.cn/problem/P1312) | [洛谷 P1312](https://www.luogu.com.cn/problem/P1312) · [LOJ 2598](https://loj.ac/p/2598) · [CH 2903](https://github.com/lydrainbowcat/tedukuri/blob/b0471bb0bcf6216a45b818d6be2288e23a02347c/%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95%2B%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%E3%80%90%E7%AC%AC6%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%88%E7%AC%AC1%E7%89%88%E7%AC%AC6%E6%AC%A1%E5%8D%B0%E5%88%B7%EF%BC%89%E3%80%91.pdf#page=9)
-D2 T1 | [计算系数](https://www.luogu.com.cn/problem/P1313) | [洛谷 P1313](https://www.luogu.com.cn/problem/P1313) · [LOJ 2599](https://loj.ac/p/2599) · [CH 3601](https://github.com/lydrainbowcat/tedukuri/blob/b0471bb0bcf6216a45b818d6be2288e23a02347c/%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95%2B%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%E3%80%90%E7%AC%AC6%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%88%E7%AC%AC1%E7%89%88%E7%AC%AC6%E6%AC%A1%E5%8D%B0%E5%88%B7%EF%BC%89%E3%80%91.pdf#page=10)
+D2 T1 | [计算系数](https://www.luogu.com.cn/problem/P1313) | [洛谷 P1313](https://www.luogu.com.cn/problem/P1313) · [LOJ 10226](https://loj.ac/p/10226) · [LOJ 2599](https://loj.ac/p/2599) · [CH 3601](https://github.com/lydrainbowcat/tedukuri/blob/b0471bb0bcf6216a45b818d6be2288e23a02347c/%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95%2B%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%E3%80%90%E7%AC%AC6%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%88%E7%AC%AC1%E7%89%88%E7%AC%AC6%E6%AC%A1%E5%8D%B0%E5%88%B7%EF%BC%89%E3%80%91.pdf#page=10)
 D2 T2 | [聪明的质监员](https://www.luogu.com.cn/problem/P1314) | [洛谷 P1314](https://www.luogu.com.cn/problem/P1314) · [LOJ 2600](https://loj.ac/p/2600)
 D2 T3 | [观光公交](https://www.luogu.com.cn/problem/P1315) | [洛谷 P1315](https://www.luogu.com.cn/problem/P1315) · [LOJ 2601](https://loj.ac/p/2601)
 
@@ -292,9 +292,9 @@ T4 | [三国游戏](https://www.luogu.com.cn/problem/P1199) | [洛谷 P1199](htt
 位置 | 题目 | 题号
 --- | --- | ---
 T1 | [潜伏者](https://www.luogu.com.cn/problem/P1071) | [洛谷 P1071](https://www.luogu.com.cn/problem/P1071) · [LOJ 2588](https://loj.ac/p/2588)
-T2 | [Hankson 的趣味题](https://www.luogu.com.cn/problem/P1072) | [洛谷 P1072](https://www.luogu.com.cn/problem/P1072) · [LOJ 2589](https://loj.ac/p/2589) · [CH 3201](https://github.com/lydrainbowcat/tedukuri/blob/b0471bb0bcf6216a45b818d6be2288e23a02347c/%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95%2B%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%E3%80%90%E7%AC%AC6%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%88%E7%AC%AC1%E7%89%88%E7%AC%AC6%E6%AC%A1%E5%8D%B0%E5%88%B7%EF%BC%89%E3%80%91.pdf#page=9)
-T3 | [最优贸易](https://www.luogu.com.cn/problem/P1073) | [洛谷 P1073](https://www.luogu.com.cn/problem/P1073) · [LOJ 2590](https://loj.ac/p/2590) · [CH 6101](https://github.com/lydrainbowcat/tedukuri/blob/b0471bb0bcf6216a45b818d6be2288e23a02347c/%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95%2B%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%E3%80%90%E7%AC%AC6%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%88%E7%AC%AC1%E7%89%88%E7%AC%AC6%E6%AC%A1%E5%8D%B0%E5%88%B7%EF%BC%89%E3%80%91.pdf#page=15)
-T4 | [靶形数独](https://www.luogu.com.cn/problem/P1074) | [洛谷 P1074](https://www.luogu.com.cn/problem/P1074) · [LOJ 2591](https://loj.ac/p/2591) · [CH 2901](https://github.com/lydrainbowcat/tedukuri/blob/b0471bb0bcf6216a45b818d6be2288e23a02347c/%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95%2B%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%E3%80%90%E7%AC%AC6%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%88%E7%AC%AC1%E7%89%88%E7%AC%AC6%E6%AC%A1%E5%8D%B0%E5%88%B7%EF%BC%89%E3%80%91.pdf#page=9)
+T2 | [Hankson 的趣味题](https://www.luogu.com.cn/problem/P1072) | [洛谷 P1072](https://www.luogu.com.cn/problem/P1072) · [LOJ 10204](https://loj.ac/p/10204) · [LOJ 2589](https://loj.ac/p/2589) · [CH 3201](https://github.com/lydrainbowcat/tedukuri/blob/b0471bb0bcf6216a45b818d6be2288e23a02347c/%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95%2B%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%E3%80%90%E7%AC%AC6%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%88%E7%AC%AC1%E7%89%88%E7%AC%AC6%E6%AC%A1%E5%8D%B0%E5%88%B7%EF%BC%89%E3%80%91.pdf#page=9)
+T3 | [最优贸易](https://www.luogu.com.cn/problem/P1073) | [洛谷 P1073](https://www.luogu.com.cn/problem/P1073) · [LOJ 10079](https://loj.ac/p/10079) · [LOJ 2590](https://loj.ac/p/2590) · [CH 6101](https://github.com/lydrainbowcat/tedukuri/blob/b0471bb0bcf6216a45b818d6be2288e23a02347c/%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95%2B%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%E3%80%90%E7%AC%AC6%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%88%E7%AC%AC1%E7%89%88%E7%AC%AC6%E6%AC%A1%E5%8D%B0%E5%88%B7%EF%BC%89%E3%80%91.pdf#page=15)
+T4 | [靶形数独](https://www.luogu.com.cn/problem/P1074) | [洛谷 P1074](https://www.luogu.com.cn/problem/P1074) · [LOJ 10025](https://loj.ac/p/10025) · [LOJ 2591](https://loj.ac/p/2591) · [CH 2901](https://github.com/lydrainbowcat/tedukuri/blob/b0471bb0bcf6216a45b818d6be2288e23a02347c/%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95%2B%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%E3%80%90%E7%AC%AC6%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%88%E7%AC%AC1%E7%89%88%E7%AC%AC6%E6%AC%A1%E5%8D%B0%E5%88%B7%EF%BC%89%E3%80%91.pdf#page=9)
 
 ### NOIP 2009 普及组
 
@@ -333,7 +333,7 @@ T4 | [立体图](https://www.luogu.com.cn/problem/P1058) | [洛谷 P1058](https:
 --- | --- | ---
 T1 | [统计数字](https://www.luogu.com.cn/problem/P1097) | [洛谷 P1097](https://www.luogu.com.cn/problem/P1097) · [DMOJ noip07p1](https://dmoj.ca/problem/noip07p1)
 T2 | [字符串的展开](https://www.luogu.com.cn/problem/P1098) | [洛谷 P1098](https://www.luogu.com.cn/problem/P1098) · [DMOJ noip07p2](https://dmoj.ca/problem/noip07p2)
-T3 | [矩阵取数游戏](https://www.luogu.com.cn/problem/P1005) | [洛谷 P1005](https://www.luogu.com.cn/problem/P1005) · [DMOJ noip07p3](https://dmoj.ca/problem/noip07p3)
+T3 | [矩阵取数游戏](https://www.luogu.com.cn/problem/P1005) | [洛谷 P1005](https://www.luogu.com.cn/problem/P1005) · [LOJ 10152](https://loj.ac/p/10152) · [DMOJ noip07p3](https://dmoj.ca/problem/noip07p3)
 T4 | [树网的核](https://www.luogu.com.cn/problem/P1099) | [洛谷 P1099](https://www.luogu.com.cn/problem/P1099) · [BZOJ 1999](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L1040) · [DMOJ noip07p4](https://dmoj.ca/problem/noip07p4) · [AcWing 351](https://github.com/lydrainbowcat/tedukuri/blob/b0471bb0bcf6216a45b818d6be2288e23a02347c/%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95%2B%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%E3%80%90%E7%AC%AC6%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%88%E7%AC%AC1%E7%89%88%E7%AC%AC6%E6%AC%A1%E5%8D%B0%E5%88%B7%EF%BC%89%E3%80%91.pdf#page=16)
 
 ### NOIP 2007 普及组
@@ -351,10 +351,10 @@ T4 | [Hanoi 双塔问题](https://www.luogu.com.cn/problem/P1096) | [洛谷 P109
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [能量项链](https://www.luogu.com.cn/problem/P1063) | [洛谷 P1063](https://www.luogu.com.cn/problem/P1063) · [CH 5E09](https://github.com/lydrainbowcat/tedukuri/blob/b0471bb0bcf6216a45b818d6be2288e23a02347c/%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95%2B%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%E3%80%90%E7%AC%AC6%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%88%E7%AC%AC1%E7%89%88%E7%AC%AC6%E6%AC%A1%E5%8D%B0%E5%88%B7%EF%BC%89%E3%80%91.pdf#page=14)
+T1 | [能量项链](https://www.luogu.com.cn/problem/P1063) | [洛谷 P1063](https://www.luogu.com.cn/problem/P1063) · [LOJ 10148](https://loj.ac/p/10148) · [CH 5E09](https://github.com/lydrainbowcat/tedukuri/blob/b0471bb0bcf6216a45b818d6be2288e23a02347c/%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95%2B%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%E3%80%90%E7%AC%AC6%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%88%E7%AC%AC1%E7%89%88%E7%AC%AC6%E6%AC%A1%E5%8D%B0%E5%88%B7%EF%BC%89%E3%80%91.pdf#page=14)
 T2 | [金明的预算方案](https://www.luogu.com.cn/problem/P1064) | [洛谷 P1064](https://www.luogu.com.cn/problem/P1064)
 T3 | [作业调度方案](https://www.luogu.com.cn/problem/P1065) | [洛谷 P1065](https://www.luogu.com.cn/problem/P1065)
-T4 | [2^k 进制数](https://www.luogu.com.cn/problem/P1066) | [洛谷 P1066](https://www.luogu.com.cn/problem/P1066)
+T4 | [2^k 进制数](https://www.luogu.com.cn/problem/P1066) | [洛谷 P1066](https://www.luogu.com.cn/problem/P1066) · [LOJ 10227](https://loj.ac/p/10227)
 
 ### NOIP 2006 普及组
 
@@ -413,7 +413,7 @@ T4 | [火星人](https://www.luogu.com.cn/problem/P1088) | [洛谷 P1088](https:
 --- | --- | ---
 T1 | [神经网络](https://www.luogu.com.cn/problem/P1038) | [洛谷 P1038](https://www.luogu.com.cn/problem/P1038)
 T2 | [侦探推理](https://www.luogu.com.cn/problem/P1039) | [洛谷 P1039](https://www.luogu.com.cn/problem/P1039)
-T3 | [加分二叉树](https://www.luogu.com.cn/problem/P1040) | [洛谷 P1040](https://www.luogu.com.cn/problem/P1040)
+T3 | [加分二叉树](https://www.luogu.com.cn/problem/P1040) | [洛谷 P1040](https://www.luogu.com.cn/problem/P1040) · [LOJ 10158](https://loj.ac/p/10158)
 T4 | [传染病控制（疑似错题）](https://www.luogu.com.cn/problem/P1041) | [洛谷 P1041](https://www.luogu.com.cn/problem/P1041)
 
 ### NOIP 2003 普及组
@@ -452,7 +452,7 @@ T4 | [过河卒](https://www.luogu.com.cn/problem/P1002) | [洛谷 P1002](https:
 位置 | 题目 | 题号
 --- | --- | ---
 T1 | [一元三次方程求解](https://www.luogu.com.cn/problem/P1024) | [洛谷 P1024](https://www.luogu.com.cn/problem/P1024)
-T2 | [数的划分](https://www.luogu.com.cn/problem/P1025) | [洛谷 P1025](https://www.luogu.com.cn/problem/P1025)
+T2 | [数的划分](https://www.luogu.com.cn/problem/P1025) | [洛谷 P1025](https://www.luogu.com.cn/problem/P1025) · [LOJ 10018](https://loj.ac/p/10018)
 T3 | [统计单词个数](https://www.luogu.com.cn/problem/P1026) | [洛谷 P1026](https://www.luogu.com.cn/problem/P1026)
 T4 | [Car 的旅行路线](https://www.luogu.com.cn/problem/P1027) | [洛谷 P1027](https://www.luogu.com.cn/problem/P1027)
 

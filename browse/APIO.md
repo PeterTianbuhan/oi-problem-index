@@ -1,6 +1,6 @@
 # APIO
 
-[首页](../README.md) · [IOI](IOI.md) · [NOI](NOI.md) · [NOIP](NOIP.md) · [CSP](CSP.md) · [APIO](APIO.md) · [USACO](USACO.md) · [联合省选](联合省选.md)
+[首页与全部赛事](../README.md#按年份翻比赛)
 
 点题名看出处，点题号去对应站点或存档。横线表示暂未确定题序，收录可能不全。
 
@@ -114,7 +114,7 @@ T3 | [铁人两项 · Duathlon](https://dmoj.ca/problem/apio18p3) | [洛谷 P463
 --- | --- | ---
 T1 | [斑斓之地 · Land of the Rainbow Gold](https://dmoj.ca/problem/apio17p1) | [洛谷 P3776](https://www.luogu.com.cn/problem/P3776) · [UOJ 303](https://uoj.ac/problem/303) · [LOJ 2310](https://loj.ac/p/2310) · [oj.uz APIO17\_rainbow](https://oj.uz/problem/view/APIO17_rainbow) · [DMOJ apio17p1](https://dmoj.ca/problem/apio17p1)
 T2 | [商旅 · Travelling Merchant](https://dmoj.ca/problem/apio17p2) | [洛谷 P3778](https://www.luogu.com.cn/problem/P3778) · [UOJ 305](https://uoj.ac/problem/305) · [LOJ 2308](https://loj.ac/p/2308) · [oj.uz APIO17\_merchant](https://oj.uz/problem/view/APIO17_merchant) · [DMOJ apio17p2](https://dmoj.ca/problem/apio17p2)
-T3 | [考拉的游戏 · Koala Game](https://oj.uz/problems/source/apio2017) | [洛谷 P3777](https://www.luogu.com.cn/problem/P3777) · [UOJ 304](https://uoj.ac/problem/304) · [LOJ 2309](https://loj.ac/p/2309) · [oj.uz APIO17\_koala](https://oj.uz/problem/view/APIO17_koala)
+T3 | [考拉的游戏 · Koala Game](https://oj.uz/problems/source/apio2017) | [洛谷 P3777](https://www.luogu.com.cn/problem/P3777) · [洛谷 P6558](https://m-sea-blog.com/archives/lg6558) · [UOJ 304](https://uoj.ac/problem/304) · [LOJ 2309](https://loj.ac/p/2309) · [oj.uz APIO17\_koala](https://oj.uz/problem/view/APIO17_koala)
 
 ## 2016
 
@@ -152,9 +152,9 @@ T3 | [连珠线 · Beads and Wires](https://dmoj.ca/problem/apio14p3) | [洛谷 
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [机器人 · Robots](https://dmoj.ca/problem/apio13p1) | [洛谷 P3638](https://www.luogu.com.cn/problem/P3638) · [UOJ 107](https://uoj.ac/problem/107) · [BZOJ 3205](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2246) · [oj.uz APIO13\_robots](https://oj.uz/problem/view/APIO13_robots) · [DMOJ apio13p1](https://dmoj.ca/problem/apio13p1)
-T2 | [道路费用 · Toll](https://dmoj.ca/problem/apio13p2) | [洛谷 P3639](https://www.luogu.com.cn/problem/P3639) · [UOJ 108](https://uoj.ac/problem/108) · [BZOJ 3206](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2247) · [oj.uz APIO13\_toll](https://oj.uz/problem/view/APIO13_toll) · [DMOJ apio13p2](https://dmoj.ca/problem/apio13p2)
-— | [出题人](https://www.luogu.com.cn/problem/P3640) | [洛谷 P3640](https://www.luogu.com.cn/problem/P3640) · [UOJ 109](https://uoj.ac/problem/109)
+T1 | [机器人 · Robots](https://dmoj.ca/problem/apio13p1) | [洛谷 P3638](https://www.luogu.com.cn/problem/P3638) · [UOJ 107](https://uoj.ac/problem/107) · [BZOJ 3205](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2246) · [oj.uz APIO13\_robots](https://oj.uz/problem/view/APIO13_robots) · [DMOJ apio13p1](https://dmoj.ca/problem/apio13p1) · [tlx:apio-2013/A](https://tlx.toki.id/problems/apio-2013/A)
+T2 | [道路费用 · Toll](https://dmoj.ca/problem/apio13p2) | [洛谷 P3639](https://www.luogu.com.cn/problem/P3639) · [UOJ 108](https://uoj.ac/problem/108) · [BZOJ 3206](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L2247) · [oj.uz APIO13\_toll](https://oj.uz/problem/view/APIO13_toll) · [DMOJ apio13p2](https://dmoj.ca/problem/apio13p2) · [tlx:apio-2013/B](https://tlx.toki.id/problems/apio-2013/B)
+T3 | [出题人](https://tlx.toki.id/problems/apio-2013) | [洛谷 P3640](https://www.luogu.com.cn/problem/P3640) · [UOJ 109](https://uoj.ac/problem/109) · [tlx:apio-2013/C](https://tlx.toki.id/problems/apio-2013/C)
 
 ## 2012
 
@@ -182,7 +182,7 @@ T3 | [猜单词 · Guess My Word!](https://dmoj.ca/problem/apio11p3) | [洛谷 P
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [特别行动队 · Commando](https://dmoj.ca/problem/apio10p1) | [洛谷 P3628](https://www.luogu.com.cn/problem/P3628) · [BZOJ 1911](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L952) · [DMOJ apio10p1](https://dmoj.ca/problem/apio10p1)
+T1 | [特别行动队 · Commando](https://dmoj.ca/problem/apio10p1) | [洛谷 P3628](https://www.luogu.com.cn/problem/P3628) · [LOJ 10190](https://loj.ac/p/10190) · [BZOJ 1911](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L952) · [DMOJ apio10p1](https://dmoj.ca/problem/apio10p1)
 T2 | [巡逻 · Patrol](https://dmoj.ca/problem/apio10p2) | [洛谷 P3629](https://www.luogu.com.cn/problem/P3629) · [BZOJ 1912](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L953) · [DMOJ apio10p2](https://dmoj.ca/problem/apio10p2) · [AcWing 350](https://github.com/lydrainbowcat/tedukuri/blob/b0471bb0bcf6216a45b818d6be2288e23a02347c/%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95%2B%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%E3%80%90%E7%AC%AC6%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%88%E7%AC%AC1%E7%89%88%E7%AC%AC6%E6%AC%A1%E5%8D%B0%E5%88%B7%EF%BC%89%E3%80%91.pdf#page=16)
 T3 | [信号覆盖 · Signaling](https://dmoj.ca/problem/apio10p3) | [洛谷 P3630](https://www.luogu.com.cn/problem/P3630) · [BZOJ 1913](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L954) · [DMOJ apio10p3](https://dmoj.ca/problem/apio10p3)
 
@@ -194,7 +194,7 @@ T3 | [信号覆盖 · Signaling](https://dmoj.ca/problem/apio10p3) | [洛谷 P36
 --- | --- | ---
 T1 | [采油区域 · Digging for Oil](https://dmoj.ca/problem/apio09p1) | [洛谷 P3625](https://www.luogu.com.cn/problem/P3625) · [BZOJ 1177](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L218) · [DMOJ apio09p1](https://dmoj.ca/problem/apio09p1)
 T2 | [会议中心 · The Siruseri Convention Centre](https://dmoj.ca/problem/apio09p2) | [洛谷 P3626](https://www.luogu.com.cn/problem/P3626) · [BZOJ 1178](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L219) · [DMOJ apio09p2](https://dmoj.ca/problem/apio09p2)
-T3 | [抢掠计划 · The Great ATM Robbery](https://dmoj.ca/problem/apio09p3) | [洛谷 P3627](https://www.luogu.com.cn/problem/P3627) · [BZOJ 1179](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L220) · [DMOJ apio09p3](https://dmoj.ca/problem/apio09p3)
+T3 | [抢掠计划 · The Great ATM Robbery](https://dmoj.ca/problem/apio09p3) | [洛谷 P3627](https://www.luogu.com.cn/problem/P3627) · [LOJ 10096](https://loj.ac/p/10096) · [BZOJ 1179](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L220) · [DMOJ apio09p3](https://dmoj.ca/problem/apio09p3)
 
 ## 2008
 
@@ -213,4 +213,4 @@ T3 | [DNA](https://dmoj.ca/problem/apio08p3) | [洛谷 P3624](https://www.luogu.
 --- | --- | ---
 T1 | [风铃 · Mobiles](https://dmoj.ca/problem/apio07p1) | [洛谷 P3621](https://www.luogu.com.cn/problem/P3621) · [DMOJ apio07p1](https://dmoj.ca/problem/apio07p1)
 T2 | [数据备份 · Backup](https://dmoj.ca/problem/apio07p2) | [洛谷 P3620](https://www.luogu.com.cn/problem/P3620) · [BZOJ 1150](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L191) · [DMOJ apio07p2](https://dmoj.ca/problem/apio07p2)
-T3 | [动物园 · Zoo](https://dmoj.ca/problem/apio07p3) | [洛谷 P3622](https://www.luogu.com.cn/problem/P3622) · [BZOJ 1151](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L192) · [DMOJ apio07p3](https://dmoj.ca/problem/apio07p3)
+T3 | [动物园 · Zoo](https://dmoj.ca/problem/apio07p3) | [洛谷 P3622](https://www.luogu.com.cn/problem/P3622) · [LOJ 10174](https://loj.ac/p/10174) · [BZOJ 1151](https://github.com/trinitrotofu/BZPRO/blob/3cf8101c051cca93fe436d97a624d48db124f419/index.html#L192) · [DMOJ apio07p3](https://dmoj.ca/problem/apio07p3)

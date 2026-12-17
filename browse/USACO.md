@@ -1,6 +1,6 @@
 # USACO
 
-[首页](../README.md) · [IOI](IOI.md) · [NOI](NOI.md) · [NOIP](NOIP.md) · [CSP](CSP.md) · [APIO](APIO.md) · [USACO](USACO.md) · [联合省选](联合省选.md)
+[首页与全部赛事](../README.md#按年份翻比赛)
 
 点题名看出处，点题号去对应站点或存档。横线表示暂未确定题序，收录可能不全。
 
@@ -30,9 +30,9 @@ T3 | [Supervision](https://usaco.org/index.php?page=season26contest1results) | [
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Hoof, Paper, Scissors Triples](https://usaco.org/index.php?page=season26contest1results) | [洛谷 P14983](https://www.luogu.com.cn/problem/P14983) · [USACO 1548](https://usaco.org/index.php?page=viewproblem2&cpid=1548)
-T2 | [Lineup Counting Queries](https://usaco.org/index.php?page=season26contest1results) | [洛谷 P14984](https://www.luogu.com.cn/problem/P14984) · [USACO 1549](https://usaco.org/index.php?page=viewproblem2&cpid=1549)
-T3 | [Pluses and Minuses](https://usaco.org/index.php?page=season26contest1results) | [洛谷 P14985](https://www.luogu.com.cn/problem/P14985) · [USACO 1550](https://usaco.org/index.php?page=viewproblem2&cpid=1550)
+T1 | [Hoof, Paper, Scissors Triples](https://usaco.org/index.php?page=season26contest1results) | [洛谷 P14983](https://www.luogu.com.cn/problem/P14983) · [LOJ 5595](https://loj.ac/p/5595) · [USACO 1548](https://usaco.org/index.php?page=viewproblem2&cpid=1548)
+T2 | [Lineup Counting Queries](https://usaco.org/index.php?page=season26contest1results) | [洛谷 P14984](https://www.luogu.com.cn/problem/P14984) · [LOJ 5596](https://loj.ac/p/5596) · [USACO 1549](https://usaco.org/index.php?page=viewproblem2&cpid=1549)
+T3 | [Pluses and Minuses](https://usaco.org/index.php?page=season26contest1results) | [洛谷 P14985](https://www.luogu.com.cn/problem/P14985) · [LOJ 5597](https://loj.ac/p/5597) · [USACO 1550](https://usaco.org/index.php?page=viewproblem2&cpid=1550)
 
 ### USACO 2026-contest1 Silver
 
@@ -62,9 +62,9 @@ T3 | [The Chase](https://usaco.org/index.php?page=season26contest2results) | [�
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Circle of Cows](https://usaco.org/index.php?page=season26contest2results) | [洛谷 P15263](https://www.luogu.com.cn/problem/P15263) · [USACO 1572](https://usaco.org/index.php?page=viewproblem2&cpid=1572)
-T2 | [Cow Circle](https://usaco.org/index.php?page=season26contest2results) | [洛谷 P15264](https://www.luogu.com.cn/problem/P15264) · [USACO 1573](https://usaco.org/index.php?page=viewproblem2&cpid=1573)
-T3 | [Dynamic Instability](https://usaco.org/index.php?page=season26contest2results) | [洛谷 P15265](https://www.luogu.com.cn/problem/P15265) · [USACO 1574](https://usaco.org/index.php?page=viewproblem2&cpid=1574)
+T1 | [Circle of Cows](https://usaco.org/index.php?page=season26contest2results) | [洛谷 P15263](https://www.luogu.com.cn/problem/P15263) · [LOJ 5598](https://loj.ac/p/5598) · [USACO 1572](https://usaco.org/index.php?page=viewproblem2&cpid=1572)
+T2 | [Cow Circle](https://usaco.org/index.php?page=season26contest2results) | [洛谷 P15264](https://www.luogu.com.cn/problem/P15264) · [LOJ 5599](https://loj.ac/p/5599) · [USACO 1573](https://usaco.org/index.php?page=viewproblem2&cpid=1573)
+T3 | [Dynamic Instability](https://usaco.org/index.php?page=season26contest2results) | [洛谷 P15265](https://www.luogu.com.cn/problem/P15265) · [LOJ 5600](https://loj.ac/p/5600) · [USACO 1574](https://usaco.org/index.php?page=viewproblem2&cpid=1574)
 
 ### USACO 2026-contest2 Silver
 
@@ -94,9 +94,9 @@ T3 | [Random Tree Generation](https://usaco.org/index.php?page=season26contest3r
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [All Pairs Shortest Paths](https://usaco.org/index.php?page=season26contest3results) | [洛谷 P15579](https://www.luogu.com.cn/problem/P15579) · [USACO 1596](https://usaco.org/index.php?page=viewproblem2&cpid=1596)
-T2 | [Blast Damage](https://usaco.org/index.php?page=season26contest3results) | [洛谷 P15580](https://www.luogu.com.cn/problem/P15580) · [USACO 1597](https://usaco.org/index.php?page=viewproblem2&cpid=1597)
-T3 | [Min Max Subarrays II](https://usaco.org/index.php?page=season26contest3results) | [洛谷 P15581](https://www.luogu.com.cn/problem/P15581) · [USACO 1598](https://usaco.org/index.php?page=viewproblem2&cpid=1598)
+T1 | [All Pairs Shortest Paths](https://usaco.org/index.php?page=season26contest3results) | [洛谷 P15579](https://www.luogu.com.cn/problem/P15579) · [LOJ 5631](https://loj.ac/p/5631) · [USACO 1596](https://usaco.org/index.php?page=viewproblem2&cpid=1596)
+T2 | [Blast Damage](https://usaco.org/index.php?page=season26contest3results) | [洛谷 P15580](https://www.luogu.com.cn/problem/P15580) · [LOJ 5632](https://loj.ac/p/5632) · [USACO 1597](https://usaco.org/index.php?page=viewproblem2&cpid=1597)
+T3 | [Min Max Subarrays II](https://usaco.org/index.php?page=season26contest3results) | [洛谷 P15581](https://www.luogu.com.cn/problem/P15581) · [LOJ 5633](https://loj.ac/p/5633) · [USACO 1598](https://usaco.org/index.php?page=viewproblem2&cpid=1598)
 
 ### USACO 2026-contest3 Silver
 
@@ -110,9 +110,9 @@ T3 | [Point Elimination](https://usaco.org/index.php?page=season26contest3result
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Arranging Cows](https://usaco.org/index.php?page=season26open) | [USACO 1602](https://usaco.org/index.php?page=viewproblem2&cpid=1602)
-T2 | [Haybale Stacks](https://usaco.org/index.php?page=season26open) | [USACO 1603](https://usaco.org/index.php?page=viewproblem2&cpid=1603)
-T3 | [Perfect Binary Trees](https://usaco.org/index.php?page=season26open) | [USACO 1604](https://usaco.org/index.php?page=viewproblem2&cpid=1604)
+T1 | [Arranging Cows](https://usaco.org/index.php?page=season26open) | [LOJ 5744](https://loj.ac/p/5744) · [USACO 1602](https://usaco.org/index.php?page=viewproblem2&cpid=1602)
+T2 | [Haybale Stacks](https://usaco.org/index.php?page=season26open) | [LOJ 5745](https://loj.ac/p/5745) · [USACO 1603](https://usaco.org/index.php?page=viewproblem2&cpid=1603)
+T3 | [Perfect Binary Trees](https://usaco.org/index.php?page=season26open) | [LOJ 5746](https://loj.ac/p/5746) · [USACO 1604](https://usaco.org/index.php?page=viewproblem2&cpid=1604)
 
 ## 2025
 
@@ -200,9 +200,9 @@ T3 | [OohMoo Milk](https://usaco.org/index.php?page=open25results) | [洛谷 P12
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Forklift Certified](https://usaco.org/index.php?page=open25results) | [洛谷 P12031](https://www.luogu.com.cn/problem/P12031) · [USACO 1524](https://usaco.org/index.php?page=viewproblem2&cpid=1524)
-T2 | [Lazy Sort](https://usaco.org/index.php?page=open25results) | [洛谷 P12032](https://www.luogu.com.cn/problem/P12032) · [USACO 1525](https://usaco.org/index.php?page=viewproblem2&cpid=1525)
-T3 | [Package Pickup](https://usaco.org/index.php?page=open25results) | [洛谷 P12033](https://www.luogu.com.cn/problem/P12033) · [USACO 1526](https://usaco.org/index.php?page=viewproblem2&cpid=1526)
+T1 | [Forklift Certified](https://usaco.org/index.php?page=open25results) | [洛谷 P12031](https://www.luogu.com.cn/problem/P12031) · [LOJ 4882](https://loj.ac/p/4882) · [USACO 1524](https://usaco.org/index.php?page=viewproblem2&cpid=1524)
+T2 | [Lazy Sort](https://usaco.org/index.php?page=open25results) | [洛谷 P12032](https://www.luogu.com.cn/problem/P12032) · [LOJ 4883](https://loj.ac/p/4883) · [USACO 1525](https://usaco.org/index.php?page=viewproblem2&cpid=1525)
+T3 | [Package Pickup](https://usaco.org/index.php?page=open25results) | [洛谷 P12033](https://www.luogu.com.cn/problem/P12033) · [LOJ 4884](https://loj.ac/p/4884) · [USACO 1526](https://usaco.org/index.php?page=viewproblem2&cpid=1526)
 
 ### USACO 2025-open Silver
 
@@ -330,9 +330,9 @@ T3 | [Smaller Averages](https://usaco.org/index.php?page=open24results) | [洛�
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Identity Theft](https://usaco.org/index.php?page=open24results) | [洛谷 P10283](https://www.luogu.com.cn/problem/P10283) · [USACO 1428](https://usaco.org/index.php?page=viewproblem2&cpid=1428)
-T2 | [Splitting Haybales](https://usaco.org/index.php?page=open24results) | [洛谷 P10284](https://www.luogu.com.cn/problem/P10284) · [USACO 1429](https://usaco.org/index.php?page=viewproblem2&cpid=1429)
-T3 | [Activating Robots](https://usaco.org/index.php?page=open24results) | [洛谷 P10285](https://www.luogu.com.cn/problem/P10285) · [USACO 1430](https://usaco.org/index.php?page=viewproblem2&cpid=1430)
+T1 | [Identity Theft](https://usaco.org/index.php?page=open24results) | [洛谷 P10283](https://www.luogu.com.cn/problem/P10283) · [LOJ 4120](https://loj.ac/p/4120) · [USACO 1428](https://usaco.org/index.php?page=viewproblem2&cpid=1428)
+T2 | [Splitting Haybales](https://usaco.org/index.php?page=open24results) | [洛谷 P10284](https://www.luogu.com.cn/problem/P10284) · [LOJ 4121](https://loj.ac/p/4121) · [USACO 1429](https://usaco.org/index.php?page=viewproblem2&cpid=1429)
+T3 | [Activating Robots](https://usaco.org/index.php?page=open24results) | [洛谷 P10285](https://www.luogu.com.cn/problem/P10285) · [LOJ 4122](https://loj.ac/p/4122) · [USACO 1430](https://usaco.org/index.php?page=viewproblem2&cpid=1430)
 
 ### USACO 2024-open Silver
 
@@ -460,9 +460,9 @@ T3 | [Tree Merging](https://usaco.org/index.php?page=open23results) | [洛谷 P9
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Pareidolia](https://usaco.org/index.php?page=open23results) | [洛谷 P9192](https://www.luogu.com.cn/problem/P9192) · [USACO 1332](https://usaco.org/index.php?page=viewproblem2&cpid=1332)
-T2 | [Good Bitstrings](https://usaco.org/index.php?page=open23results) | [洛谷 P9193](https://www.luogu.com.cn/problem/P9193) · [USACO 1333](https://usaco.org/index.php?page=viewproblem2&cpid=1333)
-T3 | [Triples of Cows](https://usaco.org/index.php?page=open23results) | [洛谷 P9194](https://www.luogu.com.cn/problem/P9194) · [USACO 1334](https://usaco.org/index.php?page=viewproblem2&cpid=1334)
+T1 | [Pareidolia](https://usaco.org/index.php?page=open23results) | [洛谷 P9192](https://www.luogu.com.cn/problem/P9192) · [LOJ 3961](https://loj.ac/p/3961) · [USACO 1332](https://usaco.org/index.php?page=viewproblem2&cpid=1332)
+T2 | [Good Bitstrings](https://usaco.org/index.php?page=open23results) | [洛谷 P9193](https://www.luogu.com.cn/problem/P9193) · [LOJ 3962](https://loj.ac/p/3962) · [USACO 1333](https://usaco.org/index.php?page=viewproblem2&cpid=1333)
+T3 | [Triples of Cows](https://usaco.org/index.php?page=open23results) | [洛谷 P9194](https://www.luogu.com.cn/problem/P9194) · [LOJ 3963](https://loj.ac/p/3963) · [USACO 1334](https://usaco.org/index.php?page=viewproblem2&cpid=1334)
 
 ### USACO 2023-open Silver
 
@@ -590,9 +590,9 @@ T3 | [Balancing a Tree](https://usaco.org/index.php?page=open22results) | [洛�
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [262144 Revisited](https://usaco.org/index.php?page=open22results) | [洛谷 P8275](https://www.luogu.com.cn/problem/P8275) · [USACO 1236](https://usaco.org/index.php?page=viewproblem2&cpid=1236)
-T2 | [Hoof and Brain](https://usaco.org/index.php?page=open22results) | [洛谷 P8276](https://www.luogu.com.cn/problem/P8276) · [USACO 1237](https://usaco.org/index.php?page=viewproblem2&cpid=1237)
-T3 | [Up Down Subsequence](https://usaco.org/index.php?page=open22results) | [洛谷 P8277](https://www.luogu.com.cn/problem/P8277) · [USACO 1238](https://usaco.org/index.php?page=viewproblem2&cpid=1238)
+T1 | [262144 Revisited](https://usaco.org/index.php?page=open22results) | [洛谷 P8275](https://www.luogu.com.cn/problem/P8275) · [LOJ 3697](https://loj.ac/p/3697) · [USACO 1236](https://usaco.org/index.php?page=viewproblem2&cpid=1236)
+T2 | [Hoof and Brain](https://usaco.org/index.php?page=open22results) | [洛谷 P8276](https://www.luogu.com.cn/problem/P8276) · [LOJ 3698](https://loj.ac/p/3698) · [USACO 1237](https://usaco.org/index.php?page=viewproblem2&cpid=1237)
+T3 | [Up Down Subsequence](https://usaco.org/index.php?page=open22results) | [洛谷 P8277](https://www.luogu.com.cn/problem/P8277) · [LOJ 3699](https://loj.ac/p/3699) · [USACO 1238](https://usaco.org/index.php?page=viewproblem2&cpid=1238)
 
 ### USACO 2022-open Silver
 
@@ -720,9 +720,9 @@ T3 | [Permutation](https://usaco.org/index.php?page=open21results) | [洛谷 P75
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [United Cows of Farmer John](https://usaco.org/index.php?page=open21results) | [洛谷 P7530](https://www.luogu.com.cn/problem/P7530) · [USACO 1140](https://usaco.org/index.php?page=viewproblem2&cpid=1140)
-T2 | [Routing Schemes](https://usaco.org/index.php?page=open21results) | [洛谷 P7531](https://www.luogu.com.cn/problem/P7531) · [USACO 1141](https://usaco.org/index.php?page=viewproblem2&cpid=1141)
-T3 | [Balanced Subsets](https://usaco.org/index.php?page=open21results) | [洛谷 P7532](https://www.luogu.com.cn/problem/P7532) · [USACO 1142](https://usaco.org/index.php?page=viewproblem2&cpid=1142)
+T1 | [United Cows of Farmer John](https://usaco.org/index.php?page=open21results) | [洛谷 P7530](https://www.luogu.com.cn/problem/P7530) · [LOJ 3511](https://loj.ac/p/3511) · [USACO 1140](https://usaco.org/index.php?page=viewproblem2&cpid=1140)
+T2 | [Routing Schemes](https://usaco.org/index.php?page=open21results) | [洛谷 P7531](https://www.luogu.com.cn/problem/P7531) · [LOJ 3512](https://loj.ac/p/3512) · [USACO 1141](https://usaco.org/index.php?page=viewproblem2&cpid=1141)
+T3 | [Balanced Subsets](https://usaco.org/index.php?page=open21results) | [洛谷 P7532](https://www.luogu.com.cn/problem/P7532) · [LOJ 3513](https://loj.ac/p/3513) · [USACO 1142](https://usaco.org/index.php?page=viewproblem2&cpid=1142)
 
 ### USACO 2021-open Silver
 
@@ -852,7 +852,7 @@ T3 | [Exercise](https://usaco.org/index.php?page=open20results) | [洛谷 P6280]
 --- | --- | ---
 T1 | [Sprinklers 2: Return of the Alfalfa](https://usaco.org/index.php?page=open20results) | [洛谷 P6275](https://www.luogu.com.cn/problem/P6275) · [USACO 1044](https://usaco.org/index.php?page=viewproblem2&cpid=1044)
 T2 | [Exercise](https://usaco.org/index.php?page=open20results) | [洛谷 P6276](https://www.luogu.com.cn/problem/P6276) · [USACO 1045](https://usaco.org/index.php?page=viewproblem2&cpid=1045)
-T3 | [Circus](https://usaco.org/index.php?page=open20results) | [洛谷 P6277](https://www.luogu.com.cn/problem/P6277) · [USACO 1046](https://usaco.org/index.php?page=viewproblem2&cpid=1046)
+T3 | [Circus](https://usaco.org/index.php?page=open20results) | [洛谷 P6277](https://www.luogu.com.cn/problem/P6277) · [LOJ 3285](https://loj.ac/p/3285) · [USACO 1046](https://usaco.org/index.php?page=viewproblem2&cpid=1046)
 
 ### USACO 2020-open Silver
 
@@ -981,8 +981,8 @@ T3 | [Balancing Inversions](https://usaco.org/index.php?page=open19results) | [�
 位置 | 题目 | 题号
 --- | --- | ---
 T1 | [Tree Boxes](https://usaco.org/index.php?page=open19results) | [USACO 948](https://usaco.org/index.php?page=viewproblem2&cpid=948)
-T2 | [Compound Escape](https://usaco.org/index.php?page=open19results) | [洛谷 P5422](https://www.luogu.com.cn/problem/P5422) · [USACO 949](https://usaco.org/index.php?page=viewproblem2&cpid=949)
-T3 | [Valleys](https://usaco.org/index.php?page=open19results) | [洛谷 P5423](https://www.luogu.com.cn/problem/P5423) · [USACO 950](https://usaco.org/index.php?page=viewproblem2&cpid=950)
+T2 | [Compound Escape](https://usaco.org/index.php?page=open19results) | [洛谷 P5422](https://www.luogu.com.cn/problem/P5422) · [LOJ 3769](https://loj.ac/p/3769) · [USACO 949](https://usaco.org/index.php?page=viewproblem2&cpid=949)
+T3 | [Valleys](https://usaco.org/index.php?page=open19results) | [洛谷 P5423](https://www.luogu.com.cn/problem/P5423) · [LOJ 3770](https://loj.ac/p/3770) · [USACO 950](https://usaco.org/index.php?page=viewproblem2&cpid=950)
 
 ### USACO 2019-open Silver
 
@@ -1110,9 +1110,9 @@ T3 | [Talent Show](https://usaco.org/index.php?page=open18results) | [洛谷 P43
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Out of Sorts](https://usaco.org/index.php?page=open18results) | [洛谷 P4372](https://www.luogu.com.cn/problem/P4372) · [USACO 840](https://usaco.org/index.php?page=viewproblem2&cpid=840)
-T2 | [Train Tracking](https://usaco.org/index.php?page=open18results) | [洛谷 P4373](https://www.luogu.com.cn/problem/P4373) · [USACO 841](https://usaco.org/index.php?page=viewproblem2&cpid=841)
-T3 | [Disruption](https://usaco.org/index.php?page=open18results) | [洛谷 P4374](https://www.luogu.com.cn/problem/P4374) · [USACO 842](https://usaco.org/index.php?page=viewproblem2&cpid=842)
+T1 | [Out of Sorts](https://usaco.org/index.php?page=open18results) | [洛谷 P4372](https://www.luogu.com.cn/problem/P4372) · [LOJ 2869](https://loj.ac/p/2869) · [USACO 840](https://usaco.org/index.php?page=viewproblem2&cpid=840)
+T2 | [Train Tracking](https://usaco.org/index.php?page=open18results) | [洛谷 P4373](https://www.luogu.com.cn/problem/P4373) · [LOJ 2870](https://loj.ac/p/2870) · [USACO 841](https://usaco.org/index.php?page=viewproblem2&cpid=841)
+T3 | [Disruption](https://usaco.org/index.php?page=open18results) | [洛谷 P4374](https://www.luogu.com.cn/problem/P4374) · [LOJ 2871](https://loj.ac/p/2871) · [USACO 842](https://usaco.org/index.php?page=viewproblem2&cpid=842)
 
 ### USACO 2018-open Silver
 
@@ -1369,9 +1369,9 @@ T3 | [248](https://usaco.org/index.php?page=open16results) | [洛谷 P3146](http
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [262144](https://usaco.org/index.php?page=open16results) | [洛谷 P3147](https://www.luogu.com.cn/problem/P3147) · [USACO 648](https://usaco.org/index.php?page=viewproblem2&cpid=648)
-T2 | [Bull in a China Shop](https://usaco.org/index.php?page=open16results) | [洛谷 P3148](https://www.luogu.com.cn/problem/P3148) · [USACO 649](https://usaco.org/index.php?page=viewproblem2&cpid=649)
-T3 | [Landscaping](https://usaco.org/index.php?page=open16results) | [洛谷 P2748](https://www.luogu.com.cn/problem/P2748) · [USACO 650](https://usaco.org/index.php?page=viewproblem2&cpid=650)
+T1 | [262144](https://usaco.org/index.php?page=open16results) | [洛谷 P3147](https://www.luogu.com.cn/problem/P3147) · [LOJ 2417](https://loj.ac/p/2417) · [USACO 648](https://usaco.org/index.php?page=viewproblem2&cpid=648)
+T2 | [Bull in a China Shop](https://usaco.org/index.php?page=open16results) | [洛谷 P3148](https://www.luogu.com.cn/problem/P3148) · [LOJ 2418](https://loj.ac/p/2418) · [USACO 649](https://usaco.org/index.php?page=viewproblem2&cpid=649)
+T3 | [Landscaping](https://usaco.org/index.php?page=open16results) | [洛谷 P2748](https://www.luogu.com.cn/problem/P2748) · [LOJ 2419](https://loj.ac/p/2419) · [USACO 650](https://usaco.org/index.php?page=viewproblem2&cpid=650)
 
 ### USACO 2016-open Silver
 
@@ -1421,14 +1421,14 @@ T3 | [Cow Hopscotch (Bronze)](https://usaco.org/index.php?page=feb15results) | [
 位置 | 题目 | 题号
 --- | --- | ---
 T1 | [Cow Hopscotch (Gold)](https://usaco.org/index.php?page=feb15results) | [USACO 532](https://usaco.org/index.php?page=viewproblem2&cpid=532)
-T2 | [Censoring (Gold)](https://usaco.org/index.php?page=feb15results) | [USACO 533](https://usaco.org/index.php?page=viewproblem2&cpid=533)
+T2 | [Censoring (Gold)](https://usaco.org/index.php?page=feb15results) | [洛谷 P3121](https://www.luogu.com.cn/problem/P3121) · [LOJ 10059](https://loj.ac/p/10059) · [USACO 533](https://usaco.org/index.php?page=viewproblem2&cpid=533)
 T3 | [Fencing the Herd](https://usaco.org/index.php?page=feb15results) | [洛谷 P3122](https://www.luogu.com.cn/problem/P3122) · [USACO 534](https://usaco.org/index.php?page=viewproblem2&cpid=534)
 
 ### USACO 2015-02 Silver
 
 位置 | 题目 | 题号
 --- | --- | ---
-T1 | [Censoring (Silver)](https://usaco.org/index.php?page=feb15results) | [USACO 529](https://usaco.org/index.php?page=viewproblem2&cpid=529)
+T1 | [Censoring (Silver)](https://usaco.org/index.php?page=feb15results) | [洛谷 P4824](https://www.luogu.com.cn/problem/P4824) · [LOJ 10048](https://loj.ac/p/10048) · [USACO 529](https://usaco.org/index.php?page=viewproblem2&cpid=529)
 T2 | [Cow Hopscotch (Silver)](https://usaco.org/index.php?page=feb15results) | [USACO 530](https://usaco.org/index.php?page=viewproblem2&cpid=530)
 T3 | [Superbull](https://usaco.org/index.php?page=feb15results) | [洛谷 P4826](https://www.luogu.com.cn/problem/P4826) · [USACO 531](https://usaco.org/index.php?page=viewproblem2&cpid=531)
 

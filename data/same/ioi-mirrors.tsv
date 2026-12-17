@@ -1,0 +1,153 @@
+handle	same_as	basis
+cf-ioi:103699A	ioi:2002/frog	IOI 2002 · The Troublesome Frog
+cf-ioi:103699B	ioi:2002/utopia	IOI 2002 · D1 · Utopia Divided
+cf-ioi:103699C	ioi:2002/xor	IOI 2002 · D1 · XOR
+cf-ioi:103700D	ioi:2002/batch	IOI 2002 · D2 · Batch Scheduling
+cf-ioi:103700E	ioi:2002/bus	IOI 2002 · D2 · Bus Terminals
+cf-ioi:103700F	ioi:2002/rods	IOI 2002 · D2 · Two Rods
+cf-ioi:103701A	ioi:2003/maintain	IOI 2003 · D1 · Trail Maintenance
+cf-ioi:103701B	ioi:2003/code	IOI 2003 · D1 · Comparing Code
+cf-ioi:103701C	ioi:2003/reverse	IOI 2003 · D1 · Reverse
+cf-ioi:103702D	ioi:2003/guess	IOI 2003 · D2 · Guess Which Cow
+cf-ioi:103702E	ioi:2003/robots	IOI 2003 · D2 · Amazing Robots
+cf-ioi:103702F	ioi:2003/boundary	IOI 2003 · D2 · Seeing the Boundary
+cf-ioi:103744A	ioi:2004/artemis	IOI 2004 · D1 · Artemis
+cf-ioi:103744B	ioi:2004/hermes	IOI 2004 · D1 · Hermes
+cf-ioi:103744C	ioi:2004/polygon	IOI 2004 · D1 · Polygon
+cf-ioi:103745D	ioi:2004/empodia	IOI 2004 · D2 · Empodia
+cf-ioi:103745E	ioi:2004/phidias	IOI 2004 · D2 · Phidias
+cf-ioi:103745F	ioi:2004/farmer	IOI 2004 · D2 · Farmer
+cf-ioi:103746A	ioi:2005/gar	IOI 2005 · D1 · Garden
+cf-ioi:103746B	ioi:2005/mou	IOI 2005 · D1 · Mountain
+cf-ioi:103746C	ioi:2005/mea	IOI 2005 · D1 · Mean Sequence
+cf-ioi:103747D	ioi:2005/bir	IOI 2005 · D2 · Birthday
+cf-ioi:103747E	ioi:2005/rec	IOI 2005 · Rectangle Game
+cf-ioi:103747F	ioi:2005/riv	IOI 2005 · D2 · Rivers
+cf-ioi:103748A	ioi:2006/writing	IOI 2006 · D1 · Deciphering the Mayan Writing
+cf-ioi:103748B	ioi:2006/pyramid	IOI 2006 · D1 · Pyramid
+cf-ioi:103748C	ioi:2006/forbidden	IOI 2006 · D1 · Forbidden Subgraph
+cf-ioi:103749D	ioi:2006/mexico	IOI 2006 · D2 · The Valley of Mexico
+cf-ioi:103749E	ioi:2006/points	IOI 2006 · D2 · Joining Points
+cf-ioi:103749F	ioi:2006/blackbox	IOI 2006 · D2 · Blackbox
+cf-ioi:103750A	ioi:2007/aliens	IOI 2007 · D1 · Aliens
+cf-ioi:103750B	ioi:2007/flood	IOI 2007 · D1 · Flood
+cf-ioi:103750C	ioi:2007/sails	IOI 2007 · D1 · Sails
+cf-ioi:103751D	ioi:2007/miners	IOI 2007 · D2 · Miners
+cf-ioi:103751E	ioi:2007/pairs	IOI 2007 · D2 · Pairs
+cf-ioi:103751F	ioi:2007/training	IOI 2007 · D2 · Trainings
+cf-ioi:103752A	ioi:2008/typ	IOI 2008 · D1 · Type printer
+cf-ioi:103752B	ioi:2008/fsh	IOI 2008 · D1 · Fish
+cf-ioi:103752C	ioi:2008/isl	IOI 2008 · D1 · Islands
+cf-ioi:103753D	ioi:2008/tel	IOI 2008 · D2 · Teleporters
+cf-ioi:103753E	ioi:2008/lin	IOI 2008 · D2 · Linear Garden
+cf-ioi:103753F	ioi:2008/pbs	IOI 2008 · D2 · Pyramid base
+cf-ioi:103754A	ioi:2009/archery	IOI 2009 · D1 · Archery
+cf-ioi:103754B	ioi:2009/hiring	IOI 2009 · D1 · Hiring
+cf-ioi:103754C	ioi:2009/poi	IOI 2009 · D1 · POI
+cf-ioi:103754D	ioi:2009/raisins	IOI 2009 · D1 · Raisins
+cf-ioi:103755E	ioi:2009/garage	IOI 2009 · D2 · Garage
+cf-ioi:103755F	ioi:2009/mecho	IOI 2009 · D2 · Mecho
+cf-ioi:103755G	ioi:2009/regions	IOI 2009 · D2 · Regions
+cf-ioi:103755H	ioi:2009/salesman	IOI 2009 · D2 · Salesman
+cf-ioi:103756A	ioi:2010/cluedo	IOI 2010 · D1 · Cluedo
+cf-ioi:103756B	ioi:2010/hottercolder	IOI 2010 · D1 · Hotter Colder
+cf-ioi:103756C	ioi:2010/quality	IOI 2010 · D1 · Quality of Living
+cf-ioi:103756D	ioi:2010/language	IOI 2010 · D1 · Languages
+cf-ioi:103757E	ioi:2010/memory	IOI 2010 · D2 · Memory
+cf-ioi:103757F	ioi:2010/traffic	IOI 2010 · D2 · Traffic Congestion
+cf-ioi:103757G	ioi:2010/maze	IOI 2010 · D2 · Maze
+cf-ioi:103757H	ioi:2010/saveit	IOI 2010 · D2 · Saveit
+cf-ioi:103758A	ioi:2011/garden	IOI 2011 · D1 · Tropical Garden
+cf-ioi:103758B	ioi:2011/race	IOI 2011 · D1 · Race
+cf-ioi:103758C	ioi:2011/ricehub	IOI 2011 · D1 · Ricehub
+cf-ioi:103759D	ioi:2011/crocodile	IOI 2011 · D2 · Crocodile's Underground City
+cf-ioi:103759E	ioi:2011/elephants	IOI 2011 · D2 · Dancing Elephants
+cf-ioi:103759F	ioi:2011/parrots	IOI 2011 · D2 · Parrots
+cf-ioi:103760B	ioi:2012/rings	IOI 2012 · D1 · Parachute rings
+cf-ioi:103760C	ioi:2012/scrivener	IOI 2012 · D1 · Crayfish scrivener
+cf-ioi:103761D	ioi:2012/city	IOI 2012 · D2 · Ideal city
+cf-ioi:103761E	ioi:2012/supper	IOI 2012 · D2 · Supper
+cf-ioi:103761F	ioi:2012/tournament	IOI 2012 · D2 · Jousting tournament
+cf-ioi:103762A	ioi:2013/dreaming	IOI 2013 · D1 · Dreaming
+cf-ioi:103762B	ioi:2013/artclass	IOI 2013 · D1 · Art class
+cf-ioi:103762C	ioi:2013/wombats	IOI 2013 · D1 · Wombats
+cf-ioi:103763D	ioi:2013/cave	IOI 2013 · D2 · Cave
+cf-ioi:103763E	ioi:2013/robots	IOI 2013 · D2 · Robots
+cf-ioi:103763F	ioi:2013/game	IOI 2013 · D2 · Game
+cf-ioi:103767A	ioi:2014/rail	IOI 2014 · D1 · Rail
+cf-ioi:103767B	ioi:2014/wall	IOI 2014 · D1 · Wall
+cf-ioi:103767C	ioi:2014/game	IOI 2014 · D1 · Game
+cf-ioi:103768D	ioi:2014/gondola	IOI 2014 · D2 · Gondola
+cf-ioi:103768E	ioi:2014/friend	IOI 2014 · D2 · Friend
+cf-ioi:103768F	ioi:2014/holiday	IOI 2014 · D2 · Holiday
+cf-ioi:103769A	ioi:2015/boxes	IOI 2015 · D1 · Boxes
+cf-ioi:103769B	ioi:2015/scales	IOI 2015 · D1 · Scales
+cf-ioi:103769C	ioi:2015/teams	IOI 2015 · D1 · Teams
+cf-ioi:103770D	ioi:2015/horses	IOI 2015 · D2 · Horses
+cf-ioi:103770E	ioi:2015/sorting	IOI 2015 · D2 · Sorting
+cf-ioi:103770F	ioi:2015/towns	IOI 2015 · D2 · Towns
+cf-ioi:103772A	ioi:2016/molecules	IOI 2016 · D1 · Detecting Molecules
+cf-ioi:103772B	ioi:2016/railroad	IOI 2016 · D1 · Roller Coaster Railroad
+cf-ioi:103772C	ioi:2016/shortcut	IOI 2016 · D1 · Shortcut
+cf-ioi:103773D	ioi:2016/paint	IOI 2016 · D2 · Paint By Numbers
+cf-ioi:103773E	ioi:2016/messy	IOI 2016 · D2 · Unscrambling a Messy Bug
+cf-ioi:103773F	ioi:2016/aliens	IOI 2016 · D2 · Aliens
+cf-ioi:103774A	ioi:2017/nowruz	IOI 2017 · D1 · Nowruz
+cf-ioi:103774B	ioi:2017/wiring	IOI 2017 · D1 · Wiring
+cf-ioi:103774C	ioi:2017/train	IOI 2017 · D1 · Toy Train
+cf-ioi:103775D	ioi:2017/prize	IOI 2017 · D2 · The Big Prize
+cf-ioi:103775E	ioi:2017/simurgh	IOI 2017 · D2 · Simurgh
+cf-ioi:103775F	ioi:2017/books	IOI 2017 · D2 · Ancient Books
+cf-ioi:103776A	ioi:2018/combo	IOI 2018 · D1 · Combo
+cf-ioi:103776B	ioi:2018/seats	IOI 2018 · D1 · Seats
+cf-ioi:103776C	ioi:2018/werewolf	IOI 2018 · D1 · Werewolf
+cf-ioi:103777D	ioi:2018/doll	IOI 2018 · D2 · Mechanical Doll
+cf-ioi:103777E	ioi:2018/highway	IOI 2018 · D2 · Highway Tolls
+cf-ioi:103777F	ioi:2018/meetings	IOI 2018 · D2 · Meetings
+cf-ioi:103778A	ioi:2019/shoes	IOI 2019 · D1 · Arranging Shoes
+cf-ioi:103778B	ioi:2019/split	IOI 2019 · D1 · Split the Attractions
+cf-ioi:103778C	ioi:2019/rect	IOI 2019 · D1 · Rectangles
+cf-ioi:103779D	ioi:2019/line	IOI 2019 · D2 · Broken Line
+cf-ioi:103779E	ioi:2019/vision	IOI 2019 · D2 · Vision Program
+cf-ioi:103779F	ioi:2019/walk	IOI 2019 · D2 · Sky Walking
+cf-ioi:103780A	ioi:2020/plants	IOI 2020 · D1 · Comparing Plants
+cf-ioi:103780B	ioi:2020/supertrees	IOI 2020 · D1 · Connecting Supertrees
+cf-ioi:103780C	ioi:2020/tickets	IOI 2020 · D1 · Carnival Tickets
+cf-ioi:103781D	ioi:2020/biscuits	IOI 2020 · D2 · Packing Biscuits
+cf-ioi:103781E	ioi:2020/mushrooms	IOI 2020 · D2 · Counting Mushrooms
+cf-ioi:103781F	ioi:2020/stations	IOI 2020 · D2 · Stations
+cf-ioi:103782A	ioi:2021/candies	IOI 2021 · D1 · Distributing Candies
+cf-ioi:103782B	ioi:2021/keys	IOI 2021 · D1 · Keys
+cf-ioi:103782C	ioi:2021/parks	IOI 2021 · D1 · Fountain Parks
+cf-ioi:103784D	ioi:2021/dna	IOI 2021 · D2 · Mutating DNA
+cf-ioi:103784E	ioi:2021/dungeons	IOI 2021 · D2 · Dungeons Game
+cf-ioi:103784F	ioi:2021/registers	IOI 2021 · D2 · Bit Shift Registers
+cf-ioi:103877A	ioi:2022/fish	IOI 2022 · D1 · Catfish Farm
+cf-ioi:103877B	ioi:2022/prison	IOI 2022 · D1 · Prisoner Challenge
+cf-ioi:103877C	ioi:2022/towers	IOI 2022 · D1 · Radio Towers
+cf-ioi:103880D	ioi:2022/circuit	IOI 2022 · D2 · Digital Circuit
+cf-ioi:103880E	ioi:2022/insects	IOI 2022 · D2 · Rarest Insects
+cf-ioi:103880F	ioi:2022/islands	IOI 2022 · D2 · Thousands Islands
+cf-ioi:104548A	ioi:2023/closing	IOI 2023 · D1 · Closing Time
+cf-ioi:104548B	ioi:2023/longesttrip	IOI 2023 · D1 · Longest Trip
+cf-ioi:104548C	ioi:2023/soccer	IOI 2023 · D1 · Soccer Stadium
+cf-ioi:104552D	ioi:2023/beechtree	IOI 2023 · D2 · Beech Tree
+cf-ioi:104552E	ioi:2023/overtaking	IOI 2023 · D2 · Overtaking
+cf-ioi:104552F	ioi:2023/robot	IOI 2023 · D2 · Robot Contest
+cf-ioi:105328A	ioi:2024/nile	IOI 2024 · D1 · Nile
+cf-ioi:105328B	ioi:2024/message	IOI 2024 · D1 · Message
+cf-ioi:105328C	ioi:2024/tree	IOI 2024 · D1 · Tree
+cf-ioi:105330D	ioi:2024/hieroglyphs	IOI 2024 · D2 · Hieroglyphs
+cf-ioi:105330E	ioi:2024/mosaic	IOI 2024 · D2 · Mosaic
+cf-ioi:105330F	ioi:2024/sphinx	IOI 2024 · D2 · Sphnix
+cf-ioi:106022A	ioi:2025/souvenirs	IOI 2025 · D1 · Souvenirs
+cf-ioi:106022C	ioi:2025/worldmap	IOI 2025 · D1 · World Map
+cf-ioi:106029D	ioi:2025/festival	IOI 2025 · D2 · Festival
+cf-ioi:106029E	ioi:2025/migrations	IOI 2025 · D2 · Migrations
+cf-ioi:106029F	ioi:2025/obstacles	IOI 2025 · D2 · Obstacles for a Llama
+cf-ioi:106645A	ioi:2026/ballmachine	IOI 2026 · D1 · Ball Machine
+cf-ioi:106645B	ioi:2026/monuments	IOI 2026 · D1 · Monuments
+cf-ioi:106645C	ioi:2026/tiling	IOI 2026 · D1 · Tiling Game
+cf-ioi:106649D	ioi:2026/classroom	IOI 2026 · D2 · Classroom Game
+cf-ioi:106649E	ioi:2026/magiccity	IOI 2026 · D2 · Magic City
+cf-ioi:106649F	ioi:2026/partition	IOI 2026 · D2 · Partition

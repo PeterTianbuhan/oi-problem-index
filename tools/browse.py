@@ -19,10 +19,25 @@ SERIES = [
     ("APIO", r"APIO \d{4}.*"),
     ("USACO", r"USACO \d{4}.*"),
     ("联合省选", r"联合省选 \d{4}.*"),
+    ("JOISC", r"JOISC \d{4}|JOI 2026 Final"),
+    ("JOI", r"JOI \d{4} (?:Open|Final)"),
+    ("JOIG", r"JOIG(?:ST)? \d{4}.*"),
+    ("HKOI", r"HKOI \d{4} .*"),
+    ("GESP", r"GESP \d{4}-\d{2} .*"),
+    ("ICPC-WF", r"ICPC World Finals \d{4}"),
+    ("省选", r"(?:ZJ|HN|SD|JS|AH|SH|TJ|HE|SC|CQ|HA|JL|BJ|FJ|GD|SN|LN|GZ|JX)OI \d{4}.*"),
+    ("KTSC", r"KTSC \d{4} R\d+"),
+    ("BOI", r"BalticOI \d{4}"),
+    ("CEOI", r"CEOI \d{4}"),
+    ("EGOI", r"EGOI \d{4}"),
+    ("eJOI", r"eJOI \d{4}"),
+    ("BIO", r"BIO \d{4} Round 1"),
 ]
 DISPLAY = {"luogu": "洛谷 ", "uoj": "UOJ ", "loj": "LOJ ", "bzoj": "BZOJ ", "usaco": "USACO ",
            "ojuz": "oj.uz ", "dmoj": "DMOJ ", "ch": "CH ", "acwing": "AcWing ", "poj": "POJ ",
-           "ioi": "IOI ", "noi": "NOI ", "noip": "NOIP "}
+           "ioi": "IOI ", "noi": "NOI ", "noip": "NOIP ", "atcoder": "AtCoder ",
+           "uva": "UVa ", "kattis": "Kattis ", "qoj": "QOJ ", "wzoi": "温中 OI ",
+           "biko": "BIKO ", "timus": "Timus ", "bio": "BIO ", "hkoi": "HKOI "}
 ORDER = list(DISPLAY)
 
 
@@ -57,7 +72,8 @@ def edition(db, name):
         sites = sorted(index.rows(db, "SELECT * FROM site WHERE id=?", r["id"]), key=order_site)
         titles = {s["handle"]: s["title"] for s in sites}
         title = label(titles[r["handle"]])
-        if name.startswith(("IOI ", "APIO ")):
+        if name.startswith(("IOI ", "APIO ", "JOI", "ICPC ", "COCI ", "BalticOI ", "CEOI ",
+                            "EGOI ", "eJOI ", "KTSC ")):
             title = re.sub(r"^APIO '\d+ P\d+ - ", "", title)
             cn = next((label(s["title"]) for s in sites if s["handle"].startswith(("luogu:", "loj:", "uoj:"))
                        and re.search("[一-龥]", label(s["title"]))), None)
@@ -65,7 +81,10 @@ def edition(db, name):
                 title = cn + " · " + title
         location = " ".join(v for v in (r["day"], "T" + r["task"] if r["task"].isdigit() else r["task"])
                             if v != "-") or "—"
-        ids = " · ".join(link(code(s["handle"]), s["url"]) for s in sites)
+        # Internal IDs remain searchable in SQLite. Prefer the numbers printed by a judge.
+        display = [s for s in sites if not s["handle"].startswith(
+            ("uva-internal:", "icpc-wf:", "luogu:AT_", "yukicoder-internal:"))]
+        ids = " · ".join(link(code(s["handle"]), s["url"]) for s in display or sites)
         result.append(" | ".join((location, link(title, r["source"]), ids)))
     return result + [""]
 
@@ -73,7 +92,6 @@ def edition(db, name):
 def generate(db, dest):
     dest.mkdir(parents=True, exist_ok=True)
     events = [r[0] for r in db.execute("SELECT DISTINCT event FROM contest ORDER BY event")]
-    nav = " · ".join(f"[{key}]({key}.md)" for key, _ in SERIES)
     for key, regex in SERIES:
         years = defaultdict(list)
         for event in events:
@@ -81,7 +99,9 @@ def generate(db, dest):
                 years[re.search(r"\d{4}", event)[0]].append(event)
         if not years:
             raise ValueError("no events for " + key)
-        lines = ["# " + key, "", "[首页](../README.md) · " + nav, "",
+        title = {"BOI": "Baltic Olympiad in Informatics", "ICPC-WF": "ICPC World Finals",
+                 "省选": "各省选拔赛", "JOISC": "JOISC 与 JOI 2026 Final"}.get(key, key)
+        lines = ["# " + title, "", "[首页与全部赛事](../README.md#按年份翻比赛)", "",
                  "点题名看出处，点题号去对应站点或存档。横线表示暂未确定题序，收录可能不全。", ""]
         dates = sorted(years, reverse=True)
         for i in range(0, len(dates), 10):

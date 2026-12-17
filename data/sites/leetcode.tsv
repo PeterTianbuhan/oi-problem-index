@@ -1,19 +1,36 @@
 handle	title	url
 leetcode:3sum	leetcode 15. 三数之和	https://leetcode.com/problems/3sum/
+leetcode:closest-prime-numbers-in-range	Closest Prime Numbers in Range	https://leetcode.com/problems/closest-prime-numbers-in-range/
+leetcode:count-good-numbers	Count good numbers	https://leetcode.com/problems/count-good-numbers/
+leetcode:count-primes	Count Primes	https://leetcode.com/problems/count-primes/
+leetcode:divisor-game	Divisor Game	https://leetcode.com/problems/divisor-game/
+leetcode:four-divisors	Four Divisors	https://leetcode.com/problems/four-divisors/
 leetcode:ipo	IPO	https://leetcode.com/problems/ipo/
+leetcode:kth-ancestor-of-a-tree-node	Kth Ancestor of a Tree Node	https://leetcode.com/problems/kth-ancestor-of-a-tree-node/
+leetcode:kth-largest-element-in-an-array	Kth Largest Element in an Array	https://leetcode.com/problems/kth-largest-element-in-an-array/
 leetcode:longest-common-subsequence	Longest Common Subsequence	https://leetcode.com/problems/longest-common-subsequence/
 leetcode:longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit	leetcode 1438. 绝对差不超过限制的最长连续子数组	https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/
+leetcode:longest-duplicate-substring	Longest Duplicate Substring	https://leetcode.com/problems/longest-duplicate-substring/
 leetcode:longest-word-in-dictionary-through-deleting	leetcode 524. 通过删除字母匹配到字典里最长单词	https://leetcode.com/problems/longest-word-in-dictionary-through-deleting/
 leetcode:majority-element-ii	LeetCode 229. 多数元素 II	https://leetcode.com/problems/majority-element-ii/
 leetcode:max-points-on-a-line	Max Points on a Line	https://leetcode.com/problems/max-points-on-a-line/
+leetcode:maximal-square	Maximal Square	https://leetcode.com/problems/maximal-square/
 leetcode:maximum-number-of-darts-inside-of-a-circular-dartboard	Maximum Number of Darts Inside of a Circular Dartboard	https://leetcode.com/problems/maximum-number-of-darts-inside-of-a-circular-dartboard/
 leetcode:maximum-number-of-visible-points	Maximum Number of Visible Points	https://leetcode.com/problems/maximum-number-of-visible-points/
+leetcode:minimum-cost-to-make-at-least-one-valid-path-in-a-grid	Minimum Cost to Make at Least One Valid Path in a Grid	https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/
+leetcode:minimum-score-triangulation-of-polygon	Minimum Score Triangulation of Polygon	https://leetcode.com/problems/minimum-score-triangulation-of-polygon/
+leetcode:n-th-tribonacci-number	N-th Tribonacci Number	https://leetcode.com/problems/n-th-tribonacci-number/
+leetcode:ones-and-zeroes	Ones and Zeroes	https://leetcode.com/problems/ones-and-zeroes/
 leetcode:online-majority-element-in-subarray	Online Majority Element In Subarray	https://leetcode.com/problems/online-majority-element-in-subarray/
+leetcode:partition-equal-subset-sum	Partition Equal Subset Sum	https://leetcode.com/problems/partition-equal-subset-sum/
+leetcode:pascals-triangle	Pascal's Triangle	https://leetcode.com/problems/pascals-triangle/
 leetcode:path-sum-iii	437. 路径总和 III	https://leetcode.com/problems/path-sum-iii/
 leetcode:sliding-puzzle	Sliding Puzzle	https://leetcode.com/problems/sliding-puzzle/
 leetcode:sliding-window-maximum	Sliding Window Maximum	https://leetcode.com/problems/sliding-window-maximum/
 leetcode:sqrtx	LeetCode 69. x 的平方根	https://leetcode.com/problems/sqrtx/
 leetcode:subarray-product-less-than-k	leetcode 713. 乘积小于 K 的子数组	https://leetcode.com/problems/subarray-product-less-than-k/
 leetcode:sum-of-scores-of-built-strings	Leetcode 2223 - Sum of Scores of Built Strings	https://leetcode.com/problems/sum-of-scores-of-built-strings/
+leetcode:super-pow	Super Pow	https://leetcode.com/problems/super-pow/
+leetcode:target-sum	Target Sum	https://leetcode.com/problems/target-sum/
 leetcode:two-sum-ii-input-array-is-sorted	leetcode 167. 两数之和 II - 输入有序数组	https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/
 leetcode:unique-binary-search-trees	Unique Binary Search Trees	https://leetcode.com/problems/unique-binary-search-trees/

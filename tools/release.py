@@ -67,8 +67,8 @@ def main():
             "oi-core": package(folder, True),
             "source_sha256": {p.relative_to(index.ROOT).as_posix(): sha256(p)
                               for p in sorted(index.BASE.glob("*/*.tsv"))},
-            "attribution": "See SOURCES.md. oi includes the OI Wiki CC BY-SA 4.0 reference table. "
-                           "oi-core omits that table. Underlying works retain their own terms.",
+            "attribution": "See SOURCES.md. oi includes OI Wiki and CP-Algorithms CC BY-SA 4.0 references. "
+                           "oi-core omits both reference tables. Underlying works retain their own terms.",
         }
         for name in ("SOURCES.md", "LICENSES/CC0-1.0.txt", "LICENSES/CC-BY-SA-4.0.txt"):
             shutil.copyfile(index.ROOT / name, folder / Path(name).name)

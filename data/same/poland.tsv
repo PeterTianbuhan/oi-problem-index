@@ -1,0 +1,700 @@
+handle	same_as	basis
+loj:2155	poi:18/kon	POI 2011 · Konspiracja · LOJ → Szkopuł
+loj:2158	poi:18/prz	POI 2011 · Przekładanka · LOJ → Szkopuł
+loj:2166	poi:18/imp	POI 2011 · Impreza · LOJ → Szkopuł
+loj:2167	poi:18/ins	POI 2011 · Inspekcja · LOJ → Szkopuł
+loj:2448	poi:17/kol	POI 2010 · Kolej · LOJ → Szkopuł
+loj:2650	poi:14/drz	POI 2007 · Drzewa · LOJ → Szkopuł
+loj:2655	poi:14/ska	POI 2007 · Skalniak · LOJ → Szkopuł
+loj:2657	poi:14/tet	POI 2007 · Tetris Attack · LOJ → Szkopuł
+loj:2661	poi:14/egz	POI 2007 · Egzamin na prawo jazdy · LOJ → Szkopuł
+loj:2662	poi:14/klo	POI 2007 · Klocki · LOJ → Szkopuł
+loj:2688	poi:22/myj	POI 2015 · Myjnie · LOJ → Szkopuł
+loj:2695	poi:19/sza	POI 2012 · Szatnia · LOJ → Szkopuł
+loj:2696	poi:19/okr	POI 2012 · Okropny wiersz · LOJ → Szkopuł
+loj:2697	poi:19/roz	POI 2012 · Rozkład Fibonacciego · LOJ → Szkopuł
+loj:2699	poi:19/lic	POI 2012 · Licytacja · LOJ → Szkopuł
+loj:2702	poi:19/bez	POI 2012 · Bezpieczeństwo minimalistyczne · LOJ → Szkopuł
+loj:3171	poi:20/cen	POI 2013 · Cennik · LOJ → Szkopuł
+loj:3232	poi:27/nww	POI 2020 · Najmniejsza wspólna wielokrotność · LOJ → Szkopuł
+loj:3233	poi:27/pis	POI 2020 · Pisarze · LOJ → Szkopuł
+loj:3234	poi:27/pom	POI 2020 · Pomniejszenie · LOJ → Szkopuł
+loj:3235	poi:27/prz	POI 2020 · Przedszkole · LOJ → Szkopuł
+loj:3236	poi:27/ukl	POI 2020 · Układ scalony · LOJ → Szkopuł
+loj:4844	poi:27/wak	POI 2020 · Wakacje Bajtazara · LOJ → Szkopuł
+loj:4845	poi:27/czw	POI 2020 · Drzewo czwórkowe · LOJ → Szkopuł
+loj:4846	poi:27/wie	POI 2020 · Wielki Upadek · LOJ → Szkopuł
+loj:4847	poi:27/mar	POI 2020 · Marudny Bajtazar · LOJ → Szkopuł
+loj:4848	poi:27/tru	POI 2020 · Trudny dylemat przedszkolanina · LOJ → Szkopuł
+loj:4893	poi:21/sup	POI 2014 · Superkomputer · LOJ → Szkopuł
+loj:4894	poi:21/pta	POI 2014 · Ptaszek · LOJ → Szkopuł
+loj:4897	poi:21/doo	POI 2014 · Dookoła świata · LOJ → Szkopuł
+loj:4929	poi:21/mro	POI 2014 · Mrowisko · LOJ → Szkopuł
+loj:4930	poi:21/tur	POI 2014 · Turystyka · LOJ → Szkopuł
+loj:4931	poi:21/lam	POI 2014 · Lampy słoneczne · LOJ → Szkopuł
+loj:4932	poi:21/pan	POI 2014 · Panele słoneczne · LOJ → Szkopuł
+loj:4933	poi:21/zal	POI 2014 · Załadunek · LOJ → Szkopuł
+loj:4966	poi:22/log	POI 2015 · Logistyka · LOJ → Szkopuł
+loj:4967	poi:22/pod	POI 2015 · Podział naszyjnika · LOJ → Szkopuł
+loj:4969	poi:22/kur	POI 2015 · Kurs szybkiego czytania · LOJ → Szkopuł
+loj:4972	poi:22/tab	POI 2015 · Tablice kierunkowe · LOJ → Szkopuł
+loj:4975	poi:22/mod	POI 2015 · Modernizacja autostrady · LOJ → Szkopuł
+loj:4976	poi:22/wyc	POI 2015 · Wycieczki · LOJ → Szkopuł
+loj:5004	poi:20/gob	POI 2013 · Gobeliny · LOJ → Szkopuł
+loj:5005	poi:20/mul	POI 2013 · Multidrink · LOJ → Szkopuł
+loj:5006	poi:20/tak	POI 2013 · Taksówki · LOJ → Szkopuł
+loj:5007	poi:20/usu	POI 2013 · Usuwanka · LOJ → Szkopuł
+loj:5008	poi:20/spa	POI 2013 · Spacer · LOJ → Szkopuł
+loj:5009	poi:20/ins	POI 2013 · Inspektor · LOJ → Szkopuł
+loj:5010	poi:20/luk	POI 2013 · Łuk triumfalny · LOJ → Szkopuł
+loj:5011	poi:20/kon	POI 2013 · Konewka · LOJ → Szkopuł
+loj:5012	poi:20/mor	POI 2013 · Morskie opowieści · LOJ → Szkopuł
+loj:5013	poi:20/gra	POI 2013 · Gra Tower Defense · LOJ → Szkopuł
+loj:5014	poi:20/baj	POI 2013 · Bajtokomputer · LOJ → Szkopuł
+loj:5015	poi:20/gdz	POI 2013 · Gdzie jest jedynka? · LOJ → Szkopuł
+loj:5016	poi:20/lan	POI 2013 · Łańcuch kolorowy · LOJ → Szkopuł
+loj:5017	poi:20/lab	POI 2013 · Labirynt · LOJ → Szkopuł
+loj:5018	poi:20/las	POI 2013 · Laser · LOJ → Szkopuł
+loj:5019	poi:20/pol	POI 2013 · Polaryzacja · LOJ → Szkopuł
+loj:5027	poi:30/nww	POI 2023 · NWW · LOJ → Szkopuł
+loj:5032	poi:23/swi	POI 2016 · Świąteczny łańcuch · LOJ → Szkopuł
+loj:5033	poi:23/dro	POI 2016 · Drogi zmiennokierunkowe · LOJ → Szkopuł
+loj:5034	poi:23/zaj	POI 2016 · Zająknięcia · LOJ → Szkopuł
+loj:5035	poi:23/ark	POI 2016 · Arkanoid · LOJ → Szkopuł
+loj:5036	poi:23/wca	POI 2016 · Wcale nie Nim · LOJ → Szkopuł
+loj:5037	poi:23/row	POI 2016 · Równoważne programy · LOJ → Szkopuł
+loj:5038	poi:23/pos	POI 2016 · Posłaniec · LOJ → Szkopuł
+loj:5039	poi:23/pra	POI 2016 · Pracowity Jaś · LOJ → Szkopuł
+loj:5040	poi:23/zyw	POI 2016 · Żywopłot · LOJ → Szkopuł
+loj:5041	poi:23/klu	POI 2016 · Klubowicze · LOJ → Szkopuł
+loj:5042	poi:23/nie	POI 2016 · Niebanalne podróże · LOJ → Szkopuł
+loj:5043	poi:23/prd	POI 2016 · Parada · LOJ → Szkopuł
+loj:5056	poi:24/zaw	POI 2017 · Zawody sportowe · LOJ → Szkopuł
+loj:5057	poi:24/str	POI 2017 · Strajki · LOJ → Szkopuł
+loj:5058	poi:24/sum	POI 2017 · Suma cyfr · LOJ → Szkopuł
+loj:5059	poi:24/kon	POI 2017 · Kontenery · LOJ → Szkopuł
+loj:5060	poi:24/zam	POI 2017 · Zamek · LOJ → Szkopuł
+loj:5061	poi:24/piz	POI 2017 · Dostawca pizzy · LOJ → Szkopuł
+loj:5062	poi:24/mid	POI 2017 · Midas · LOJ → Szkopuł
+loj:5063	poi:24/oce	POI 2017 · Oceny · LOJ → Szkopuł
+loj:5064	poi:24/zap	POI 2017 · Zapiekanki · LOJ → Szkopuł
+loj:5065	poi:24/kuc	POI 2017 · Kucharz · LOJ → Szkopuł
+loj:5066	poi:24/roz	POI 2017 · Rozdroża parzystości · LOJ → Szkopuł
+loj:5067	poi:25/prz	POI 2018 · Przelewy · LOJ → Szkopuł
+loj:5068	poi:25/dro	POI 2018 · Drogi rowerowe · LOJ → Szkopuł
+loj:5069	poi:25/kon	POI 2018 · Konduktor · LOJ → Szkopuł
+loj:5070	poi:25/tel	POI 2018 · Przekaźniki telekomunikacyjne · LOJ → Szkopuł
+loj:5071	poi:25/tom	POI 2018 · Tomik poezji · LOJ → Szkopuł
+loj:5072	poi:25/dwa	POI 2018 · Dwa pionki · LOJ → Szkopuł
+loj:5073	poi:25/trz	POI 2018 · Trzy wieże 2 · LOJ → Szkopuł
+loj:5074	poi:25/kom	POI 2018 · Liczby kompletne · LOJ → Szkopuł
+loj:5075	poi:25/ogr	POI 2018 · Ogrodzenie · LOJ → Szkopuł
+loj:5076	poi:25/tur	POI 2018 · Turniej trójinformatyczny · LOJ → Szkopuł
+loj:5077	poi:25/ddl	POI 2018 · Dwa długie lizaki · LOJ → Szkopuł
+loj:5078	poi:25/tak	POI 2018 · Taksówki · LOJ → Szkopuł
+loj:5079	poi:25/wie	POI 2018 · Wielomian · LOJ → Szkopuł
+loj:5081	poi:26/gwi	POI 2019 · Gwiazdy · LOJ → Szkopuł
+loj:5082	poi:26/kol	POI 2019 · Kolacje · LOJ → Szkopuł
+loj:5084	poi:26/osi	POI 2019 · Osiedla · LOJ → Szkopuł
+loj:5085	poi:26/met	POI 2019 · Metro · LOJ → Szkopuł
+loj:5086	poi:26/rem	POI 2019 · Remont · LOJ → Szkopuł
+loj:5087	poi:26/wys	POI 2019 · Wyścigi · LOJ → Szkopuł
+loj:5088	poi:26/zja	POI 2019 · Zjazd obieżyświatów · LOJ → Szkopuł
+loj:5089	poi:26/dlu	POI 2019 · Długie podróże · LOJ → Szkopuł
+loj:5091	poi:26/gra	POI 2019 · Gra w dzielniki · LOJ → Szkopuł
+loj:5095	poi:16/gas	POI 2009 · Gaśnice · LOJ → Szkopuł
+loj:5096	poi:16/kam	POI 2009 · Kamyki · LOJ → Szkopuł
+loj:5097	poi:16/prz	POI 2009 · Przyspieszenie algorytmu · LOJ → Szkopuł
+loj:5098	poi:16/slo	POI 2009 · Słonie · LOJ → Szkopuł
+loj:5099	poi:16/str	POI 2009 · Straż pożarna · LOJ → Szkopuł
+loj:5100	poi:16/prb	POI 2009 · Przechadzka Bajtusia · LOJ → Szkopuł
+loj:5101	poi:16/kon	POI 2009 · Konduktor · LOJ → Szkopuł
+loj:5105	poi:16/slw	POI 2009 · Słowa · LOJ → Szkopuł
+loj:5106	poi:16/tab	POI 2009 · Tablice · LOJ → Szkopuł
+loj:5107	poi:16/wsp	POI 2009 · Wyspa · LOJ → Szkopuł
+loj:5109	poi:16/kod	POI 2009 · Kod · LOJ → Szkopuł
+loj:5110	poi:16/pos	POI 2009 · Poszukiwania · LOJ → Szkopuł
+loj:5169	szkopul:Wf5xKoPeK0GNQE45oDylE0IM	Poland IOI Selection 2020 · Powtorzenia · LOJ → Szkopuł
+loj:5170	szkopul:IaAZEJBiGLgNgDlpgNMn94WE	Poland IOI Selection 2020 · Szyld · LOJ → Szkopuł
+loj:5171	szkopul:rVkLB_DwViJx7Qtb4mUCmdre	Poland IOI Selection 2020 · Unia Bajtopejska · LOJ → Szkopuł
+loj:5172	szkopul:FWVAF1ZpKFQnEHkbt1d5Hayl	Poland IOI Selection 2020 · Reprezentanci firmy · LOJ → Szkopuł
+loj:5173	szkopul:HJ7uokbn3Syx9m9zRm_ZT_3L	Poland IOI Selection 2020 · Sieć · LOJ → Szkopuł
+loj:5174	szkopul:4nbTfOPRin8UfQWaI26YA1o-	Poland IOI Selection 2020 · Tunele czasoprzestrzenne · LOJ → Szkopuł
+loj:5175	szkopul:Mtzv0iQkVjG9Ft1D9644UHDE	Poland IOI Selection 2020 · Bajholmska Firma Transportowa · LOJ → Szkopuł
+loj:5176	szkopul:Ri3O7VMS0kVftJeC413lrgPA	Poland IOI Selection 2020 · Kompresja drzew binarnych · LOJ → Szkopuł
+loj:5177	szkopul:NHPG7QAKek368BzFyo57doM2	Poland IOI Selection 2020 · Skarbiec · LOJ → Szkopuł
+loj:5178	szkopul:gPL0xic-gbrQ1I4ZhvzNwhhj	Poland IOI Selection 2020 · Bieg na orientację · LOJ → Szkopuł
+loj:5179	szkopul:1SoUaNC70x2mIOAfTE0Q8s5o	Poland IOI Selection 2020 · Miasta partnerskie · LOJ → Szkopuł
+loj:5180	szkopul:WyjfX7X9FnCq4HNorM_bPw_z	Poland IOI Selection 2020 · Przekaźniki telekomunikacyjne 2 · LOJ → Szkopuł
+loj:5337	poi:15/clo	POI 2008 · Cło · LOJ → Szkopuł
+loj:5338	poi:15/klo	POI 2008 · Klocki · LOJ → Szkopuł
+loj:5339	poi:15/pla	POI 2008 · Plakatowanie · LOJ → Szkopuł
+loj:5340	poi:15/rob	POI 2008 · Robinson · LOJ → Szkopuł
+loj:5341	poi:15/szk	POI 2008 · Szklana pułapka · LOJ → Szkopuł
+loj:5342	poi:15/blo	POI 2008 · Blokada · LOJ → Szkopuł
+loj:5343	poi:15/bbb	POI 2008 · BBB · LOJ → Szkopuł
+loj:5344	poi:15/poc	POI 2008 · Pociągi · LOJ → Szkopuł
+loj:5345	poi:15/maf	POI 2008 · Mafia · LOJ → Szkopuł
+loj:5346	poi:15/uci	POI 2008 · Ucieczka · LOJ → Szkopuł
+loj:5347	poi:15/lam	POI 2008 · Lampki · LOJ → Szkopuł
+loj:5348	poi:15/kup	POI 2008 · Kupno gruntu · LOJ → Szkopuł
+loj:5349	poi:15/pod	POI 2008 · Podział królestwa · LOJ → Szkopuł
+loj:5350	poi:15/tro	POI 2008 · Trójkąty · LOJ → Szkopuł
+loj:5351	poi:15/per	POI 2008 · Permutacja · LOJ → Szkopuł
+loj:5352	poi:15/sta	POI 2008 · Stacja · LOJ → Szkopuł
+loj:5493	poi:13/kra	POI 2006 · Krążki · LOJ → Szkopuł
+loj:5494	poi:13/pro	POI 2006 · Profesor Szu · LOJ → Szkopuł
+loj:5495	poi:13/okr	POI 2006 · Okresy słów · LOJ → Szkopuł
+loj:5496	poi:13/tet	POI 2006 · Tetris 3D · LOJ → Szkopuł
+loj:5497	poi:13/zab	POI 2006 · Żaby · LOJ → Szkopuł
+loj:5498	poi:13/mag	POI 2006 · Magazyn · LOJ → Szkopuł
+loj:5499	poi:13/szk	POI 2006 · Szkoły · LOJ → Szkopuł
+loj:5500	poi:13/met	POI 2006 · Metro · LOJ → Szkopuł
+loj:5501	poi:13/naj	POI 2006 · Najazd · LOJ → Szkopuł
+loj:5502	poi:13/lis	POI 2006 · Listonosz · LOJ → Szkopuł
+loj:5503	poi:13/ork	POI 2006 · Orka · LOJ → Szkopuł
+loj:5504	poi:13/tan	POI 2006 · Tańce w kółkach · LOJ → Szkopuł
+loj:5505	poi:13/est	POI 2006 · Estetyczny tekst · LOJ → Szkopuł
+loj:5506	poi:13/kry	POI 2006 · Kryształy · LOJ → Szkopuł
+loj:5507	poi:13/mis	POI 2006 · Misie · LOJ → Szkopuł
+loj:5508	poi:13/pal	POI 2006 · Palindromy · LOJ → Szkopuł
+loj:5509	poi:13/zos	POI 2006 · Zosia · LOJ → Szkopuł
+loj:5556	poi:33/dos	POI 2026 · Dostawy
+loj:5557	poi:33/han	POI 2026 · Hanoj
+loj:5558	poi:33/laz	POI 2026 · Łazik kosmiczny
+loj:5559	poi:33/prz	POI 2026 · Przeglądarka internetowa
+loj:5560	poi:33/rpk	POI 2026 · Rozwiązanie pokojowe
+loj:5561	poi:33/sil	POI 2026 · Siłownia dla początkujących
+loj:5562	poi:33/bag	POI 2026 · Bagaż podręczny
+loj:5563	poi:33/wyr	POI 2026 · Wyrażenie arytmetyczne
+loj:5626	szkopul:IdNBiHtkms48GdnUVsFb51Xz	POI 2026 · Kontrwywiad
+loj:5627	szkopul:8AZqLg3upOMpqfRyarndoGwY	POI 2026 · Dwukolorowe drzewo
+loj:5628	szkopul:up5Q4-UPi107yM0HUxKKoMno	POI 2026 · Prognoza pogody
+loj:5629	szkopul:Nj5KslMblkAfffMZtJPVBjxl	POI 2026 · Spotkanie na Bajhattanie · LOJ → Szkopuł
+loj:5630	szkopul:gXVOzwn9b8K6dXwGJMDCbqX_	POI 2026 · Wykaz dróg · LOJ → Szkopuł
+loj:5657	szkopul:a0qKqyZmbnu2gCu_P8LSmKtV	POI 2026 · Deszcze meteorów · LOJ → Szkopuł
+loj:5658	szkopul:i1DZIWhPW7P03dKICkwxIB56	POI 2026 · Dyscyplina · LOJ → Szkopuł
+loj:5660	szkopul:nNRmLjU-KBuT9rVjbu8Hl8js	POI 2026 · Rozbudowa · LOJ → Szkopuł
+loj:5662	szkopul:1M2UtUN-WqIVZu5YBXvVvrJw	POI 2026 · Zliczanie Z · LOJ → Szkopuł
+luogu:P5941	poi:4/add	POI 1997 · ADDON
+luogu:P11382	poi:32/kas	POI 2025 · Kasyno
+luogu:P11385	poi:32/wal	POI 2025 · Walki robotów
+luogu:P12918	poi:29/zer	POI 2022 · Zera i jedynki
+luogu:P12919	poi:29/glo	POI 2022 · Głosowanie
+luogu:P12924	poi:29/wag	POI 2022 · Waga
+szkopul:0I18dLrp40xsAiQ-qMLmX-jP	poi:32/drz	POI 2025 · Drzewo genealogiczne · 32-e2-d1
+szkopul:0KG8REkSLNnY5sVkm7Aei_R7	poi:24/oce	POI 2017 · Oceny · 24-e3-d1
+szkopul:0QusZwo2JAyvhPj1JIKRc8H7	poi:8/map	POI 2001 · Mapa gęstości · 8-e1
+szkopul:0Zmxq4x0eoOFjuX1-BEK9-qA	poi:21/klo	POI 2014 · Klocki · 21-e1
+szkopul:0zPKHCR0LnWRqx-IQl07R3HC	poi:33/laz	POI 2026 · Łazik kosmiczny · 33-e1-zdalny
+szkopul:1asri4nHTSmINAOKJ-iUZf6f	poi:27/wie	POI 2020 · Wielki Upadek · 27-e2-d1
+szkopul:1mRVaDVJ8FN2x69FUiYf89yt	poi:10/kaf	POI 2003 · Kafelki · 10-e2-d2
+szkopul:1QaUWE_ePAmitZjgAszOVD1U	poi:23/prd	POI 2016 · Parada · 23-e3-d2
+szkopul:1Y7_N7Eac6sRfgp_hJ9Oc7Lz	poi:5/pak	POI 1998 · Pakowanie kontenerów · 5-e2-d1
+szkopul:2_ADV6xog8RC2Gk3RVQaGQGI	poi:16/slw	POI 2009 · Słowa · 16-e3-d1
+szkopul:2kEAwgz9GC6OueYCVuqC4RbA	poi:7/kod	POI 2000 · Kod · 7-e2-d2
+szkopul:2owz-68y5sL4zjPY5IuKoqW1	poi:1/prs	POI 1994 · Przepustowość sieci · 1-e3-d2
+szkopul:2qA-0WM9A5ly7yCEpj6vz2oq	poi:3/slo	POI 1996 · Słowa Fibonacciego · 3-e2-d2
+szkopul:2TMZ0x-MC86QBBwLrqDfUVVd	poi:20/gdz	POI 2013 · Gdzie jest jedynka? · 20-e3-d2
+szkopul:2ZKQK-DbGaGSH4NAOY36o93L	poi:29/im2	POI 2022 · Impreza krasnali 2 · 29-e3-d0
+szkopul:3_L6ZY7G-HX2CT7tYvkio8wH	poi:21/hot	POI 2014 · Hotele · 21-e1
+szkopul:3BGAy8SxgAh6ZUiC_GwpDKxh	poi:12/sko	POI 2005 · Skoczki · 12-e1
+szkopul:3GXkVUEnWNZRn2C2VpX2uKmq	poi:20/baj	POI 2013 · Bajtokomputer · 20-e3-d1
+szkopul:3Kqkgeapr-W-MBprNjUDGICL	poi:23/klu	POI 2016 · Klubowicze · 23-e3-d2
+szkopul:3oC6jWN7HZAUhEGLlHdF_ci2	poi:19/stu	POI 2012 · Studnia · 19-e1
+szkopul:3QSA66sDeX0fi-Ry_gX1WXhy	poi:26/orn	POI 2019 · Ornitolog · 26-e3-d2
+szkopul:3rPNlMtwf0PuDgOG18X_NPhf	poi:6/gra	POI 1999 · Gra w wielokąty · 6-e1
+szkopul:3sQlWSD2omwi4M_wdqCbycIW	poi:28/tab	POI 2021 · Tablica binarna · 28-e1
+szkopul:4fSL9gNn5xhmKxy8YtF8pA9i	poi:31/buk	POI 2024 · Bukmacher · 31-e3-d1
+szkopul:4Gg0Z5las1xGQuKdkm77Kzvh	poi:32/szp	POI 2025 · Szpiedzy · 32-e3-d1
+szkopul:4GJfmOVwv_koH74nf7IV3lr9	poi:29/sza	POI 2022 · Szablon 2 · 29-e3-d2
+szkopul:4nwnYqhu2gE6dB5aJUCiltnu	poi:19/pen	POI 2012 · Pensje · 19-e3-d1
+szkopul:4roJ2TqCXhLN6ftK2jiWKlO9	poi:22/tab	POI 2015 · Tablice kierunkowe · 22-e3-d1
+szkopul:4ZH1h7Wr18Yb7B0L7ym_Km0L	poi:17/pil	POI 2010 · Piloci · 17-e3-d2
+szkopul:4ZyJsnINeZGNy0dfeSorm-8V	poi:33/wyr	POI 2026 · Wyrażenie arytmetyczne · 33-e1-szkolny
+szkopul:5hnEhBuzeaq8gh75EO6JLoaw	poi:13/zab	POI 2006 · Żaby · 13-e1
+szkopul:5ngwR2pw5IQsTAOKQL3qFgjm	poi:7/age	POI 2000 · Agenci · 7-e3-d2
+szkopul:6OBIhkGGyfsXCmGFAAe_JW2Y	poi:16/wsp	POI 2009 · Wyspa · 16-e3-d1
+szkopul:6rpUvcEi2h8ql4GqXo7cAXgo	poi:9/zam	POI 2002 · Zamek · 9-e1
+szkopul:6sGsrkO-SrmtogJ7u3RIOj3f	poi:18/tem	POI 2011 · Temperatura · 18-e2-d2
+szkopul:6vQz3xrV-X1aXufZwBP2Uljp	poi:5/okn	POI 1998 · okn · 5-e2-d2
+szkopul:6wWvqL0ucOaCSwAp9kf5wjK3	poi:5/ban	POI 1998 · Bankomaty · 5-e3-d1
+szkopul:6x4-Pmy-UoyrQpi19NsAz6Rn	poi:17/kor	POI 2010 · Korale · 17-e1
+szkopul:6YZi3T3LFlZYgr3oZ5iUOrRc	poi:26/pod	POI 2019 · Podciągi · 26-e1
+szkopul:7-5aWWYQbOnkxH7LYPc1UC3Q	poi:8/wys	POI 2001 · Wyspa · 8-e2-d1
+szkopul:7-HJKUXJXg7Fcq0WLy5i1hhT	poi:2/drz	POI 1995 · Drzewa · 2-e1
+szkopul:7eeXpvQc5tZR6a1tnFr48dy_	poi:16/prz	POI 2009 · Przyspieszenie algorytmu · 16-e1
+szkopul:7feyJYY7uz_g6iGLS_QPwJVG	poi:26/roz	POI 2019 · Rozliczenia · 26-e2-d0
+szkopul:7JdjnsBuXMIYVUyiYNWmHUw_	poi:10/kry	POI 2003 · Kryształ · 10-e3-d2
+szkopul:7Lmwi_qxvuplTPlhRuci1UBt	poi:24/zam	POI 2017 · Zamek · 24-e2-d2
+szkopul:7LNEawgnHXLp1Vi7uVyfgEW4	poi:9/naw	POI 2002 · Nawiasy · 9-e3-d2
+szkopul:7Pd1uIyue3oHambW1v-ADJDN	poi:15/sta	POI 2008 · Stacja · 15-e3-d2
+szkopul:07Q0fFk7fU2TmGr6wpPeDCZj	poi:22/wil	POI 2015 · Wilcze doły · 22-e3-d1
+szkopul:7xybSzndMlQ8nWLZZsMTcM9C	poi:21/bar	POI 2014 · Bar sałatkowy · 21-e1
+szkopul:8AKFvYX1GKjeakIidXGH5_h7	poi:10/cze	POI 2003 · Czekolada · 10-e1
+szkopul:8brtPux-IyytS6rOoOR1cJTL	poi:28/sum	POI 2021 · Suma liczb pierwszych · 28-e3-d2
+szkopul:8mv7478o3qluQ4Wcr-K3Onb9	poi:33/sil	POI 2026 · Siłownia dla początkujących · 33-e1-zdalny
+szkopul:8nZ0jURcTr-O3V0ASzQJOCpy	poi:32/red	POI 2025 · Redukcja połączeń · 32-e3-d2
+szkopul:8OrJo8TOlY9pynt7Tr9jMzzW	poi:12/kos	POI 2005 · Kości · 12-e2-d2
+szkopul:8oUmi6G8bsCV8a3A6vhlV11O	poi:11/mis	POI 2004 · Misie-Patysie · 11-e3-d2
+szkopul:8ysq4JJXJ8Ol08M8cn36UmkM	poi:31/ryc	POI 2024 · Rycerz · 31-e2-d1
+szkopul:9-tYuiHpeLAJBtw2vDdNgWbh	poi:5/naj	POI 1998 · Najlżejszy język · 5-e3-d1
+szkopul:9G-lSeJl2QmOnKQprRR4ZJZv	poi:17/naj	POI 2010 · Najdzielniejszy dzielnik · 17-e1
+szkopul:9JvSAnyf5d1FlPAEXEdUAtCz	poi:25/wie	POI 2018 · Wielomian · 25-e3-d2
+szkopul:9k-oNM_F-2na0A-IWrUtQ0I7	poi:14/biu	POI 2007 · Biura · 14-e1
+szkopul:9LUSHZ-Xg-KBMNhZTJDajImi	poi:8/ban	POI 2001 · Bank · 8-e3-d2
+szkopul:9NFtPM59qGWa7wdn570ifuP0	poi:24/kuc	POI 2017 · Kucharz · 24-e3-d2
+szkopul:9TaxfuNdAv2FPpQ6PeB-vlti	poi:23/dro	POI 2016 · Drogi zmiennokierunkowe · 23-e2-d1
+szkopul:9Xg3SiF9DZ-Xn65OWbu9B42J	poi:31/lic	POI 2024 · Liczniki · 31-e2-d1
+szkopul:43LcdhShos7i99wnVNtQYUUK	poi:28/kom	POI 2021 · Komunikacja międzyplanetarna · 28-e3-d2
+szkopul:50NNSYZSygWhYhYv77iwZYP7	poi:20/las	POI 2013 · Laser · 20-e3-d2
+szkopul:70I-ks8dXjgq3xwzRzLV1w4p	poi:23/par	POI 2016 · Park wodny · 23-e1
+szkopul:85EZxXkAIIDTTesxBDBh-g9l	poi:33/prz	POI 2026 · Przeglądarka internetowa · 33-e1-zdalny
+szkopul:91AzX729-axIOm15TM0n2IlS	poi:10/pol	POI 2003 · Połączenia · 10-e2-d2
+szkopul:147B4xwesQFef6eQCa0daM_t	poi:32/ana	POI 2025 · Podział na anagramy · 32-e2-d1
+szkopul:7595YZE4SyxcB5Gx2JeLcVBH	poi:10/ska	POI 2003 · Skarb · 10-e3-d1
+szkopul:89019WebQziwBUs7fTVV_lrA	poi:31/wyj	POI 2024 · Wyjścia ewakuacyjne · 31-e3-d2
+szkopul:-7cqC3RrH4e-Ar7DWy4GKzLv	poi:24/roz	POI 2017 · Rozdroża parzystości · 24-e3-d2
+szkopul:-fb7NxSJGXxkJ2Om5FvXzbil	poi:9/kom	POI 2002 · Komiwojażer Bajtazar · 9-e1
+szkopul:-Q4lH1UCWU8G3YE94ez0AK30	poi:18/kon	POI 2011 · Konspiracja · 18-e1
+szkopul:-QD3vIxFVPowQFPWpfD8AWS7	poi:30/sko	POI 2023 · Skoczek · 30-e3-d1
+szkopul:-V7jnI3hTRYAtQ2DJGibzJ0s	poi:7/pas	POI 2000 · Paski · 7-e1
+szkopul:-wqX-o_o75CVLx7xCqeuZSRq	poi:1/mak	POI 1994 · Nasycanie makrofanów · 1-e3-d1
+szkopul:-Y8_7SoJ1a_l2Z5fBEgT71Fw	poi:11/wsc	POI 2004 · Wschód-Zachód · 11-e3-d1
+szkopul:-ZkSTr6mnuscwTI_WYuhkWkM	poi:20/spa	POI 2013 · Spacer · 20-e2-d0
+szkopul:_4AAMIim7XilS6G_v6zD-Vsh	poi:29/dom	POI 2022 · Domino · 29-e1
+szkopul:_aNlLfqZBTY6FRf2_IGScTLn	poi:15/poc	POI 2008 · Pociągi · 15-e2-d1
+szkopul:_cVmDXXn2TjF0dF1rW6eazA0	poi:23/pra	POI 2016 · Pracowity Jaś · 23-e3-d1
+szkopul:_eiKtK6ANqMn5Nfl6UNJksjy	poi:1/prz	POI 1994 · Przedsięwzięcie · 1-e2-d1
+szkopul:_GoRDDGH89PXymI3w4xr0WeV	poi:12/sum	POI 2005 · Sumy Fibonacciego · 12-e2-d1
+szkopul:_i0PmDyArk7mCW0eUJJzEVOA	poi:16/tab	POI 2009 · Tablice · 16-e3-d1
+szkopul:_PLjXEFyR0XMBQ-kZ1k_GgHE	poi:22/pus	POI 2015 · Pustynia · 22-e2-d1
+szkopul:_QmEe3QujrdvoUaXdnKGIc2I	poi:20/kon	POI 2013 · Konewka · 20-e2-d2
+szkopul:_uloh99GgCTwxZ0LQVb33ys7	poi:31/poj	POI 2024 · Pojemniki · 31-e2-d2
+szkopul:_XFVqMuh87LMpjXPQxMCd6Bv	poi:10/tro	POI 2003 · Trójmian · 10-e2-d1
+szkopul:_xzIYb_M_gtd4Vz7x_nvrRE6	poi:18/smi	POI 2011 · Śmieci · 18-e2-d1
+szkopul:a3IarwgOdubufXQ89OsQz3v_	poi:12/sza	POI 2005 · Szablon · 12-e2-d2
+szkopul:A3QYXKEiRLgKerciOwA_lbCD	poi:21/pta	POI 2014 · Ptaszek · 21-e2-d2
+szkopul:A7ZI0Wwn6tTiCJoYblblTAqz	poi:5/row	POI 1998 · Równanie na słowach · 5-e2-d1
+szkopul:a-E26wgLFqHZJv98qc9jQe2E	poi:15/pod	POI 2008 · Podział królestwa · 15-e3-d1
+szkopul:AB6xXa9zVukjNRe7nvPqxbVQ	poi:8/ant	POI 2001 · Liczby antypierwsze · 8-e1
+szkopul:aepv4w_dTRUCzvlHfekH2nPf	poi:2/skl	POI 1995 · Składanie słów · 2-e3-d2
+szkopul:Ak4wWPkNtHpF-OiulN1gixfW	poi:17/tes	POI 2010 · Test na inteligencję · 17-e1
+szkopul:aKBekEIo5lK0oSLz2UF4F_d9	poi:32/spr	POI 2025 · Sprawiedliwy podział · 32-e1
+szkopul:aKKSmtjWTtDOEHDqnmQ3-eAA	poi:25/dro	POI 2018 · Drogi rowerowe · 25-e2-d1
+szkopul:Aq-3LEQBYOdbiqQXvn3TJ0Id	poi:1/ana	POI 1994 · Anagramy · 1-e3-d1
+szkopul:Aqq5ztwh5FbAm-X5RpOHVj6H	poi:3/nie	POI 1996 · Nieatakujące się skoczki · 3-e3-d2
+szkopul:aSbIC_LB4H-CGMYPEVue5jFw	poi:19/bez	POI 2012 · Bezpieczeństwo minimalistyczne · 19-e3-d2
+szkopul:atihJqrcNoLaL1fJoBZF1UA9	poi:12/dzi	POI 2005 · Dziuple · 12-e3-d0
+szkopul:au-E9FH96-3U9rCKhcNsD5n9	poi:15/pla	POI 2008 · Plakatowanie · 15-e1
+szkopul:AWhdD7i4V7mupdKWVtpgfGSM	poi:18/liz	POI 2011 · Lizak · 18-e1
+szkopul:AWwhm-sG6VDE2LwvWMCNS-fB	poi:31/zyr	POI 2024 · Żyrandol · 31-e3-d2
+szkopul:AzI0AUVL8mmtA78WYxBWejvx	poi:3/wyr	POI 1996 · Wyrównywanie słów · 3-e3-d2
+szkopul:b6w9exQhg7_bIqOTUqj3cTGk	poi:16/gas	POI 2009 · Gaśnice · 16-e1
+szkopul:B8uHcsCWL_20NSJij1AL1b4C	poi:8/gol	POI 2001 · Gorszy Goldbach · 8-e2-d0
+szkopul:B20LcLx7H1rGtRiuHhswvyAt	poi:7/lol	POI 2000 · Lollobrigida · 7-e3-d0
+szkopul:B_vttDAkEdLGRjWYO2JvR0Sr	poi:18/wyk	POI 2011 · Wykres · 18-e1
+szkopul:ba-ep4dx0P4_GYxLz15iJVVm	poi:19/wyr	POI 2012 · Wyrównywanie terenu · 19-e3-d1
+szkopul:BefzQSkyOOBhuycp8gvD8XdG	poi:30/gra	POI 2023 · Gra w kolorowanie · 30-e2-d1
+szkopul:bfCV-HV_B0k8ol9sHwtwRRFV	poi:11/bra	POI 2004 · Bramki · 11-e2-d1
+szkopul:BKM4bb6_C3OZsScdRxzaed8N	poi:17/mos	POI 2010 · Mosty · 17-e3-d2
+szkopul:bLHHUzy1-byoiJSbilgpI6Dc	poi:18/ins	POI 2011 · Inspekcja · 18-e3-d1
+szkopul:BM4yZ7Mo9yZtUdXxVdZAkAjs	poi:29/glo	POI 2022 · Głosowanie · 29-e3-d1
+szkopul:bobLSP2Wo3SQjakifBIQhXlq	poi:21/prz	POI 2014 · Przestępcy · 21-e2-d1
+szkopul:bS_effBgQtuS7NXJA_dn7Ogm	poi:26/zja	POI 2019 · Zjazd obieżyświatów · 26-e3-d1
+szkopul:BsP4m48sclpwBWnsX1XKhL-4	poi:2/kpk	POI 1995 · Klub Prawoskrętnych Kierowców · 2-e2-d0
+szkopul:c9kbLOJVLHiQDcmiNo8Pa4w6	poi:30/wir	POI 2023 · Wirus · 30-e2-d0
+szkopul:C-0ax4ywj0aXQyZJysygVpXT	poi:8/mro	POI 2001 · Mrówki i biedronka · 8-e2-d2
+szkopul:C-avIJ9h36gThNQUOeaYwAD9	poi:9/izo	POI 2002 · Izolator · 9-e2-d0
+szkopul:CACYTyPO4YJxyZzNumr0zr5e	poi:26/kol	POI 2019 · Kolacje · 26-e2-d1
+szkopul:cBNmbxNBhgroqh5J3-bDmd7J	poi:9/szy	POI 2002 · Szyfr · 9-e3-d2
+szkopul:CBTATHoWb1qQ6aVEodcmWZ1G	poi:1/pio	POI 1994 · Pionki · 1-e1
+szkopul:CfSEK4ACOcAPaAfX29Fp7Tud	poi:20/mor	POI 2013 · Morskie opowieści · 20-e2-d2
+szkopul:cjFRBobRWAkz8vO_c9ocKF3c	poi:30/par	POI 2023 · Park linowy · 30-e3-d2
+szkopul:cl0MovxJD54oTjw1ZcyMPO95	poi:11/prz	POI 2004 · Przeprawa · 11-e2-d2
+szkopul:CNaWaG3_YWfd96Qi6T36RnO0	poi:31/zap	POI 2024 · Zapobiegliwy student · 31-e1
+szkopul:cNZAVjRjIqK6zEkU9pJsk-T5	poi:6/pie	POI 1999 · Pierwotek abstrakcyjny · 6-e3-d2
+szkopul:cRSS8Jz7vu1AEs31kY0DdIvE	poi:10/ply	POI 2003 · Płytki drukowane · 10-e1
+szkopul:cSa80AKpjHR8FlWE4BCpLGT3	poi:23/swi	POI 2016 · Świąteczny łańcuch · 23-e2-d0
+szkopul:cSnlafnvkbirhnQrS9CQ9MEw	poi:24/pod	POI 2017 · Podzielność · 24-e1
+szkopul:CUjJDGGSEZmO7HvdZU4FKrL6	poi:24/sab	POI 2017 · Sabotaż · 24-e1
+szkopul:CVyUUiyIE5hrdfmSYvON_5Np	poi:11/jas	POI 2004 · Jaskinia · 11-e2-d1
+szkopul:Cyqv1x7xJRdcwj24GKoOZyl3	poi:12/akc	POI 2005 · Akcja komandosów · 12-e3-d1
+szkopul:czzVm7v3I58TnPHzBgWiyELT	poi:18/met	POI 2011 · Meteory · 18-e3-d2
+szkopul:d5ZNN_brr5VUd_EG9OuvsTan	poi:13/okr	POI 2006 · Okresy słów · 13-e1
+szkopul:D9aSwiadvncF890pdhV7jwrg	poi:13/tet	POI 2006 · Tetris 3D · 13-e1
+szkopul:d59fuJ6NUoX5JP0yKtgT8hlI	poi:32/szu	POI 2025 · Szum · 32-e3-d1
+szkopul:d-ZnVW_CRkLkGBmjkge89h5r	poi:33/bag	POI 2026 · Bagaż podręczny · 33-e1-szkolny
+szkopul:dABzva_j1-BvzKMsyxkuRoue	poi:23/zyw	POI 2016 · Żywopłot · 23-e3-d1
+szkopul:dd4KmATYng1s8UbSvaXmqlHX	poi:29/wag	POI 2022 · Waga · 29-e3-d2
+szkopul:deIZtcberd8cAXH64zlIq0wC	poi:19/lic	POI 2012 · Licytacja · 19-e3-d1
+szkopul:dezxXQ3SlwzbEWu-DGbPqPY9	poi:29/dru	POI 2022 · Druk · 29-e1
+szkopul:DNXEM9WX4TRCI0fFbWedf1qq	poi:12/sam	POI 2005 · Samochodziki · 12-e1
+szkopul:do4gu8HfvR9IPBcbemF9ygKT	poi:18/sej	POI 2011 · Sejf · 18-e2-d0
+szkopul:dPgIN7IwQ8JfKdyk3zTpUMiu	poi:14/gaz	POI 2007 · Gazociągi · 14-e3-d1
+szkopul:dqDbPTjXtS9KK9xXHD4qAiie	poi:30/wsp	POI 2023 · Wspinaczka · 30-e2-d2
+szkopul:dwZ8o4PzzsaAliXspBzbBzP5	poi:3/age	POI 1996 · Agenci · 3-e3-d1
+szkopul:dzRn8XS_ypGMFV-bqZLgBBB5	poi:14/klo	POI 2007 · Klocki · 14-e3-d2
+szkopul:E0BY-XMtZxZOgcAcQL1_eIab	poi:2/sze	POI 1995 · Szeregowanie czynności · 2-e3-d2
+szkopul:E0WdV0P4l3hYG2WAuFWyQ-TV	poi:31/bud	POI 2024 · Budowa lotniska · 31-e1
+szkopul:E3eS485F0Qmr6RLduybh_e5b	poi:1/spo	POI 1994 · Sponsor · 1-e1
+szkopul:e4VK0jOigVlfMWCyC6VMvNjG	poi:32/imp	POI 2025 · Impreza · 32-e3-d1
+szkopul:e5LK9PxWitOX0_1ujs123Gjq	poi:9/wys	POI 2002 · Wyspa · 9-e1
+szkopul:e9vyycMN_DMDnRVsNpTUcH5K	poi:21/sup	POI 2014 · Superkomputer · 21-e2-d1
+szkopul:e86SVYtB-4G3yVTFi2unCZWa	poi:26/cyk	POI 2019 · Przesunięcie cykliczne · 26-e2-d2
+szkopul:E_UP8if3dQ6IUlFNsD1CQOdy	poi:19/sza	POI 2012 · Szatnia · 19-e2-d1
+szkopul:eHGwrk9xShVF-z_2f7K4Yyb_	poi:25/roz	POI 2018 · Różnorodność · 25-e1
+szkopul:EHW4BOJee7VD-R9MaDAokZ6O	poi:21/kar	POI 2014 · Karty · 21-e2-d0
+szkopul:ElDZtvfzCl9Sj2lC1sAKG0dU	poi:18/roz	POI 2011 · Różnica · 18-e2-d1
+szkopul:eLy9p2a1VStZ4y9y-LdeB-8f	poi:24/fla	POI 2017 · Flappy Bird · 24-e1
+szkopul:eM1NxQFB_0iFuv6hjK8VjaMz	poi:6/map	POI 1999 · Mapa · 6-e3-d1
+szkopul:EncjSFKUGONaUWytbsYk6cSz	poi:17/lat	POI 2010 · Latarnia · 17-e3-d1
+szkopul:ePvi3FkYcJy9JsKUhJkEtFE_	poi:8/lan	POI 2001 · Łańcuch · 8-e3-d2
+szkopul:eQ4z7Bnhqsl67nKb_NlISLNZ	poi:31/prz	POI 2024 · Przyciski · 31-e1
+szkopul:ERkPm5ZV8stQhX8u7-1D5_ES	poi:14/osi	POI 2007 · Osie symetrii · 14-e1
+szkopul:ET8hwff-zMJ9sm1GsnKlRl3i	poi:20/gob	POI 2013 · Gobeliny · 20-e1
+szkopul:ex8U04OQav3BWcaH7wCtK-_b	poi:4/rez	POI 1997 · Rezerwacja sal wykładowych · 4-e3-d2
+szkopul:eZiOMPFA4Cq9YsIFAjhCZlo9	poi:6/gro	POI 1999 · Grotołazi · 6-e2-d1
+szkopul:fh8k3DcWsZB3OwD8rSLJw7SQ	poi:30/drw	POI 2023 · Drwale · 30-e2-d2
+szkopul:fIwYfy0zzmVZJJXTShFq2ICC	poi:6/bit	POI 1999 · Bitmapa · 6-e2-d2
+szkopul:FKqZZxq392rXuZdedx7vm5kh	poi:10/aut	POI 2003 · Autostrady · 10-e2-d1
+szkopul:fNjmmASbl-0BUyNIqwXSwbyn	poi:12/lus	POI 2005 · Lustrzana pułapka · 12-e3-d2
+szkopul:FoRguPpW1-czheh8UD_LniGy	poi:18/okr	POI 2011 · Okresowość · 18-e3-d1
+szkopul:fuTBSUcQ2U9sVPYJUDI4JwIe	poi:22/cza	POI 2015 · Czarnoksiężnicy okrągłego stołu · 22-e1
+szkopul:fYXVXOreVxlXTRoHZJXyXF2l	poi:13/kra	POI 2006 · Krążki · 13-e1
+szkopul:fYzoFHo_2JRG4FQSt5UPRpn5	poi:24/zaw	POI 2017 · Zawody sportowe · 24-e2-d0
+szkopul:g75YwH_dmmU-iDNvnI3Ym0Wf	poi:11/pin	POI 2004 · PIN-kod · 11-e1
+szkopul:G3047yb3rTWSSUUbu_r8Wutu	poi:15/szk	POI 2008 · Szklana pułapka · 15-e1
+szkopul:GaSxd7JWqK-Ukr7EDxAaJLAg	poi:15/bbb	POI 2008 · BBB · 15-e2-d1
+szkopul:GBNhbXwWhoCD5GHjNFAm_pOJ	poi:21/lam	POI 2014 · Lampy słoneczne · 21-e3-d2
+szkopul:GcP-wwgKv1HiCzuFRKE6n7-U	poi:27/czw	POI 2020 · Drzewo czwórkowe · 27-e2-d1
+szkopul:GE1wmdYZL2eZnQUnB9Rmdxjv	poi:5/abs	POI 1998 · Task AB-słowa · 5-e1
+szkopul:GfCNwxdYubiS1Nlnb_h7VkJW	poi:28/zdj	POI 2021 · Zdjęcia krasnali · 28-e2-d1
+szkopul:GfNdWdsmfgHxoByl0ETuZW9c	poi:25/kom	POI 2018 · Liczby kompletne · 25-e3-d1
+szkopul:gGz7cI9hKb2HztiXlFGQnF47	poi:3/pre	POI 1996 · Pręty · 3-e1
+szkopul:gIvRmapl7sX6di87092Rmjdw	poi:19/ran	POI 2012 · Randka · 19-e1
+szkopul:GmAagCBetbskP0qiKlgVd-6A	poi:25/tel	POI 2018 · Przekaźniki telekomunikacyjne · 25-e2-d2
+szkopul:Grfouq9u3g_TYktFXO2sNjCU	poi:22/trz	POI 2015 · Trzy Wieże · 22-e2-d2
+szkopul:gU6QAKBXCu73bdEK3pc4m9u1	poi:20/ins	POI 2013 · Inspektor · 20-e2-d1
+szkopul:guoc36QCEe4q47qruYB7HBV-	poi:25/ogr	POI 2018 · Ogrodzenie · 25-e3-d1
+szkopul:gxeCvLD1xW1t-Y33bbC0n3wZ	poi:29/arm	POI 2022 · Armia klonów · 29-e2-d0
+szkopul:gY1bzw_nFz7hgIqFDd5wbObx	poi:6/tro	POI 1999 · Trójkolorowe drzewa binarne · 6-e3-d0
+szkopul:GzVKpGwP7huOf_gNK4ZnIPn1	poi:30/kol	POI 2023 · Kolorowy wąż · 30-e1
+szkopul:h9erYqBkPcC8KtSvLhMzhgjw	poi:19/okr	POI 2012 · Okropny wiersz · 19-e2-d2
+szkopul:h_QPStxSmfEHuL2h_I5Qpa29	poi:14/odw	POI 2007 · Odważniki · 14-e3-d1
+szkopul:hAWG6xh9ehn2gjGUvkJ6qJmv	poi:16/kod	POI 2009 · Kod · 16-e3-d2
+szkopul:hBOvw6FB18J-Rk7wPkcK-5_u	poi:7/jaj	POI 2000 · Jajka · 7-e3-d1
+szkopul:hbT9J8hl2Xw1zWGJBsXN9aic	poi:19/hur	POI 2012 · Hurtownia · 19-e3-d2
+szkopul:hEqgOgBDcuRvTHRRYD3eulf8	poi:1/tro	POI 1994 · Trójkąty · 1-e1
+szkopul:Hhip15j-8Ro2dOb_4oB98C-G	poi:25/tom	POI 2018 · Tomik poezji · 25-e2-d2
+szkopul:HIR0WFHVX5MlmOTbN7D5Cab9	poi:5/wie	POI 1998 · Wielokąt · 5-e1
+szkopul:Hj7Ko64-xPs_FrzJ4WucMde9	poi:22/las	POI 2015 · Łasuchy · 22-e1
+szkopul:hJBP1ksBBCO__0pT_WbuobQS	poi:9/sup	POI 2002 · Superskoczek · 9-e1
+szkopul:hogW-qBD1uDPGDS4jTohYMwc	poi:21/doo	POI 2014 · Dookoła świata · 21-e3-d1
+szkopul:hsjAImVbRitFug_CJiZ4Kzdn	poi:12/bnk	POI 2005 · Bankomat · 12-e1
+szkopul:hVPYFmpMCIzEkFTlhhIjXh8x	poi:15/rob	POI 2008 · Robinson · 15-e1
+szkopul:hVt8GQhxDxdYzrhLngOSJuzS	poi:16/slo	POI 2009 · Słonie · 16-e1
+szkopul:hxMnCQMERV9OY1QwAdEXxQFy	poi:26/met	POI 2019 · Metro · 26-e3-d0
+szkopul:HZe8i5clz3sEyDRgoC0sYTaH	poi:13/pal	POI 2006 · Palindromy · 13-e3-d2
+szkopul:hzKdkq0maus68ExIKeHyERTJ	poi:21/pan	POI 2014 · Panele słoneczne · 21-e3-d2
+szkopul:hzxAdvHhKxBD5duTnQYNiRwW	poi:18/pio	POI 2011 · Piorunochron · 18-e1
+szkopul:i7RSA7WlQYQzXFjBLHIW5J3_	poi:6/mag	POI 1999 · Magazynier · 6-e3-d1
+szkopul:i_8o_TvZ2QA9MWo4h1PglK0H	poi:22/kol	POI 2015 · Kolekcjoner Bajtemonów · 22-e3-d2
+szkopul:IA0ujQ8R_JJmiyM9GAdxxfun	poi:16/pos	POI 2009 · Poszukiwania · 16-e3-d2
+szkopul:ifGPlMtR2muaLl-03rmGj6T8	poi:13/naj	POI 2006 · Najazd · 13-e2-d1
+szkopul:Igfr_XfXWhPW-td_1TuZvWm1	poi:13/zos	POI 2006 · Zosia · 13-e3-d2
+szkopul:Ih7AP4H11ARFeeV2nDSeZlQG	poi:16/kam	POI 2009 · Kamyki · 16-e1
+szkopul:iho4pUEITa4G4NJDKU1-8z8g	poi:13/met	POI 2006 · Metro · 13-e2-d1
+szkopul:iJJmCcYiYpjxJP682ai0jToE	poi:27/tru	POI 2020 · Trudny dylemat przedszkolanina · 27-e2-d2
+szkopul:iLaC2aGjM0aKdDvc3i6fsXCp	poi:9/pro	POI 2002 · Protokoły · 9-e2-d2
+szkopul:iNO3dMisUj2wQ_ywbKfWLlpi	poi:26/klu	POI 2019 · Klubowicze 2 · 26-e1
+szkopul:ioeAqb7fRkdNzdUVS0cvMSKm	poi:2/kod	POI 1995 · Kodowanie permutacji · 2-e3-d0
+szkopul:iqmKYlJL1Oz_sPCgi1BLqKRx	poi:18/pat	POI 2011 · Patyczki · 18-e3-d2
+szkopul:IYh7QVxUYwFMci3pSbYuCgA7	poi:16/prb	POI 2009 · Przechadzka Bajtusia · 16-e2-d1
+szkopul:J5f8YHtUsaMdtOdfx0QoHKe0	poi:21/mro	POI 2014 · Mrowisko · 21-e3-d1
+szkopul:J9tLam0o-cxTbv4l-hIyG-jT	poi:7/pol	POI 2000 · Po-łamana · 7-e3-d1
+szkopul:JaAJ5t9WezcTv8GcwGAqAW_6	poi:18/dyn	POI 2011 · Dynamit · 18-e3-d0
+szkopul:jgCcEjQu3kdpM4BmxA6GujfX	poi:20/luk	POI 2013 · Łuk triumfalny · 20-e2-d1
+szkopul:JgmkETFD1nntEOB1EN9R-QYN	poi:4/gen	POI 1997 · Genotypy · 4-e2-d1
+szkopul:JkT6CwdepjCQnJ9c6CwxHolZ	poi:15/blo	POI 2008 · Blokada · 15-e2-d0
+szkopul:JR1lB-gdjNHcT5j3mtNRFhLa	poi:6/olt	POI 1999 · Ołtarze · 6-e3-d2
+szkopul:JtlbHgHcbVU0IG93ZQTqmHC-	poi:6/rak	POI 1999 · Rakiety · 6-e2-d0
+szkopul:jupOcVgvt8AHXiplqTsZiitW	poi:14/zap	POI 2007 · Zapytania · 14-e1
+szkopul:jzCvm_VOCX4120OGdoLq7RuQ	poi:1/wah	POI 1994 · Wahania akcji na giełdzie · 1-e3-d0
+szkopul:k1FrqrsdQM6Ao0iFw0hPJlQb	poi:2/poc	POI 1995 · Pochylnia · 2-e3-d1
+szkopul:k4iPPyQbhkKRE3kLi6zjUbWz	poi:26/gra	POI 2019 · Gra w dzielniki · 26-e3-d2
+szkopul:K5Ias1qqQ4YUqHd8dj6GMPFl	poi:29/ukl	POI 2022 · Układanie kart · 29-e1
+szkopul:k6tz-HdwVKUeP7p9RMpRE6RO	poi:29/met	POI 2022 · Meteory · 29-e3-d2
+szkopul:K7FKfwLplcsjx-o-BYnJq3b1	poi:27/pom	POI 2020 · Pomniejszenie · 27-e1
+szkopul:k-RYEjhwNTo_XdaCidXQUGMU	poi:22/kin	POI 2015 · Kinoman · 22-e1
+szkopul:kadKFW3YScAMW8o20u0BctQh	poi:16/lyz	POI 2009 · Łyżwy · 16-e2-d2
+szkopul:kBgruExq9qEwLJY2oQIAFnnj	poi:17/ant	POI 2010 · Antysymetria · 17-e2-d0
+szkopul:kd-sEDS37q_Q8vr-RjxBhw4p	poi:10/mal	POI 2003 · Małpki · 10-e3-d2
+szkopul:KkN5UonnNGIG3AuMqoI6xr62	poi:25/pra	POI 2018 · Prawnicy · 25-e1
+szkopul:KLuOAAmU_h7SoX2qtgmAwXV2	poi:13/ork	POI 2006 · Orka · 13-e2-d2
+szkopul:KlznBqTfieN-sWvUfTD0BJdT	poi:30/ply	POI 2023 · Płytkie nawiasowania · 30-e1
+szkopul:kmlK5IbCdIU-irH7fH0sNurg	poi:32/lok	POI 2025 · Lokacja miasta · 32-e3-d2
+szkopul:Kmofhbw9cTx06gSZg-C5MiBU	poi:25/ddl	POI 2018 · Dwa długie lizaki · 25-e3-d2
+szkopul:kpX_agj_-DrOfLTMwm0r7XFr	poi:8/pch	POI 2001 · Wędrowni treserzy pcheł · 8-e3-d0
+szkopul:KQ0jZ0eE6gi49dOL72use1pR	poi:2/pal	POI 1995 · Palindromy · 2-e1
+szkopul:kQ5ExYNkFhx3K2FvVuXAAbn4	poi:29/lic	POI 2022 · Liczby względnie pierwsze · 29-e2-d1
+szkopul:kqBM3UKWL-qlFiXIOxPXL35m	poi:24/tur	POI 2017 · Turysta · 24-e1
+szkopul:KrDYc6Wu8OK_pwfh9EKVkrr7	poi:1/wys	POI 1994 · Wyspy na trójkątnej sieci · 1-e2-d2
+szkopul:KsQHPsb8Shp6OQU6wtsqFAlO	poi:3/kul	POI 1996 · Kule · 3-e3-d1
+szkopul:KUCDVoRoWc5kQbNZPUrY5eYO	poi:15/kup	POI 2008 · Kupno gruntu · 15-e3-d1
+szkopul:kUO3YBgBS23wFa7PXHgqyU9e	poi:3/haz	POI 1996 · Hazard · 3-e2-d2
+szkopul:kvwWom2nxVBqipEfeiMtidn5	poi:27/mar	POI 2020 · Marudny Bajtazar · 27-e2-d2
+szkopul:KxrjYJ-gIqnT7k6iL3aF-g3t	poi:29/rze	POI 2022 · Rzeki · 29-e3-d1
+szkopul:kxtvaAcrnyJEN57F2bwEr4_1	poi:4/ali	POI 1997 · Alibaba · 4-e3-d2
+szkopul:kYVp05sX8lzHWNwn93xjcYwH	poi:22/myj	POI 2015 · Myjnie · 22-e3-d1
+szkopul:kYW97ajRnzxJTEiwcPC-zbmV	poi:31/sat	POI 2024 · Satelity · 31-e1
+szkopul:L1i83aGCD9YRuZbt0NZqw6g3	poi:30/lap	POI 2023 · Laptopy · 30-e3-d1
+szkopul:l3nnsGcqPF6oba0wEKb07Ca0	poi:15/uci	POI 2008 · Ucieczka · 15-e2-d2
+szkopul:l8-ujU0a7HQFxy8UY32B4Kk_	poi:10/prz	POI 2003 · Przemytnicy · 10-e1
+szkopul:l_GoAC3y67fth8byuOouzIsu	poi:15/maf	POI 2008 · Mafia · 15-e2-d2
+szkopul:lbADmW7d353d0F0iw4kXTjsl	poi:25/kon	POI 2018 · Konduktor · 25-e2-d1
+szkopul:LCErOOaYMrGODs8p4MUCayxK	poi:4/rek	POI 1997 · Rekurencyjna mrówka · 4-e2-d2
+szkopul:lk3fxEbWZRKSfjpHbEQT9wGN	poi:32/wal	POI 2025 · Walki robotów · 32-e1
+szkopul:lm7lS3cC3aTRwlRaCztGRkov	poi:12/ska	POI 2005 · Skarbonki · 12-e1
+szkopul:LpgPj1kMBd1aIsADYqkUQf2U	poi:16/wie	POI 2009 · Wiedźmak · 16-e3-d0
+szkopul:Lpz563_ATiESIrNZxiT5bwIx	poi:28/les	POI 2021 · Les Biterables · 28-e3-d1
+szkopul:lR_LabSUC2n7EMmDHpw-wk_b	poi:24/str	POI 2017 · Strajki · 24-e2-d1
+szkopul:LRxIzCCc5Nn4UvWV514zro4a	poi:28/ple	POI 2021 · Pakowanie plecaka · 28-e2-d1
+szkopul:Ls-r_-OqMaX1vAEQJjyIdT5_	poi:7/pow	POI 2000 · Powtórzenia · 7-e3-d2
+szkopul:m4pT3jPq5bbo8jKks590ur2l	poi:31/ska	POI 2024 · Skarb · 31-e3-d1
+szkopul:M5CruI5eCu8elnNFHuiXBrvV	poi:23/wca	POI 2016 · Wcale nie Nim · 23-e2-d2
+szkopul:M5EPzVfvAKwnN31w8f50oiQ9	poi:32/sss	POI 2025 · Sekretna siatka szpiegowska · 32-e2-d0
+szkopul:MAWN1VdLdXO29VvrVYuYxQyw	poi:20/lan	POI 2013 · Łańcuch kolorowy · 20-e3-d1
+szkopul:mBGR2EV0zVOpK9nHSlOL0aNr	poi:13/pro	POI 2006 · Profesor Szu · 13-e1
+szkopul:MfTrGDTrlrVX21vwwhgsjaLv	poi:29/bom	POI 2022 · Bomberman · 29-e2-d2
+szkopul:mgF5mwigvVecNEvDsjJ4xv0i	poi:3/wie	POI 1996 · Wieże · 3-e2-d1
+szkopul:mjS3vRIqO5DliMOK5FBq6Nn6	poi:11/kag	POI 2004 · Kaglony · 11-e3-d2
+szkopul:Mk-9GNDtSal6h_8T4n9Ezq9M	poi:23/pos	POI 2016 · Posłaniec · 23-e3-d1
+szkopul:Mlar--JvS1gThazr04pNorHN	poi:22/odw	POI 2015 · Odwiedziny · 22-e3-d0
+szkopul:mLv0a_y18C5vj5J6jFK2gbwr	poi:17/cho	POI 2010 · Chomiki · 17-e2-d1
+szkopul:MLVFQImTjM2RXOsqtEq2gw_y	poi:15/klo	POI 2008 · Klocki · 15-e1
+szkopul:mLyF3KRZMSxwdnrKhXMOjUFJ	poi:32/zam	POI 2025 · Zamek cykliczny · 32-e1
+szkopul:mSKiDD4jrokeNO__pazg6BaF	poi:28/pla	POI 2021 · Plażowicze · 28-e2-d2
+szkopul:mTax_9OcKzwbXfTg_4HhYOZ5	poi:4/sko	POI 1997 · Skok w bok · 4-e1
+szkopul:mTIclw457_QBtRPC4pG2tgg7	poi:30/zbo	POI 2023 · Zboże · 30-e1
+szkopul:n6S4y9QrbGqYUz64e2O-OV7D	poi:18/prz	POI 2011 · Przekładanka · 18-e1
+szkopul:n986eRgmdL0DsqT2Hn5aFDRs	poi:29/wyb	POI 2022 · Wybredny Bajtazar · 29-e3-d1
+szkopul:n-FHNNh8eaJVgBdHS5kdtynP	poi:5/mal	POI 1998 · Pracownia malarska · 5-e1
+szkopul:n-nVHgHyiFCIDsAF_bhQbERH	poi:11/gra	POI 2004 · Gra · 11-e1
+szkopul:N_oYus0VcBjsFD0qH-AEBw_h	poi:30/nww	POI 2023 · NWW · 30-e3-d1
+szkopul:NErcM2BwzuaZlcj9bIMblIXf	poi:11/szn	POI 2004 · Sznurki · 11-e1
+szkopul:Ng815bt4Fko9lj2-l7eVl3Aw	poi:24/sum	POI 2017 · Suma cyfr · 24-e2-d1
+szkopul:nldsb4EW1YuZykBlf4lcZL1Y	poi:26/osi	POI 2019 · Osiedla · 26-e2-d2
+szkopul:nLSrpyeJ1JnFGbBORYVVavIQ	poi:14/egz	POI 2007 · Egzamin na prawo jazdy · 14-e3-d2
+szkopul:noPY-IL0vsAi2TiXF-v2f5Br	poi:14/tet	POI 2007 · Tetris Attack · 14-e2-d2
+szkopul:nsSLrY6UH0E6VMOb3k5kOAtO	poi:13/lis	POI 2006 · Listonosz · 13-e2-d2
+szkopul:Nuzr3WcSxrZWjKLJuI9s74Jn	poi:10/gra	POI 2003 · Gra w dzielniki · 10-e3-d0
+szkopul:nYCgpBEkq_hw9S-QaoEOOKCI	poi:27/nww	POI 2020 · Najmniejsza wspólna wielokrotność · 27-e1
+szkopul:NZSCUwz2ACePsBKuVCIVzrRt	poi:25/pio	POI 2018 · Pionek · 25-e1
+szkopul:o3I4XUqwNMkk1U3lziuP7h9c	poi:3/per	POI 1996 · Permutacje antyarytmetyczne · 3-e3-d0
+szkopul:O4KALNnA23MbnVmiWPzqUfe_	poi:3/mon	POI 1996 · Pięć monet · 3-e2-d0
+szkopul:o4N9I1hFMnpCUm0sjmIEYx_2	poi:25/prz	POI 2018 · Przelewy · 25-e2-d0
+szkopul:O8s92dZUIyVOtzxC0mdMS-xf	poi:29/zer	POI 2022 · Zera i jedynki · 29-e3-d0
+szkopul:O9iO85kxK8dViAw813mCzTsj	poi:8/gra	POI 2001 · Gra w zielone · 8-e1
+szkopul:O730xgZEVynTWBmscBinhMbD	poi:23/ark	POI 2016 · Arkanoid · 23-e2-d2
+szkopul:OELzSaMp2K7WAgCzcYYaKI1b	poi:18/rot	POI 2011 · Rotacje na drzewie · 18-e2-d2
+szkopul:oFbHZH1QYy8yYlyN9AezBIZb	poi:19/pre	POI 2012 · Prefiksufiks · 19-e3-d2
+szkopul:oFbVh8iOGlqNYUUueTt5V9N4	poi:15/tro	POI 2008 · Trójkąty · 15-e3-d1
+szkopul:oghgoWt-Ai8xS6iTN8vHyoL3	poi:7/wir	POI 2000 · Wirusy · 7-e1
+szkopul:OgMEdSaAWc1hst6sNfDJkw4M	poi:9/kur	POI 2002 · Kurort narciarski · 9-e2-d2
+szkopul:oK44vqt7NCKfz0ABHGh4gfAT	poi:19/odl	POI 2012 · Odległość · 19-e1
+szkopul:okQrrYEHH2ePoltzmCvLFAeV	poi:5/sie	POI 1998 · Sieć dróg · 5-e2-d0
+szkopul:OmAdBMdlHd5hRiajniHTQ_ay	poi:16/str	POI 2009 · Straż pożarna · 16-e1
+szkopul:oNnWY6ZuzzhvG-jCmijiXkIk	poi:24/kon	POI 2017 · Kontenery · 24-e2-d2
+szkopul:oNQNUvTrEzR0HcemWxQ97nFD	poi:4/lic	POI 1997 · Liczba wyborów symetrycznych · 4-e1
+szkopul:Orc2Z7ti1xLaUUQDT1a6RGR5	poi:23/zaj	POI 2016 · Zająknięcia · 23-e2-d1
+szkopul:orur2kPvWQR0LzMXXoP6pCat	poi:21/raj	POI 2014 · Rajd · 21-e2-d2
+szkopul:OtqvpeGnW8TDwTXsatPekUcF	poi:26/par	POI 2019 · Para naszyjników · 26-e1
+szkopul:OuZMUi4nBcPXMIOr10Z-JGsG	poi:20/gra	POI 2013 · Gra Tower Defense · 20-e3-d0
+szkopul:owcaRjm1cAGxst32bd_-elx6	poi:27/prz	POI 2020 · Przedszkole · 27-e1
+szkopul:OxEZy63ZXslDLW5aPw6XSch2	poi:11/zga	POI 2004 · Zgadywanka · 11-e3-d0
+szkopul:oyn0rTJ97w-M1zXYEWD-ScnN	poi:29/mon	POI 2022 · Montażysta · 29-e1
+szkopul:Oys6jiVOIap59lYCHRwDMbNT	poi:17/gil	POI 2010 · Gildie · 17-e1
+szkopul:P0VaQK7nVDEEJ20VK_W4FQiZ	poi:6/mus	POI 1999 · Muszkieterowie · 6-e1
+szkopul:p4hlBS7BwoH_rymSj2wtb5_J	poi:26/rob	POI 2019 · Robocik · 26-e1
+szkopul:PaOm0b0Z7CvBDSQxwd1ItSP8	poi:8/spo	POI 2001 · Spokojna komisja · 8-e2-d1
+szkopul:Pc6EAN80QSM9M34nmz_RtjtI	poi:27/ukl	POI 2020 · Układ scalony · 27-e1
+szkopul:PCtteC6gKwc2ZikW8nUZzfyh	poi:18/imp	POI 2011 · Impreza · 18-e3-d1
+szkopul:Pi-gX_dH2TzvdxTc74KjdHLo	poi:5/pro	POI 1998 · Prostokąty · 5-e3-d2
+szkopul:PIWHXi6DUtOUJJ0Z2KFUCuYI	poi:26/nie	POI 2019 · Niedbałość · 26-e1
+szkopul:pjxjyqtJe53guchEg4CnhvFN	poi:5/lam	POI 1998 · Łamane płaskie · 5-e3-d2
+szkopul:Pkrgm_f8O21tkD-WlEFd1VB5	poi:12/lot	POI 2005 · Lot na Marsa · 12-e2-d0
+szkopul:plwJuavOqAD9XxBqllCwJRK3	poi:5/sum	POI 1998 · Suma ciągu jedynkowego · 5-e1
+szkopul:POAyCWzUB990_g4_MA4GF9Jw	poi:9/min	POI 2002 · Minusy · 9-e3-d0
+szkopul:PSGZOmMCFc3M4K9M3cB-pDKy	poi:2/tro	POI 1995 · Trójkąty · 2-e2-d1
+szkopul:PSqCh5o1-Gyl1WaQSGXjxkZN	poi:16/kon	POI 2009 · Konduktor · 16-e2-d1
+szkopul:ptF7RsWMiiMdzzZWt5BKFAnT	poi:15/clo	POI 2008 · Cło · 15-e1
+szkopul:PUVCH73E4h3hU8UPiJqvvLmQ	poi:9/nar	POI 2002 · Narciarze · 9-e3-d1
+szkopul:pxbqUTPy3IuPDul9FdT2_Sth	poi:25/tak	POI 2018 · Taksówki · 25-e3-d2
+szkopul:pXcijJbDyC_jRAjkoxBH9sCO	poi:27/wak	POI 2020 · Wakacje Bajtazara · 27-e2-d0
+szkopul:q6f5K7O79TpYR7yuZVrQpy_d	poi:31/cia	POI 2024 · Ciąg binarny · 31-e2-d2
+szkopul:q_HBwDECevrQ2iQh1wT6ssx2	poi:24/piz	POI 2017 · Dostawca pizzy · 24-e3-d0
+szkopul:QAgI7JLH5V0TTGSBW9hCjGPz	poi:21/waz	POI 2014 · Wąż · 21-e1
+szkopul:QCCQf92wAoWAOoJ3tHoypvp3	poi:28/sur	POI 2021 · Surowa zima · 28-e3-d1
+szkopul:qcEpw4SfiiE9VBmBrUz2LgW3	poi:4/kaj	POI 1997 · Kajaki · 4-e3-d1
+szkopul:QfdYwbxtcTKibig1oVQMSIYq	poi:2/wie	POI 1995 · Wielokąty · 2-e2-d2
+szkopul:QGvPmh3HPUW0aZHn6EZuV-l1	poi:21/tur	POI 2014 · Turystyka · 21-e3-d1
+szkopul:QHh99tBu4p9FMsFohv4da7S7	poi:26/dlu	POI 2019 · Długie podróże · 26-e3-d2
+szkopul:qHKn-JJ26gBkxuKO-5MQC9mo	poi:4/add	POI 1997 · Addon · 4-e2-d1
+szkopul:QKm1pMst03HaHH8jB3defHTE	poi:32/por	POI 2025 · Porządki · 32-e2-d2
+szkopul:qmJRsxsvAqO1L9iMr12ON8cR	poi:10/cia	POI 2003 · Ciągi bez zająknięć · 10-e1
+szkopul:QOI_596ZIIk4CbamVRXVvbAI	poi:11/mos	POI 2004 · Most · 11-e2-d0
+szkopul:QTg9_y7oZtXcwCG4nYI9PrSi	poi:7/tro	POI 2000 · Trójramienny dźwig · 7-e2-d1
+szkopul:qTyTcqB4JV8uG6paGHvWQ4j7	poi:20/mul	POI 2013 · Multidrink · 20-e1
+szkopul:R6kgLB2Xz3fsLFYKA-4P9fzp	poi:14/meg	POI 2007 · Megalopolis · 14-e2-d2
+szkopul:R-s87nyFFh8WR12UGiJz_5Ii	poi:31/cza	POI 2024 · CzatBBB · 31-e1
+szkopul:RAWtcawtbUaBmPDAW0que_s9	poi:19/tou	POI 2012 · Tour de Bajtocja · 19-e2-d0
+szkopul:RD_qy1apFNV5rEEaaxxq3hzy	poi:4/tan	POI 1997 · Tanie podróże · 4-e1
+szkopul:ri4yM2hhYsgA4mo79cLwyLg9	poi:11/tur	POI 2004 · Turniej · 11-e2-d2
+szkopul:RiTxbbjmgXZ84FuD9qo15Aq8	poi:11/szp	POI 2004 · Szpiedzy · 11-e1
+szkopul:rjT2toimgFwJAHEb_-Lm75qm	poi:13/mis	POI 2006 · Misie · 13-e3-d2
+szkopul:RKzLhsYuZBU0mnGt_kXeixFR	poi:14/grz	POI 2007 · Grzbiety i doliny · 14-e2-d0
+szkopul:rM5z02XMy26GufAAAC03fjcB	poi:9/wag	POI 2002 · Waga · 9-e3-d1
+szkopul:ROXsaseQWYR11jbNvCgM19Er	poi:10/sum	POI 2003 · Sumy · 10-e3-d1
+szkopul:rr3lU0T8pNn2mAbL07wBTZT3	poi:28/cuk	POI 2021 · Cukiernia · 28-e1
+szkopul:rSt4Iw765ZrugaIomdkqwQVA	poi:6/lun	POI 1999 · Lunatyk · 6-e2-d1
+szkopul:rUp0jP53SVTkXkSewiZQvKI6	poi:2/jed	POI 1995 · Jedynki i zera · 2-e1
+szkopul:Rvfg8T1IHzs1k_B5X36_lVRO	poi:30/tor	POI 2023 · Tort · 30-e3-d2
+szkopul:rWYE5XwIo1j6GRd_Js7Jfv3U	poi:8/zwi	POI 2001 · Zwiedzanie miasta · 8-e3-d1
+szkopul:s5ECsFKlMHti0g29uVkdKlQw	poi:14/ska	POI 2007 · Skalniak · 14-e2-d1
+szkopul:S8phA644ooC9arh6FhXzvbiH	poi:26/wys	POI 2019 · Wyścigi · 26-e3-d1
+szkopul:Sa5HmhgGMPHhB6qXqPv1asrE	poi:20/tak	POI 2013 · Taksówki · 20-e1
+szkopul:SbvfueoDtZe2DQFHrywTIakc	poi:22/pod	POI 2015 · Podział naszyjnika · 22-e2-d1
+szkopul:SGVBRKdEJIMlqRk0S_saThBw	poi:15/lam	POI 2008 · Lampki · 15-e3-d0
+szkopul:ShrCwRqlzMKLBb269GkVbWg_	poi:22/log	POI 2015 · Logistyka · 22-e2-d0
+szkopul:si6uepnYG6tvH4BK2MHrgvbe	poi:5/gra	POI 1998 · Gra Ulama · 5-e3-d2
+szkopul:sJ1qx1ofWZlg2bZR40XJB_0O	poi:5/ple	POI 1998 · Płetwonurek · 5-e2-d2
+szkopul:sKmyIHBMNi9EV3WO6GQ4xoFt	poi:23/nad	POI 2016 · Nadajniki · 23-e1
+szkopul:sKQFffb5Tfi4po8H_iA7dJtI	poi:31/tel	POI 2024 · Telefony · 31-e2-d0
+szkopul:SlqBmJqSmy7cVbTMEIVt3kyp	poi:23/row	POI 2016 · Równoważne programy · 23-e3-d0
+szkopul:SSCZFOeuhe8_DNgsgFo9moDz	poi:32/piw	POI 2025 · Przyjaciele i wrogowie · 32-e3-d2
+szkopul:SuCISzzpTLd_Zi8dH9fwZRVD	poi:19/squ	POI 2012 · Squarki · 19-e3-d0
+szkopul:SVA2DjOz9BEg9nlwm40NUNcK	poi:6/mon	POI 1999 · Monocyfrowe reprezentacje · 6-e1
+szkopul:SYv6VGnZ_7dhrf9WwAJgWBk_	poi:17/jed	POI 2010 · Jedynki · 17-e3-d2
+szkopul:taKWqLLmouX8JWezL9Bl2MgF	poi:13/tan	POI 2006 · Tańce w kółkach · 13-e3-d0
+szkopul:tbAODT0mS1ZwmNfteVw6W8JZ	poi:21/zal	POI 2014 · Załadunek · 21-e3-d2
+szkopul:Tcc6h6VD_c6WFgnwaKCmnbCu	poi:4/wia	POI 1997 · Wiarygodność świadków · 4-e3-d0
+szkopul:TcT3eHfPGmUV2NmvzqyvVn9e	poi:12/dwu	POI 2005 · Dwuszereg · 12-e3-d1
+szkopul:Tct-kFAFTSZv6u50PBByDUcd	poi:14/drz	POI 2007 · Drzewa · 14-e1
+szkopul:TE77UNYEUxsFcrRxYRPc99na	poi:20/lab	POI 2013 · Labirynt · 20-e3-d1
+szkopul:TEuljz3gsotYQRUKdlEZZr1G	poi:29/kon	POI 2022 · Konkurs tańca towarzyskiego · 29-e2-d2
+szkopul:tFYVKjavLmyczkxMH7WFewXe	poi:28/pro	POI 2021 · Projekt planszy · 28-e2-d0
+szkopul:TJVrS_hRC8W5Q6ZBW6mETAIm	poi:17/kol	POI 2010 · Kolej · 17-e1
+szkopul:tNexGGGfl9rXi0IJkMjeA-SM	poi:14/kol	POI 2007 · Koleje · 14-e3-d0
+szkopul:Tpx5zEdkCpOgwCW5N45tvUXZ	poi:2/opt	POI 1995 · Optymalizacja dysku · 2-e1
+szkopul:TsRKmpcLT87hYbwSvYTV0A7f	poi:9/wyl	POI 2002 · Wyliczanka · 9-e2-d1
+szkopul:tvDsyvSww77IiecR5AKcASbM	poi:4/liz	POI 1997 · Liczba zbiorów n-k-specjalnych · 4-e3-d1
+szkopul:TxxUBl3G5gr0q4jFuWQah3tr	poi:14/atr	POI 2007 · Atrakcje turystyczne · 14-e1
+szkopul:TYf8i2qvrGI0l8QHEYJXO5dG	poi:8/kop	POI 2001 · Kopalnia złota · 8-e3-d2
+szkopul:TZvqH4ZHo4YYa4Uuk8ULDyc6	poi:2/sza	POI 1995 · Szachownica · 2-e2-d2
+szkopul:U5dJG9pa-TT5cl-5Fkf8SrwB	poi:30/poc	POI 2023 · Pociąg towarowy · 30-e1
+szkopul:U9UaVfIMEFZCU5M6RpvcylQT	poi:29/imp	POI 2022 · Impreza krasnali · 29-e1
+szkopul:u14-MJgItr5hoHh2c0EBzDmS	poi:21/kur	POI 2014 · Kurierzy · 21-e1
+szkopul:u31OLQoQpS60q0AeqSPkikwN	poi:6/lod	POI 1999 · Lodowisko · 6-e2-d2
+szkopul:u-kIHVk5n2hFoKGo7iA2ckWM	poi:5/gon	POI 1998 · Gonitwa · 5-e3-d1
+szkopul:ucULQRwTgKsiCRWkf0t9GoqH	poi:12/ban	POI 2005 · Banknoty · 12-e2-d1
+szkopul:UGAVQXOfdDEe92LSnTEskpIu	poi:10/mas	POI 2003 · Mastermind II · 10-e2-d0
+szkopul:UglLG7z6s5FUkEY21SCW3swi	poi:28/gra	POI 2021 · Gra platformowa · 28-e1
+szkopul:UiDG8sd_wsS2RfUPL3zQQ1XW	poi:11/zaw	POI 2004 · Zawody · 11-e1
+szkopul:Uj68uHfSzX4ZTxnFUWq7zN5E	poi:19/fes	POI 2012 · Festyn · 19-e1
+szkopul:unYhfsxoVEsb1O89HLtzjWc5	poi:17/tel	POI 2010 · Teleporty · 17-e2-d2
+szkopul:URPMk7vthz60i1J3MT3XbIIO	poi:25/tur	POI 2018 · Turniej trójinformatyczny · 25-e3-d1
+szkopul:UtJx9fM6UT2oxXFenSPjiz5C	poi:30/wag	POI 2023 · Wagony · 30-e2-d1
+szkopul:UU2Uj-barjiONnRxd9aEVoDj	poi:4/tro	POI 1997 · Trójkąty jednobarwne · 4-e3-d1
+szkopul:UUJOY-zNg3myEsDzzBmvdMKT	poi:16/arc	POI 2009 · Architekci · 16-e2-d2
+szkopul:uYSQBbTHBiOOoTSIPGvYAjoZ	poi:30/wyp	POI 2023 · Wyprzedzanie · 30-e1
+szkopul:uZ5ZaNMU_HTS3nAXN6grrplt	poi:4/pal	POI 1997 · Paliwo · 4-e2-d2
+szkopul:V1PYHlhJQGTY6KR5ODoTTYU4	poi:19/lit	POI 2012 · Litery · 19-e1
+szkopul:v2Y2_UW56ENMcbwP22tkTb7a	poi:27/pis	POI 2020 · Pisarze · 27-e1
+szkopul:V4Dd0K6T4K8AB9Nq7tQQEYTm	poi:32/ogr	POI 2025 · Ogrodzenie · 32-e3-d0
+szkopul:V5GPagFaNYlHkVBoXtHbbAxX	poi:18/pro	POI 2011 · Konkurs programistyczny · 18-e3-d2
+szkopul:v7LhQdIK3z6mWSVH4I7F266w	poi:28/gan	POI 2021 · Gang Biciaków · 28-e1
+szkopul:VAWioeFeAgo2s3xeUQAd_amg	poi:25/trz	POI 2018 · Trzy wieże 2 · 25-e3-d0
+szkopul:VbW8KlWy9WK3aYvK55X96X7P	poi:22/pie	POI 2015 · Pieczęć · 22-e1
+szkopul:VBw12Ev-eDIXnziDWIE9jqVX	poi:9/lic	POI 2002 · Liczby B-gładkie · 9-e3-d2
+szkopul:VD_bKhKPiYjm8uq-R8O1r88h	poi:7/pro	POI 2000 · Promocja · 7-e3-d2
+szkopul:VdGoo4AEt68ZDztfDsJ34iiP	poi:17/zab	POI 2010 · Żabka · 17-e3-d1
+szkopul:vE94xK5yr-lSfcAMD3IKFd7F	poi:26/gwi	POI 2019 · Gwiazdy · 26-e2-d1
+szkopul:VeQ6A1Xb8DUSlbUb8eQncsFX	poi:22/kwa	POI 2015 · Kwadraty · 22-e1
+szkopul:vG3DC9--8cjl4sPNwjBj9ag6	poi:20/pol	POI 2013 · Polaryzacja · 20-e3-d2
+szkopul:VhUz-fNNGqUZBRoF9lNSvXTH	poi:20/cen	POI 2013 · Cennik · 20-e1
+szkopul:vi23594m9-57bDiIC-M_ydYe	poi:31/wys	POI 2024 · Wyścig kolarski · 31-e3-d1
+szkopul:VKZkUdyICxgRgJFZ7qxob8JX	poi:17/mon	POI 2010 · Monotoniczność · 17-e3-d0
+szkopul:vl-wrtcyzmOumStUcnXGiQTm	poi:25/dwa	POI 2018 · Dwa pionki · 25-e3-d0
+szkopul:vObl4Sutc8ViCjq0_eNse2uy	poi:3/mok	POI 1996 · Mokra robota · 3-e1
+szkopul:VSHBP4X_iVq6D-6GZ3hLMW8u	poi:6/wod	POI 1999 · Woda · 6-e3-d2
+szkopul:VTgYcRFl4Fj0Z1o-SqFyaaD1	poi:12/dwa	POI 2005 · Dwa przyjęcia · 12-e3-d1
+szkopul:vvd6w7n7EXFVEg3nkqGxEirV	poi:25/pla	POI 2018 · Plan metra · 25-e1
+szkopul:VwKJTv4dd23eLGYIeUCOZRcj	poi:1/kwa	POI 1994 · Suma kwadratów cyfr · 1-e2-d0
+szkopul:vX48bEW0i5IRszoCOP_f78Dc	poi:22/kur	POI 2015 · Kurs szybkiego czytania · 22-e2-d2
+szkopul:vxIJvdKsTWZup9JYnSgRZPT3	poi:21/far	POI 2014 · FarmerCraft · 21-e3-d0
+szkopul:VYTSyRwgdwmLf56i_ffWGB0L	poi:9/kol	POI 2002 · Koleje · 9-e1
+szkopul:VZifqMhw2OhTWnQqv7mC5Cge	poi:9/dzi	POI 2002 · Działka · 9-e2-d1
+szkopul:w1QbhPufazp-sH6X-u4pTnNu	poi:19/roz	POI 2012 · Rozkład Fibonacciego · 19-e2-d2
+szkopul:w3anjkOGa2eMEBt_-GYEosat	poi:28/lic	POI 2021 · Licznik długu · 28-e1
+szkopul:w5PRX1QCpJeRUHpwNUpcbF6S	poi:8/prz	POI 2001 · Przedziały · 8-e1
+szkopul:W8B2SfdW3eGzE3n-vOuHrT3W	poi:32/usu	POI 2025 · Usuwanie · 32-e1
+szkopul:w81PZBQWXQLxw58J7yQ2qGfw	poi:31/sta	POI 2024 · Stacje benzynowe · 31-e3-d0
+szkopul:w-dbshXVyRol4LIT9jeP-bNn	poi:24/zap	POI 2017 · Zapiekanki · 24-e3-d1
+szkopul:Wdq0tHb3AYqHAx4vEE2Ntca_	poi:10/lic	POI 2003 · Liczby Przesmyków · 10-e1
+szkopul:wE-igriHvKeR8eigKEx1cDod	poi:3/gon	POI 1996 · Gońcy · 3-e1
+szkopul:WeC3HofRF1EkrFRGviKlB2az	poi:33/rpk	POI 2026 · Rozwiązanie pokojowe · 33-e1-zdalny
+szkopul:weKRWGa1NgLNHT1WLDo5ohuH	poi:29/age	POI 2022 · Agenci · 29-e2-d1
+szkopul:wjP2Ia9Jx7k8lXB2XfxpFSfx	poi:2/obc	POI 1995 · Obchodzenie drzewa skokami · 2-e3-d1
+szkopul:wL09QdLO9q4AAtK7oy4WrThW	poi:3/zam	POI 1996 · Zamek · 3-e1
+szkopul:WLKPphrG7df9acKBOlEMEKY3	poi:24/rep	POI 2017 · Reprezentacje różnicowe · 24-e1
+szkopul:wMZ62WnmaHQL6UekhsCgrJWs	poi:31/per	POI 2024 · Permutacje · 31-e3-d2
+szkopul:wn28iEs1TT0Hj6MpMusVOAc6	poi:8/pod	POI 2001 · Podróż · 8-e2-d2
+szkopul:wndbYci1lmy9chZeakAMM85N	poi:12/pun	POI 2005 · Punkty · 12-e1
+szkopul:wo13yRw8_nKGgEjCxpM_DlK_	poi:17/klo	POI 2010 · Klocki · 17-e2-d1
+szkopul:wOKsnzwNqHqXqiX6m3AkufgX	poi:32/bit	POI 2025 · Bitada · 32-e1
+szkopul:WPdj4dv7QzWPuqWA9FJi55k5	poi:13/est	POI 2006 · Estetyczny tekst · 13-e3-d1
+szkopul:wPNHEHvCW-eLTl0dHA35gXfH	poi:11/wys	POI 2004 · Wyspy · 11-e3-d1
+szkopul:wrTmzO9-dzEbLtsRUCdMV2_W	poi:24/mid	POI 2017 · Midas · 24-e3-d1
+szkopul:wtl7IxJbsWd1xa2L9CKLno8W	poi:4/xor	POI 1997 · Bramki XOR · 4-e1
+szkopul:WXee5tUX6rqsi-SHbap30_oV	poi:30/sie	POI 2023 · Siec spolecznosciowa · 30-e3-d2
+szkopul:WXorPFSPZwmWfJWy1GSuJ9QD	poi:20/usu	POI 2013 · Usuwanka · 20-e1
+szkopul:WyYC56d39shbxS0QYZe8WqQI	poi:4/sko	POI 1997 · Skok w bok · 4-e3-d2
+szkopul:x2ZZyM91jPNcAo2dCXi-glmL	poi:13/mag	POI 2006 · Magazyn · 13-e2-d0
+szkopul:x4YBfqh9OfH6kyXUno2NiTgD	poi:7/pod	POI 2000 · Podpisy · 7-e2-d0
+szkopul:X6IwPa2H9FSd3Ly6bYp5t8Vu	poi:23/nim	POI 2016 · Nim z utrudnieniem · 23-e1
+szkopul:xcfpiyLfEPRoh8rcD4TIEQPA	poi:8/por	POI 2001 · Porównywanie naszyjników · 8-e3-d1
+szkopul:xCiDtZ0ZX70fyac1Sav8d37J	poi:25/pow	POI 2018 · Powódź · 25-e1
+szkopul:xK8Nwxsp_J6k2H63B_YJRWtH	poi:33/dos	POI 2026 · Dostawy · 33-e1-zdalny
+szkopul:XMFr46D_F3uVG1dwbLTnQTLL	poi:7/lab	POI 2000 · Labirynt studni · 7-e2-d2
+szkopul:xNjwUvwdHQoQTFBrmyG8vD1O	poi:26/rem	POI 2019 · Remont · 26-e3-d1
+szkopul:XtykYnwJUPeEgm7Kx9hLquHe	poi:7/aut	POI 2000 · Automorfizmy · 7-e2-d1
+szkopul:xxpix59IwViO0CoUa0tHGVQL	poi:5/ukl	POI 1998 · Układy asemblerowe · 5-e3-d0
+szkopul:Y2sHfxzqdwT7qKzabT0fzmlB	poi:19/bon	POI 2012 · Bony · 19-e2-d1
+szkopul:y9HM1ctDU8V8xLMRUYACDIRs	poi:23/hyd	POI 2016 · Hydrorozgrywka · 23-e1
+szkopul:y-mTVYClxMJcgMhUnHaUqPPq	poi:28/sza	POI 2021 · Szablon Bajtogrodu · 28-e2-d2
+szkopul:yAp_TKw6g0VUWE2TJfzia9y0	poi:14/wag	POI 2007 · Waga czwórkowa · 14-e3-d2
+szkopul:Yb04CMWb5dkJbro4Hhmexx_E	poi:7/nar	POI 2000 · Narciarze · 7-e1
+szkopul:yBeLudj_9WZ06ZvEQOL7cgoi	poi:13/szk	POI 2006 · Szkoły · 13-e2-d0
+szkopul:YBrY12KT6hTbgYrqwXhH3soW	poi:12/aut	POI 2005 · Autobus · 12-e3-d2
+szkopul:Ycgy3PbuMUIf8Cz2RdFpRCe4	poi:12/pra	POI 2005 · Prawoskrętny wielbłąd · 12-e3-d2
+szkopul:yGPiTBXT10gXduxMfkfZ93ix	poi:11/mak	POI 2004 · Maksymalne rzędy permutacji · 11-e3-d2
+szkopul:yI8VISW680r7ktJAPvA5QPkl	poi:28/kol	POI 2021 · Kolekcjoner Bajtemonów 2 · 28-e3-d0
+szkopul:YKe-ENVFmXXLDpPXxKvhmB5Y	poi:10/tas	POI 2003 · Tasowanie · 10-e3-d2
+szkopul:YmEnXY44jxuLdZPFrhWOfOQi	poi:28/naw	POI 2021 · Nawiasowania · 28-e3-d2
+szkopul:ypg8JeDVvTf7vEUypRZ2LxiZ	poi:32/kas	POI 2025 · Kasyno · 32-e1
+szkopul:YQSokeBN7xK7z8KccTxjfeDk	poi:15/per	POI 2008 · Permutacja · 15-e3-d2
+szkopul:yR-PeT6cqju4_0heF5rfDbdJ	poi:13/kry	POI 2006 · Kryształy · 13-e3-d1
+szkopul:YRNDuAjf8bbh4zv40WLnreDO	poi:14/pow	POI 2007 · Powódź · 14-e2-d1
+szkopul:YtuyhoaeeDNR5zcXbKEewOdA	poi:4/lot	POI 1997 · Lotniska · 4-e2-d0
+szkopul:YY6-3ua-C1rt7q-97laWc0UP	poi:23/nie	POI 2016 · Niebanalne podróże · 23-e3-d2
+szkopul:z0rincXf7fi157ycO_Sl0bCb	poi:22/mod	POI 2015 · Modernizacja autostrady · 22-e3-d2
+szkopul:Z1C91LB8rGYMxy6wRLBmbXba	poi:7/bro	POI 2000 · Gdzie zbudować browar? · 7-e1
+szkopul:z8Vva6nazo2Cy3CF67kT6IWe	poi:23/kor	POI 2016 · Korale · 23-e1
+szkopul:ZaEHdvJb9rH4mtVMHpBTxGWY	poi:33/han	POI 2026 · Hanoj · 33-e1-zdalny
+szkopul:ZfS_tobZ_7xdR6D5s6Tegur3	poi:28/dro	POI 2021 · Droga do domu · 28-e3-d1
+szkopul:zgd-jOYv9ULJG4uDFVlNzDPo	poi:6/pus	POI 1999 · Puste prostopadłościany · 6-e1
+szkopul:zGq2aLbEYfP96wuSl8SSYSGs	poi:17/gra	POI 2010 · Gra w minima · 17-e3-d1
+szkopul:ZJVIyol5_xl_W3I8dFikC_5F	poi:17/owc	POI 2010 · Owce · 17-e2-d2
+szkopul:zKf5Ua8okcS0jngsrTgKVM9L	poi:22/wyc	POI 2015 · Wycieczki · 22-e3-d2
+szkopul:ZssB17GDoiGqYttYNAaEIoOh	poi:32/sch	POI 2025 · Schody · 32-e2-d2

@@ -1,0 +1,666 @@
+handle	same_as	basis
+luogu:P12946	google:farewell/round_a/colliding_encoding	GCJ Farewell Round #1 · Colliding Encoding
+luogu:P12947	google:farewell/round_a/illumination_optimization	GCJ Farewell Round #1 · Illumination Optimization
+luogu:P12948	google:farewell/round_a/rainbow_sort	GCJ Farewell Round #1 · Rainbow Sort
+luogu:P12949	google:farewell/round_a/ascii_art	GCJ Farewell Round #1 · ASCII Art
+luogu:P12950	google:farewell/round_a/untie	GCJ Farewell Round #1 · Untie
+luogu:P12951	google:farewell/round_b/collecting_pancakes	GCJ Farewell Round #2 · Collecting Pancakes
+luogu:P12952	google:farewell/round_b/intruder_outsmarting	GCJ Farewell Round #2 · Intruder Outsmarting
+luogu:P12953	google:farewell/round_b/spacious_sets	GCJ Farewell Round #2 · Spacious Sets
+luogu:P12954	google:farewell/round_b/railroad_maintenance	GCJ Farewell Round #2 · Railroad Maintenance
+luogu:P12955	google:farewell/round_b/railroad_management	GCJ Farewell Round #2 · Railroad Management
+luogu:P12956	google:farewell/round_c/game_sort_part_1	GCJ Farewell Round #3 · Game Sort: Part 1
+luogu:P12957	google:farewell/round_c/immunization_operation	GCJ Farewell Round #3 · Immunization Operation
+luogu:P12958	google:farewell/round_c/evolutionary_algorithms	GCJ Farewell Round #3 · Evolutionary Algorithms
+luogu:P12959	google:farewell/round_c/the_decades_of_coding_competitions	GCJ Farewell Round #3 · The Decades of Coding Competitions
+luogu:P12960	google:farewell/round_c/game_sort_part_2	GCJ Farewell Round #3 · Game Sort: Part 2
+luogu:P12961	google:farewell/round_d/indispensable_overpass	GCJ Farewell Round #4 · Indispensable Overpass
+luogu:P12962	google:farewell/round_d/genetic_sequences	GCJ Farewell Round #4 · Genetic Sequences
+luogu:P12963	google:farewell/round_d/hey_google_drive	GCJ Farewell Round #4 · Hey Google, Drive!
+luogu:P12964	google:farewell/round_d/old_gold	GCJ Farewell Round #4 · Old Gold
+luogu:P12965	google:farewell/round_d/ring-preserving_networks	GCJ Farewell Round #4 · Ring-Preserving Networks
+luogu:P12979	google:codejam/2022/qualification_round/punched_cards	GCJ 2022 Qualification · Punched Cards
+luogu:P12980	google:codejam/2022/qualification_round/3d_printing	GCJ 2022 Qualification · 3D Printing
+luogu:P12981	google:codejam/2022/qualification_round/d1000000	GCJ 2022 Qualification · d1000000
+luogu:P12982	google:codejam/2022/qualification_round/chain_reactions	GCJ 2022 Qualification · Chain Reactions
+luogu:P12983	google:codejam/2022/qualification_round/twisty_little_passages	GCJ 2022 Qualification · Twisty Little Passages
+luogu:P12984	google:codejam/2022/round_1a/double_or_one_thing	GCJ 2022 #1A · Double or One Thing
+luogu:P12985	google:codejam/2022/round_1a/equal_sum	GCJ 2022 #1A · Equal Sum
+luogu:P12986	google:codejam/2022/round_1a/weightlifting	GCJ 2022 #1A · Weightlifting
+luogu:P12987	google:codejam/2022/round_1b/pancake_deque	GCJ 2022 #1B · Pancake Deque
+luogu:P12988	google:codejam/2022/round_1b/controlled_inflation	GCJ 2022 #1B · Controlled Inflation
+luogu:P12989	google:codejam/2022/round_1b/asedatab	GCJ 2022 #1B · ASeDatAb
+luogu:P12990	google:codejam/2022/round_1c/letter_blocks	GCJ 2022 #1C · Letter Blocks
+luogu:P12991	google:codejam/2022/round_1c/squary	GCJ 2022 #1C · Squary
+luogu:P12992	google:codejam/2022/round_1c/intranets	GCJ 2022 #1C · Intranets
+luogu:P12993	google:codejam/2022/round_2/spiraling_into_control	GCJ 2022 #2 · Spiraling Into Control
+luogu:P12994	google:codejam/2022/round_2/pixelated_circle	GCJ 2022 #2 · Pixelated Circle
+luogu:P12995	google:codejam/2022/round_2/saving_the_jelly	GCJ 2022 #2 · Saving the Jelly
+luogu:P12996	google:codejam/2022/round_2/i_o_bot	GCJ 2022 #2 · I, O Bot
+luogu:P12997	google:codejam/2022/round_3/revenge_of_gorosort	GCJ 2022 #3 · Revenge of GoroSort
+luogu:P12998	google:codejam/2022/round_3/duck_duck_geese	GCJ 2022 #3 · Duck, Duck, Geese
+luogu:P12999	google:codejam/2022/round_3/mascot_maze	GCJ 2022 #3 · Mascot Maze
+luogu:P13000	google:codejam/2022/round_3/win_as_second	GCJ 2022 #3 · Win As Second
+luogu:P13001	google:codejam/2022/world_finals/wonderland_chase	GCJ 2022 Finals · Wonderland Chase
+luogu:P13002	google:codejam/2022/world_finals/goose_goose_ducks	GCJ 2022 Finals · Goose, Goose, Ducks?
+luogu:P13003	google:codejam/2022/world_finals/slide_parade	GCJ 2022 Finals · Slide Parade
+luogu:P13004	google:codejam/2022/world_finals/schrdinger_and_pavlov	GCJ 2022 Finals · Schrödinger and Pavlov
+luogu:P13005	google:codejam/2022/world_finals/triangles	GCJ 2022 Finals · Triangles
+luogu:P13021	google:codejam/2021/qualification_round/reversort	GCJ 2021 Qualification · Reversort
+luogu:P13022	google:codejam/2021/qualification_round/moons_and_umbrellas	GCJ 2021 Qualification · Moons and Umbrellas
+luogu:P13023	google:codejam/2021/qualification_round/reversort_engineering	GCJ 2021 Qualification · Reversort Engineering
+luogu:P13024	google:codejam/2021/qualification_round/median_sort	GCJ 2021 Qualification · Median Sort
+luogu:P13025	google:codejam/2021/qualification_round/cheating_detection	GCJ 2021 Qualification · Cheating Detection
+luogu:P13026	google:codejam/2021/round_1a/append_sort	GCJ 2021 #1A · Append Sort
+luogu:P13027	google:codejam/2021/round_1a/prime_time	GCJ 2021 #1A · Prime Time
+luogu:P13028	google:codejam/2021/round_1a/hacked_exam	GCJ 2021 #1A · Hacked Exam
+luogu:P13029	google:codejam/2021/round_1b/broken_clock	GCJ 2021 #1B · Broken Clock
+luogu:P13030	google:codejam/2021/round_1b/subtransmutation	GCJ 2021 #1B · Subtransmutation
+luogu:P13031	google:codejam/2021/round_1b/digit_blocks	GCJ 2021 #1B · Digit Blocks
+luogu:P13032	google:codejam/2021/round_1c/closest_pick	GCJ 2021 #1C · Closest Pick
+luogu:P13033	google:codejam/2021/round_1c/roaring_years	GCJ 2021 #1C · Roaring Years
+luogu:P13034	google:codejam/2021/round_1c/double_or_noting	GCJ 2021 #1C · Double or NOTing
+luogu:P13035	google:codejam/2021/round_2/minimum_sort	GCJ 2021 #2 · Minimum Sort
+luogu:P13036	google:codejam/2021/round_2/matrygons	GCJ 2021 #2 · Matrygons
+luogu:P13037	google:codejam/2021/round_2/hidden_pancakes	GCJ 2021 #2 · Hidden Pancakes
+luogu:P13038	google:codejam/2021/round_2/retiling	GCJ 2021 #2 · Retiling
+luogu:P13039	google:codejam/2021/round_3/build-a-pair	GCJ 2021 #3 · Build-A-Pair
+luogu:P13040	google:codejam/2021/round_3/square_free	GCJ 2021 #3 · Square Free
+luogu:P13041	google:codejam/2021/round_3/fence_design	GCJ 2021 #3 · Fence Design
+luogu:P13042	google:codejam/2021/round_3/binary_search_game	GCJ 2021 #3 · Binary Search Game
+luogu:P13043	google:codejam/2021/world_finals/cutting_cake	GCJ 2021 Finals · Cutting Cake
+luogu:P13044	google:codejam/2021/world_finals/slide_circuits	GCJ 2021 Finals · Slide Circuits
+luogu:P13045	google:codejam/2021/world_finals/ropes	GCJ 2021 Finals · Ropes
+luogu:P13046	google:codejam/2021/world_finals/divisible_divisions	GCJ 2021 Finals · Divisible Divisions
+luogu:P13047	google:codejam/2021/world_finals/infinitree	GCJ 2021 Finals · Infinitree
+luogu:P13048	google:codejam/2020/qualification_round/vestigium	GCJ 2020 Qualification · Vestigium
+luogu:P13049	google:codejam/2020/qualification_round/nesting_depth	GCJ 2020 Qualification · Nesting Depth
+luogu:P13050	google:codejam/2020/qualification_round/parenting_partnering_returns	GCJ 2020 Qualification · Parenting Partnering Returns
+luogu:P13051	google:codejam/2020/qualification_round/esab_atad	GCJ 2020 Qualification · ESAb ATAd
+luogu:P13052	google:codejam/2020/qualification_round/indicium	GCJ 2020 Qualification · Indicium
+luogu:P13053	google:codejam/2020/round_1a/pattern_matching	GCJ 2020 #1A · Pattern Matching
+luogu:P13054	google:codejam/2020/round_1a/pascal_walk	GCJ 2020 #1A · Pascal Walk
+luogu:P13055	google:codejam/2020/round_1a/square_dance	GCJ 2020 #1A · Square Dance
+luogu:P13056	google:codejam/2020/round_1b/expogo	GCJ 2020 #1B · Expogo
+luogu:P13057	google:codejam/2020/round_1b/blindfolded_bullseye	GCJ 2020 #1B · Blindfolded Bullseye
+luogu:P13058	google:codejam/2020/round_1b/join_the_ranks	GCJ 2020 #1B · Join the Ranks
+luogu:P13059	google:codejam/2020/round_1c/overexcited_fan	GCJ 2020 #1C · Overexcited Fan
+luogu:P13060	google:codejam/2020/round_1c/overrandomized	GCJ 2020 #1C · Overrandomized
+luogu:P13061	google:codejam/2020/round_1c/oversized_pancake_choppers	GCJ 2020 #1C · Oversized Pancake Choppers
+luogu:P13062	google:codejam/2020/round_2/incremental_house_of_pancakes	GCJ 2020 #2 · Incremental House of Pancakes
+luogu:P13063	google:codejam/2020/round_2/security_update	GCJ 2020 #2 · Security Update
+luogu:P13064	google:codejam/2020/round_2/wormhole_in_one	GCJ 2020 #2 · Wormhole in One
+luogu:P13065	google:codejam/2020/round_2/emacs	GCJ 2020 #2 · Emacs++
+luogu:P13066	google:codejam/2020/round_3/naming_compromise	GCJ 2020 #3 · Naming Compromise
+luogu:P13067	google:codejam/2020/round_3/thermometers	GCJ 2020 #3 · Thermometers
+luogu:P13068	google:codejam/2020/round_3/pen_testing	GCJ 2020 #3 · Pen Testing
+luogu:P13069	google:codejam/2020/round_3/recalculating	GCJ 2020 #3 · Recalculating
+luogu:P13070	google:codejam/2020/virtual_world_finals/pack_the_slopes	GCJ 2020 Finals · Pack the Slopes
+luogu:P13071	google:codejam/2020/virtual_world_finals/adjacent_and_consecutive	GCJ 2020 Finals · Adjacent and Consecutive
+luogu:P13072	google:codejam/2020/virtual_world_finals/hexacoin_jam	GCJ 2020 Finals · Hexacoin Jam
+luogu:P13073	google:codejam/2020/virtual_world_finals/musical_cords	GCJ 2020 Finals · Musical Cords
+luogu:P13074	google:codejam/2020/virtual_world_finals/replace_all	GCJ 2020 Finals · Replace All
+luogu:P13102	google:codejam/2019/qualification_round/foregone_solution	GCJ 2019 Qualification · Foregone Solution
+luogu:P13103	google:codejam/2019/qualification_round/you_can_go_your_own_way	GCJ 2019 Qualification · You Can Go Your Own Way
+luogu:P13104	google:codejam/2019/qualification_round/cryptopangrams	GCJ 2019 Qualification · Cryptopangrams
+luogu:P13105	google:codejam/2019/qualification_round/dat_bae	GCJ 2019 Qualification · Dat Bae
+luogu:P13106	google:codejam/2019/round_1a/pylons	GCJ 2019 #1A · Pylons
+luogu:P13107	google:codejam/2019/round_1a/golf_gophers	GCJ 2019 #1A · Golf Gophers
+luogu:P13108	google:codejam/2019/round_1a/alien_rhyme	GCJ 2019 #1A · Alien Rhyme
+luogu:P13109	google:codejam/2019/round_1b/manhattan_crepe_cart	GCJ 2019 #1B · Manhattan Crepe Cart
+luogu:P13110	google:codejam/2019/round_1b/draupnir	GCJ 2019 #1B · Draupnir
+luogu:P13111	google:codejam/2019/round_1b/fair_fight	GCJ 2019 #1B · Fair Fight
+luogu:P13112	google:codejam/2019/round_1c/robot_programming_strategy	GCJ 2019 #1C · Robot Programming Strategy
+luogu:P13113	google:codejam/2019/round_1c/power_arrangers	GCJ 2019 #1C · Power Arrangers
+luogu:P13114	google:codejam/2019/round_1c/bacterial_tactics	GCJ 2019 #1C · Bacterial Tactics
+luogu:P13115	google:codejam/2019/round_2/new_elements_part_1	GCJ 2019 #2 · New Elements: Part 1
+luogu:P13116	google:codejam/2019/round_2/pottery_lottery	GCJ 2019 #2 · Pottery Lottery
+luogu:P13117	google:codejam/2019/round_2/new_elements_part_2	GCJ 2019 #2 · New Elements: Part 2
+luogu:P13118	google:codejam/2019/round_2/contransmutation	GCJ 2019 #2 · Contransmutation
+luogu:P13119	google:codejam/2019/round_3/zillionim	GCJ 2019 #3 · Zillionim
+luogu:P13120	google:codejam/2019/round_3/pancake_pyramid	GCJ 2019 #3 · Pancake Pyramid
+luogu:P13121	google:codejam/2019/round_3/datacenter_duplex	GCJ 2019 #3 · Datacenter Duplex
+luogu:P13122	google:codejam/2019/round_3/napkin_folding	GCJ 2019 #3 · Napkin Folding
+luogu:P13123	google:codejam/2019/world_finals/board_meeting	GCJ 2019 Finals · Board Meeting
+luogu:P13124	google:codejam/2019/world_finals/sorting_permutation_unit	GCJ 2019 Finals · Sorting Permutation Unit
+luogu:P13125	google:codejam/2019/world_finals/wont_sum_must_now	GCJ 2019 Finals · Won't sum? Must now
+luogu:P13126	google:codejam/2019/world_finals/juggle_struggle_part_1	GCJ 2019 Finals · Juggle Struggle: Part 1
+luogu:P13127	google:codejam/2019/world_finals/juggle_struggle_part_2	GCJ 2019 Finals · Juggle Struggle: Part 2
+luogu:P13128	google:codejam/2019/world_finals/go_to_considered_helpful	GCJ 2019 Finals · Go To Considered Helpful
+luogu:P13132	google:codejam/2018/qualification_round/saving_the_universe_again	GCJ 2018 Qualification · Saving The Universe Again
+luogu:P13133	google:codejam/2018/qualification_round/trouble_sort	GCJ 2018 Qualification · Trouble Sort
+luogu:P13134	google:codejam/2018/qualification_round/go_gopher	GCJ 2018 Qualification · Go, Gopher!
+luogu:P13135	google:codejam/2018/qualification_round/cubic_ufo	GCJ 2018 Qualification · Cubic UFO
+luogu:P13136	google:codejam/2018/round_1a/waffle_choppers	GCJ 2018 #1A · Waffle Choppers
+luogu:P13137	google:codejam/2018/round_1a/bit_party	GCJ 2018 #1A · Bit Party
+luogu:P13138	google:codejam/2018/round_1a/edgy_baking	GCJ 2018 #1A · Edgy Baking
+luogu:P13139	google:codejam/2018/round_1b/rounding_error	GCJ 2018 #1B · Rounding Error
+luogu:P13140	google:codejam/2018/round_1b/mysterious_road_signs	GCJ 2018 #1B · Mysterious Road Signs
+luogu:P13141	google:codejam/2018/round_1b/transmutation	GCJ 2018 #1B · Transmutation
+luogu:P13142	google:codejam/2018/round_1c/a_whole_new_word	GCJ 2018 #1C · A Whole New Word
+luogu:P13143	google:codejam/2018/round_1c/lollipop_shop	GCJ 2018 #1C · Lollipop Shop
+luogu:P13144	google:codejam/2018/round_1c/ant_stack	GCJ 2018 #1C · Ant Stack
+luogu:P13145	google:codejam/2018/round_2/falling_balls	GCJ 2018 #2 · Falling Balls
+luogu:P13146	google:codejam/2018/round_2/graceful_chainsaw_jugglers	GCJ 2018 #2 · Graceful Chainsaw Jugglers
+luogu:P13147	google:codejam/2018/round_2/costume_change	GCJ 2018 #2 · Costume Change
+luogu:P13148	google:codejam/2018/round_2/gridception	GCJ 2018 #2 · Gridception
+luogu:P13149	google:codejam/2018/round_3/field_trip	GCJ 2018 #3 · Field Trip
+luogu:P13150	google:codejam/2018/round_3/name-preserving_network	GCJ 2018 #3 · Name-Preserving Network
+luogu:P13151	google:codejam/2018/round_3/raise_the_roof	GCJ 2018 #3 · Raise the Roof
+luogu:P13152	google:codejam/2018/round_3/fence_construction	GCJ 2018 #3 · Fence Construction
+luogu:P13153	google:codejam/2018/world_finals/jurisdiction_restrictions	GCJ 2018 Finals · Jurisdiction Restrictions
+luogu:P13154	google:codejam/2018/world_finals/two-tiling	GCJ 2018 Finals · Two-Tiling
+luogu:P13155	google:codejam/2018/world_finals/go_gophers	GCJ 2018 Finals · Go, Gophers!
+luogu:P13156	google:codejam/2018/world_finals/the_cartesian_job	GCJ 2018 Finals · The Cartesian Job
+luogu:P13157	google:codejam/2018/world_finals/swordmaster	GCJ 2018 Finals · Swordmaster
+luogu:P13158	google:codejam/2017/qualification_round/oversized_pancake_flipper	GCJ 2017 Qualification · Oversized Pancake Flipper
+luogu:P13159	google:codejam/2017/qualification_round/tidy_numbers	GCJ 2017 Qualification · Tidy Numbers
+luogu:P13160	google:codejam/2017/qualification_round/bathroom_stalls	GCJ 2017 Qualification · Bathroom Stalls
+luogu:P13161	google:codejam/2017/qualification_round/fashion_show	GCJ 2017 Qualification · Fashion Show
+luogu:P13162	google:codejam/2017/round_1a/alphabet_cake	GCJ 2017 #1A · Alphabet Cake
+luogu:P13163	google:codejam/2017/round_1a/ratatouille	GCJ 2017 #1A · Ratatouille
+luogu:P13164	google:codejam/2017/round_1a/play_the_dragon	GCJ 2017 #1A · Play the Dragon
+luogu:P13165	google:codejam/2017/round_1b/steed_2_cruise_control	GCJ 2017 #1B · Steed 2: Cruise Control
+luogu:P13166	google:codejam/2017/round_1b/stable_neigh-bors	GCJ 2017 #1B · Stable Neigh-bors
+luogu:P13167	google:codejam/2017/round_1b/pony_express	GCJ 2017 #1B · Pony Express
+luogu:P13168	google:codejam/2017/round_1c/ample_syrup	GCJ 2017 #1C · Ample Syrup
+luogu:P13169	google:codejam/2017/round_1c/parenting_partnering	GCJ 2017 #1C · Parenting Partnering
+luogu:P13170	google:codejam/2017/round_1c/core_training	GCJ 2017 #1C · Core Training
+luogu:P13171	google:codejam/2017/round_2/fresh_chocolate	GCJ 2017 #2 · Fresh Chocolate
+luogu:P13172	google:codejam/2017/round_2/roller_coaster_scheduling	GCJ 2017 #2 · Roller Coaster Scheduling
+luogu:P13173	google:codejam/2017/round_2/beaming_with_joy	GCJ 2017 #2 · Beaming With Joy
+luogu:P13174	google:codejam/2017/round_2/shoot_the_turrets	GCJ 2017 #2 · Shoot the Turrets
+luogu:P13175	google:codejam/2017/round_3/googlements	GCJ 2017 #3 · Googlements
+luogu:P13176	google:codejam/2017/round_3/good_news_and_bad_news	GCJ 2017 #3 · Good News and Bad News
+luogu:P13177	google:codejam/2017/round_3/mountain_tour	GCJ 2017 #3 · Mountain Tour
+luogu:P13178	google:codejam/2017/round_3/slate_modern	GCJ 2017 #3 · Slate Modern
+luogu:P13179	google:codejam/2017/world_finals/dice_straight	GCJ 2017 Finals · Dice Straight
+luogu:P13180	google:codejam/2017/world_finals/operation	GCJ 2017 Finals · Operation
+luogu:P13181	google:codejam/2017/world_finals/spanning_planning	GCJ 2017 Finals · Spanning Planning
+luogu:P13182	google:codejam/2017/world_finals/omnicircumnavigation	GCJ 2017 Finals · Omnicircumnavigation
+luogu:P13183	google:codejam/2017/world_finals/stack_management	GCJ 2017 Finals · Stack Management
+luogu:P13184	google:codejam/2017/world_finals/teleporters	GCJ 2017 Finals · Teleporters
+luogu:P13185	google:codejam/2016/qualification_round/counting_sheep	GCJ 2016 Qualification · Counting Sheep
+luogu:P13186	google:codejam/2016/qualification_round/revenge_of_the_pancakes	GCJ 2016 Qualification · Revenge of the Pancakes
+luogu:P13187	google:codejam/2016/qualification_round/coin_jam	GCJ 2016 Qualification · Coin Jam
+luogu:P13188	google:codejam/2016/qualification_round/fractiles	GCJ 2016 Qualification · Fractiles
+luogu:P13189	google:codejam/2016/round_1a/the_last_word	GCJ 2016 #1A · The Last Word
+luogu:P13190	google:codejam/2016/round_1a/rank_and_file	GCJ 2016 #1A · Rank and File
+luogu:P13191	google:codejam/2016/round_1a/bffs	GCJ 2016 #1A · BFFs
+luogu:P13192	google:codejam/2016/round_1b/getting_the_digits	GCJ 2016 #1B · Getting the Digits
+luogu:P13193	google:codejam/2016/round_1b/close_match	GCJ 2016 #1B · Close Match
+luogu:P13194	google:codejam/2016/round_1b/technobabble	GCJ 2016 #1B · Technobabble
+luogu:P13195	google:codejam/2016/round_1c/senate_evacuation	GCJ 2016 #1C · Senate Evacuation
+luogu:P13196	google:codejam/2016/round_1c/slides	GCJ 2016 #1C · Slides!
+luogu:P13197	google:codejam/2016/round_1c/fashion_police	GCJ 2016 #1C · Fashion Police
+luogu:P13198	google:codejam/2016/round_2/rather_perplexing_showdown	GCJ 2016 #2 · Rather Perplexing Showdown
+luogu:P13199	google:codejam/2016/round_2/red_tape_committee	GCJ 2016 #2 · Red Tape Committee
+luogu:P13200	google:codejam/2016/round_2/the_gardener_of_seville	GCJ 2016 #2 · The Gardener of Seville
+luogu:P13201	google:codejam/2016/round_2/freeform_factory	GCJ 2016 #2 · Freeform Factory
+luogu:P13202	google:codejam/2016/round_3/teaching_assistant	GCJ 2016 #3 · Teaching Assistant
+luogu:P13203	google:codejam/2016/round_3/forest_university	GCJ 2016 #3 · Forest University
+luogu:P13204	google:codejam/2016/round_3/rebel_against_the_empire	GCJ 2016 #3 · Rebel Against The Empire
+luogu:P13205	google:codejam/2016/round_3/go	GCJ 2016 #3 · Go++
+luogu:P13206	google:codejam/2016/world_finals/integeregex	GCJ 2016 Finals · Integeregex
+luogu:P13207	google:codejam/2016/world_finals/family_hotel	GCJ 2016 Finals · Family Hotel
+luogu:P13208	google:codejam/2016/world_finals/gallery_of_pillars	GCJ 2016 Finals · Gallery of Pillars
+luogu:P13209	google:codejam/2016/world_finals/map_reduce	GCJ 2016 Finals · Map Reduce
+luogu:P13210	google:codejam/2016/world_finals/radioactive_islands	GCJ 2016 Finals · Radioactive Islands
+luogu:P13211	google:codejam/2015/qualification_round/standing_ovation	GCJ 2015 Qualification · Standing Ovation
+luogu:P13212	google:codejam/2015/qualification_round/infinite_house_of_pancakes	GCJ 2015 Qualification · Infinite House of Pancakes
+luogu:P13213	google:codejam/2015/qualification_round/dijkstra	GCJ 2015 Qualification · Dijkstra
+luogu:P13214	google:codejam/2015/qualification_round/ominous_omino	GCJ 2015 Qualification · Ominous Omino
+luogu:P13215	google:codejam/2015/round_1a/mushroom_monster	GCJ 2015 #1A · Mushroom Monster
+luogu:P13216	google:codejam/2015/round_1a/haircut	GCJ 2015 #1A · Haircut
+luogu:P13217	google:codejam/2015/round_1a/logging	GCJ 2015 #1A · Logging
+luogu:P13218	google:codejam/2015/round_1b/counter_culture	GCJ 2015 #1B · Counter Culture
+luogu:P13219	google:codejam/2015/round_1b/noisy_neighbors	GCJ 2015 #1B · Noisy Neighbors
+luogu:P13220	google:codejam/2015/round_1b/hiking_deer	GCJ 2015 #1B · Hiking Deer
+luogu:P13221	google:codejam/2015/round_1c/brattleship	GCJ 2015 #1C · Brattleship
+luogu:P13222	google:codejam/2015/round_1c/typewriter_monkey	GCJ 2015 #1C · Typewriter Monkey
+luogu:P13223	google:codejam/2015/round_1c/less_money_more_problems	GCJ 2015 #1C · Less Money, More Problems
+luogu:P13224	google:codejam/2015/round_2/pegman	GCJ 2015 #2 · Pegman
+luogu:P13225	google:codejam/2015/round_2/kiddie_pool	GCJ 2015 #2 · Kiddie Pool
+luogu:P13226	google:codejam/2015/round_2/bilingual	GCJ 2015 #2 · Bilingual
+luogu:P13227	google:codejam/2015/round_2/drum_decorator	GCJ 2015 #2 · Drum Decorator
+luogu:P13228	google:codejam/2015/round_3/fairland	GCJ 2015 #3 · Fairland
+luogu:P13229	google:codejam/2015/round_3/smoothing_window	GCJ 2015 #3 · Smoothing Window
+luogu:P13230	google:codejam/2015/round_3/runaway_quail	GCJ 2015 #3 · Runaway Quail
+luogu:P13231	google:codejam/2015/round_3/log_set	GCJ 2015 #3 · Log Set
+luogu:P13232	google:codejam/2015/round_3/river_flow	GCJ 2015 #3 · River Flow
+luogu:P13233	google:codejam/2015/world_finals/costly_binary_search	GCJ 2015 Finals · Costly Binary Search
+luogu:P13234	google:codejam/2015/world_finals/campinatorics	GCJ 2015 Finals · Campinatorics
+luogu:P13235	google:codejam/2015/world_finals/pretty_good_proportion	GCJ 2015 Finals · Pretty Good Proportion
+luogu:P13236	google:codejam/2015/world_finals/taking_over_the_world	GCJ 2015 Finals · Taking Over The World
+luogu:P13237	google:codejam/2015/world_finals/merlin_qa	GCJ 2015 Finals · Merlin QA
+luogu:P13238	google:codejam/2015/world_finals/crane_truck	GCJ 2015 Finals · Crane Truck
+luogu:P13243	google:codejam/2014/qualification_round/magic_trick	GCJ 2014 Qualification · Magic Trick
+luogu:P13244	google:codejam/2014/qualification_round/cookie_clicker_alpha	GCJ 2014 Qualification · Cookie Clicker Alpha
+luogu:P13245	google:codejam/2014/qualification_round/minesweeper_master	GCJ 2014 Qualification · Minesweeper Master
+luogu:P13246	google:codejam/2014/qualification_round/deceitful_war	GCJ 2014 Qualification · Deceitful War
+luogu:P13247	google:codejam/2014/round_1a/charging_chaos	GCJ 2014 #1A · Charging Chaos
+luogu:P13248	google:codejam/2014/round_1a/full_binary_tree	GCJ 2014 #1A · Full Binary Tree
+luogu:P13249	google:codejam/2014/round_1a/proper_shuffle	GCJ 2014 #1A · Proper Shuffle
+luogu:P13250	google:codejam/2014/round_1b/the_repeater	GCJ 2014 #1B · The Repeater
+luogu:P13251	google:codejam/2014/round_1b/new_lottery_game	GCJ 2014 #1B · New Lottery Game
+luogu:P13252	google:codejam/2014/round_1b/the_bored_traveling_salesman	GCJ 2014 #1B · The Bored Traveling Salesman
+luogu:P13253	google:codejam/2014/round_1c/part_elf	GCJ 2014 #1C · Part Elf
+luogu:P13254	google:codejam/2014/round_1c/reordering_train_cars	GCJ 2014 #1C · Reordering Train Cars
+luogu:P13255	google:codejam/2014/round_1c/enclosure	GCJ 2014 #1C · Enclosure
+luogu:P13256	google:codejam/2014/round_2/data_packing	GCJ 2014 #2 · Data Packing
+luogu:P13257	google:codejam/2014/round_2/up_and_down	GCJ 2014 #2 · Up and Down
+luogu:P13258	google:codejam/2014/round_2/dont_break_the_nile	GCJ 2014 #2 · Don't Break The Nile
+luogu:P13259	google:codejam/2014/round_2/trie_sharding	GCJ 2014 #2 · Trie Sharding
+luogu:P13260	google:codejam/2014/round_3/magical_marvelous_tour	GCJ 2014 #3 · Magical, Marvelous Tour
+luogu:P13261	google:codejam/2014/round_3/last_hit	GCJ 2014 #3 · Last Hit
+luogu:P13262	google:codejam/2014/round_3/crime_house	GCJ 2014 #3 · Crime House
+luogu:P13263	google:codejam/2014/round_3/willow	GCJ 2014 #3 · Willow
+luogu:P13264	google:codejam/2014/world_finals/checkerboard_matrix	GCJ 2014 Finals · Checkerboard Matrix
+luogu:P13265	google:codejam/2014/world_finals/power_swapper	GCJ 2014 Finals · Power Swapper
+luogu:P13266	google:codejam/2014/world_finals/symmetric_trees	GCJ 2014 Finals · Symmetric Trees
+luogu:P13267	google:codejam/2014/world_finals/paradox_sort	GCJ 2014 Finals · Paradox Sort
+luogu:P13268	google:codejam/2014/world_finals/allergy_testing	GCJ 2014 Finals · Allergy Testing
+luogu:P13269	google:codejam/2014/world_finals/aram	GCJ 2014 Finals · ARAM
+luogu:P13281	google:codejam/2013/qualification_round/tic-tac-toe-tomek	GCJ 2013 Qualification · Tic-Tac-Toe-Tomek
+luogu:P13282	google:codejam/2013/qualification_round/lawnmower	GCJ 2013 Qualification · Lawnmower
+luogu:P13283	google:codejam/2013/qualification_round/fair_and_square	GCJ 2013 Qualification · Fair and Square
+luogu:P13284	google:codejam/2013/qualification_round/treasure	GCJ 2013 Qualification · Treasure
+luogu:P13285	google:codejam/2013/round_1a/bullseye	GCJ 2013 #1A · Bullseye
+luogu:P13286	google:codejam/2013/round_1a/manage_your_energy	GCJ 2013 #1A · Manage your Energy
+luogu:P13287	google:codejam/2013/round_1a/good_luck	GCJ 2013 #1A · Good Luck
+luogu:P13288	google:codejam/2013/round_1b/osmos	GCJ 2013 #1B · Osmos
+luogu:P13289	google:codejam/2013/round_1b/falling_diamonds	GCJ 2013 #1B · Falling Diamonds
+luogu:P13290	google:codejam/2013/round_1b/garbled_email	GCJ 2013 #1B · Garbled Email
+luogu:P13291	google:codejam/2013/round_1c/consonants	GCJ 2013 #1C · Consonants
+luogu:P13292	google:codejam/2013/round_1c/pogo	GCJ 2013 #1C · Pogo
+luogu:P13293	google:codejam/2013/round_1c/the_great_wall	GCJ 2013 #1C · The Great Wall
+luogu:P13294	google:codejam/2013/round_2/ticket_swapping	GCJ 2013 #2 · Ticket Swapping
+luogu:P13295	google:codejam/2013/round_2/many_prizes	GCJ 2013 #2 · Many Prizes
+luogu:P13296	google:codejam/2013/round_2/erdsszekeres	GCJ 2013 #2 · Erdős–Szekeres
+luogu:P13297	google:codejam/2013/round_2/multiplayer_pong	GCJ 2013 #2 · Multiplayer Pong
+luogu:P13298	google:codejam/2013/round_3/cheaters	GCJ 2013 #3 · Cheaters
+luogu:P13299	google:codejam/2013/round_3/rural_planning	GCJ 2013 #3 · Rural Planning
+luogu:P13300	google:codejam/2013/round_3/are_we_lost_yet	GCJ 2013 #3 · Are We Lost Yet?
+luogu:P13301	google:codejam/2013/round_3/observation_wheel	GCJ 2013 #3 · Observation Wheel
+luogu:P13302	google:codejam/2013/world_finals/graduation_requirements	GCJ 2013 Finals · Graduation Requirements
+luogu:P13303	google:codejam/2013/world_finals/drummer	GCJ 2013 Finals · Drummer
+luogu:P13304	google:codejam/2013/world_finals/x_marks_the_spot	GCJ 2013 Finals · X Marks the Spot
+luogu:P13305	google:codejam/2013/world_finals/cant_stop	GCJ 2013 Finals · Can't Stop
+luogu:P13306	google:codejam/2013/world_finals/let_me_tell_you_a_story	GCJ 2013 Finals · Let Me Tell You a Story
+luogu:P13311	google:codejam/2012/qualification_round/speaking_in_tongues	GCJ 2012 Qualification · Speaking in Tongues
+luogu:P13312	google:codejam/2012/qualification_round/dancing_with_the_googlers	GCJ 2012 Qualification · Dancing With the Googlers
+luogu:P13313	google:codejam/2012/qualification_round/recycled_numbers	GCJ 2012 Qualification · Recycled Numbers
+luogu:P13314	google:codejam/2012/qualification_round/hall_of_mirrors	GCJ 2012 Qualification · Hall of Mirrors
+luogu:P13315	google:codejam/2012/round_1a/password_problem	GCJ 2012 #1A · Password Problem
+luogu:P13316	google:codejam/2012/round_1a/kingdom_rush	GCJ 2012 #1A · Kingdom Rush
+luogu:P13317	google:codejam/2012/round_1a/cruise_control	GCJ 2012 #1A · Cruise Control
+luogu:P13318	google:codejam/2012/round_1b/safety_in_numbers	GCJ 2012 #1B · Safety in Numbers
+luogu:P13319	google:codejam/2012/round_1b/tide_goes_in_tide_goes_out	GCJ 2012 #1B · Tide Goes In, Tide Goes Out
+luogu:P13320	google:codejam/2012/round_1b/equal_sums	GCJ 2012 #1B · Equal Sums
+luogu:P13321	google:codejam/2012/round_1c/diamond_inheritance	GCJ 2012 #1C · Diamond Inheritance
+luogu:P13322	google:codejam/2012/round_1c/out_of_gas	GCJ 2012 #1C · Out of Gas
+luogu:P13323	google:codejam/2012/round_1c/box_factory	GCJ 2012 #1C · Box Factory
+luogu:P13324	google:codejam/2012/round_2/swinging_wild	GCJ 2012 #2 · Swinging Wild
+luogu:P13325	google:codejam/2012/round_2/aerobics	GCJ 2012 #2 · Aerobics
+luogu:P13326	google:codejam/2012/round_2/mountain_view	GCJ 2012 #2 · Mountain View
+luogu:P13327	google:codejam/2012/round_2/descending_in_the_dark	GCJ 2012 #2 · Descending in the Dark
+luogu:P13328	google:codejam/2012/round_3/perfect_game	GCJ 2012 #3 · Perfect Game
+luogu:P13329	google:codejam/2012/round_3/havannah	GCJ 2012 #3 · Havannah
+luogu:P13330	google:codejam/2012/round_3/quality_food	GCJ 2012 #3 · Quality Food
+luogu:P13331	google:codejam/2012/round_3/lost_password	GCJ 2012 #3 · Lost Password
+luogu:P13332	google:codejam/2012/world_finals/zombie_smash	GCJ 2012 Finals · Zombie Smash
+luogu:P13333	google:codejam/2012/world_finals/upstairsdownstairs	GCJ 2012 Finals · Upstairs/Downstairs
+luogu:P13334	google:codejam/2012/world_finals/xeno-archaeology	GCJ 2012 Finals · Xeno-archaeology
+luogu:P13335	google:codejam/2012/world_finals/twirling_towards_freedom	GCJ 2012 Finals · Twirling Towards Freedom
+luogu:P13336	google:codejam/2012/world_finals/shifting_paths	GCJ 2012 Finals · Shifting Paths
+luogu:P13361	google:codejam/2011/qualification_round/bot_trust	GCJ 2011 Qualification · Bot Trust
+luogu:P13362	google:codejam/2011/qualification_round/magicka	GCJ 2011 Qualification · Magicka
+luogu:P13363	google:codejam/2011/qualification_round/candy_splitting	GCJ 2011 Qualification · Candy Splitting
+luogu:P13364	google:codejam/2011/qualification_round/gorosort	GCJ 2011 Qualification · GoroSort
+luogu:P13365	google:codejam/2011/round_1a/freecell_statistics	GCJ 2011 #1A · FreeCell Statistics
+luogu:P13366	google:codejam/2011/round_1a/the_killer_word	GCJ 2011 #1A · The Killer Word
+luogu:P13367	google:codejam/2011/round_1a/pseudominion	GCJ 2011 #1A · Pseudominion
+luogu:P13368	google:codejam/2011/round_1b/rpi	GCJ 2011 #1B · RPI
+luogu:P13369	google:codejam/2011/round_1b/revenge_of_the_hot_dogs	GCJ 2011 #1B · Revenge of the Hot Dogs
+luogu:P13370	google:codejam/2011/round_1b/house_of_kittens	GCJ 2011 #1B · House of Kittens
+luogu:P13371	google:codejam/2011/round_1c/square_tiles	GCJ 2011 #1C · Square Tiles
+luogu:P13372	google:codejam/2011/round_1c/space_emergency	GCJ 2011 #1C · Space Emergency
+luogu:P13373	google:codejam/2011/round_1c/perfect_harmony	GCJ 2011 #1C · Perfect Harmony
+luogu:P13374	google:codejam/2011/round_2/airport_walkways	GCJ 2011 #2 · Airport Walkways
+luogu:P13375	google:codejam/2011/round_2/spinning_blade	GCJ 2011 #2 · Spinning Blade
+luogu:P13376	google:codejam/2011/round_2/expensive_dinner	GCJ 2011 #2 · Expensive Dinner
+luogu:P13377	google:codejam/2011/round_2/ai_war	GCJ 2011 #2 · A.I. War
+luogu:P13378	google:codejam/2011/round_3/irregular_cakes	GCJ 2011 #3 · Irregular Cakes
+luogu:P13379	google:codejam/2011/round_3/dire_straights	GCJ 2011 #3 · Dire Straights
+luogu:P13380	google:codejam/2011/round_3/perpetual_motion	GCJ 2011 #3 · Perpetual Motion
+luogu:P13381	google:codejam/2011/round_3/mystery_square	GCJ 2011 #3 · Mystery Square
+luogu:P13382	google:codejam/2011/world_finals/runs	GCJ 2011 Finals · Runs
+luogu:P13383	google:codejam/2011/world_finals/rains_over_atlantis	GCJ 2011 Finals · Rains Over Atlantis
+luogu:P13384	google:codejam/2011/world_finals/program_within_a_program	GCJ 2011 Finals · Program within a Program
+luogu:P13385	google:codejam/2011/world_finals/ace_in_the_hole	GCJ 2011 Finals · Ace in the Hole
+luogu:P13386	google:codejam/2011/world_finals/google_royale	GCJ 2011 Finals · Google Royale
+luogu:P13387	google:codejam/2010/qualification_round/snapper_chain	GCJ 2010 Qualification · Snapper Chain
+luogu:P13388	google:codejam/2010/qualification_round/fair_warning	GCJ 2010 Qualification · Fair Warning
+luogu:P13389	google:codejam/2010/qualification_round/theme_park	GCJ 2010 Qualification · Theme Park
+luogu:P13390	google:codejam/2010/round_1a/rotate	GCJ 2010 #1A · Rotate
+luogu:P13391	google:codejam/2010/round_1a/make_it_smooth	GCJ 2010 #1A · Make it Smooth
+luogu:P13392	google:codejam/2010/round_1a/number_game	GCJ 2010 #1A · Number Game
+luogu:P13393	google:codejam/2010/round_1b/file_fix-it	GCJ 2010 #1B · File Fix-it
+luogu:P13394	google:codejam/2010/round_1b/picking_up_chicks	GCJ 2010 #1B · Picking Up Chicks
+luogu:P13395	google:codejam/2010/round_1b/your_rank_is_pure	GCJ 2010 #1B · Your Rank is Pure
+luogu:P13396	google:codejam/2010/round_1c/rope_intranet	GCJ 2010 #1C · Rope Intranet
+luogu:P13397	google:codejam/2010/round_1c/load_testing	GCJ 2010 #1C · Load Testing
+luogu:P13398	google:codejam/2010/round_1c/making_chess_boards	GCJ 2010 #1C · Making Chess Boards
+luogu:P13399	google:codejam/2010/round_2/elegant_diamond	GCJ 2010 #2 · Elegant Diamond
+luogu:P13400	google:codejam/2010/round_2/world_cup_2010	GCJ 2010 #2 · World Cup 2010
+luogu:P13401	google:codejam/2010/round_2/bacteria	GCJ 2010 #2 · Bacteria
+luogu:P13402	google:codejam/2010/round_2/grazing_google_goats	GCJ 2010 #2 · Grazing Google Goats
+luogu:P13403	google:codejam/2010/round_3/de-rng-ed	GCJ 2010 #3 · De-RNG-ed
+luogu:P13404	google:codejam/2010/round_3/fence	GCJ 2010 #3 · Fence
+luogu:P13405	google:codejam/2010/round_3/hot_dog_proliferation	GCJ 2010 #3 · Hot Dog Proliferation
+luogu:P13406	google:codejam/2010/round_3/different_sum	GCJ 2010 #3 · Different Sum
+luogu:P13407	google:codejam/2010/world_finals/letter_stamper	GCJ 2010 Finals · Letter Stamper
+luogu:P13408	google:codejam/2010/world_finals/city_tour	GCJ 2010 Finals · City Tour
+luogu:P13409	google:codejam/2010/world_finals/candy_store	GCJ 2010 Finals · Candy Store
+luogu:P13410	google:codejam/2010/world_finals/travel_plan	GCJ 2010 Finals · Travel Plan
+luogu:P13411	google:codejam/2010/world_finals/ninjutsu	GCJ 2010 Finals · Ninjutsu
+luogu:P13412	google:codejam/2010/world_finals/the_paths_of_yin_yang	GCJ 2010 Finals · The Paths of Yin Yang
+luogu:P13428	google:codejam/2009/qualification_round/alien_language	GCJ 2009 Qualification · Alien Language
+luogu:P13429	google:codejam/2009/qualification_round/watersheds	GCJ 2009 Qualification · Watersheds
+luogu:P13430	google:codejam/2009/qualification_round/welcome_to_code_jam	GCJ 2009 Qualification · Welcome to Code Jam
+luogu:P13431	google:codejam/2009/round_1a/multi-base_happiness	GCJ 2009 #1A · Multi-base happiness
+luogu:P13432	google:codejam/2009/round_1a/crossing_the_road	GCJ 2009 #1A · Crossing the Road
+luogu:P13433	google:codejam/2009/round_1a/collecting_cards	GCJ 2009 #1A · Collecting Cards
+luogu:P13434	google:codejam/2009/round_1b/decision_tree	GCJ 2009 #1B · Decision Tree
+luogu:P13435	google:codejam/2009/round_1b/the_next_number	GCJ 2009 #1B · The Next Number
+luogu:P13436	google:codejam/2009/round_1b/square_math	GCJ 2009 #1B · Square Math
+luogu:P13437	google:codejam/2009/round_1c/all_your_base	GCJ 2009 #1C · All Your Base
+luogu:P13438	google:codejam/2009/round_1c/center_of_mass	GCJ 2009 #1C · Center of Mass
+luogu:P13439	google:codejam/2009/round_1c/bribe_the_prisoners	GCJ 2009 #1C · Bribe the Prisoners
+luogu:P13440	google:codejam/2009/round_2/crazy_rows	GCJ 2009 #2 · Crazy Rows
+luogu:P13441	google:codejam/2009/round_2/a_digging_problem	GCJ 2009 #2 · A Digging Problem
+luogu:P13442	google:codejam/2009/round_2/stock_charts	GCJ 2009 #2 · Stock Charts
+luogu:P13443	google:codejam/2009/round_2/watering_plants	GCJ 2009 #2 · Watering Plants
+luogu:P13444	google:codejam/2009/round_3/ez-sokoban	GCJ 2009 #3 · EZ-Sokoban
+luogu:P13445	google:codejam/2009/round_3/alphabetomials	GCJ 2009 #3 · Alphabetomials
+luogu:P13446	google:codejam/2009/round_3/football_team	GCJ 2009 #3 · Football Team
+luogu:P13447	google:codejam/2009/round_3/interesting_ranges	GCJ 2009 #3 · Interesting Ranges
+luogu:P13448	google:codejam/2009/world_finals/year_of_more_code_jam	GCJ 2009 Finals · Year of More Code Jam
+luogu:P13449	google:codejam/2009/world_finals/min_perimeter	GCJ 2009 Finals · Min Perimeter
+luogu:P13450	google:codejam/2009/world_finals/doubly-sorted_grid	GCJ 2009 Finals · Doubly-sorted Grid
+luogu:P13451	google:codejam/2009/world_finals/wi-fi_towers	GCJ 2009 Finals · Wi-fi Towers
+luogu:P13452	google:codejam/2009/world_finals/marbles	GCJ 2009 Finals · Marbles
+luogu:P13453	google:codejam/2009/world_finals/lights	GCJ 2009 Finals · Lights
+luogu:P13454	google:codejam/2008/qualification_round/saving_the_universe	GCJ 2008 Qualification · Saving the Universe
+luogu:P13455	google:codejam/2008/qualification_round/train_timetable	GCJ 2008 Qualification · Train Timetable
+luogu:P13456	google:codejam/2008/qualification_round/fly_swatter	GCJ 2008 Qualification · Fly Swatter
+luogu:P13457	google:codejam/2008/round_1a/minimum_scalar_product	GCJ 2008 #1A · Minimum Scalar Product
+luogu:P13458	google:codejam/2008/round_1a/milkshakes	GCJ 2008 #1A · Milkshakes
+luogu:P13459	google:codejam/2008/round_1a/numbers	GCJ 2008 #1A · Numbers
+luogu:P13460	google:codejam/2008/round_1b/crop_triangles	GCJ 2008 #1B · Crop Triangles
+luogu:P13461	google:codejam/2008/round_1b/number_sets	GCJ 2008 #1B · Number Sets
+luogu:P13462	google:codejam/2008/round_1b/mousetrap	GCJ 2008 #1B · Mousetrap
+luogu:P13463	google:codejam/2008/round_1c/text_messaging_outrage	GCJ 2008 #1C · Text Messaging Outrage
+luogu:P13464	google:codejam/2008/round_1c/ugly_numbers	GCJ 2008 #1C · Ugly Numbers
+luogu:P13465	google:codejam/2008/round_1c/increasing_speed_limits	GCJ 2008 #1C · Increasing Speed Limits
+luogu:P13466	google:codejam/2008/round_2/cheating_a_boolean_tree	GCJ 2008 #2 · Cheating a Boolean Tree
+luogu:P13467	google:codejam/2008/round_2/triangle_areas	GCJ 2008 #2 · Triangle Areas
+luogu:P13468	google:codejam/2008/round_2/star_wars	GCJ 2008 #2 · Star Wars
+luogu:P13469	google:codejam/2008/round_2/permrle	GCJ 2008 #2 · PermRLE
+luogu:P13470	google:codejam/2008/round_3/how_big_are_the_pockets	GCJ 2008 #3 · How Big Are the Pockets?
+luogu:P13471	google:codejam/2008/round_3/portal	GCJ 2008 #3 · Portal
+luogu:P13472	google:codejam/2008/round_3/no_cheating	GCJ 2008 #3 · No Cheating
+luogu:P13473	google:codejam/2008/round_3/endless_knight	GCJ 2008 #3 · Endless Knight
+luogu:P13474	google:codejam/2008/apac_semifinal/what_are_birds	GCJ 2008 APAC SemiFinal · What are Birds?
+luogu:P13475	google:codejam/2008/apac_semifinal/apocalypse_soon	GCJ 2008 APAC SemiFinal · Apocalypse Soon
+luogu:P13476	google:codejam/2008/apac_semifinal/millionaire	GCJ 2008 APAC SemiFinal · Millionaire
+luogu:P13477	google:codejam/2008/apac_semifinal/modern_art_plagiarism	GCJ 2008 APAC SemiFinal · Modern Art Plagiarism
+luogu:P13478	google:codejam/2008/amer_semifinal/mixing_bowls	GCJ 2008 AMER SemiFinal · Mixing Bowls
+luogu:P13479	google:codejam/2008/amer_semifinal/code_sequence	GCJ 2008 AMER SemiFinal · Code Sequence
+luogu:P13480	google:codejam/2008/amer_semifinal/test_passing_probability	GCJ 2008 AMER SemiFinal · Test Passing Probability
+luogu:P13481	google:codejam/2008/amer_semifinal/king	GCJ 2008 AMER SemiFinal · King
+luogu:P13482	google:codejam/2008/emea_semifinal/scaled_triangle	GCJ 2008 EMEA SemiFinal · Scaled Triangle
+luogu:P13483	google:codejam/2008/emea_semifinal/painting_a_fence	GCJ 2008 EMEA SemiFinal · Painting a Fence
+luogu:P13484	google:codejam/2008/emea_semifinal/rainbow_trees	GCJ 2008 EMEA SemiFinal · Rainbow Trees
+luogu:P13485	google:codejam/2008/emea_semifinal/bus_stops	GCJ 2008 EMEA SemiFinal · Bus Stops
+luogu:P13486	google:codejam/2008/world_finals/juice	GCJ 2008 Finals · Juice
+luogu:P13487	google:codejam/2008/world_finals/ping_pong_balls	GCJ 2008 Finals · Ping Pong Balls
+luogu:P13488	google:codejam/2008/world_finals/mine_layer	GCJ 2008 Finals · Mine Layer
+luogu:P13489	google:codejam/2008/world_finals/bridge_builders	GCJ 2008 Finals · Bridge Builders
+luogu:P13490	google:codejam/2008/world_finals/the_year_of_code_jam	GCJ 2008 Finals · The Year of Code Jam
+luogu:P16465	google:kickstart/2013/practice_round/moist	GKS 2013 Practice · Moist
+luogu:P16466	google:kickstart/2013/practice_round/captain_hammer	GKS 2013 Practice · Captain Hammer
+luogu:P16467	google:kickstart/2013/practice_round/bad_horse	GKS 2013 Practice · Bad Horse
+luogu:P16468	google:kickstart/2013/round_a/sorting	GKS 2013 #A · Sorting
+luogu:P16469	google:kickstart/2013/round_a/read_phone_number	GKS 2013 #A · Read Phone Number
+luogu:P16470	google:kickstart/2013/round_a/rational_number_tree	GKS 2013 #A · Rational Number Tree
+luogu:P16471	google:kickstart/2013/round_a/cross_the_maze	GKS 2013 #A · Cross the maze
+luogu:P16472	google:kickstart/2013/round_a/spaceship_defence	GKS 2013 #A · Spaceship Defence
+luogu:P16473	google:kickstart/2013/round_b/sudoku_checker	GKS 2013 #B · Sudoku Checker
+luogu:P16474	google:kickstart/2013/round_b/ignore_all_my_comments	GKS 2013 #B · Ignore all my comments
+luogu:P16475	google:kickstart/2013/round_b/dragon_maze	GKS 2013 #B · Dragon Maze
+luogu:P16476	google:kickstart/2013/round_b/meet_and_party	GKS 2013 #B · Meet and party
+luogu:P16477	google:kickstart/2013/round_b/hex	GKS 2013 #B · Hex
+luogu:P16478	google:kickstart/2014/round_a/super_2048	GKS 2014 #A · Super 2048
+luogu:P16479	google:kickstart/2014/round_a/seven-segment_display	GKS 2014 #A · Seven-segment Display
+luogu:P16480	google:kickstart/2014/round_a/cut_tiles	GKS 2014 #A · Cut Tiles
+luogu:P16481	google:kickstart/2014/round_a/addition	GKS 2014 #A · Addition
+luogu:P16482	google:kickstart/2014/round_b/password_attacker	GKS 2014 #B · Password Attacker
+luogu:P16483	google:kickstart/2014/round_b/new_years_eve	GKS 2014 #B · New Years Eve
+luogu:P16484	google:kickstart/2014/round_b/card_game	GKS 2014 #B · Card Game
+luogu:P16485	google:kickstart/2014/round_b/parentheses_order	GKS 2014 #B · Parentheses Order
+luogu:P16486	google:kickstart/2014/round_c/minesweeper	GKS 2014 #C · Minesweeper
+luogu:P16487	google:kickstart/2014/round_c/taking_metro	GKS 2014 #C · Taking Metro
+luogu:P16488	google:kickstart/2014/round_c/broken_calculator	GKS 2014 #C · Broken Calculator
+luogu:P16489	google:kickstart/2014/round_c/tetris	GKS 2014 #C · Tetris
+luogu:P16490	google:kickstart/2014/round_d/cube_iv	GKS 2014 #D · Cube IV
+luogu:P16491	google:kickstart/2014/round_d/gbus_count	GKS 2014 #D · GBus count
+luogu:P16492	google:kickstart/2014/round_d/sort_a_scrambled_itinerary	GKS 2014 #D · Sort a scrambled itinerary
+luogu:P16493	google:kickstart/2014/round_d/itz_chess	GKS 2014 #D · Itz Chess
+luogu:P16502	google:kickstart/2015/round_a/googol_string	GKS 2015 #A · Googol String
+luogu:P16503	google:kickstart/2015/round_a/gcube	GKS 2015 #A · gCube
+luogu:P16504	google:kickstart/2015/round_a/gcampus	GKS 2015 #A · gCampus
+luogu:P16505	google:kickstart/2015/round_a/gsnake	GKS 2015 #A · gSnake
+luogu:P16506	google:kickstart/2015/round_b/travel	GKS 2015 #B · Travel
+luogu:P16507	google:kickstart/2015/round_b/gwheels	GKS 2015 #B · gWheels
+luogu:P16508	google:kickstart/2015/round_b/gnumbers	GKS 2015 #B · gNumbers
+luogu:P16509	google:kickstart/2015/round_b/albocede_dna	GKS 2015 #B · Albocede DNA
+luogu:P16510	google:kickstart/2015/round_c/granks	GKS 2015 #C · gRanks
+luogu:P16511	google:kickstart/2015/round_c/gfiles	GKS 2015 #C · gFiles
+luogu:P16512	google:kickstart/2015/round_c/ggames	GKS 2015 #C · gGames
+luogu:P16513	google:kickstart/2015/round_c/gmatrix	GKS 2015 #C · gMatrix
+luogu:P16514	google:kickstart/2015/round_d/dynamic_grid	GKS 2015 #D · Dynamic Grid
+luogu:P16515	google:kickstart/2015/round_d/gballoon	GKS 2015 #D · gBalloon
+luogu:P16516	google:kickstart/2015/round_d/ip_address_summarization	GKS 2015 #D · IP Address Summarization
+luogu:P16517	google:kickstart/2015/round_d/virtual_rabbit	GKS 2015 #D · Virtual Rabbit
+luogu:P16518	google:kickstart/2015/round_e/lazy_spelling_bee	GKS 2015 #E · Lazy Spelling Bee
+luogu:P16519	google:kickstart/2015/round_e/robot_rock_band	GKS 2015 #E · Robot Rock Band
+luogu:P16520	google:kickstart/2015/round_e/not_so_random	GKS 2015 #E · Not So Random
+luogu:P16521	google:kickstart/2015/round_e/sums_of_sums	GKS 2015 #E · Sums of Sums
+luogu:P16576	google:kickstart/2016/round_a/country_leader	GKS 2016 #A · Country Leader
+luogu:P16577	google:kickstart/2016/round_a/rain	GKS 2016 #A · Rain
+luogu:P16578	google:kickstart/2016/round_a/janes_flower_shop	GKS 2016 #A · Jane's Flower Shop
+luogu:P16579	google:kickstart/2016/round_a/clash_royale	GKS 2016 #A · Clash Royale
+luogu:P16580	google:kickstart/2016/round_b/sherlock_and_parentheses	GKS 2016 #B · Sherlock and Parentheses
+luogu:P16581	google:kickstart/2016/round_b/sherlock_and_watson_gym_secrets	GKS 2016 #B · Sherlock and Watson Gym Secrets
+luogu:P16582	google:kickstart/2016/round_b/watson_and_intervals	GKS 2016 #B · Watson and Intervals
+luogu:P16583	google:kickstart/2016/round_b/sherlock_and_permutation_sorting	GKS 2016 #B · Sherlock and Permutation Sorting
+luogu:P16584	google:kickstart/2016/round_c/monster_path	GKS 2016 #C · Monster Path
+luogu:P16585	google:kickstart/2016/round_c/safe_squares	GKS 2016 #C · Safe Squares
+luogu:P16586	google:kickstart/2016/round_c/evaluation	GKS 2016 #C · Evaluation
+luogu:P16587	google:kickstart/2016/round_c/soldiers	GKS 2016 #C · Soldiers
+luogu:P16588	google:kickstart/2016/round_d/vote	GKS 2016 #D · Vote
+luogu:P16589	google:kickstart/2016/round_d/sitting	GKS 2016 #D · Sitting
+luogu:P16590	google:kickstart/2016/round_d/codejamon_cipher	GKS 2016 #D · Codejamon Cipher
+luogu:P16591	google:kickstart/2016/round_d/stretch_rope	GKS 2016 #D · Stretch Rope
+luogu:P16592	google:kickstart/2016/round_e/diwali_lightings	GKS 2016 #E · Diwali lightings
+luogu:P16593	google:kickstart/2016/round_e/beautiful_numbers	GKS 2016 #E · Beautiful Numbers
+luogu:P16594	google:kickstart/2016/round_e/partioning_number	GKS 2016 #E · Partioning Number
+luogu:P16595	google:kickstart/2016/round_e/sorting_array	GKS 2016 #E · Sorting Array
+luogu:P16614	google:kickstart/2017/round_a/square_counting	GKS 2017 #A · Square Counting
+luogu:P16615	google:kickstart/2017/round_a/pattern_overlap	GKS 2017 #A · Pattern Overlap
+luogu:P16616	google:kickstart/2017/round_a/two_cubes	GKS 2017 #A · Two Cubes
+luogu:P16617	google:kickstart/2017/round_b/math_encoder	GKS 2017 #B · Math Encoder
+luogu:P16618	google:kickstart/2017/round_b/center	GKS 2017 #B · Center
+luogu:P16619	google:kickstart/2017/round_b/christmas_tree	GKS 2017 #B · Christmas Tree
+luogu:P16620	google:kickstart/2017/round_c/ambiguous_cipher	GKS 2017 #C · Ambiguous Cipher
+luogu:P16621	google:kickstart/2017/round_c/x_squared	GKS 2017 #C · X Squared
+luogu:P16622	google:kickstart/2017/round_c/magical_thinking_v2	GKS 2017 #C · Magical Thinking v2
+luogu:P16623	google:kickstart/2017/round_c/the_4m_corporation	GKS 2017 #C · The 4M Corporation
+luogu:P16624	google:kickstart/2017/round_d/sightseeing	GKS 2017 #D · Sightseeing
+luogu:P16625	google:kickstart/2017/round_d/sherlock_and_matrix_game	GKS 2017 #D · Sherlock and Matrix Game
+luogu:P16626	google:kickstart/2017/round_d/trash	GKS 2017 #D · Trash
+luogu:P16627	google:kickstart/2017/round_e/trapezoid_counting	GKS 2017 #E · Trapezoid Counting
+luogu:P16628	google:kickstart/2017/round_e/copy__paste	GKS 2017 #E · Copy & Paste
+luogu:P16629	google:kickstart/2017/round_e/blackhole	GKS 2017 #E · Blackhole
+luogu:P16630	google:kickstart/2017/round_f/cake	GKS 2017 #F · Cake
+luogu:P16631	google:kickstart/2017/round_f/kicksort	GKS 2017 #F · Kicksort
+luogu:P16632	google:kickstart/2017/round_f/dance_battle	GKS 2017 #F · Dance Battle
+luogu:P16633	google:kickstart/2017/round_f/catch_them_all	GKS 2017 #F · Catch Them All
+luogu:P16634	google:kickstart/2017/round_g/huge_numbers	GKS 2017 #G · Huge Numbers
+luogu:P16635	google:kickstart/2017/round_g/cards_game	GKS 2017 #G · Cards Game
+luogu:P16636	google:kickstart/2017/round_g/matrix_cutting	GKS 2017 #G · Matrix Cutting
+luogu:P16638	google:kickstart/2018/round_a/even_digits	GKS 2018 #A · Even Digits
+luogu:P16639	google:kickstart/2018/round_a/lucky_dip	GKS 2018 #A · Lucky Dip
+luogu:P16640	google:kickstart/2018/round_a/scrambled_words	GKS 2018 #A · Scrambled Words
+luogu:P16641	google:kickstart/2018/round_b/no_nine	GKS 2018 #B · No Nine
+luogu:P16642	google:kickstart/2018/round_b/sherlock_and_the_bit_strings	GKS 2018 #B · Sherlock and the Bit Strings
+luogu:P16643	google:kickstart/2018/round_b/kings_circle	GKS 2018 #B · King's Circle
+luogu:P16644	google:kickstart/2018/round_c/planet_distance	GKS 2018 #C · Planet Distance
+luogu:P16645	google:kickstart/2018/round_c/fairies_and_witches	GKS 2018 #C · Fairies and Witches
+luogu:P16646	google:kickstart/2018/round_c/kickstart_alarm	GKS 2018 #C · Kickstart Alarm
+luogu:P16647	google:kickstart/2018/round_d/candies	GKS 2018 #D · Candies
+luogu:P16648	google:kickstart/2018/round_d/paragliding	GKS 2018 #D · Paragliding
+luogu:P16649	google:kickstart/2018/round_d/funniest_word_search	GKS 2018 #D · Funniest Word Search
+luogu:P16650	google:kickstart/2018/round_e/yogurt	GKS 2018 #E · Yogurt
+luogu:P16651	google:kickstart/2018/round_e/milk_tea	GKS 2018 #E · Milk Tea
+luogu:P16652	google:kickstart/2018/round_e/board_game	GKS 2018 #E · Board Game
+luogu:P16653	google:kickstart/2018/round_f/common_anagrams	GKS 2018 #F · Common Anagrams
+luogu:P16654	google:kickstart/2018/round_f/specializing_villages	GKS 2018 #F · Specializing Villages
+luogu:P16655	google:kickstart/2018/round_f/palindromic_sequence	GKS 2018 #F · Palindromic Sequence
+luogu:P16656	google:kickstart/2018/round_g/product_triplets	GKS 2018 #G · Product Triplets
+luogu:P16657	google:kickstart/2018/round_g/combining_classes	GKS 2018 #G · Combining Classes
+luogu:P16658	google:kickstart/2018/round_g/cave_escape	GKS 2018 #G · Cave Escape
+luogu:P16659	google:kickstart/2018/round_h/big_buttons	GKS 2018 #H · Big Buttons
+luogu:P16660	google:kickstart/2018/round_h/mural	GKS 2018 #H · Mural
+luogu:P16661	google:kickstart/2018/round_h/let_me_count_the_ways	GKS 2018 #H · Let Me Count The Ways
+luogu:P16723	google:kickstart/2019/round_a/training	GKS 2019 #A · Training
+luogu:P16724	google:kickstart/2019/round_a/parcels	GKS 2019 #A · Parcels
+luogu:P16725	google:kickstart/2019/round_a/contention	GKS 2019 #A · Contention
+luogu:P16726	google:kickstart/2019/round_b/building_palindromes	GKS 2019 #B · Building Palindromes
+luogu:P16727	google:kickstart/2019/round_b/energy_stones	GKS 2019 #B · Energy Stones
+luogu:P16728	google:kickstart/2019/round_b/diverse_subarray	GKS 2019 #B · Diverse Subarray
+luogu:P16729	google:kickstart/2019/round_c/wiggle_walk	GKS 2019 #C · Wiggle Walk
+luogu:P16730	google:kickstart/2019/round_c/circuit_board	GKS 2019 #C · Circuit Board
+luogu:P16731	google:kickstart/2019/round_c/catch_some	GKS 2019 #C · Catch Some
+luogu:P16732	google:kickstart/2019/round_d/x_or_what	GKS 2019 #D · X or What?
+luogu:P16733	google:kickstart/2019/round_d/latest_guests	GKS 2019 #D · Latest Guests
+luogu:P16734	google:kickstart/2019/round_d/food_stalls	GKS 2019 #D · Food Stalls
+luogu:P16735	google:kickstart/2019/round_e/cherries_mesh	GKS 2019 #E · Cherries Mesh
+luogu:P16736	google:kickstart/2019/round_e/code-eat_switcher	GKS 2019 #E · Code-Eat Switcher
+luogu:P16737	google:kickstart/2019/round_e/street_checkers	GKS 2019 #E · Street Checkers
+luogu:P16738	google:kickstart/2019/round_f/flattening	GKS 2019 #F · Flattening
+luogu:P16739	google:kickstart/2019/round_f/teach_me	GKS 2019 #F · Teach Me
+luogu:P16740	google:kickstart/2019/round_f/spectating_villages	GKS 2019 #F · Spectating Villages
+luogu:P16741	google:kickstart/2019/round_g/book_reading	GKS 2019 #G · Book Reading
+luogu:P16742	google:kickstart/2019/round_g/the_equation	GKS 2019 #G · The Equation
+luogu:P16743	google:kickstart/2019/round_g/shifts	GKS 2019 #G · Shifts
+luogu:P16744	google:kickstart/2019/round_h/h-index	GKS 2019 #H · H-index
+luogu:P16745	google:kickstart/2019/round_h/diagonal_puzzle	GKS 2019 #H · Diagonal Puzzle
+luogu:P16746	google:kickstart/2019/round_h/elevanagram	GKS 2019 #H · Elevanagram
+luogu:P16747	google:kickstart/2020/round_a/allocation	GKS 2020 #A · Allocation
+luogu:P16748	google:kickstart/2020/round_a/plates	GKS 2020 #A · Plates
+luogu:P16749	google:kickstart/2020/round_a/workout	GKS 2020 #A · Workout
+luogu:P16750	google:kickstart/2020/round_a/bundling	GKS 2020 #A · Bundling
+luogu:P16751	google:kickstart/2020/round_b/bike_tour	GKS 2020 #B · Bike Tour
+luogu:P16752	google:kickstart/2020/round_b/bus_routes	GKS 2020 #B · Bus Routes
+luogu:P16753	google:kickstart/2020/round_b/robot_path_decoding	GKS 2020 #B · Robot Path Decoding
+luogu:P16754	google:kickstart/2020/round_b/wandering_robot	GKS 2020 #B · Wandering Robot
+luogu:P16755	google:kickstart/2020/round_c/countdown	GKS 2020 #C · Countdown
+luogu:P16756	google:kickstart/2020/round_c/stable_wall	GKS 2020 #C · Stable Wall
+luogu:P16757	google:kickstart/2020/round_c/perfect_subarray	GKS 2020 #C · Perfect Subarray
+luogu:P16758	google:kickstart/2020/round_c/candies	GKS 2020 #C · Candies
+luogu:P16759	google:kickstart/2020/round_d/record_breaker	GKS 2020 #D · Record Breaker
+luogu:P16760	google:kickstart/2020/round_d/alien_piano	GKS 2020 #D · Alien Piano
+luogu:P16761	google:kickstart/2020/round_d/beauty_of_tree	GKS 2020 #D · Beauty of tree
+luogu:P16762	google:kickstart/2020/round_d/locked_doors	GKS 2020 #D · Locked Doors
+luogu:P16763	google:kickstart/2020/round_e/longest_arithmetic	GKS 2020 #E · Longest Arithmetic
+luogu:P16764	google:kickstart/2020/round_e/high_buildings	GKS 2020 #E · High Buildings
+luogu:P16765	google:kickstart/2020/round_e/toys	GKS 2020 #E · Toys
+luogu:P16766	google:kickstart/2020/round_e/golden_stone	GKS 2020 #E · Golden Stone
+luogu:P16767	google:kickstart/2020/round_f/atm_queue	GKS 2020 #F · ATM Queue
+luogu:P16768	google:kickstart/2020/round_f/metal_harvest	GKS 2020 #F · Metal Harvest
+luogu:P16769	google:kickstart/2020/round_f/painters_duel	GKS 2020 #F · Painters' Duel
+luogu:P16770	google:kickstart/2020/round_f/yeetzhee	GKS 2020 #F · Yeetzhee
+luogu:P16771	google:kickstart/2020/round_g/kick_start	GKS 2020 #G · Kick_Start
+luogu:P16772	google:kickstart/2020/round_g/maximum_coins	GKS 2020 #G · Maximum Coins
+luogu:P16773	google:kickstart/2020/round_g/combination_lock	GKS 2020 #G · Combination Lock
+luogu:P16774	google:kickstart/2020/round_g/merge_cards	GKS 2020 #G · Merge Cards
+luogu:P16775	google:kickstart/2020/round_h/retype	GKS 2020 #H · Retype
+luogu:P16776	google:kickstart/2020/round_h/boring_numbers	GKS 2020 #H · Boring Numbers
+luogu:P16777	google:kickstart/2020/round_h/rugby	GKS 2020 #H · Rugby
+luogu:P16778	google:kickstart/2020/round_h/friends	GKS 2020 #H · Friends
+luogu:P16837	google:kickstart/2021/round_a/k-goodness_string	GKS 2021 #A · K-Goodness String
+luogu:P16838	google:kickstart/2021/round_a/l_shaped_plots	GKS 2021 #A · L Shaped Plots
+luogu:P16839	google:kickstart/2021/round_a/rabbit_house	GKS 2021 #A · Rabbit House
+luogu:P16840	google:kickstart/2021/round_a/checksum	GKS 2021 #A · Checksum
+luogu:P16841	google:kickstart/2021/round_b/increasing_substring	GKS 2021 #B · Increasing Substring
+luogu:P16842	google:kickstart/2021/round_b/longest_progression	GKS 2021 #B · Longest Progression
+luogu:P16843	google:kickstart/2021/round_b/consecutive_primes	GKS 2021 #B · Consecutive Primes
+luogu:P16844	google:kickstart/2021/round_b/truck_delivery	GKS 2021 #B · Truck Delivery
+luogu:P16845	google:kickstart/2021/round_c/smaller_strings	GKS 2021 #C · Smaller Strings
+luogu:P16846	google:kickstart/2021/round_c/alien_generator	GKS 2021 #C · Alien Generator
+luogu:P16847	google:kickstart/2021/round_c/rock_paper_scissors	GKS 2021 #C · Rock Paper Scissors
+luogu:P16848	google:kickstart/2021/round_c/binary_operator	GKS 2021 #C · Binary Operator
+luogu:P16849	google:kickstart/2021/round_d/arithmetic_square	GKS 2021 #D · Arithmetic Square
+luogu:P16850	google:kickstart/2021/round_d/cutting_intervals	GKS 2021 #D · Cutting Intervals
+luogu:P16851	google:kickstart/2021/round_d/final_exam	GKS 2021 #D · Final Exam
+luogu:P16852	google:kickstart/2021/round_d/primes_and_queries	GKS 2021 #D · Primes and Queries
+luogu:P16853	google:kickstart/2021/round_e/shuffled_anagrams	GKS 2021 #E · Shuffled Anagrams
+luogu:P16854	google:kickstart/2021/round_e/birthday_cake	GKS 2021 #E · Birthday Cake
+luogu:P16855	google:kickstart/2021/round_e/palindromic_crossword	GKS 2021 #E · Palindromic Crossword
+luogu:P16856	google:kickstart/2021/round_e/increasing_sequence_card_game	GKS 2021 #E · Increasing Sequence Card Game
+luogu:P16857	google:kickstart/2021/round_f/trash_bins	GKS 2021 #F · Trash Bins
+luogu:P16858	google:kickstart/2021/round_f/festival	GKS 2021 #F · Festival
+luogu:P16859	google:kickstart/2021/round_f/star_trappers	GKS 2021 #F · Star Trappers
+luogu:P16860	google:kickstart/2021/round_f/graph_travel	GKS 2021 #F · Graph Travel
+luogu:P16861	google:kickstart/2021/round_g/dogs_and_cats	GKS 2021 #G · Dogs and Cats
+luogu:P16862	google:kickstart/2021/round_g/staying_hydrated	GKS 2021 #G · Staying Hydrated
+luogu:P16863	google:kickstart/2021/round_g/banana_bunches	GKS 2021 #G · Banana Bunches
+luogu:P16864	google:kickstart/2021/round_g/simple_polygon	GKS 2021 #G · Simple Polygon
+luogu:P16865	google:kickstart/2021/round_h/transform_the_string	GKS 2021 #H · Transform the String
+luogu:P16866	google:kickstart/2021/round_h/painter	GKS 2021 #H · Painter
+luogu:P16867	google:kickstart/2021/round_h/silly_substitutions	GKS 2021 #H · Silly Substitutions
+luogu:P16868	google:kickstart/2021/round_h/dependent_events	GKS 2021 #H · Dependent Events
+luogu:P16869	google:kickstart/2022/round_a/speed_typing	GKS 2022 #A · Speed Typing
+luogu:P16870	google:kickstart/2022/round_a/challenge_nine	GKS 2022 #A · Challenge Nine
+luogu:P16871	google:kickstart/2022/round_a/palindrome_free_strings	GKS 2022 #A · Palindrome Free Strings
+luogu:P16872	google:kickstart/2022/round_a/interesting_integers	GKS 2022 #A · Interesting Integers
+luogu:P16873	google:kickstart/2022/round_b/infinity_area	GKS 2022 #B · Infinity Area
+luogu:P16874	google:kickstart/2022/round_b/palindromic_factors	GKS 2022 #B · Palindromic Factors
+luogu:P16875	google:kickstart/2022/round_b/unlock_the_padlock	GKS 2022 #B · Unlock the Padlock
+luogu:P16876	google:kickstart/2022/round_b/hamiltonian_tour	GKS 2022 #B · Hamiltonian Tour
+luogu:P16877	google:kickstart/2022/round_c/new_password	GKS 2022 #C · New Password
+luogu:P16878	google:kickstart/2022/round_c/range_partition	GKS 2022 #C · Range Partition
+luogu:P16879	google:kickstart/2022/round_c/ants_on_a_stick	GKS 2022 #C · Ants on a Stick
+luogu:P16880	google:kickstart/2022/round_c/palindromic_deletions	GKS 2022 #C · Palindromic Deletions
+luogu:P16881	google:kickstart/2022/round_d/image_labeler	GKS 2022 #D · Image Labeler
+luogu:P16882	google:kickstart/2022/round_d/maximum_gain	GKS 2022 #D · Maximum Gain
+luogu:P16883	google:kickstart/2022/round_d/touchbar_typing	GKS 2022 #D · Touchbar Typing
+luogu:P16884	google:kickstart/2022/round_d/suspects_and_witnesses	GKS 2022 #D · Suspects and Witnesses
+luogu:P16885	google:kickstart/2022/round_e/coloring_game	GKS 2022 #E · Coloring Game
+luogu:P16886	google:kickstart/2022/round_e/students_and_mentors	GKS 2022 #E · Students and Mentors
+luogu:P16887	google:kickstart/2022/round_e/matching_palindrome	GKS 2022 #E · Matching Palindrome
+luogu:P16888	google:kickstart/2022/round_e/pizza_delivery	GKS 2022 #E · Pizza Delivery
+luogu:P16889	google:kickstart/2022/round_f/sort_the_fabrics	GKS 2022 #F · Sort the Fabrics
+luogu:P16890	google:kickstart/2022/round_f/water_container_system	GKS 2022 #F · Water Container System
+luogu:P16891	google:kickstart/2022/round_f/story_of_seasons	GKS 2022 #F · Story of Seasons
+luogu:P16892	google:kickstart/2022/round_f/scheduling_a_meeting	GKS 2022 #F · Scheduling a Meeting
+luogu:P16893	google:kickstart/2022/round_g/walktober	GKS 2022 #G · Walktober
+luogu:P16894	google:kickstart/2022/round_g/curling	GKS 2022 #G · Curling
+luogu:P16895	google:kickstart/2022/round_g/happy_subarrays	GKS 2022 #G · Happy Subarrays
+luogu:P16896	google:kickstart/2022/round_g/cute_little_butterfly	GKS 2022 #G · Cute Little Butterfly
+luogu:P16897	google:kickstart/2022/round_h/running_in_circles	GKS 2022 #H · Running in Circles
+luogu:P16898	google:kickstart/2022/round_h/magical_well_of_lilies	GKS 2022 #H · Magical Well Of Lilies
+luogu:P16899	google:kickstart/2022/round_h/electricity	GKS 2022 #H · Electricity
+luogu:P16900	google:kickstart/2022/round_h/level_design	GKS 2022 #H · Level Design

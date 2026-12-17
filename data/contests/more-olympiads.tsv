@@ -1,0 +1,254 @@
+event	day	task	handle	source
+CEOI 2013	D1	3	loj:4330	http://ceoi.inf.elte.hu/probarch/13/tasks_day1.pdf
+CEOI 2013	D2	3	loj:4333	http://ceoi.inf.elte.hu/probarch/13/tasks_day2.pdf
+CEOI 2021	D2	1	loj:3595	https://hsin.hr/ceoi/competition/ceoi2021_day2_tasks.pdf
+CEOI 2022	D1	1	ojuz:CEOI22_abracadabra	https://hsin.hr/ceoi/competition/ceoi2022_day1_tasks.pdf
+CEOI 2022	D1	2	ojuz:CEOI22_homework	https://hsin.hr/ceoi/competition/ceoi2022_day1_tasks.pdf
+CEOI 2022	D1	3	ojuz:CEOI22_prize	https://hsin.hr/ceoi/competition/ceoi2022_day1_tasks.pdf
+CEOI 2022	D2	1	ojuz:CEOI22_drawing	https://hsin.hr/ceoi/competition/ceoi2022_day2_tasks.pdf
+CEOI 2022	D2	2	ojuz:CEOI22_measures	https://hsin.hr/ceoi/competition/ceoi2022_day2_tasks.pdf
+CEOI 2022	D2	3	ojuz:CEOI22_parking	https://hsin.hr/ceoi/competition/ceoi2022_day2_tasks.pdf
+CEOI 2025	D1	1	ojuz:CEOI25_boardgames	https://ceoi2025.utcluj.ro/uploads/docs/1752234865_clasament.pdf
+CEOI 2025	D1	2	ojuz:CEOI25_highest	https://ceoi2025.utcluj.ro/uploads/docs/1752234865_clasament.pdf
+CEOI 2025	D1	3	ojuz:CEOI25_lawnmower	https://ceoi2025.utcluj.ro/uploads/docs/1752234865_clasament.pdf
+CEOI 2025	D2	1	ojuz:CEOI25_equalmex	https://ceoi2025.utcluj.ro/uploads/docs/1752234865_clasament.pdf
+CEOI 2025	D2	2	ojuz:CEOI25_splits	https://ceoi2025.utcluj.ro/uploads/docs/1752234865_clasament.pdf
+CEOI 2025	D2	3	ojuz:CEOI25_theseus	https://ceoi2025.utcluj.ro/uploads/docs/1752234865_clasament.pdf
+CEOI 2026	D1	1	ojuz:CEOI26_birdwatchers	https://ceoi2026.acm.si/res/CEOI26-day1-tasks.pdf
+CEOI 2026	D1	2	ojuz:CEOI26_dfs	https://ceoi2026.acm.si/res/CEOI26-day1-tasks.pdf
+CEOI 2026	D1	3	ojuz:CEOI26_hunt	https://ceoi2026.acm.si/res/CEOI26-day1-tasks.pdf
+CEOI 2026	D2	1	ojuz:CEOI26_flowers	https://ceoi2026.acm.si/res/CEOI26-day2-tasks.pdf
+CEOI 2026	D2	2	ojuz:CEOI26_towers	https://ceoi2026.acm.si/res/CEOI26-day2-tasks.pdf
+CEOI 2026	D2	3	ojuz:CEOI26_vim	https://ceoi2026.acm.si/res/CEOI26-day2-tasks.pdf
+EGOI 2021	D1	1	loj:4934	https://stats.egoi.org/media/task_description/2021_zeros_en.pdf
+EGOI 2021	D1	2	loj:4935	https://stats.egoi.org/media/task_description/2021_luna_en.pdf
+EGOI 2021	D1	3	loj:4936	https://stats.egoi.org/media/task_description/2021_twincookies_en.pdf
+EGOI 2021	D1	4	loj:4937	https://stats.egoi.org/media/task_description/2021_lantern_en.pdf
+EGOI 2021	D2	1	loj:4938	https://stats.egoi.org/media/task_description/2021_shoppingfever_en.pdf
+EGOI 2021	D2	2	loj:4939	https://stats.egoi.org/media/task_description/2021_railway_en.pdf
+EGOI 2021	D2	3	loj:4940	https://stats.egoi.org/media/task_description/2021_angrycows_en.pdf
+EGOI 2021	D2	4	loj:4941	https://stats.egoi.org/media/task_description/2021_doublemove_en.pdf
+eJOI 2024	D1	1	ojuz:eJOI24_manypairs	https://ejoi2024.gov.md/tasks/
+eJOI 2024	D1	2	ojuz:eJOI24_cheese	https://ejoi2024.gov.md/tasks/
+eJOI 2024	D1	3	ojuz:eJOI24_orhei	https://ejoi2024.gov.md/tasks/
+eJOI 2024	D2	1	ojuz:eJOI24_cfduels	https://ejoi2024.gov.md/tasks/
+eJOI 2024	D2	2	ojuz:eJOI24_sweets	https://ejoi2024.gov.md/tasks/
+eJOI 2024	D2	3	ojuz:eJOI24_hora	https://ejoi2024.gov.md/tasks/
+eJOI 2025	D1	1	loj:5463	https://infos.infosbg.com/files/Contests/EJOI/2025/day1/statements/diamonds_en.pdf
+eJOI 2025	D1	2	loj:5464	https://infos.infosbg.com/files/Contests/EJOI/2025/day1/statements/grid_en.pdf
+eJOI 2025	D2	2	loj:5467	https://infos.infosbg.com/files/Contests/EJOI/2025/day2/statements/reactions_en.pdf
+eJOI 2025	D2	3	loj:5468	https://infos.infosbg.com/files/Contests/EJOI/2025/day2/statements/vacation_en.pdf
+eJOI 2026	D1	1	loj:5794	https://www.ejoi2026.lmio.lt/files/increasing.pdf
+eJOI 2026	D1	2	loj:5795	https://www.ejoi2026.lmio.lt/files/reconstruct.pdf
+eJOI 2026	D1	3	loj:5796	https://www.ejoi2026.lmio.lt/files/xorting.pdf
+eJOI 2026	D2	1	loj:5797	https://www.ejoi2026.lmio.lt/files/automata.pdf
+eJOI 2026	D2	3	loj:5799	https://www.ejoi2026.lmio.lt/files/teamfulness.pdf
+NordicOI 2017	-	1	loj:4253	https://loj.ac/p/4253
+NordicOI 2017	-	2	loj:4254	https://loj.ac/p/4254
+NordicOI 2018	-	1	loj:4250	https://loj.ac/p/4250
+NordicOI 2018	-	2	loj:4251	https://loj.ac/p/4251
+NordicOI 2018	-	3	loj:4252	https://loj.ac/p/4252
+NordicOI 2019	-	2	loj:4248	https://cses.fi/234/task/B
+NordicOI 2019	-	3	loj:4249	https://cses.fi/234/task/C
+NordicOI 2020	-	1	loj:4244	https://danskdatalogidyst.dk/filer/NOI2020-A.pdf
+NordicOI 2020	-	2	loj:4245	https://danskdatalogidyst.dk/filer/NOI2020-B.pdf
+NordicOI 2020	-	3	loj:4246	https://danskdatalogidyst.dk/filer/NOI2020-C.pdf
+NordicOI 2021	-	1	loj:4241	https://loj.ac/p/4241
+NordicOI 2021	-	2	loj:4242	https://loj.ac/p/4242
+NordicOI 2021	-	3	loj:4243	https://loj.ac/p/4243
+NordicOI 2022	-	1	loj:4238	https://loj.ac/p/4238
+NordicOI 2022	-	2	loj:4239	https://loj.ac/p/4239
+NordicOI 2022	-	3	loj:4240	https://loj.ac/p/4240
+NordicOI 2023	-	1	loj:4235	https://loj.ac/p/4235
+NordicOI 2023	-	2	loj:4236	https://loj.ac/p/4236
+NordicOI 2023	-	3	loj:4237	https://loj.ac/p/4237
+NordicOI 2024	-	1	loj:4232	https://cses.fi/495/task/A
+NordicOI 2024	-	2	loj:4233	https://cses.fi/495/task/B
+NordicOI 2024	-	3	loj:4234	https://cses.fi/495/task/C
+NordicOI 2025	-	1	loj:4841	https://loj.ac/p/4841
+NordicOI 2025	-	2	loj:4842	https://loj.ac/p/4842
+NordicOI 2025	-	3	loj:4843	https://loj.ac/p/4843
+NordicOI 2026	-	1	loj:5708	https://loj.ac/p/5708
+NordicOI 2026	-	2	loj:5709	https://loj.ac/p/5709
+NordicOI 2026	-	3	loj:5710	https://loj.ac/p/5710
+NordicOI 2026	-	4	loj:5711	https://loj.ac/p/5711
+OOI 2016	D1	1	loj:5431	https://loj.ac/p/5431
+OOI 2016	D1	2	loj:5432	https://loj.ac/p/5432
+OOI 2016	D1	3	loj:5433	https://loj.ac/p/5433
+OOI 2016	D1	4	loj:5434	https://loj.ac/p/5434
+OOI 2016	D2	1	loj:5435	https://loj.ac/p/5435
+OOI 2016	D2	2	loj:5436	https://loj.ac/p/5436
+OOI 2016	D2	3	loj:5437	https://loj.ac/p/5437
+OOI 2016	D2	4	loj:5438	https://loj.ac/p/5438
+OOI 2017	D1	1	loj:5423	https://loj.ac/p/5423
+OOI 2017	D1	2	loj:5424	https://loj.ac/p/5424
+OOI 2017	D1	3	loj:5425	https://loj.ac/p/5425
+OOI 2017	D1	4	loj:5426	https://loj.ac/p/5426
+OOI 2017	D2	1	loj:5427	https://loj.ac/p/5427
+OOI 2017	D2	2	loj:5428	https://loj.ac/p/5428
+OOI 2017	D2	3	loj:5429	https://loj.ac/p/5429
+OOI 2017	D2	4	loj:5430	https://loj.ac/p/5430
+OOI 2018	D1	1	loj:5415	https://loj.ac/p/5415
+OOI 2018	D1	2	loj:5416	https://loj.ac/p/5416
+OOI 2018	D1	3	loj:5417	https://loj.ac/p/5417
+OOI 2018	D1	4	loj:5418	https://loj.ac/p/5418
+OOI 2018	D2	1	loj:5419	https://loj.ac/p/5419
+OOI 2018	D2	2	loj:5420	https://loj.ac/p/5420
+OOI 2018	D2	3	loj:5421	https://loj.ac/p/5421
+OOI 2018	D2	4	loj:5422	https://loj.ac/p/5422
+OOI 2020	D1	1	loj:5401	https://loj.ac/p/5401
+OOI 2020	D1	2	loj:5402	https://loj.ac/p/5402
+OOI 2020	D1	3	loj:5403	https://loj.ac/p/5403
+OOI 2020	D1	4	loj:5404	https://loj.ac/p/5404
+OOI 2020	D2	1	loj:5405	https://loj.ac/p/5405
+OOI 2020	D2	2	loj:5406	https://loj.ac/p/5406
+OOI 2020	D2	3	loj:5407	https://loj.ac/p/5407
+OOI 2020	D2	4	loj:5408	https://loj.ac/p/5408
+OOI 2021	D1	1	loj:5385	https://loj.ac/p/5385
+OOI 2021	D1	2	loj:5386	https://loj.ac/p/5386
+OOI 2021	D1	3	loj:5387	https://loj.ac/p/5387
+OOI 2021	D1	4	loj:5388	https://loj.ac/p/5388
+OOI 2021	D2	1	loj:5389	https://loj.ac/p/5389
+OOI 2021	D2	2	loj:5390	https://loj.ac/p/5390
+OOI 2021	D2	3	loj:5391	https://loj.ac/p/5391
+OOI 2021	D2	4	loj:5392	https://loj.ac/p/5392
+OOI 2022	D1	1	loj:5377	https://loj.ac/p/5377
+OOI 2022	D1	2	loj:5378	https://loj.ac/p/5378
+OOI 2022	D1	3	loj:5379	https://loj.ac/p/5379
+OOI 2022	D1	4	loj:5380	https://loj.ac/p/5380
+OOI 2022	D2	1	loj:5381	https://loj.ac/p/5381
+OOI 2022	D2	2	loj:5382	https://loj.ac/p/5382
+OOI 2022	D2	3	loj:5383	https://loj.ac/p/5383
+OOI 2022	D2	4	loj:5384	https://loj.ac/p/5384
+OOI 2023	D1	1	loj:5369	https://olympiads.ru/zaoch/2022-23/onsite/materials/open-2023-day1-ru.pdf
+OOI 2023	D1	2	loj:5370	https://olympiads.ru/zaoch/2022-23/onsite/materials/open-2023-day1-ru.pdf
+OOI 2023	D1	3	loj:5371	https://olympiads.ru/zaoch/2022-23/onsite/materials/open-2023-day1-ru.pdf
+OOI 2023	D1	4	loj:5372	https://olympiads.ru/zaoch/2022-23/onsite/materials/open-2023-day1-ru.pdf
+OOI 2023	D2	1	loj:5373	https://olympiads.ru/zaoch/2022-23/onsite/materials/open-2023-day2-ru.pdf
+OOI 2023	D2	2	loj:5374	https://olympiads.ru/zaoch/2022-23/onsite/materials/open-2023-day2-ru.pdf
+OOI 2023	D2	3	loj:5375	https://olympiads.ru/zaoch/2022-23/onsite/materials/open-2023-day2-ru.pdf
+OOI 2023	D2	4	loj:5376	https://olympiads.ru/zaoch/2022-23/onsite/materials/open-2023-day2-ru.pdf
+OOI 2024	D1	1	loj:5361	https://loj.ac/p/5361
+OOI 2024	D1	2	loj:5362	https://loj.ac/p/5362
+OOI 2024	D1	3	loj:5363	https://loj.ac/p/5363
+OOI 2024	D1	4	loj:5364	https://loj.ac/p/5364
+OOI 2024	D2	1	loj:5365	https://loj.ac/p/5365
+OOI 2024	D2	2	loj:5366	https://loj.ac/p/5366
+OOI 2024	D2	3	loj:5367	https://loj.ac/p/5367
+OOI 2024	D2	4	loj:5368	https://loj.ac/p/5368
+OOI 2025	D1	1	loj:5353	https://loj.ac/p/5353
+OOI 2025	D1	2	loj:5354	https://loj.ac/p/5354
+OOI 2025	D1	3	loj:5355	https://loj.ac/p/5355
+OOI 2025	D1	4	loj:5356	https://loj.ac/p/5356
+OOI 2025	D2	1	loj:5357	https://loj.ac/p/5357
+OOI 2025	D2	2	loj:5358	https://loj.ac/p/5358
+OOI 2025	D2	3	loj:5359	https://loj.ac/p/5359
+OOI 2025	D2	4	loj:5360	https://loj.ac/p/5360
+OOI 2026	D1	1	loj:5733	https://loj.ac/p/5733
+OOI 2026	D1	2	loj:5734	https://loj.ac/p/5734
+OOI 2026	D1	3	loj:5735	https://loj.ac/p/5735
+OOI 2026	D1	4	loj:5736	https://loj.ac/p/5736
+OOI 2026	D2	1	loj:5737	https://loj.ac/p/5737
+OOI 2026	D2	2	loj:5738	https://loj.ac/p/5738
+OOI 2026	D2	3	loj:5739	https://loj.ac/p/5739
+OOI 2026	D2	4	loj:5740	https://loj.ac/p/5740
+RMI 2023	D1	1	loj:4799	https://loj.ac/p/4799
+RMI 2023	D1	2	loj:4800	https://loj.ac/p/4800
+RMI 2023	D1	3	loj:4801	https://loj.ac/p/4801
+RMI 2023	D2	1	loj:4802	https://loj.ac/p/4802
+RMI 2023	D2	2	loj:4803	https://loj.ac/p/4803
+RMI 2023	D2	3	loj:4804	https://loj.ac/p/4804
+RMI 2024	D1	1	loj:4805	https://loj.ac/p/4805
+RMI 2024	D1	2	loj:4806	https://loj.ac/p/4806
+RMI 2024	D1	3	loj:4807	https://loj.ac/p/4807
+RMI 2024	D2	1	loj:4808	https://loj.ac/p/4808
+RMI 2024	D2	2	loj:4809	https://loj.ac/p/4809
+RMI 2024	D2	3	loj:4810	https://loj.ac/p/4810
+RMI 2025	D1	1	loj:5572	https://loj.ac/p/5572
+RMI 2025	D1	2	loj:5573	https://loj.ac/p/5573
+RMI 2025	D1	3	loj:5574	https://loj.ac/p/5574
+RMI 2025	D2	1	loj:5575	https://loj.ac/p/5575
+RMI 2025	D2	2	loj:5576	https://loj.ac/p/5576
+RMI 2025	D2	3	loj:5577	https://loj.ac/p/5577
+UOI 2016 Stage 4	D1	1	loj:5477	https://uoi.eolymp.space/en/compete/3re9r26t5575ff1vnluvv5dspo/problem/1
+UOI 2016 Stage 4	D1	2	loj:5478	https://uoi.eolymp.space/en/compete/3re9r26t5575ff1vnluvv5dspo/problem/2
+UOI 2016 Stage 4	D1	3	loj:5479	https://uoi.eolymp.space/en/compete/3re9r26t5575ff1vnluvv5dspo/problem/3
+UOI 2016 Stage 4	D1	4	loj:5480	https://uoi.eolymp.space/en/compete/3re9r26t5575ff1vnluvv5dspo/problem/4
+UOI 2016 Stage 4	D2	1	loj:5481	https://uoi.eolymp.space/en/compete/onvcrpr6vd1fv321r279qn3mo4/problem/1
+UOI 2016 Stage 4	D2	2	loj:5482	https://uoi.eolymp.space/en/compete/onvcrpr6vd1fv321r279qn3mo4/problem/2
+UOI 2016 Stage 4	D2	3	loj:5483	https://uoi.eolymp.space/en/compete/onvcrpr6vd1fv321r279qn3mo4/problem/3
+UOI 2016 Stage 4	D2	4	loj:5484	https://uoi.eolymp.space/en/compete/onvcrpr6vd1fv321r279qn3mo4/problem/4
+UOI 2017 Stage 4	D1	1	loj:5469	https://uoi.eolymp.space/en/compete/7pc0u9gjbd34322e8pqq0cvb1g/problem/1
+UOI 2017 Stage 4	D1	2	loj:5470	https://uoi.eolymp.space/en/compete/7pc0u9gjbd34322e8pqq0cvb1g/problem/2
+UOI 2017 Stage 4	D1	3	loj:5471	https://uoi.eolymp.space/en/compete/7pc0u9gjbd34322e8pqq0cvb1g/problem/3
+UOI 2017 Stage 4	D1	4	loj:5472	https://uoi.eolymp.space/en/compete/7pc0u9gjbd34322e8pqq0cvb1g/problem/4
+UOI 2017 Stage 4	D2	1	loj:5473	https://uoi.eolymp.space/en/compete/6jpq8rfjq1037aiokb4fdauvtk/problem/1
+UOI 2017 Stage 4	D2	2	loj:5474	https://uoi.eolymp.space/en/compete/6jpq8rfjq1037aiokb4fdauvtk/problem/2
+UOI 2017 Stage 4	D2	3	loj:5475	https://uoi.eolymp.space/en/compete/6jpq8rfjq1037aiokb4fdauvtk/problem/3
+UOI 2017 Stage 4	D2	4	loj:5476	https://uoi.eolymp.space/en/compete/6jpq8rfjq1037aiokb4fdauvtk/problem/4
+UOI 2018 Stage 4	D1	1	loj:5447	https://uoi.eolymp.space/en/compete/vq1m41sem12p93cgb400fsdh48/problem/1
+UOI 2018 Stage 4	D1	2	loj:5448	https://uoi.eolymp.space/en/compete/vq1m41sem12p93cgb400fsdh48/problem/2
+UOI 2018 Stage 4	D1	3	loj:5449	https://uoi.eolymp.space/en/compete/vq1m41sem12p93cgb400fsdh48/problem/3
+UOI 2018 Stage 4	D1	4	loj:5450	https://uoi.eolymp.space/en/compete/vq1m41sem12p93cgb400fsdh48/problem/4
+UOI 2018 Stage 4	D2	1	loj:5451	https://uoi.eolymp.space/en/compete/eppfviht9d7l79ssl8r9q3bvh8/problem/1
+UOI 2018 Stage 4	D2	2	loj:5452	https://uoi.eolymp.space/en/compete/eppfviht9d7l79ssl8r9q3bvh8/problem/2
+UOI 2018 Stage 4	D2	3	loj:5453	https://uoi.eolymp.space/en/compete/eppfviht9d7l79ssl8r9q3bvh8/problem/3
+UOI 2018 Stage 4	D2	4	loj:5454	https://uoi.eolymp.space/en/compete/eppfviht9d7l79ssl8r9q3bvh8/problem/4
+UOI 2019 Stage 4	D1	1	loj:5272	https://uoi.eolymp.space/en/compete/nff5ud6uv10t7e68brt10beja4/problem/1
+UOI 2019 Stage 4	D1	2	loj:5273	https://uoi.eolymp.space/en/compete/nff5ud6uv10t7e68brt10beja4/problem/2
+UOI 2019 Stage 4	D1	3	loj:5274	https://uoi.eolymp.space/en/compete/nff5ud6uv10t7e68brt10beja4/problem/3
+UOI 2019 Stage 4	D1	4	loj:5275	https://uoi.eolymp.space/en/compete/nff5ud6uv10t7e68brt10beja4/problem/4
+UOI 2019 Stage 4	D2	1	loj:5276	https://uoi.eolymp.space/en/compete/3aek658ehh7mlciist07bl743g/problem/1
+UOI 2019 Stage 4	D2	2	loj:5277	https://uoi.eolymp.space/en/compete/3aek658ehh7mlciist07bl743g/problem/2
+UOI 2019 Stage 4	D2	3	loj:5278	https://uoi.eolymp.space/en/compete/3aek658ehh7mlciist07bl743g/problem/3
+UOI 2019 Stage 4	D2	4	loj:5279	https://uoi.eolymp.space/en/compete/3aek658ehh7mlciist07bl743g/problem/4
+UOI 2020 Stage 4	D1	1	loj:5234	https://uoi.eolymp.space/en/compete/slqff8natd7pde61qqfm0p290o/problem/1
+UOI 2020 Stage 4	D1	2	loj:5235	https://uoi.eolymp.space/en/compete/slqff8natd7pde61qqfm0p290o/problem/2
+UOI 2020 Stage 4	D1	3	loj:5236	https://uoi.eolymp.space/en/compete/slqff8natd7pde61qqfm0p290o/problem/3
+UOI 2020 Stage 4	D1	4	loj:5237	https://uoi.eolymp.space/en/compete/slqff8natd7pde61qqfm0p290o/problem/4
+UOI 2020 Stage 4	D2	1	loj:5238	https://uoi.eolymp.space/en/compete/5jio00cd854c73hvjn288t4ioc/problem/1
+UOI 2020 Stage 4	D2	2	loj:5239	https://uoi.eolymp.space/en/compete/5jio00cd854c73hvjn288t4ioc/problem/2
+UOI 2020 Stage 4	D2	3	loj:5240	https://uoi.eolymp.space/en/compete/5jio00cd854c73hvjn288t4ioc/problem/3
+UOI 2020 Stage 4	D2	4	loj:5241	https://uoi.eolymp.space/en/compete/5jio00cd854c73hvjn288t4ioc/problem/4
+UOI 2021 Stage 4	D1	1	loj:5226	https://uoi.eolymp.space/en/compete/l3kkotknip0nf1enhiup1o091g/problem/1
+UOI 2021 Stage 4	D1	2	loj:5227	https://uoi.eolymp.space/en/compete/l3kkotknip0nf1enhiup1o091g/problem/2
+UOI 2021 Stage 4	D1	3	loj:5228	https://uoi.eolymp.space/en/compete/l3kkotknip0nf1enhiup1o091g/problem/3
+UOI 2021 Stage 4	D1	4	loj:5229	https://uoi.eolymp.space/en/compete/l3kkotknip0nf1enhiup1o091g/problem/4
+UOI 2021 Stage 4	D2	1	loj:5230	https://uoi.eolymp.space/en/compete/l3kkotknip0nf1enhiup1o091g/problem/1
+UOI 2021 Stage 4	D2	2	loj:5231	https://uoi.eolymp.space/en/compete/l3kkotknip0nf1enhiup1o091g/problem/2
+UOI 2021 Stage 4	D2	3	loj:5232	https://uoi.eolymp.space/en/compete/l3kkotknip0nf1enhiup1o091g/problem/3
+UOI 2021 Stage 4	D2	4	loj:5233	https://uoi.eolymp.space/en/compete/l3kkotknip0nf1enhiup1o091g/problem/4
+UOI 2023 Stage 4	D1	1	loj:5218	https://uoi.eolymp.space/en/compete/pl80ki0lc5077dkoefklquuan4/problem/1
+UOI 2023 Stage 4	D1	2	loj:5219	https://uoi.eolymp.space/en/compete/pl80ki0lc5077dkoefklquuan4/problem/2
+UOI 2023 Stage 4	D1	3	loj:5220	https://uoi.eolymp.space/en/compete/pl80ki0lc5077dkoefklquuan4/problem/3
+UOI 2023 Stage 4	D1	4	loj:5221	https://uoi.eolymp.space/en/compete/pl80ki0lc5077dkoefklquuan4/problem/4
+UOI 2023 Stage 4	D2	1	loj:5222	https://uoi.eolymp.space/en/compete/mgpegl7odt0s5dvr8n0ns2slas/problem/1
+UOI 2023 Stage 4	D2	2	loj:5223	https://uoi.eolymp.space/en/compete/mgpegl7odt0s5dvr8n0ns2slas/problem/2
+UOI 2023 Stage 4	D2	3	loj:5224	https://uoi.eolymp.space/en/compete/mgpegl7odt0s5dvr8n0ns2slas/problem/3
+UOI 2023 Stage 4	D2	4	loj:5225	https://uoi.eolymp.space/en/compete/mgpegl7odt0s5dvr8n0ns2slas/problem/4
+UOI 2024 Stage 4	D1	1	loj:5210	https://uoi.eolymp.space/en/compete/tcpgi9022t7ut2ooor2mp6uemg/problem/1
+UOI 2024 Stage 4	D1	2	loj:5211	https://uoi.eolymp.space/en/compete/tcpgi9022t7ut2ooor2mp6uemg/problem/2
+UOI 2024 Stage 4	D1	3	loj:5212	https://uoi.eolymp.space/en/compete/tcpgi9022t7ut2ooor2mp6uemg/problem/3
+UOI 2024 Stage 4	D1	4	loj:5213	https://uoi.eolymp.space/en/compete/tcpgi9022t7ut2ooor2mp6uemg/problem/4
+UOI 2024 Stage 4	D2	1	loj:5214	https://uoi.eolymp.space/en/compete/7vbd86nd01093b4ksou7e727n0/problem/1
+UOI 2024 Stage 4	D2	2	loj:5215	https://uoi.eolymp.space/en/compete/7vbd86nd01093b4ksou7e727n0/problem/2
+UOI 2024 Stage 4	D2	3	loj:5216	https://uoi.eolymp.space/en/compete/7vbd86nd01093b4ksou7e727n0/problem/3
+UOI 2024 Stage 4	D2	4	loj:5217	https://uoi.eolymp.space/en/compete/7vbd86nd01093b4ksou7e727n0/problem/4
+UOI 2025 Stage 4	D1	1	loj:5202	https://uoi.eolymp.space/en/compete/hecicp942l2kd9cgqh7bokhlpg/problem/1
+UOI 2025 Stage 4	D1	2	loj:5203	https://uoi.eolymp.space/en/compete/hecicp942l2kd9cgqh7bokhlpg/problem/2
+UOI 2025 Stage 4	D1	3	loj:5204	https://uoi.eolymp.space/en/compete/hecicp942l2kd9cgqh7bokhlpg/problem/3
+UOI 2025 Stage 4	D1	4	loj:5205	https://uoi.eolymp.space/en/compete/hecicp942l2kd9cgqh7bokhlpg/problem/4
+UOI 2025 Stage 4	D2	1	loj:5206	https://uoi.eolymp.space/en/compete/munel2q7ld40n2n6v0qfhe27po/problem/1
+UOI 2025 Stage 4	D2	2	loj:5207	https://uoi.eolymp.space/en/compete/munel2q7ld40n2n6v0qfhe27po/problem/2
+UOI 2025 Stage 4	D2	3	loj:5208	https://uoi.eolymp.space/en/compete/munel2q7ld40n2n6v0qfhe27po/problem/3
+UOI 2025 Stage 4	D2	4	loj:5209	https://uoi.eolymp.space/en/compete/munel2q7ld40n2n6v0qfhe27po/problem/4
+UOI 2026 Stage 4	D1	1	loj:5784	https://loj.ac/p/5784
+UOI 2026 Stage 4	D1	2	loj:5785	https://loj.ac/p/5785
+UOI 2026 Stage 4	D1	3	loj:5786	https://loj.ac/p/5786
+UOI 2026 Stage 4	D1	4	loj:5787	https://loj.ac/p/5787
+UOI 2026 Stage 4	D1	5	loj:5788	https://loj.ac/p/5788
+UOI 2026 Stage 4	D2	1	loj:5789	https://loj.ac/p/5789
+UOI 2026 Stage 4	D2	2	loj:5790	https://loj.ac/p/5790
+UOI 2026 Stage 4	D2	3	loj:5791	https://loj.ac/p/5791
+UOI 2026 Stage 4	D2	4	loj:5792	https://loj.ac/p/5792
+UOI 2026 Stage 4	D2	5	loj:5793	https://loj.ac/p/5793

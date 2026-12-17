@@ -1,0 +1,342 @@
+handle	topic
+aoj:ALDS1_10_A	Dynamic Programming
+aoj:ALDS1_10_B	Dynamic Programming
+aoj:ALDS1_10_C	Dynamic Programming
+aoj:ALDS1_10_D	Dynamic Programming
+aoj:ALDS1_11_A	Graph I
+aoj:ALDS1_11_B	Graph I
+aoj:ALDS1_11_C	Graph I
+aoj:ALDS1_11_D	Graph I
+aoj:ALDS1_12_A	Graph II
+aoj:ALDS1_12_B	Graph II
+aoj:ALDS1_12_C	Graph II
+aoj:ALDS1_13_A	Heuristic Search
+aoj:ALDS1_13_B	Heuristic Search
+aoj:ALDS1_13_C	Heuristic Search
+aoj:ALDS1_14_A	String Search
+aoj:ALDS1_14_B	String Search
+aoj:ALDS1_14_C	String Search
+aoj:ALDS1_14_D	String Search
+aoj:ALDS1_15_A	Greedy Algorithms
+aoj:ALDS1_15_B	Greedy Algorithms
+aoj:ALDS1_15_C	Greedy Algorithms
+aoj:ALDS1_15_D	Greedy Algorithms
+aoj:ALDS1_1_A	Getting Started
+aoj:ALDS1_1_B	Getting Started
+aoj:ALDS1_1_C	Getting Started
+aoj:ALDS1_1_D	Getting Started
+aoj:ALDS1_2_A	Sort I
+aoj:ALDS1_2_B	Sort I
+aoj:ALDS1_2_C	Sort I
+aoj:ALDS1_2_D	Sort I
+aoj:ALDS1_3_A	Elementary data structures
+aoj:ALDS1_3_B	Elementary data structures
+aoj:ALDS1_3_C	Elementary data structures
+aoj:ALDS1_3_D	Elementary data structures
+aoj:ALDS1_4_A	Search
+aoj:ALDS1_4_B	Search
+aoj:ALDS1_4_C	Search
+aoj:ALDS1_4_D	Search
+aoj:ALDS1_5_A	Recursion / Divide and Conquer
+aoj:ALDS1_5_B	Recursion / Divide and Conquer
+aoj:ALDS1_5_C	Recursion / Divide and Conquer
+aoj:ALDS1_5_D	Recursion / Divide and Conquer
+aoj:ALDS1_6_A	Sort II
+aoj:ALDS1_6_B	Sort II
+aoj:ALDS1_6_C	Sort II
+aoj:ALDS1_6_D	Sort II
+aoj:ALDS1_7_A	Tree
+aoj:ALDS1_7_B	Tree
+aoj:ALDS1_7_C	Tree
+aoj:ALDS1_7_D	Tree
+aoj:ALDS1_8_A	Binary search trees
+aoj:ALDS1_8_B	Binary search trees
+aoj:ALDS1_8_C	Binary search trees
+aoj:ALDS1_8_D	Binary search trees
+aoj:ALDS1_9_A	Heaps
+aoj:ALDS1_9_B	Heaps
+aoj:ALDS1_9_C	Heaps
+aoj:ALDS1_9_D	Heaps
+aoj:CGL_1_A	Points/Vectors
+aoj:CGL_1_B	Points/Vectors
+aoj:CGL_1_C	Points/Vectors
+aoj:CGL_2_A	Segments/Lines
+aoj:CGL_2_B	Segments/Lines
+aoj:CGL_2_C	Segments/Lines
+aoj:CGL_2_D	Segments/Lines
+aoj:CGL_3_A	Polygon
+aoj:CGL_3_B	Polygon
+aoj:CGL_3_C	Polygon
+aoj:CGL_4_A	Convex Polygon
+aoj:CGL_4_B	Convex Polygon
+aoj:CGL_4_C	Convex Polygon
+aoj:CGL_5_A	Point Set
+aoj:CGL_5_B	Point Set
+aoj:CGL_6_A	Segment Set
+aoj:CGL_7_A	Circles
+aoj:CGL_7_B	Circles
+aoj:CGL_7_C	Circles
+aoj:CGL_7_D	Circles
+aoj:CGL_7_E	Circles
+aoj:CGL_7_F	Circles
+aoj:CGL_7_G	Circles
+aoj:CGL_7_H	Circles
+aoj:CGL_7_I	Circles
+aoj:DPL_1_A	Combinatorial
+aoj:DPL_1_B	Combinatorial
+aoj:DPL_1_C	Combinatorial
+aoj:DPL_1_D	Combinatorial
+aoj:DPL_1_E	Combinatorial
+aoj:DPL_1_F	Combinatorial
+aoj:DPL_1_G	Combinatorial
+aoj:DPL_1_H	Combinatorial
+aoj:DPL_1_I	Combinatorial
+aoj:DPL_2_A	Permutation/Path
+aoj:DPL_2_B	Permutation/Path
+aoj:DPL_2_C	Permutation/Path
+aoj:DPL_3_A	Pattern
+aoj:DPL_3_B	Pattern
+aoj:DPL_3_C	Pattern
+aoj:DPL_4_A	Counting
+aoj:DPL_4_B	Counting
+aoj:DPL_5_A	Twelvefold Way
+aoj:DPL_5_B	Twelvefold Way
+aoj:DPL_5_C	Twelvefold Way
+aoj:DPL_5_D	Twelvefold Way
+aoj:DPL_5_E	Twelvefold Way
+aoj:DPL_5_F	Twelvefold Way
+aoj:DPL_5_G	Twelvefold Way
+aoj:DPL_5_H	Twelvefold Way
+aoj:DPL_5_I	Twelvefold Way
+aoj:DPL_5_J	Twelvefold Way
+aoj:DPL_5_K	Twelvefold Way
+aoj:DPL_5_L	Twelvefold Way
+aoj:DSL_1_A	Set
+aoj:DSL_1_B	Set
+aoj:DSL_2_A	Range Query
+aoj:DSL_2_B	Range Query
+aoj:DSL_2_C	Range Query
+aoj:DSL_2_D	Range Query
+aoj:DSL_2_E	Range Query
+aoj:DSL_2_F	Range Query
+aoj:DSL_2_G	Range Query
+aoj:DSL_2_H	Range Query
+aoj:DSL_2_I	Range Query
+aoj:DSL_3_A	Sliding Window
+aoj:DSL_3_B	Sliding Window
+aoj:DSL_3_C	Sliding Window
+aoj:DSL_3_D	Sliding Window
+aoj:DSL_4_A	Coordinate Compression
+aoj:DSL_5_A	Cumulative Sum
+aoj:DSL_5_B	Cumulative Sum
+aoj:GRL_1_A	Shortest Path
+aoj:GRL_1_B	Shortest Path
+aoj:GRL_1_C	Shortest Path
+aoj:GRL_2_A	Spanning Tree
+aoj:GRL_2_B	Spanning Tree
+aoj:GRL_3_A	Connected Components
+aoj:GRL_3_B	Connected Components
+aoj:GRL_3_C	Connected Components
+aoj:GRL_4_A	Path/Cycle
+aoj:GRL_4_B	Path/Cycle
+aoj:GRL_5_A	Tree
+aoj:GRL_5_B	Tree
+aoj:GRL_5_C	Tree
+aoj:GRL_5_D	Tree
+aoj:GRL_5_E	Tree
+aoj:GRL_6_A	Network Flow
+aoj:GRL_6_B	Network Flow
+aoj:GRL_7_A	Matching
+aoj:INFO1_01_A	Output
+aoj:INFO1_01_B	Output
+aoj:INFO1_01_C	Output
+aoj:INFO1_01_D	Output
+aoj:INFO1_01_E	Output
+aoj:INFO1_02_A	Variable
+aoj:INFO1_02_B	Variable
+aoj:INFO1_02_C	Variable
+aoj:INFO1_02_D	Variable
+aoj:INFO1_03_A	Input
+aoj:INFO1_03_B	Input
+aoj:INFO1_03_C	Input
+aoj:INFO1_03_D	Input
+aoj:INFO1_03_E	Input
+aoj:INFO1_04_A	Arithmetic Operations
+aoj:INFO1_04_B	Arithmetic Operations
+aoj:INFO1_04_C	Arithmetic Operations
+aoj:INFO1_04_D	Arithmetic Operations
+aoj:INFO1_04_E	Arithmetic Operations
+aoj:INFO1_04_F	Arithmetic Operations
+aoj:INFO1_04_G	Arithmetic Operations
+aoj:INFO1_04_H	Arithmetic Operations
+aoj:INFO1_04_I	Arithmetic Operations
+aoj:INFO1_05_A	Comparison
+aoj:INFO1_05_B	Comparison
+aoj:INFO1_05_C	Comparison
+aoj:INFO1_05_D	Comparison
+aoj:INFO1_05_E	Comparison
+aoj:INFO1_06_A	Logical Operation
+aoj:INFO1_06_B	Logical Operation
+aoj:INFO1_06_C	Logical Operation
+aoj:INFO1_06_D	Logical Operation
+aoj:INFO1_06_E	Logical Operation
+aoj:INFO1_06_F	Logical Operation
+aoj:INFO1_07_A	Branch
+aoj:INFO1_07_B	Branch
+aoj:INFO1_07_C	Branch
+aoj:INFO1_07_D	Branch
+aoj:INFO1_07_E	Branch
+aoj:INFO1_07_F	Branch
+aoj:INFO1_08_A	Loop
+aoj:INFO1_08_B	Loop
+aoj:INFO1_08_C	Loop
+aoj:INFO1_08_D	Loop
+aoj:INFO1_08_E	Loop
+aoj:INFO1_08_F	Loop
+aoj:INFO1_08_G	Loop
+aoj:INFO1_08_H	Loop
+aoj:INFO1_09_A	Array
+aoj:INFO1_09_B	Array
+aoj:INFO1_09_C	Array
+aoj:INFO1_09_D	Array
+aoj:INFO1_09_E	Array
+aoj:INFO1_09_F	Array
+aoj:INFO1_10_A	Character and String
+aoj:INFO1_10_B	Character and String
+aoj:INFO1_10_C	Character and String
+aoj:INFO1_10_D	Character and String
+aoj:INFO1_10_E	Character and String
+aoj:INFO1_10_F	Character and String
+aoj:INFO1_10_G	Character and String
+aoj:INFO1_10_H	Character and String
+aoj:INFO1_11_A	Input 2
+aoj:INFO1_11_B	Input 2
+aoj:INFO1_11_C	Input 2
+aoj:INFO1_11_D	Input 2
+aoj:INFO1_11_E	Input 2
+aoj:INFO1_11_F	Input 2
+aoj:INFO1_12_A	Array 2
+aoj:INFO1_12_B	Array 2
+aoj:INFO1_12_C	Array 2
+aoj:INFO1_12_D	Array 2
+aoj:INFO1_12_E	Array 2
+aoj:INFO1_13_A	Function
+aoj:INFO1_13_B	Function
+aoj:INFO1_13_C	Function
+aoj:INFO1_13_D	Function
+aoj:INFO1_13_E	Function
+aoj:INFO1_13_F	Function
+aoj:INFO1_13_G	Function
+aoj:INFO1_14_A	Search
+aoj:INFO1_14_B	Search
+aoj:INFO1_14_C	Search
+aoj:INFO1_14_D	Search
+aoj:INFO1_14_E	Search
+aoj:INFO1_14_F	Search
+aoj:INFO1_14_G	Search
+aoj:INFO1_15_A	Sort
+aoj:INFO1_15_B	Sort
+aoj:INFO1_15_C	Sort
+aoj:INFO1_15_D	Sort
+aoj:INFO1_15_E	Sort
+aoj:INFO1_15_F	Sort
+aoj:INFO1_15_G	Sort
+aoj:ITP1_10_A	Math Functions
+aoj:ITP1_10_B	Math Functions
+aoj:ITP1_10_C	Math Functions
+aoj:ITP1_10_D	Math Functions
+aoj:ITP1_11_A	Structure and Class
+aoj:ITP1_11_B	Structure and Class
+aoj:ITP1_11_C	Structure and Class
+aoj:ITP1_11_D	Structure and Class
+aoj:ITP1_1_A	Getting Started
+aoj:ITP1_1_B	Getting Started
+aoj:ITP1_1_C	Getting Started
+aoj:ITP1_1_D	Getting Started
+aoj:ITP1_2_A	Branch on Condition
+aoj:ITP1_2_B	Branch on Condition
+aoj:ITP1_2_C	Branch on Condition
+aoj:ITP1_2_D	Branch on Condition
+aoj:ITP1_3_A	Repetitive Processing
+aoj:ITP1_3_B	Repetitive Processing
+aoj:ITP1_3_C	Repetitive Processing
+aoj:ITP1_3_D	Repetitive Processing
+aoj:ITP1_4_A	Computation
+aoj:ITP1_4_B	Computation
+aoj:ITP1_4_C	Computation
+aoj:ITP1_4_D	Computation
+aoj:ITP1_5_A	Structured Program I
+aoj:ITP1_5_B	Structured Program I
+aoj:ITP1_5_C	Structured Program I
+aoj:ITP1_5_D	Structured Program I
+aoj:ITP1_6_A	Array
+aoj:ITP1_6_B	Array
+aoj:ITP1_6_C	Array
+aoj:ITP1_6_D	Array
+aoj:ITP1_7_A	Structured Program II
+aoj:ITP1_7_B	Structured Program II
+aoj:ITP1_7_C	Structured Program II
+aoj:ITP1_7_D	Structured Program II
+aoj:ITP1_8_A	Character
+aoj:ITP1_8_B	Character
+aoj:ITP1_8_C	Character
+aoj:ITP1_8_D	Character
+aoj:ITP1_9_A	String
+aoj:ITP1_9_B	String
+aoj:ITP1_9_C	String
+aoj:ITP1_9_D	String
+aoj:ITP2_10_A	Bitset I
+aoj:ITP2_10_B	Bitset I
+aoj:ITP2_10_C	Bitset I
+aoj:ITP2_10_D	Bitset I
+aoj:ITP2_11_A	Bitset II
+aoj:ITP2_11_B	Bitset II
+aoj:ITP2_11_C	Bitset II
+aoj:ITP2_11_D	Bitset II
+aoj:ITP2_1_A	Dynamic Arrays and Lists
+aoj:ITP2_1_B	Dynamic Arrays and Lists
+aoj:ITP2_1_C	Dynamic Arrays and Lists
+aoj:ITP2_1_D	Dynamic Arrays and Lists
+aoj:ITP2_2_A	Basic Data Structures
+aoj:ITP2_2_B	Basic Data Structures
+aoj:ITP2_2_C	Basic Data Structures
+aoj:ITP2_2_D	Basic Data Structures
+aoj:ITP2_3_A	Basic Operations
+aoj:ITP2_3_B	Basic Operations
+aoj:ITP2_3_C	Basic Operations
+aoj:ITP2_3_D	Basic Operations
+aoj:ITP2_4_A	Basic Modifications
+aoj:ITP2_4_B	Basic Modifications
+aoj:ITP2_4_C	Basic Modifications
+aoj:ITP2_4_D	Basic Modifications
+aoj:ITP2_5_A	Permutation
+aoj:ITP2_5_B	Permutation
+aoj:ITP2_5_C	Permutation
+aoj:ITP2_5_D	Permutation
+aoj:ITP2_6_A	Binary Search
+aoj:ITP2_6_B	Binary Search
+aoj:ITP2_6_C	Binary Search
+aoj:ITP2_6_D	Binary Search
+aoj:ITP2_7_A	Set
+aoj:ITP2_7_B	Set
+aoj:ITP2_7_C	Set
+aoj:ITP2_7_D	Set
+aoj:ITP2_8_A	Dictionary
+aoj:ITP2_8_B	Dictionary
+aoj:ITP2_8_C	Dictionary
+aoj:ITP2_8_D	Dictionary
+aoj:ITP2_9_A	Set Operation
+aoj:ITP2_9_B	Set Operation
+aoj:ITP2_9_C	Set Operation
+aoj:ITP2_9_D	Set Operation
+aoj:NTL_1_A	Elementary Number Theory
+aoj:NTL_1_B	Elementary Number Theory
+aoj:NTL_1_C	Elementary Number Theory
+aoj:NTL_1_D	Elementary Number Theory
+aoj:NTL_1_E	Elementary Number Theory
+aoj:NTL_2_A	Big Integers
+aoj:NTL_2_B	Big Integers
+aoj:NTL_2_C	Big Integers
+aoj:NTL_2_D	Big Integers
+aoj:NTL_2_E	Big Integers
+aoj:NTL_2_F	Big Integers

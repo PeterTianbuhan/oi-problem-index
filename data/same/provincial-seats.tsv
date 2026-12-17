@@ -1,0 +1,331 @@
+handle	same_as	basis
+bzoj:1019	luogu:P4285	SHOI 2008 D1 T2 · 汉诺塔
+bzoj:2329	luogu:P3215	HNOI 2011 D1 T4 · 括号修复
+bzoj:2730	luogu:P3225	HNOI 2012 D1 T4 · 矿场搭建
+bzoj:3527	luogu:P3338	ZJOI 2014 D1 T2 · 力
+bzoj:3873	luogu:P4039	AHOI 2014 D1 T1 · 拼图
+bzoj:3874	luogu:P4040	AHOI 2014 D1 T2 · 宅男计划
+bzoj:3875	luogu:P4042	AHOI 2014 D1 T3 · 骑士游戏
+bzoj:3876	luogu:P4043	AHOI 2014 D2 T1 · 支线剧情
+bzoj:3877	luogu:P4044	AHOI 2014 D2 T2 · 保龄球
+bzoj:3878	luogu:P4041	AHOI 2014 D2 T3 · 奇怪的计算器
+bzoj:4539	luogu:P3248	HNOI 2016 D1 T3 · 树
+bzoj:4825	luogu:P3721	HNOI 2017 D1 T1 · 单旋
+bzoj:4826	luogu:P3722	HNOI 2017 D1 T2 · 影魔
+bzoj:4827	luogu:P3723	HNOI 2017 D1 T3 · 礼物
+bzoj:4828	luogu:P3724	HNOI 2017 D2 T1 · 大佬
+bzoj:5307	luogu:P4500	ZJOI 2018 D2 T1 · 树
+bzoj:5308	luogu:P4501	ZJOI 2018 D2 T2 · 胖
+loj:2018	luogu:P3721	HNOI 2017 D1 T1 · 单旋
+loj:2019	luogu:P3722	HNOI 2017 D1 T2 · 影魔
+loj:2020	luogu:P3723	HNOI 2017 D1 T3 · 礼物
+loj:2021	luogu:P3724	HNOI 2017 D2 T1 · 大佬
+loj:2050	luogu:P3248	HNOI 2016 D1 T3 · 树
+loj:2148	luogu:P2329	SCOI 2005 D2 T2 · 栅栏
+loj:2200	luogu:P3338	ZJOI 2014 D1 T2 · 力
+loj:2223	luogu:P4039	AHOI 2014 D1 T1 · 拼图
+loj:2224	luogu:P4040	AHOI 2014 D1 T2 · 宅男计划
+loj:2225	luogu:P4042	AHOI 2014 D1 T3 · 骑士游戏
+loj:2226	luogu:P4043	AHOI 2014 D2 T1 · 支线剧情
+loj:2227	luogu:P4044	AHOI 2014 D2 T2 · 保龄球
+loj:2228	luogu:P4041	AHOI 2014 D2 T3 · 奇怪的计算器
+loj:2383	luogu:P3232	HNOI 2013 D2 T2 · 游走
+loj:2494	luogu:P4424	AHOI 2018 D1 T1 · 寻宝游戏
+loj:2495	luogu:P4425	AHOI 2018 D1 T2 · 转盘
+loj:2496	luogu:P4426	AHOI 2018 D1 T3 · 毒瘤
+loj:2508	luogu:P4436	AHOI 2018 D2 T1 · 游戏
+loj:2509	luogu:P4437	AHOI 2018 D2 T2 · 排列
+loj:2510	luogu:P4438	AHOI 2018 D2 T3 · 道路
+loj:2528	luogu:P4500	ZJOI 2018 D2 T1 · 树
+loj:2529	luogu:P4501	ZJOI 2018 D2 T2 · 胖
+loj:3054	luogu:P5286	HNOI 2019 D1T1 · 鱼
+luogu:P4424	uoj:384	HNOI 2018 D1 T1 · 寻宝游戏
+luogu:P4425	bzoj:5286	HNOI 2018 D1 T2 · 转盘
+luogu:P4426	bzoj:5287	HNOI 2018 D1 T3 · 毒瘤
+luogu:P4436	bzoj:5288	HNOI 2018 D2 T1 · 游戏
+luogu:P4437	bzoj:5289	HNOI 2018 D2 T2 · 排列
+luogu:P4438	bzoj:5290	HNOI 2018 D2 T3 · 道路
+qoj:292	luogu:P3315	SDOI 2014 R2 D1 T1 · 酗酒者
+qoj:294	luogu:P3314	SDOI 2014 R2 D1 T3 · 电路板
+qoj:296	luogu:P3310	SDOI 2014 R2 D2 T2 · 括号序列计数
+qoj:297	luogu:P3316	SDOI 2014 R2 D2 T3 · 里面还是外面
+qoj:415	luogu:P2491	SDOI 2011 R2 D1 T2 · 消防
+qoj:2582	luogu:P4605	SDOI 2018 R2 D1 T1 · 物理实验
+qoj:2583	luogu:P4606	SDOI 2018 R2 D1 T2 · 战略游戏
+qoj:2584	luogu:P4607	SDOI 2018 R2 D1 T3 · 反回文串
+qoj:2585	luogu:P4618	SDOI 2018 R2 D2 T1 · 原题识别
+qoj:2586	luogu:P4619	SDOI 2018 R2 D2 T2 · 旧试题
+qoj:2587	luogu:P4620	SDOI 2018 R2 D2 T3 · 荣誉称号
+qoj:2856	luogu:P3704	SDOI 2017 R1 D1 T1 · 数字表格
+qoj:2857	luogu:P3703	SDOI 2017 R1 D1 T2 · 树点涂色
+qoj:2858	luogu:P3702	SDOI 2017 R1 D1 T3 · 序列计数
+qoj:2859	luogu:P3705	SDOI 2017 R1 D2 T1 · 新生舞会
+qoj:2860	luogu:P3706	SDOI 2017 R1 D2 T2 · 硬币游戏
+qoj:2861	luogu:P3707	SDOI 2017 R1 D2 T3 · 相关分析
+qoj:2862	luogu:P3779	SDOI 2017 R2 D1 T1 · 龙与地下城
+qoj:2863	luogu:P3780	SDOI 2017 R2 D1 T2 · 苹果树
+qoj:2864	luogu:P3781	SDOI 2017 R2 D1 T3 · 切树游戏
+qoj:2865	luogu:P3783	SDOI 2017 R2 D2 T1 · 天才黑客
+qoj:2866	luogu:P3784	SDOI 2017 R2 D2 T2 · 遗忘的集合
+qoj:2867	luogu:P3785	SDOI 2017 R2 D2 T3 · 文本校正
+qoj:3395	luogu:P3312	SDOI 2014 R1 D1 T1 · 数表
+qoj:3396	luogu:P3311	SDOI 2014 R1 D1 T2 · 数数
+qoj:3397	luogu:P3313	SDOI 2014 R1 D1 T3 · 旅行
+qoj:3398	luogu:P3308	SDOI 2014 R1 D2 T1 · LIS
+qoj:3399	luogu:P3309	SDOI 2014 R1 D2 T2 · 向量集
+qoj:3400	luogu:P3317	SDOI 2014 R1 D2 T3 · 重建
+qoj:4055	loj:3721	SDOI 2022 R1 - T1 · 整数序列
+qoj:4056	loj:3722	SDOI 2022 R1 - T2 · 进制转换
+qoj:4057	loj:3723	SDOI 2022 R1 - T3 · 子串统计
+qoj:4058	loj:3724	SDOI 2022 R2 - T1 · 小 N 的独立集
+qoj:4059	loj:3725	SDOI 2022 R2 - T2 · 无处存储
+qoj:4060	loj:3726	SDOI 2022 R2 - T3 · 多边形
+qoj:4100	luogu:P4067	SDOI 2016 R1 D1 T1 · 储能表
+qoj:4101	luogu:P4068	SDOI 2016 R1 D1 T2 · 数字配对
+qoj:4102	luogu:P4069	SDOI 2016 R1 D1 T3 · 游戏
+qoj:4103	luogu:P4070	SDOI 2016 R1 D2 T1 · 生成魔咒
+qoj:4104	luogu:P4071	SDOI 2016 R1 D2 T2 · 排列计数
+qoj:4105	luogu:P4072	SDOI 2016 R1 D2 T3 · 征途
+qoj:4107	luogu:P4076	SDOI 2016 R2 D1 T2 · 墙上的句子
+qoj:4109	luogu:P4078	SDOI 2016 R2 D2 T1 · 探险路线
+qoj:4110	luogu:P4079	SDOI 2016 R2 D2 T2 · 齿轮
+qoj:4111	luogu:P4080	SDOI 2016 R2 D2 T3 · 平凡的骰子
+qoj:4112	luogu:P3322	SDOI 2015 R1 D1 T1 · 排序
+qoj:4113	luogu:P3320	SDOI 2015 R1 D1 T2 · 寻宝游戏
+qoj:4114	luogu:P3321	SDOI 2015 R1 D1 T3 · 序列统计
+qoj:4115	luogu:P3324	SDOI 2015 R1 D2 T1 · 星际战争
+qoj:4116	luogu:P3327	SDOI 2015 R1 D2 T2 · 约数个数和
+qoj:4117	luogu:P5618	SDOI 2015 R1 D2 T3 · 道路修建
+qoj:4118	luogu:P3328	SDOI 2015 R2 D1 T1 · 音质检测
+qoj:4119	luogu:P3323	SDOI 2015 R2 D1 T2 · 旅行计划
+qoj:4120	luogu:P3318	SDOI 2015 R2 D1 T3 · 双旋转字符串
+qoj:4121	luogu:P3325	SDOI 2015 R2 D2 T1 · 模拟电路
+qoj:4122	luogu:P3319	SDOI 2015 R2 D2 T2 · 嫁接树
+qoj:4123	luogu:P3326	SDOI 2015 R2 D2 T3 · 立体图
+qoj:4124	luogu:P3306	SDOI 2013 R1 D1 T1 · 随机数生成器
+qoj:4125	luogu:P3302	SDOI 2013 R1 D1 T2 · 森林
+qoj:4126	luogu:P3304	SDOI 2013 R1 D1 T3 · 直径
+qoj:4127	luogu:P3301	SDOI 2013 R1 D2 T1 · 方程
+qoj:4128	luogu:P3305	SDOI 2013 R1 D2 T2 · 费用流
+qoj:4129	luogu:P3303	SDOI 2013 R1 D2 T3 · 淘金
+qoj:4130	luogu:P3296	SDOI 2013 R2 D1 T1 · 刺客信条
+qoj:4131	luogu:P3298	SDOI 2013 R2 D1 T2 · 泉
+qoj:4132	luogu:P3297	SDOI 2013 R2 D1 T3 · 逃考
+qoj:4133	luogu:P3307	SDOI 2013 R2 D2 T1 · 项链
+qoj:4134	luogu:P3299	SDOI 2013 R2 D2 T2 · 保护出题人
+qoj:4135	luogu:P3300	SDOI 2013 R2 D2 T3 · 城市规划
+qoj:4143	luogu:P2496	SDOI 2012 R2 D1 T2 · 体育课
+qoj:4144	luogu:P2497	SDOI 2012 R2 D1 T3 · 基站建设
+qoj:4145	luogu:P2498	SDOI 2012 R2 D2 T1 · 拯救小云公主
+qoj:4146	luogu:P2499	SDOI 2012 R2 D2 T2 · 象棋
+qoj:4147	luogu:P2500	SDOI 2012 R2 D2 T3 · 集合
+qoj:4148	luogu:P2484	SDOI 2011 R1 D1 T1 · 打地鼠
+qoj:4149	luogu:P2485	SDOI 2011 R1 D1 T2 · 计算器
+qoj:4150	luogu:P2486	SDOI 2011 R1 D1 T3 · 染色
+qoj:4151	luogu:P2487	SDOI 2011 R1 D2 T1 · 拦截导弹
+qoj:4152	luogu:P2488	SDOI 2011 R1 D2 T2 · 工作安排
+qoj:4153	luogu:P2489	SDOI 2011 R1 D2 T3 · 迷宫探险
+qoj:4154	luogu:P2490	SDOI 2011 R2 D1 T1 · 黑白棋
+qoj:4156	luogu:P2492	SDOI 2011 R2 D1 T3 · 火星移民
+qoj:4157	luogu:P2493	SDOI 2011 R2 D2 T1 · 贪食蛇
+qoj:4158	luogu:P2494	SDOI 2011 R2 D2 T2 · 保密
+qoj:4159	loj:3789	SDOI 2011 R2 D2 T3 · 消耗战
+qoj:4160	luogu:P2446	SDOI 2010 R1 D1 T1 · 大陆争霸
+qoj:4161	luogu:P2447	SDOI 2010 R1 D1 T2 · 外星千足虫
+qoj:4162	luogu:P2403	SDOI 2010 R1 D1 T3 · 所驼门王的宝藏
+qoj:4163	luogu:P2467	SDOI 2010 R1 D2 T1 · 地精部落
+qoj:4164	luogu:P2468	SDOI 2010 R1 D2 T2 · 粟粟的书架
+qoj:4165	luogu:P2469	SDOI 2010 R1 D2 T3 · 星际竞速
+qoj:4166	luogu:P2480	SDOI 2010 R2 D1 T1 · 古代猪文
+qoj:4167	luogu:P2478	SDOI 2010 R2 D1 T2 · 城市规划
+qoj:4168	bzoj:1941	SDOI 2010 R2 D1 T3 · Hide and Seek
+qoj:4169	luogu:P2481	SDOI 2010 R2 D2 T1 · 代码拍卖会
+qoj:4170	luogu:P2482	SDOI 2010 R2 D2 T2 · 猪国杀
+qoj:4171	bzoj:1975	SDOI 2010 R2 D2 T3 · 魔法猪学院
+qoj:4172	luogu:P2410	SDOI 2009 R1 D1 T1 · 最优图像
+qoj:4173	luogu:P2407	SDOI 2009 R1 D1 T2 · 地图复原
+qoj:4174	luogu:P2157	SDOI 2009 R1 D1 T3 · 学校食堂
+qoj:4175	luogu:P2154	SDOI 2009 R1 D2 T1 · 虔诚的墓主人
+qoj:4176	luogu:P2156	SDOI 2009 R1 D2 T2 · 细胞探索
+qoj:4177	luogu:P2148	SDOI 2009 R1 D2 T3 · E&D
+qoj:4178	luogu:P2151	SDOI 2009 R2 D1 T1 · HH 去散步
+qoj:4179	luogu:P2152	SDOI 2009 R2 D1 T2 · SuperGCD
+qoj:4180	luogu:P2153	SDOI 2009 R2 D1 T3 · 晨跑
+qoj:4181	luogu:P1972	SDOI 2009 R2 D2 T1 · HH 的项链
+qoj:4182	luogu:P2167	SDOI 2009 R2 D2 T2 · Bill 的挑战
+qoj:4183	luogu:P2149	SDOI 2009 R2 D2 T3 · Elaxia 的路线
+uoj:411	luogu:P4500	ZJOI 2018 D2 T1 · 树
+uoj:412	luogu:P4501	ZJOI 2018 D2 T2 · 胖
+wzoi:1359	luogu:P3294	SCOI 2016 D1 T1 · 背单词
+wzoi:1428	luogu:P3687	ZJOI 2017 D1 T1 · 仙人掌
+wzoi:1429	luogu:P3688	ZJOI 2017 D1 T2 · 树状数组
+wzoi:1430	luogu:P3689	ZJOI 2017 D1 T3 · 多项式
+wzoi:1431	luogu:P5209	ZJOI 2017 D2 T1 · 汉诺塔
+wzoi:1432	luogu:P5210	ZJOI 2017 D2 T2 · 线段树
+wzoi:1433	luogu:P5211	ZJOI 2017 D2 T3 · 字符串
+wzoi:1434	luogu:P5830	ZJOI 2016 D1 T1 · 随机树生成器
+wzoi:1435	luogu:P3350	ZJOI 2016 D1 T2 · 旅行者
+wzoi:1436	luogu:P3349	ZJOI 2016 D1 T3 · 小星星
+wzoi:1437	luogu:P3348	ZJOI 2016 D2 T1 · 大森林
+wzoi:1438	luogu:P3352	ZJOI 2016 D2 T2 · 线段树
+wzoi:1439	luogu:P3351	ZJOI 2016 D2 T3 · 电阻网络
+wzoi:1440	luogu:P3345	ZJOI 2015 D1 T1 · 幻想乡战略游戏
+wzoi:1441	luogu:P3343	ZJOI 2015 D1 T2 · 地震后的幻想乡
+wzoi:1442	luogu:P3346	ZJOI 2015 D1 T3 · 诸神眷顾的幻想乡
+wzoi:1443	uoj:116	ZJOI 2015 D2 T1 · 黑客技术
+wzoi:1444	loj:2138	ZJOI 2015 D2 T2 · 醉醺醺的幻想乡
+wzoi:1446	luogu:P3341	ZJOI 2014 D1 T1 · 消棋子
+wzoi:1447	luogu:P3338	ZJOI 2014 D1 T2 · 力
+wzoi:1448	luogu:P3340	ZJOI 2014 D1 T3 · 星系调查
+wzoi:1450	luogu:P3339	ZJOI 2014 D2 T2 · 取石子游戏
+wzoi:1451	luogu:P3342	ZJOI 2014 D2 T3 · 璀灿光华
+wzoi:1452	luogu:P3332	ZJOI 2013 D1 T1 · K 大数查询
+wzoi:1453	luogu:P3335	ZJOI 2013 D1 T2 · 蚂蚁寻路
+wzoi:1454	luogu:P3337	ZJOI 2013 D1 T3 · 防守战线
+wzoi:1455	luogu:P3334	ZJOI 2013 D2 T1 · 抛硬币
+wzoi:1456	luogu:P3333	ZJOI 2013 D2 T2 · 丽洁体
+wzoi:1457	luogu:P3336	ZJOI 2013 D2 T3 · 话旧
+wzoi:1639	luogu:P2609	ZJOI 2012 D1 T1 · 数列
+wzoi:1640	luogu:P2610	ZJOI 2012 D1 T2 · 旅游
+wzoi:1642	luogu:P2611	ZJOI 2012 D1 T3 · 小蓝的好友
+wzoi:1643	luogu:P2597	ZJOI 2012 D2 T1 · 灾难
+wzoi:1644	luogu:P2173	ZJOI 2012 D2 T2 · 网络
+wzoi:1645	luogu:P2612	ZJOI 2012 D2 T3 · 波浪
+wzoi:1646	luogu:P3331	ZJOI 2011 D1 T1 · 礼物
+wzoi:1647	luogu:P3330	ZJOI 2011 D1 T2 · 看电影
+wzoi:1648	luogu:P3329	ZJOI 2011 D1 T3 · 最小割
+wzoi:1649	luogu:P4541	ZJOI 2011 D2 T1 · 细胞
+wzoi:1650	luogu:P4542	ZJOI 2011 D2 T2 · 营救皮卡丘
+wzoi:1651	luogu:P4679	ZJOI 2011 D2 T3 · 道馆之战
+wzoi:1652	luogu:P2602	ZJOI 2010 D1 T1 · 数字计数
+wzoi:1653	luogu:P2604	ZJOI 2010 D1 T2 · 网络扩容
+wzoi:1654	luogu:P2605	ZJOI 2010 D1 T3 · 基站选址
+wzoi:1655	luogu:P2606	ZJOI 2010 D2 T1 · 排列计数
+wzoi:1656	luogu:P2608	ZJOI 2010 D2 T2 · 任务安排
+wzoi:1657	luogu:P2570	ZJOI 2010 D2 T3 · 贪吃的老鼠
+wzoi:1658	luogu:P2591	ZJOI 2009 D1 T1 · 函数
+wzoi:1659	luogu:P2055	ZJOI 2009 D1 T2 · 假期的宿舍
+wzoi:1661	luogu:P2595	ZJOI 2009 D1 T4 · 多米诺骨牌
+wzoi:1663	luogu:P2598	ZJOI 2009 D2 T2 · 狼和羊的故事
+wzoi:1664	luogu:P2599	ZJOI 2009 D2 T3 · 取石子游戏
+wzoi:1665	luogu:P2601	ZJOI 2009 D2 T4 · 对称的正方形
+wzoi:1666	luogu:P2586	ZJOI 2008 D1 T1 · 杀蚂蚁
+wzoi:1667	luogu:P2587	ZJOI 2008 D1 T2 · 泡泡堂
+wzoi:1668	luogu:P2588	ZJOI 2008 D1 T3 · Risk
+wzoi:1669	luogu:P2590	ZJOI 2008 D1 T4 · 树的统计
+wzoi:1670	luogu:P2592	ZJOI 2008 D2 T1 · 生日聚会
+wzoi:1671	luogu:P2600	ZJOI 2008 D2 T2 · 瞭望塔
+wzoi:1672	luogu:P2603	ZJOI 2008 D2 T3 · 无序运动
+wzoi:1673	luogu:P2607	ZJOI 2008 D2 T4 · 骑士
+wzoi:1674	luogu:P1169	ZJOI 2007 D1 T1 · 棋盘制作
+wzoi:1675	luogu:P1110	ZJOI 2007 D1 T2 · 报表统计
+wzoi:1676	luogu:P1129	ZJOI 2007 D1 T3 · 矩阵游戏
+wzoi:1677	luogu:P1131	ZJOI 2007 D1 T4 · 时态同步
+wzoi:1678	luogu:P2272	ZJOI 2007 D2 T1 · 最大半连通子图
+wzoi:1679	luogu:P4682	ZJOI 2007 D2 T2 · 粒子运动
+wzoi:1680	luogu:P2056	ZJOI 2007 D2 T3 · 捉迷藏
+wzoi:1681	luogu:P2120	ZJOI 2007 D2 T4 · 仓库建设
+wzoi:1682	luogu:P2584	ZJOI 2006 D1 T1 · GameZ游戏排名系统
+wzoi:1683	luogu:P2585	ZJOI 2006 D1 T2 · 《三色二叉树》
+wzoi:1685	luogu:P1772	ZJOI 2006 D1 T4 · 物流运输
+wzoi:1686	luogu:P2589	ZJOI 2006 D2 T1 · 碗的叠放
+wzoi:1687	luogu:P2593	ZJOI 2006 D2 T2 · 超级麻将
+wzoi:1688	luogu:P2596	ZJOI 2006 D2 T3 · 书架
+wzoi:1689	luogu:P4409	ZJOI 2006 D2 T4 · 皇帝的烦恼
+wzoi:1690	luogu:P3721	HNOI 2017 D1 T1 · 单旋
+wzoi:1691	luogu:P3722	HNOI 2017 D1 T2 · 影魔
+wzoi:1692	luogu:P3723	HNOI 2017 D1 T3 · 礼物
+wzoi:1693	luogu:P3724	HNOI 2017 D2 T1 · 大佬
+wzoi:1696	luogu:P3247	HNOI 2016 D1 T1 · 最小公倍数
+wzoi:1697	luogu:P3250	HNOI 2016 D1 T2 · 网络
+wzoi:1698	luogu:P3248	HNOI 2016 D1 T3 · 树
+wzoi:1700	luogu:P3249	HNOI 2016 D2 T2 · 矿区
+wzoi:1701	luogu:P3245	HNOI 2016 D2 T3 · 大数
+wzoi:1711	luogu:P3239	HNOI 2015 D1 T1 · 亚瑟王
+wzoi:1712	luogu:P3242	HNOI 2015 D1 T2 · 接水果
+wzoi:1713	luogu:P3243	HNOI 2015 D1 T3 · 菜肴制作
+wzoi:1714	luogu:P3244	HNOI 2015 D2 T1 · 落忆枫音
+wzoi:1715	luogu:P3241	HNOI 2015 D2 T2 · 开店
+wzoi:1716	luogu:P3240	HNOI 2015 D2 T3 · 实验比较
+wzoi:1717	luogu:P3236	HNOI 2014 D1 T1 · 画框
+wzoi:1718	luogu:P3233	HNOI 2014 D1 T2 · 世界树
+wzoi:1719	luogu:P3237	HNOI 2014 D1 T3 · 米特运输
+wzoi:1720	luogu:P3234	HNOI 2014 D2 T1 · 抄卡组
+wzoi:1721	luogu:P3238	HNOI 2014 D2 T2 · 道路堵塞
+wzoi:1722	luogu:P3235	HNOI 2014 D2 T3 · 江南乐
+wzoi:1723	luogu:P3230	HNOI 2013 D1 T1 · 比赛
+wzoi:1724	luogu:P3231	HNOI 2013 D1 T2 · 消毒
+wzoi:1725	luogu:P3229	HNOI 2013 D1 T3 · 旅行
+wzoi:1726	luogu:P3228	HNOI 2013 D2 T1 · 数列
+wzoi:1727	luogu:P3232	HNOI 2013 D2 T2 · 游走
+wzoi:1728	luogu:P3227	HNOI 2013 D2 T3 · 切糕
+wzoi:1729	luogu:P3292	SCOI 2016 D1 T2 · 幸运数字
+wzoi:1730	luogu:P3295	SCOI 2016 D1 T3 · 萌萌哒
+wzoi:1731	luogu:P3291	SCOI 2016 D2 T1 · 妖怪
+wzoi:1732	luogu:P3293	SCOI 2016 D2 T2 · 美味
+wzoi:1741	luogu:P3221	HNOI 2012 D1 T1 · 双十字
+wzoi:1742	luogu:P3220	HNOI 2012 D1 T2 · 与非
+wzoi:1743	luogu:P3223	HNOI 2012 D1 T3 · 排队
+wzoi:1744	luogu:P3225	HNOI 2012 D1 T4 · 矿场搭建
+wzoi:1745	luogu:P3219	HNOI 2012 D2 T1 · 三角形覆盖问题
+wzoi:1746	luogu:P3222	HNOI 2012 D2 T2 · 射箭
+wzoi:1747	luogu:P3224	HNOI 2012 D2 T3 · 永无乡
+wzoi:1748	luogu:P3226	HNOI 2012 D2 T4 · 集合选数
+wzoi:1749	luogu:P3704	SDOI 2017 R1 D1 T1 · 数字表格
+wzoi:1750	luogu:P3703	SDOI 2017 R1 D1 T2 · 树点涂色
+wzoi:1751	luogu:P3702	SDOI 2017 R1 D1 T3 · 序列计数
+wzoi:1752	luogu:P3705	SDOI 2017 R1 D2 T1 · 新生舞会
+wzoi:1753	luogu:P3706	SDOI 2017 R1 D2 T2 · 硬币游戏
+wzoi:1754	luogu:P3707	SDOI 2017 R1 D2 T3 · 相关分析
+wzoi:1755	luogu:P3779	SDOI 2017 R2 D1 T1 · 龙与地下城
+wzoi:1756	luogu:P3780	SDOI 2017 R2 D1 T2 · 苹果树
+wzoi:1757	luogu:P3781	SDOI 2017 R2 D1 T3 · 切树游戏
+wzoi:1758	luogu:P3783	SDOI 2017 R2 D2 T1 · 天才黑客
+wzoi:1759	luogu:P3784	SDOI 2017 R2 D2 T2 · 遗忘的集合
+wzoi:1760	luogu:P3785	SDOI 2017 R2 D2 T3 · 文本校正
+wzoi:1761	luogu:P4067	SDOI 2016 R1 D1 T1 · 储能表
+wzoi:1762	luogu:P4068	SDOI 2016 R1 D1 T2 · 数字配对
+wzoi:1764	luogu:P4070	SDOI 2016 R1 D2 T1 · 生成魔咒
+wzoi:1765	luogu:P4071	SDOI 2016 R1 D2 T2 · 排列计数
+wzoi:1766	luogu:P4072	SDOI 2016 R1 D2 T3 · 征途
+wzoi:1768	luogu:P4076	SDOI 2016 R2 D1 T2 · 墙上的句子
+wzoi:1770	luogu:P4078	SDOI 2016 R2 D2 T1 · 探险路线
+wzoi:1771	luogu:P4079	SDOI 2016 R2 D2 T2 · 齿轮
+wzoi:1772	luogu:P4080	SDOI 2016 R2 D2 T3 · 平凡的骰子
+wzoi:1822	luogu:P3290	SCOI 2016 D2 T3 · 围棋
+wzoi:1841	luogu:P4251	SCOI 2015 D1 T1 · 小凸玩矩阵
+wzoi:1845	luogu:P4155	SCOI 2015 D1 T2 · 国旗计划
+wzoi:2115	luogu:P4250	SCOI 2015 D1 T3 · 小凸想跑步
+wzoi:2116	luogu:P4253	SCOI 2015 D2 T1 · 小凸玩密室
+wzoi:2117	luogu:P5226	SCOI 2015 D2 T2 · 小凸解密码
+wzoi:2118	luogu:P4216	SCOI 2015 D2 T3 · 情报传递
+wzoi:2516	luogu:P4337	ZJOI 2018 D1 T1 · 线图
+wzoi:2517	luogu:P4338	ZJOI 2018 D1 T2 · 历史
+wzoi:2518	luogu:P4339	ZJOI 2018 D1 T3 · 迷宫
+wzoi:2742	luogu:P4500	ZJOI 2018 D2 T1 · 树
+wzoi:2743	luogu:P4501	ZJOI 2018 D2 T2 · 胖
+wzoi:2744	luogu:P4502	ZJOI 2018 D2 T3 · 保镖
+wzoi:2860	luogu:P3313	SDOI 2014 R1 D1 T3 · 旅行
+wzoi:2939	luogu:P4424	AHOI 2018 D1 T1 · 寻宝游戏
+wzoi:2940	luogu:P4425	AHOI 2018 D1 T2 · 转盘
+wzoi:2941	luogu:P4426	AHOI 2018 D1 T3 · 毒瘤
+wzoi:2942	luogu:P4436	AHOI 2018 D2 T1 · 游戏
+wzoi:2943	luogu:P4437	AHOI 2018 D2 T2 · 排列
+wzoi:2944	luogu:P4438	AHOI 2018 D2 T3 · 道路
+wzoi:2945	luogu:P4605	SDOI 2018 R2 D1 T1 · 物理实验
+wzoi:2946	luogu:P4606	SDOI 2018 R2 D1 T2 · 战略游戏
+wzoi:2947	luogu:P4607	SDOI 2018 R2 D1 T3 · 反回文串
+wzoi:2948	luogu:P4618	SDOI 2018 R2 D2 T1 · 原题识别
+wzoi:2949	luogu:P4619	SDOI 2018 R2 D2 T2 · 旧试题
+wzoi:2950	luogu:P4620	SDOI 2018 R2 D2 T3 · 荣誉称号
+wzoi:2951	luogu:P3322	SDOI 2015 R1 D1 T1 · 排序
+wzoi:2952	luogu:P3320	SDOI 2015 R1 D1 T2 · 寻宝游戏
+wzoi:2953	luogu:P3321	SDOI 2015 R1 D1 T3 · 序列统计
+wzoi:2954	luogu:P3324	SDOI 2015 R1 D2 T1 · 星际战争
+wzoi:2955	luogu:P3327	SDOI 2015 R1 D2 T2 · 约数个数和
+wzoi:2967	luogu:P5618	SDOI 2015 R1 D2 T3 · 道路修建
+wzoi:2971	luogu:P3312	SDOI 2014 R1 D1 T1 · 数表
+wzoi:2972	luogu:P3311	SDOI 2014 R1 D1 T2 · 数数
+wzoi:2973	luogu:P3308	SDOI 2014 R1 D2 T1 · LIS
+wzoi:2974	luogu:P3317	SDOI 2014 R1 D2 T3 · 重建
+wzoi:2975	luogu:P3309	SDOI 2014 R1 D2 T2 · 向量集

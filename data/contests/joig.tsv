@@ -1,0 +1,78 @@
+event	day	task	handle	source
+JOIG 2021	-	1	atcoder:joig2021_a	https://atcoder.jp/contests/joig2021-open/tasks/joig2021_a
+JOIG 2021	-	2	atcoder:joig2021_b	https://atcoder.jp/contests/joig2021-open/tasks/joig2021_b
+JOIG 2021	-	3	atcoder:joig2021_c	https://atcoder.jp/contests/joig2021-open/tasks/joig2021_c
+JOIG 2021	-	4	atcoder:joig2021_d	https://atcoder.jp/contests/joig2021-open/tasks/joig2021_d
+JOIG 2021	-	5	atcoder:joig2021_e	https://atcoder.jp/contests/joig2021-open/tasks/joig2021_e
+JOIG 2021	-	6	atcoder:joig2021_f	https://atcoder.jp/contests/joig2021-open/tasks/joig2021_f
+JOIG 2022	-	1	atcoder:joig2022_a	https://www.ioi-jp.org/joig/2021/2022-ho/2022-joig-ho-t1.html
+JOIG 2022	-	2	atcoder:joig2022_b	https://www.ioi-jp.org/joig/2021/2022-ho/2022-joig-ho-t2.html
+JOIG 2022	-	3	atcoder:joig2022_c	https://www.ioi-jp.org/joig/2021/2022-ho/2022-joig-ho-t3.html
+JOIG 2022	-	4	atcoder:joig2022_d	https://www.ioi-jp.org/joig/2021/2022-ho/2022-joig-ho-t4.html
+JOIG 2022	-	5	atcoder:joig2022_e	https://www.ioi-jp.org/joig/2021/2022-ho/2022-joig-ho-t5.html
+JOIG 2022	-	6	atcoder:joig2022_f	https://www.ioi-jp.org/joig/2021/2022-ho/2022-joig-ho-t6.html
+JOIG 2023	-	1	atcoder:joig2023_a	https://www.ioi-jp.org/joig/2022/2023-ho/2023-joig-ho-t1.html
+JOIG 2023	-	2	atcoder:joig2023_b	https://www.ioi-jp.org/joig/2022/2023-ho/2023-joig-ho-t2.html
+JOIG 2023	-	3	atcoder:joig2023_c	https://www.ioi-jp.org/joig/2022/2023-ho/2023-joig-ho-t3.html
+JOIG 2023	-	4	atcoder:joig2023_d	https://www.ioi-jp.org/joig/2022/2023-ho/2023-joig-ho-t4.html
+JOIG 2023	-	5	atcoder:joig2023_e	https://www.ioi-jp.org/joig/2022/2023-ho/2023-joig-ho-t5.html
+JOIG 2023	-	6	atcoder:joig2023_f	https://www.ioi-jp.org/joig/2022/2023-ho/2023-joig-ho-t6.html
+JOIG 2024	-	1	atcoder:joig2024_a	https://www2.ioi-jp.org/joig/2023/2024-ho/2024-joig-ho-t1.html
+JOIG 2024	-	2	atcoder:joig2024_b	https://www2.ioi-jp.org/joig/2023/2024-ho/2024-joig-ho-t2.html
+JOIG 2024	-	3	atcoder:joig2024_c	https://www2.ioi-jp.org/joig/2023/2024-ho/2024-joig-ho-t3.html
+JOIG 2024	-	4	atcoder:joig2024_d	https://www2.ioi-jp.org/joig/2023/2024-ho/2024-joig-ho-t4.html
+JOIG 2024	-	5	atcoder:joig2024_e	https://www2.ioi-jp.org/joig/2023/2024-ho/2024-joig-ho-t5.html
+JOIG 2024	-	6	atcoder:joig2024_f	https://www2.ioi-jp.org/joig/2023/2024-ho/2024-joig-ho-t6.html
+JOIG 2025	-	1	atcoder:joig2025_a	https://www2.ioi-jp.org/joig/2024/2025-ho/2025-joig-ho-t1.html
+JOIG 2025	-	2	atcoder:joig2025_b	https://www2.ioi-jp.org/joig/2024/2025-ho/2025-joig-ho-t2.html
+JOIG 2025	-	3	atcoder:joig2025_c	https://www2.ioi-jp.org/joig/2024/2025-ho/2025-joig-ho-t3.html
+JOIG 2025	-	4	atcoder:joig2025_d	https://www2.ioi-jp.org/joig/2024/2025-ho/2025-joig-ho-t4.html
+JOIG 2025	-	5	atcoder:joig2025_e	https://www2.ioi-jp.org/joig/2024/2025-ho/2025-joig-ho-t5.html
+JOIG 2026 Final	D1	1	atcoder:joig2026final_a	https://www2.ioi-jp.org/joig/2025/2026-final/contest1/joig-macaron.pdf
+JOIG 2026 Final	D1	2	atcoder:joig2026final_b	https://www2.ioi-jp.org/joig/2025/2026-final/contest1/joig-sports.pdf
+JOIG 2026 Final	D1	3	atcoder:joig2026final_c	https://www2.ioi-jp.org/joig/2025/2026-final/contest1/joig-cake.pdf
+JOIG 2026 Final	D1	4	atcoder:joig2026final_d	https://www2.ioi-jp.org/joig/2025/2026-final/contest1/joig-casino.pdf
+JOIG 2026 Final	D2	1	atcoder:joig2026final_e	https://www2.ioi-jp.org/joig/2025/2026-final/contest2/joig-train.pdf
+JOIG 2026 Final	D2	2	atcoder:joig2026final_f	https://www2.ioi-jp.org/joig/2025/2026-final/contest2/joig-zoo.pdf
+JOIG 2026 Final	D2	3	atcoder:joig2026final_g	https://www2.ioi-jp.org/joig/2025/2026-final/contest2/joig-scarecrows.pdf
+JOIG 2026 Final	D2	4	atcoder:joig2026final_h	https://www2.ioi-jp.org/joig/2025/2026-final/contest2/joig-stamps.pdf
+JOIG 2026 Final	D3	1	atcoder:joig2026final_i	https://www2.ioi-jp.org/joig/2025/2026-final/contest3/joig-cheese.pdf
+JOIG 2026 Final	D3	2	atcoder:joig2026final_j	https://www2.ioi-jp.org/joig/2025/2026-final/contest3/joig-curry.pdf
+JOIG 2026 Final	D3	3	atcoder:joig2026final_k	https://www2.ioi-jp.org/joig/2025/2026-final/contest3/joig-snacks.pdf
+JOIG 2026 Final	D3	4	atcoder:joig2026final_l	https://www2.ioi-jp.org/joig/2025/2026-final/contest3/joig-voltage.pdf
+JOIGST 2022	D1	1	atcoder:joigsc2022_a	https://www.ioi-jp.org/joig-camp/2022/2022-sp-tasks/contest1/relay.pdf
+JOIGST 2022	D1	2	atcoder:joigsc2022_b	https://www.ioi-jp.org/joig-camp/2022/2022-sp-tasks/contest1/tour.pdf
+JOIGST 2022	D1	3	atcoder:joigsc2022_c	https://www.ioi-jp.org/joig-camp/2022/2022-sp-tasks/contest1/team-joig.pdf
+JOIGST 2022	D1	4	atcoder:joigsc2022_d	https://www.ioi-jp.org/joig-camp/2022/2022-sp-tasks/contest1/copypaste3-joig.pdf
+JOIGST 2022	D2	1	atcoder:joigsc2022_e	https://www.ioi-jp.org/joig-camp/2022/2022-sp-tasks/contest2/melons.pdf
+JOIGST 2022	D2	2	atcoder:joigsc2022_f	https://www.ioi-jp.org/joig-camp/2022/2022-sp-tasks/contest2/airport.pdf
+JOIGST 2022	D2	3	atcoder:joigsc2022_g	https://www.ioi-jp.org/joig-camp/2022/2022-sp-tasks/contest2/dango3-joig.pdf
+JOIGST 2022	D2	4	atcoder:joigsc2022_h	https://www.ioi-jp.org/joig-camp/2022/2022-sp-tasks/contest2/reconstruction-joig.pdf
+JOIGST 2023	D1	1	atcoder:joigsp2023_a	https://www.ioi-jp.org/joig-camp/2023/2023-sp-tasks/contest1/rocket.pdf
+JOIGST 2023	D1	2	atcoder:joigsp2023_b	https://www.ioi-jp.org/joig-camp/2023/2023-sp-tasks/contest1/teleporter.pdf
+JOIGST 2023	D1	3	atcoder:joigsp2023_c	https://www.ioi-jp.org/joig-camp/2023/2023-sp-tasks/contest1/council-joig.pdf
+JOIGST 2023	D1	4	atcoder:joigsp2023_d	https://www.ioi-jp.org/joig-camp/2023/2023-sp-tasks/contest1/conveyor-joig.pdf
+JOIGST 2023	D2	1	atcoder:joigsp2023_e	https://www.ioi-jp.org/joig-camp/2023/2023-sp-tasks/contest2/smartphone.pdf
+JOIGST 2023	D2	2	atcoder:joigsp2023_f	https://www.ioi-jp.org/joig-camp/2023/2023-sp-tasks/contest2/white.pdf
+JOIGST 2023	D2	3	atcoder:joigsp2023_g	https://www.ioi-jp.org/joig-camp/2023/2023-sp-tasks/contest2/travel-joig.pdf
+JOIGST 2023	D2	4	atcoder:joigsp2023_h	https://www.ioi-jp.org/joig-camp/2023/2023-sp-tasks/contest2/battle-joig.pdf
+JOIGST 2024	D1	1	atcoder:joigsp2024_a	https://www2.ioi-jp.org/joig-camp/2024/2024-sp-tasks/contest1/together.pdf
+JOIGST 2024	D1	2	atcoder:joigsp2024_b	https://www2.ioi-jp.org/joig-camp/2024/2024-sp-tasks/contest1/baumkuchen2.pdf
+JOIGST 2024	D1	3	atcoder:joigsp2024_c	https://www2.ioi-jp.org/joig-camp/2024/2024-sp-tasks/contest1/boardgame-joig.pdf
+JOIGST 2024	D1	4	atcoder:joigsp2024_d	https://www2.ioi-jp.org/joig-camp/2024/2024-sp-tasks/contest1/tricolor-joig.pdf
+JOIGST 2024	D2	1	atcoder:joigsp2024_e	https://www2.ioi-jp.org/joig-camp/2024/2024-sp-tasks/contest2/cardgame3.pdf
+JOIGST 2024	D2	2	atcoder:joigsp2024_f	https://www2.ioi-jp.org/joig-camp/2024/2024-sp-tasks/contest2/chocolate.pdf
+JOIGST 2024	D2	3	atcoder:joigsp2024_g	https://www2.ioi-jp.org/joig-camp/2024/2024-sp-tasks/contest2/island-joig.pdf
+JOIGST 2024	D2	4	atcoder:joigsp2024_h	https://www2.ioi-jp.org/joig-camp/2024/2024-sp-tasks/contest2/tabletennis-joig.pdf
+JOIGST 2025	D1	1	atcoder:joigsp2025_a	https://www2.ioi-jp.org/joig-camp/2025/2025-sp-tasks/contest1/poker.pdf
+JOIGST 2025	D1	2	atcoder:joigsp2025_b	https://www2.ioi-jp.org/joig-camp/2025/2025-sp-tasks/contest1/snowballs2.pdf
+JOIGST 2025	D1	3	atcoder:joigsp2025_c	https://www2.ioi-jp.org/joig-camp/2025/2025-sp-tasks/contest1/ambulance-joig.pdf
+JOIGST 2025	D1	4	atcoder:joigsp2025_d	https://www2.ioi-jp.org/joig-camp/2025/2025-sp-tasks/contest1/thief-joig.pdf
+JOIGST 2025	D2	1	atcoder:joigsp2025_e	https://www2.ioi-jp.org/joig-camp/2025/2025-sp-tasks/contest2/magic.pdf
+JOIGST 2025	D2	2	atcoder:joigsp2025_f	https://www2.ioi-jp.org/joig-camp/2025/2025-sp-tasks/contest2/emerge.pdf
+JOIGST 2025	D2	3	atcoder:joigsp2025_g	https://www2.ioi-jp.org/joig-camp/2025/2025-sp-tasks/contest2/multi-joig.pdf
+JOIGST 2025	D2	4	atcoder:joigsp2025_h	https://www2.ioi-jp.org/joig-camp/2025/2025-sp-tasks/contest2/brave3-joig.pdf
+JOIGST 2025	D3	1	atcoder:joigsp2025_i	https://www2.ioi-jp.org/joig-camp/2025/2025-sp-tasks/contest3/teaparty.pdf
+JOIGST 2025	D3	2	atcoder:joigsp2025_j	https://www2.ioi-jp.org/joig-camp/2025/2025-sp-tasks/contest3/radio.pdf
+JOIGST 2025	D3	3	atcoder:joigsp2025_k	https://www2.ioi-jp.org/joig-camp/2025/2025-sp-tasks/contest3/uiro-joig.pdf
+JOIGST 2025	D3	4	atcoder:joigsp2025_l	https://www2.ioi-jp.org/joig-camp/2025/2025-sp-tasks/contest3/circuit2-joig.pdf

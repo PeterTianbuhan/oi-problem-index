@@ -1,0 +1,1159 @@
+handle	same_as	basis
+aoj:1201	uva:687	ICPC · japan-1998 · Lattice Practices
+aoj:1202	uva:688	ICPC · japan-1998 · Mobile Phone Coverage
+aoj:1203	uva:689	ICPC · japan-1998 · Napoleon's Grumble
+aoj:1204	uva:690	ICPC · japan-1998 · Pipeline Scheduling
+aoj:1206	uva:692	ICPC · japan-1998 · BUT We Need a Diagram
+aoj:1210	uva:10409	ICPC · hungary-2016 · Die Game
+aoj:1222	uva:1543	ICPC · japan-2000 · Telescope
+aoj:1233	uva:1307	ICPC · japan-2002 · Equals are Equals
+aoj:1239	uva:1308	ICPC · japan-2002 · Viva Confetti
+aoj:1246	uva:1317	ICPC · japan-2003 · Concert Hall Scheduling
+aoj:1247	uva:1318	ICPC · japan-2003 · Monster Trap
+aoj:1255	uva:1337	ICPC · japan-2004 · Inherit the Spheres
+aoj:1256	uva:1338	ICPC · japan-2004 · Crossing Prisms
+aoj:1257	uva:1210	ICPC · japan-2005 · Sum of Consecutive prime Numbers
+aoj:1259	uva:1352	ICPC · japan-2005 · Colored Cubes
+aoj:1260	uva:1353	ICPC · japan-2005 · Organize Your Train
+aoj:1261	uva:1354	ICPC · japan-2005 · Mobile Computing
+aoj:1262	uva:1211	ICPC · japan-2005 · Atomic Car Race
+aoj:1266	uva:1373	ICPC · japan-2006 · How I Wonder What You Are!
+aoj:1268	uva:1604	ICPC · japan-2006 · Cubic Eight-Puzzle
+aoj:1270	uva:1214	ICPC · japan-2006 · Manhattan Wiring
+aoj:1271	uva:1374	ICPC · japan-2006 · Power Calculus
+aoj:1273	uva:1375	ICPC · japan-2006 · The Best Name for Your Baby
+aoj:1275	uva:1394	ICPC · japan-2007 · And Then There Was One
+aoj:1276	uva:1644	ICPC · japan-2007 · Prime Gap
+aoj:1280	uva:1395	ICPC · japan-2007 · Slim Span
+aoj:1281	uva:1601	ICPC · japan-2007 · The Morning after Halloween
+aoj:1282	uva:1596	ICPC · japan-2007 · Bug Hunt
+aoj:1283	uva:1396	ICPC · japan-2007 · Most Distant Point from the Sea
+aoj:1284	uva:1397	ICPC · japan-2007 · The Teacher's Side of Math
+aoj:1291	spoj:MCONSTR	ICPC · japan-2008 · Search of Concatenated Strings
+aoj:1295	uva:1445	ICPC · japan-2009 · Cubist Artwork
+aoj:1296	uva:1251	ICPC · japan-2009 · Repeated Substitution with Sed
+aoj:1297	spoj:SWJAM	ICPC · japan-2009 · Swimming Jam
+aoj:1298	spoj:SPOINTS	ICPC · japan-2009 · Separate Points
+aoj:1299	uva:1446	ICPC · japan-2009 · Origami Through-Hole
+aoj:1301	uva:1447	ICPC · japan-2009 · Malfatti Circles
+aoj:1302	uva:1252	ICPC · japan-2009 · Twenty Questions
+aoj:1303	uva:1448	ICPC · japan-2009 · Hobby on Rails
+aoj:1304	uva:1253	ICPC · japan-2009 · Infected Land
+aoj:1321	spoj:FUKU11G	ICPC · japan-2011 · Captain Q’s Treasure
+aoj:1324	spoj:FUKU11J	ICPC · japan-2011 · Round Trip
+bzoj:1538	kattis:highscore2	ICPC · nwerc-2017 · High Score
+bzoj:4090	luogu:P7000	ICPC · neerc-2013 · Easy Geometry
+bzoj:4839	luogu:P6964	ICPC · neerc-2016 · Abbreviation
+bzoj:4840	luogu:P6965	ICPC · neerc-2016 · Binary Code
+bzoj:4841	luogu:P6966	ICPC · neerc-2016 · Cactus Construction
+bzoj:4842	luogu:P6967	ICPC · neerc-2016 · Delight for a Cat
+bzoj:4843	luogu:P6968	ICPC · neerc-2016 · Expect to Wait
+bzoj:4844	luogu:P6969	ICPC · neerc-2016 · Foreign Postcards
+bzoj:4845	luogu:P6970	ICPC · neerc-2016 · Game on Graph
+bzoj:4846	luogu:P6123	ICPC · neerc-2016 · Hard Refactoring
+bzoj:4847	luogu:P6972	ICPC · neerc-2016 · Kids Designing Kids
+bzoj:4848	luogu:P6973	ICPC · neerc-2016 · List of Primes
+bzoj:4849	luogu:P6122	ICPC · neerc-2016 · Mole Tunnels
+codechef:ATKCTR	spoj:AMR12B	ICPC · amritapuri-2012 · Gandalf vs the Balrog
+codechef:BALL	spoj:AMR12C	ICPC · amritapuri-2012 · Entmoot
+codechef:CBLOCKS	spoj:AMR12I	ICPC · amritapuri-2012 · Saruman of Many Colours
+codechef:DQPERMS	spoj:AMR12F	ICPC · amritapuri-2012 · Denethors Decryption of Dequeue permutations
+codechef:FINDHOLE	spoj:AMR12A	ICPC · amritapuri-2012 · The Black Riders
+codechef:FSSYNC	spoj:AMR12K	ICPC · amritapuri-2012 · The Loyalty of the Orcs
+codechef:LIGHTS	spoj:AMR12G	ICPC · amritapuri-2012 · The Glittering Caves of Aglarond
+codechef:MINMAX	spoj:AMR12H	ICPC · amritapuri-2012 · Wormtongues Mind
+codechef:MSTRINGS	spoj:AMR12D	ICPC · amritapuri-2012 · The Mirror of Galadriel
+codechef:PSTRINGS	spoj:AMR12E	ICPC · amritapuri-2012 · Dyslexic Gollum
+codechef:RNEST	spoj:AMR12J	ICPC · amritapuri-2012 · Escape from the Mines
+kattis:3sideddice	uva:12278	ICPC · swerc-2010 · 3-Sided Dice
+kattis:aliens	uva:12206	ICPC · swerc-2009 · Stammering Aliens
+kattis:allergy	uva:11691	ICPC · nordic-2009 · Allergy Test
+kattis:antennaplacement	uva:10349	ICPC · sweden-2001 · Antenna Placement
+kattis:aspenavenue	uva:11555	ICPC · nordic-2008 · Aspen Avenue
+kattis:assemblyline	uva:12276	ICPC · swerc-2010 · Assembly Line
+kattis:ballotboxes	uva:12390	ICPC · swerc-2011 · Distributing Ballot Boxes
+kattis:ballsandneedles	uva:13169	ICPC · swerc-2016 · Balls and Needles
+kattis:beacons	uva:11696	ICPC · nordic-2009 · Beacons
+kattis:beehives2	uva:12544	ICPC · swerc-2012 · Beehives
+kattis:bestcompression	uva:11556	ICPC · nordic-2008 · Best Compression Ever
+kattis:bigpainting	uva:12886	ICPC · swerc-2014 · The Big Painting
+kattis:binarytree	uva:12685	ICPC · swerc-2013 · Binary Tree
+kattis:bitsequalizer	uva:12545	ICPC · swerc-2012 · Bits Equalizer
+kattis:blackvienna	uva:13016	ICPC · swerc-2015 · Black Vienna
+kattis:blowingcandles	uva:13292	ICPC · swerc-2017 · Blowing Candles
+kattis:bookcase	uva:12099	ICPC · nwerc-2006 · The Bookcase
+kattis:bookclub	uva:12880	ICPC · swerc-2014 · Book Club
+kattis:bowlstack	uva:12079	ICPC · nwerc-2005 · Bowlstack
+kattis:bribingeve	uva:13160	ICPC · swerc-2016 · Bribing Eve
+kattis:burglary	uva:13290	ICPC · swerc-2017 · Burglary
+kattis:caching	uva:11563	ICPC · nordic-2008 · Introspective Caching
+kattis:cairocorridor	uva:13165	ICPC · swerc-2016 · Cairo Corridor
+kattis:cakeymccakeface	uva:13282	ICPC · swerc-2017 · Cakey McCakeFace
+kattis:candlebox	uva:13161	ICPC · swerc-2016 · Candle Box
+kattis:candychain	uva:13285	ICPC · swerc-2017 · Candy Chain
+kattis:canvas	uva:13017	ICPC · swerc-2015 · Canvas Painting
+kattis:castingspells	uva:1470	ICPC · cerc-2010 · Casting Spells
+kattis:catvsdog	uva:12168	ICPC · nwerc-2008 · Cat vs. Dog
+kattis:circularlock	uva:11024	ICPC · sweden-2000 · Circular Lock
+kattis:citypark	uva:12882	ICPC · swerc-2014 · City Park
+kattis:codepermutations	uva:11698	ICPC · nordic-2009 · Code Permutations
+kattis:codetheft	uva:11557	ICPC · nordic-2008 · Code Theft
+kattis:comparinganswers	uva:12271	ICPC · swerc-2010 · Comparing Answers
+kattis:consumption	uva:12076	ICPC · nwerc-2005 · Unequalled Consumption
+kattis:copyingdna	uva:11365	ICPC · nordic-2007 · Copying DNA
+kattis:cordonbleu	uva:13288	ICPC · swerc-2017 · Cordon Bleu
+kattis:countdown	uva:12553	ICPC · swerc-2012 · Countdown
+kattis:crane2	uva:1611	ICPC · cerc-2013 · Crane
+kattis:crashingrobots	poj:2632	ICPC · nordic-2005 · Crashing Robots
+kattis:cuckoo	uva:11363	ICPC · nordic-2007 · Cuckoo Hashing
+kattis:darts	uva:12200	ICPC · swerc-2009 · Darts
+kattis:debt	uva:11366	ICPC · nordic-2007 · Circle of Debt
+kattis:decodingthehallway	uva:12681	ICPC · swerc-2013 · Decoding the Hallway
+kattis:dicecup	uva:13018	ICPC · swerc-2015 · Dice Cup
+kattis:dinner	uva:11558	ICPC · nordic-2008 · Dinner
+kattis:dinnerbet	uva:13162	ICPC · swerc-2016 · Dinner Bet
+kattis:disgruntledjudge	uva:12169	ICPC · nwerc-2008 · Disgruntled Judge
+kattis:divisible	uva:12220	ICPC · nwerc-2009 · Divisible Subsequences
+kattis:easyclimb	uva:12170	ICPC · nwerc-2008 · Easy Climb
+kattis:ecoins	uva:10306	ICPC · sweden-2001 · e-Coins
+kattis:edgedetection	uva:1526	ICPC · mcpc-2000 · Edge Detection
+kattis:electricaloutlets	poj:2636	ICPC · nordic-2005 · Electrical Outlets
+kattis:embarrassedcryptographer	poj:2635	ICPC · nordic-2005 · The Embarrassed Cryptographer
+kattis:enemyterritory	uva:12128	ICPC · nwerc-2007 · Escape from Enemy Territory
+kattis:equilibrium	uva:12166	ICPC · nwerc-2008 · Equilibrium Mobile
+kattis:equivalences	uva:12167	ICPC · nwerc-2008 · Proving Equivalences
+kattis:eventplanning	uva:11559	ICPC · nordic-2008 · Event Planning
+kattis:fairdivision	uva:12259	ICPC · nwerc-2010 · Fair Division
+kattis:fakescoreboard	uva:12272	ICPC · swerc-2010 · Fake Scoreboard
+kattis:fallingleaves	uva:1525	ICPC · mcpc-2000 · Falling Leaves
+kattis:fixingbugs	uva:11560	ICPC · nordic-2008 · Fixing the Bugs
+kattis:flightsafety	uva:12129	ICPC · nwerc-2007 · Flight Safety
+kattis:flowerytrails	uva:12878	ICPC · swerc-2014 · Flowery Trails
+kattis:freegoodies	uva:12260	ICPC · nwerc-2010 · Free Goodies
+kattis:frosting	uva:13291	ICPC · swerc-2017 · Frosting on the Cake
+kattis:fulltank	uva:11367	ICPC · nordic-2007 · Full Tank?
+kattis:funnygames	poj:2633	ICPC · nordic-2005 · Funny Games
+kattis:gameofcards	uva:13021	ICPC · swerc-2015 · Game of Cards
+kattis:genetics	uva:12201	ICPC · swerc-2009 · Genetics
+kattis:geometry	uva:12883	ICPC · swerc-2014 · Playing with Geometry
+kattis:gladiators	poj:1633	ICPC · nwerc-2003 · Gladiators
+kattis:gokigen	uva:11694	ICPC · nordic-2009 · Gokigen Naname
+kattis:gold	uva:11561	ICPC · nordic-2008 · Getting Gold
+kattis:golfbot	uva:12879	ICPC · swerc-2014 · Golf Bot
+kattis:greatswercporto	uva:12877	ICPC · swerc-2014 · GREAT + SWERC = PORTO
+kattis:guardianofdecency	uva:12083	ICPC · nwerc-2005 · Guardian of Decency
+kattis:guessthenumbers	uva:12392	ICPC · swerc-2011 · Guess the Numbers
+kattis:hardevidence	uva:11562	ICPC · nordic-2008 · Hard Evidence
+kattis:hauntedgraveyard	uva:12202	ICPC · swerc-2009 · Haunted Graveyard
+kattis:highscore	uva:12261	ICPC · nwerc-2010 · High Score
+kattis:hilldriving	uva:12262	ICPC · nwerc-2010 · Hill Driving
+kattis:hyperpyramids	uva:13166	ICPC · swerc-2016 · Pascal's Hyper-Pyramids
+kattis:industrialspy	uva:12218	ICPC · nwerc-2009 · An Industrial Spy
+kattis:ingredients	uva:13286	ICPC · swerc-2017 · Ingredients
+kattis:instruensfabulam	uva:1527	ICPC · mcpc-2000 · Instruens Fabulam
+kattis:itcanbearranged	uva:12679	ICPC · swerc-2013 · It Can Be Arranged
+kattis:joeislearningtospeak	uva:12682	ICPC · swerc-2013 · Joe is learning to speak
+kattis:jumpingmonkey	uva:12274	ICPC · swerc-2010 · Jumping Monkey
+kattis:kabobs	uva:13289	ICPC · swerc-2017 · Kabobs
+kattis:landscaping	uva:13020	ICPC · swerc-2015 · Landscaping
+kattis:lawnmower	uva:12269	ICPC · swerc-2010 · Lawn Mower
+kattis:lcmpairsum	uva:12546	ICPC · swerc-2012 · LCM Pair Sum
+kattis:lights	uva:12199	ICPC · swerc-2009 · Lights
+kattis:macarons	uva:13284	ICPC · swerc-2017 · Macarons
+kattis:manhattan	uva:10319	ICPC · sweden-2000 · Manhattan
+kattis:marchofpenguins	uva:12125	ICPC · hungary-2016 · March of the Penguins
+kattis:matchsticks	uva:12172	ICPC · nwerc-2008 · Matchsticks
+kattis:mixingcolours	uva:12678	ICPC · swerc-2013 · Mixing Colours
+kattis:moneymatters	uva:11690	ICPC · nordic-2009 · Money Matters
+kattis:moneytransfers	uva:12884	ICPC · swerc-2014 · Money Transfers
+kattis:moogle	uva:11370	ICPC · nordic-2007 · Moogle
+kattis:moretriangles	uva:11564	ICPC · nordic-2008 · Just A Few More Triangles!
+kattis:mountainroad	uva:12222	ICPC · nwerc-2009 · Mountain Road
+kattis:moviecollection	uva:1513	ICPC · nwerc-2011 · Movie collection
+kattis:necklacedecomposition	poj:2639	ICPC · nordic-2005 · Necklace Decomposition
+kattis:nesteddolls	uva:11368	ICPC · nordic-2007 · Nested Dolls
+kattis:nonnegpartsums	uva:12393	ICPC · swerc-2011 · Non-negative Partial Sums
+kattis:nullarycomputer	poj:2634	ICPC · nordic-2005 · Nullary Computer
+kattis:nuremberg	uva:12223	ICPC · nwerc-2009 · Moving to Nuremberg
+kattis:obfuscation	uva:12131	ICPC · nwerc-2007 · Obfuscation
+kattis:oddandevenzeroes	uva:12683	ICPC · swerc-2013 · Odd and Even Zeroes
+kattis:oldschooldays	uva:12548	ICPC · swerc-2012 · Old School Days
+kattis:palindromicdna	uva:12273	ICPC · swerc-2010 · Palindromic DNA
+kattis:parking2	uva:11364	ICPC · nordic-2007 · Parking
+kattis:pebblesolitaire	uva:10651	ICPC · sweden-2000 · Pebble Solitaire
+kattis:periodicpoints	uva:12270	ICPC · swerc-2010 · Periodic Points
+kattis:peskyheroes	uva:12080	ICPC · nwerc-2005 · Pesky Heroes
+kattis:phonelist	uva:11362	ICPC · nordic-2007 · Phone List
+kattis:pieceittogether	uva:1514	ICPC · nwerc-2011 · Piece it together
+kattis:pipes3	poj:2064	ICPC · nwerc-2004 · Pipes
+kattis:playground	poj:2640	ICPC · nordic-2005 · Playground
+kattis:primepath	uva:12101	ICPC · nwerc-2006 · Prime Path
+kattis:prisonrearrangement	poj:1636	ICPC · nwerc-2003 · Prison rearrangement
+kattis:promotions	uva:13015	ICPC · swerc-2015 · Promotions
+kattis:pseudorandomnumbers	poj:2061	ICPC · nwerc-2004 · Pseudo-random Numbers
+kattis:rafting	uva:12173	ICPC · nwerc-2008 · White Water Rafting
+kattis:rainfall2	uva:11692	ICPC · nordic-2009 · Rain Fall
+kattis:reducedidnumbers	uva:12081	ICPC · nwerc-2005 · Reduced ID Numbers
+kattis:remoteland	uva:12396	ICPC · swerc-2011 · Remoteland
+kattis:restaurant	uva:12198	ICPC · swerc-2009 · Working at the Restaurant
+kattis:review	uva:13164	ICPC · swerc-2016 · Performance Review
+kattis:ricochetrobots	uva:12881	ICPC · swerc-2014 · Ricochet Robots
+kattis:riskylottery	uva:13168	ICPC · swerc-2016 · Risky Lottery
+kattis:rnasecondarystructure	uva:12547	ICPC · swerc-2012 · RNA Secondary Structure
+kattis:roomassignments	uva:12224	ICPC · nwerc-2009 · Room Assignments
+kattis:safesecret	uva:12885	ICPC · swerc-2014 · The Safe Secret
+kattis:saintjohn	uva:13024	ICPC · swerc-2015 · Saint John Festival
+kattis:sculpture	uva:12171	ICPC · nwerc-2008 · Sculpture
+kattis:sellingland	uva:12265	ICPC · hungary-2011 · Selling Land
+kattis:sentryrobots	uva:12549	ICPC · swerc-2012 · Sentry Robots
+kattis:seti	poj:2065	ICPC · nwerc-2004 · SETI
+kattis:setstack	uva:12096	ICPC · nwerc-2006 · The SetStack Computer
+kattis:settlers2	uva:12225	ICPC · nwerc-2009 · Settlers of Catan
+kattis:shares	uva:12551	ICPC · swerc-2012 · Shares
+kattis:shatteredcake	uva:13287	ICPC · swerc-2017 · Shattered Cake
+kattis:sheldon	uva:13022	ICPC · swerc-2015 · Sheldon Numbers
+kattis:shopaholic	uva:11369	ICPC · hungary-2013 · Shopaholic
+kattis:shoppingmalls	uva:12680	ICPC · swerc-2013 · Shopping Malls
+kattis:sightseeingtour	poj:1637	ICPC · nwerc-2003 · Sightseeing tour
+kattis:signals	poj:1631	ICPC · nwerc-2003 · Bridging signals
+kattis:simplepolygon	uva:12226	ICPC · nwerc-2009 · Simple Polygon
+kattis:speedyescape	uva:11693	ICPC · nordic-2009 · Speedy Escape
+kattis:spidersonwater	uva:12550	ICPC · swerc-2012 · How do Spiders Walk on Water?
+kattis:stockprices	uva:12266	ICPC · nwerc-2010 · Stock Prices
+kattis:stringfactoring	uva:11022	ICPC · sweden-2000 · String Factoring
+kattis:subexpression	uva:12219	ICPC · nwerc-2009 · Common Subexpression Elimination
+kattis:submarines	uva:10348	ICPC · sweden-2001 · Submarines
+kattis:tantrix	uva:12082	ICPC · nwerc-2005 · Tantrix
+kattis:taxicab	poj:2060	ICPC · nwerc-2004 · Taxi Cab Scheme
+kattis:telephones	uva:12205	ICPC · swerc-2009 · Happy Telephones
+kattis:textprocessor	uva:13023	ICPC · swerc-2015 · Text Processor
+kattis:tickettoride	uva:12098	ICPC · nwerc-2006 · Ticket to Ride
+kattis:traindelays	uva:1518	ICPC · nwerc-2011 · Train delays
+kattis:trendingtopic	uva:12686	ICPC · swerc-2013 · Trending Topic
+kattis:tricktreat	uva:12197	ICPC · swerc-2009 · Trick or Treat
+kattis:uxuhulvoting	uva:10654	ICPC · sweden-2001 · The Uxuhul Voting System
+kattis:vase	poj:1632	ICPC · nwerc-2003 · Vase collection
+kattis:videopoker	uva:12175	ICPC · hungary-2009 · Videopoker
+kattis:vivoparc	uva:12684	ICPC · swerc-2013 · VivoParc
+kattis:watchdog	poj:2059	ICPC · nwerc-2004 · Watchdog
+kattis:whiterabbit	uva:13167	ICPC · swerc-2016 · The White Rabbit Pocket Watch
+kattis:whostheboss	poj:1634	ICPC · nwerc-2003 · Who's the boss?
+kattis:withinarmsreach	uva:13159	ICPC · swerc-2016 · Within Arm's Reach
+kattis:woodensigns	uva:13019	ICPC · swerc-2015 · Wooden Signs
+kattis:worstweather	poj:2637	ICPC · nordic-2005 · Worst Weather Ever
+kattis:wrapping	uva:10652	ICPC · sweden-2000 · Board Wrapping
+luogu:P4346	kattis:asciiaddition	ICPC · cerc-2015 · ASCII Addition
+luogu:P4349	kattis:digitdivision	ICPC · cerc-2015 · Digit Division
+luogu:P4757	kattis:parades	ICPC · cerc-2014 · Parades
+luogu:P4758	kattis:mountainouslandscape	ICPC · cerc-2014 · Mountainous Landscape
+luogu:P4759	kattis:consecutivesums	ICPC · cerc-2014 · Sums
+luogu:P4760	kattis:wheels	ICPC · cerc-2014 · Wheels
+luogu:P4761	kattis:vocabulary	ICPC · cerc-2014 · Vocabulary
+luogu:P4762	kattis:virussynthesis	ICPC · cerc-2014 · Virus Synthesis
+luogu:P4763	kattis:brickpartition	ICPC · cerc-2014 · Bricks
+luogu:P4764	kattis:porkbarrel	ICPC · cerc-2014 · Pork Barrel
+luogu:P4765	kattis:theimp	ICPC · cerc-2014 · The Imp
+luogu:P4766	kattis:spaceinvaders	ICPC · cerc-2014 · Outer Space Invaders
+luogu:P7007	kattis:rubikrectangle	ICPC · cerc-2013 · Rubik's Rectangle
+luogu:P7008	kattis:whatdoesthefoxsay	ICPC · cerc-2013 · What does the fox say?
+luogu:P7009	kattis:magicalgcd	ICPC · cerc-2013 · Magical GCD
+luogu:P7010	kattis:subway3	ICPC · cerc-2013 · Subway
+luogu:P7011	kattis:escape	ICPC · cerc-2013 · Escape
+luogu:P7012	kattis:draughts	ICPC · cerc-2013 · Draughts
+luogu:P7014	kattis:chainco	ICPC · cerc-2013 · Chain & Co.
+luogu:P7015	uva:1611	ICPC · cerc-2013 · Crane
+luogu:P7016	kattis:captainobvious	ICPC · cerc-2013 · Captain Obvious and the Rabbit-Man
+luogu:P7017	kattis:digraphs	ICPC · cerc-2013 · Digraphs
+luogu:P7093	kattis:cantstopplaying	ICPC · cerc-2014 · Can't Stop Playing
+luogu:P7456	loj:6547	ICPC · cerc-2018 · The ABCD Murderer
+luogu:P7457	loj:6548	ICPC · cerc-2018 · The Bridge on the River Kawaii
+luogu:P7458	loj:6549	ICPC · cerc-2018 · Clockwork ||ange
+luogu:P7459	loj:6550	ICPC · cerc-2018 · Reservoir Dog
+luogu:P7460	loj:6551	ICPC · cerc-2018 · Trees Gump
+luogu:P7461	loj:6552	ICPC · cerc-2018 · Incredible Hull
+luogu:P7462	loj:6553	ICPC · cerc-2018 · Shooter Island
+luogu:P7463	loj:6554	ICPC · cerc-2018 · The Lord of the Kings
+luogu:P7464	loj:6555	ICPC · cerc-2018 · The Silence of the Lamps
+luogu:P7465	loj:6556	ICPC · cerc-2018 · Matrice
+luogu:P7466	loj:6557	ICPC · cerc-2018 · Mirrority Report
+luogu:P7467	loj:6558	ICPC · cerc-2018 · Game of Stones
+luogu:P12620	kattis:atotientquotient	ICPC · nac-2025 · A Totient Quotient
+luogu:P12621	kattis:circleofleaf	ICPC · nac-2025 · Circle of Leaf
+luogu:P12622	kattis:entrapment	ICPC · nac-2025 · Entrapment
+luogu:P12623	kattis:geometryrush	ICPC · nac-2025 · Geometry Rush
+luogu:P12624	kattis:humansvsai	ICPC · nac-2025 · Humans vs AI
+luogu:P12625	kattis:mobgrinder	ICPC · nac-2025 · Mob Grinder
+luogu:P12626	kattis:mostsceniccycle	ICPC · nac-2025 · Most Scenic Cycle
+luogu:P12627	kattis:ornamentsonatree	ICPC · nac-2025 · Ornaments on a Tree
+luogu:P12628	kattis:polygonpartition	ICPC · nac-2025 · Polygon Partition
+luogu:P12629	kattis:poppingballoons	ICPC · nac-2025 · Popping Balloons
+luogu:P12630	kattis:slatomography	ICPC · nac-2025 · SLA Tomography
+luogu:P12631	kattis:solarfarm	ICPC · nac-2025 · Solar Farm
+luogu:P12632	kattis:thisissparta	ICPC · nac-2025 · This Is Sparta!
+luogu:P12778	aoj:1455	ICPC · japan-2024 · Ribbon on the Christmas Present
+luogu:P12779	aoj:1456	ICPC · japan-2024 · The Sparsest Number in Between
+luogu:P12780	aoj:1457	ICPC · japan-2024 · Omnes Viae Yokohamam Ducunt?
+luogu:P12781	aoj:1458	ICPC · japan-2024 · Tree Generators
+luogu:P12782	aoj:1459	ICPC · japan-2024 · E-Circuit Is Now on Sale!
+luogu:P12783	aoj:1460	ICPC · japan-2024 · The Farthest Point
+luogu:P12784	aoj:1461	ICPC · japan-2024 · Beyond the Former Explorer
+luogu:P12785	aoj:1462	ICPC · japan-2024 · Remodeling the Dungeon 2
+luogu:P12786	aoj:1463	ICPC · japan-2024 · Greatest of the Greatest Common Divisors
+luogu:P12787	aoj:1464	ICPC · japan-2024 · Mixing Solutions
+luogu:P12788	aoj:1465	ICPC · japan-2024 · Scheduling Two Meetings
+luogu:P12789	aoj:1466	ICPC · japan-2024 · Peculiar Protocol
+luogu:P13666	kattis:adolescentarchitecture2	ICPC · germany-2023 · Adolescent Architecture 2
+luogu:P13667	kattis:balloondarts	ICPC · germany-2023 · Balloon Darts
+luogu:P13668	kattis:cosmiccommute	ICPC · germany-2023 · Cosmic Commute
+luogu:P13669	kattis:dnddice	ICPC · germany-2023 · DnD Dice
+luogu:P13670	kattis:eszett	ICPC · germany-2023 · Eszett
+luogu:P13671	kattis:freestylemasonry	ICPC · germany-2023 · Freestyle Masonry
+luogu:P13672	kattis:germanconferenceforpubliccounting	ICPC · germany-2023 · German Conference for Public Counting
+luogu:P13673	kattis:highwaycombinatorics	ICPC · germany-2023 · Highway Combinatorics
+luogu:P13674	kattis:investigatingfrogbehaviouronlilypadpatterns	ICPC · germany-2023 · Investigating Frog Behaviour on Lily Pad Patterns
+luogu:P13675	kattis:japaneselottery	ICPC · germany-2023 · Japanese Lottery
+luogu:P13676	kattis:kaldorianknights	ICPC · germany-2023 · Kaldorian Knights
+luogu:P13677	kattis:loopinvariant	ICPC · germany-2023 · Loop Invariant
+luogu:P13678	kattis:mischievousmath	ICPC · germany-2023 · Mischievous Math
+luogu:P13700	kattis:arrangingadapters	ICPC · nwerc-2023 · Arranging Adapters
+luogu:P13701	kattis:brickwork	ICPC · nwerc-2023 · Brickwork
+luogu:P13702	kattis:chairdance	ICPC · nwerc-2023 · Chair Dance
+luogu:P13703	kattis:datepicker	ICPC · nwerc-2023 · Date Picker
+luogu:P13704	kattis:exponentiation	ICPC · nwerc-2023 · Exponentiation
+luogu:P13705	kattis:fixingfractions	ICPC · nwerc-2023 · Fixing Fractions
+luogu:P13706	kattis:galaxyquest2	ICPC · nwerc-2023 · Galaxy Quest
+luogu:P13707	kattis:higherarithmetic	ICPC · nwerc-2023 · Higher Arithmetic
+luogu:P13708	kattis:isolatedisland	ICPC · nwerc-2023 · Isolated Island
+luogu:P13709	kattis:joggingtour	ICPC · nwerc-2023 · Jogging Tour
+luogu:P13710	kattis:klompendans	ICPC · nwerc-2023 · Klompendans
+luogu:P13711	kattis:lateraldamage	ICPC · nwerc-2023 · Lateral Damage
+luogu:P13716	kattis:alienattack2	ICPC · germany-2024 · Alien Attack 2
+luogu:P13717	kattis:bookshelfbottleneck	ICPC · germany-2024 · Bookshelf Bottleneck
+luogu:P13718	kattis:copycatcatcher	ICPC · germany-2024 · Copycat Catcher
+luogu:P13719	kattis:darkalley	ICPC · germany-2024 · Dark Alley
+luogu:P13720	kattis:evenoddgame	ICPC · germany-2024 · Even Odd Game
+luogu:P13721	kattis:fairfruitcake	ICPC · germany-2024 · Fair Fruitcake Fragmenting
+luogu:P13722	kattis:geometricgridlock	ICPC · germany-2024 · Geometric Gridlock
+luogu:P13723	kattis:headlineheat	ICPC · germany-2024 · Headline Heat
+luogu:P13724	kattis:interference	ICPC · germany-2024 · Interference
+luogu:P13725	kattis:jigsawpresent	ICPC · germany-2024 · Jigsaw Present
+luogu:P13726	kattis:kittenofchaos	ICPC · germany-2024 · Kitten of Chaos
+luogu:P13727	kattis:laundry	ICPC · germany-2024 · Laundry
+luogu:P13728	kattis:musicalmending	ICPC · germany-2024 · Musical Mending
+luogu:P13739	kattis:alphabeticalaristocrats	ICPC · nwerc-2024 · Alphabetical Aristocrats
+luogu:P13740	kattis:binarysearch	ICPC · nwerc-2024 · Binary Search
+luogu:P13741	kattis:connectfive	ICPC · nwerc-2024 · Connect Five
+luogu:P13742	kattis:dutchdemocracy	ICPC · nwerc-2024 · Dutch Democracy
+luogu:P13743	kattis:evolvingetymology	ICPC · nwerc-2024 · Evolving Etymology
+luogu:P13744	kattis:flowingfountain	ICPC · nwerc-2024 · Flowing Fountain
+luogu:P13745	kattis:gluedgrid	ICPC · nwerc-2024 · Glued Grid
+luogu:P13746	kattis:hashcollision	ICPC · nwerc-2024 · Hash Collision
+luogu:P13747	kattis:itsakindofmagic	ICPC · nwerc-2024 · It's a Kind of Magic
+luogu:P13748	kattis:jibjob	ICPC · nwerc-2024 · Jib Job
+luogu:P13749	kattis:kruidnoten	ICPC · nwerc-2024 · Kruidnoten
+luogu:P13750	kattis:limitedlibrary	ICPC · nwerc-2024 · Limited Library
+luogu:P13751	kattis:mousetrap	ICPC · nwerc-2024 · Mouse Trap
+luogu:P14495	kattis:arithmeticadaptation	ICPC · nordic-2025 · Arithmetic Adaptation
+luogu:P14496	kattis:bohemianbookshelf	ICPC · nordic-2025 · Bohemian Bookshelf
+luogu:P14497	kattis:crochetcompetition	ICPC · nordic-2025 · Crochet Competition
+luogu:P14498	kattis:dunedash	ICPC · nordic-2025 · Dune Dash
+luogu:P14499	kattis:egyptianequality	ICPC · nordic-2025 · Egyptian Equality
+luogu:P14500	kattis:followerforensics	ICPC · nordic-2025 · Follower Forensics
+luogu:P14501	kattis:gottatradesomeofem	ICPC · nordic-2025 · Gotta Trade Some of 'Em
+luogu:P14502	kattis:hiddenpermutation	ICPC · nordic-2025 · Hidden Permutation
+luogu:P14503	kattis:instagraph	ICPC · nordic-2025 · Instagraph
+luogu:P14504	kattis:jump	ICPC · nordic-2025 · Jump
+luogu:P14814	aoj:1444	ICPC · japan-2023 · Yokohama Phenomena
+luogu:P14815	aoj:1445	ICPC · japan-2023 · Rank Promotion
+luogu:P14816	aoj:1446	ICPC · japan-2023 · Ferris Wheel
+luogu:P14817	aoj:1447	ICPC · japan-2023 · Nested Repetition Compression
+luogu:P14818	aoj:1448	ICPC · japan-2023 · Chayas
+luogu:P14819	aoj:1449	ICPC · japan-2023 · Color Inversion on a Huge Chessboard
+luogu:P14820	aoj:1450	ICPC · japan-2023 · Fortune Telling
+luogu:P14821	aoj:1451	ICPC · japan-2023 · Task Assignment to Two Employees
+luogu:P14822	aoj:1452	ICPC · japan-2023 · Liquid Distribution
+luogu:P14823	aoj:1453	ICPC · japan-2023 · Do It Yourself?
+luogu:P14824	aoj:1454	ICPC · japan-2023 · Probing the Disk
+luogu:P14842	aoj:1433	ICPC · japan-2022 · Hasty Santa Claus
+luogu:P14843	aoj:1434	ICPC · japan-2022 · Interactive Number Guessing
+luogu:P14844	aoj:1435	ICPC · japan-2022 · Secure the Top Secret
+luogu:P14845	aoj:1436	ICPC · japan-2022 · Move One Coin
+luogu:P14846	aoj:1437	ICPC · japan-2022 · Incredibly Cute Penguin Chicks
+luogu:P14847	aoj:1438	ICPC · japan-2022 · Make a Loop
+luogu:P14848	aoj:1439	ICPC · japan-2022 · Remodeling the Dungeon
+luogu:P14849	aoj:1440	ICPC · japan-2022 · Cake Decoration
+luogu:P14850	aoj:1441	ICPC · japan-2022 · Quiz Contest
+luogu:P14851	aoj:1442	ICPC · japan-2022 · Traveling Salesperson in an Island
+luogu:P14852	aoj:1443	ICPC · japan-2022 · New Year Festival
+luogu:P14853	aoj:1422	ICPC · japan-2021 · Loop of Chocolate
+luogu:P14854	aoj:1423	ICPC · japan-2021 · Lottery Fun Time
+luogu:P14856	aoj:1425	ICPC · japan-2021 · Wireless Communication Network
+luogu:P14857	aoj:1426	ICPC · japan-2021 · Planning Railroad Discontinuation
+luogu:P14858	aoj:1427	ICPC · japan-2021 · It’s Surely Complex
+luogu:P14859	aoj:1428	ICPC · japan-2021 · Genealogy of Puppets
+luogu:P14861	aoj:1430	ICPC · japan-2021 · Even Division
+luogu:P14862	aoj:1431	ICPC · japan-2021 · The Cross Covers Everything
+luogu:P14863	aoj:1432	ICPC · japan-2021 · Distributing the Treasure
+luogu:P14864	aoj:1411	ICPC · japan-2020 · Three-Axis Views
+luogu:P14865	aoj:1412	ICPC · japan-2020 · Secrets of Legendary Treasure
+luogu:P14866	aoj:1413	ICPC · japan-2020 · Short Coding
+luogu:P14867	aoj:1414	ICPC · japan-2020 · Colorful Rectangle
+luogu:P14868	aoj:1415	ICPC · japan-2020 · Jewelry Size
+luogu:P14869	aoj:1416	ICPC · japan-2020 · Solar Car
+luogu:P14870	aoj:1417	ICPC · japan-2020 · To be Connected, or not to be, that is the Question
+luogu:P14871	aoj:1418	ICPC · japan-2020 · LCM of GCDs
+luogu:P14872	aoj:1419	ICPC · japan-2020 · High-Tech Detective
+luogu:P14873	aoj:1420	ICPC · japan-2020 · Formica Sokobanica
+luogu:P14874	aoj:1421	ICPC · japan-2020 · Suffixes may Contain Prefixes
+luogu:P14875	aoj:1400	ICPC · japan-2019 · Fast Forwarding
+luogu:P14876	aoj:1401	ICPC · japan-2019 · Estimating the Flood Risk
+luogu:P14877	aoj:1402	ICPC · japan-2019 · Wall Painting
+luogu:P14878	aoj:1403	ICPC · japan-2019 · Twin Trees Bros.
+luogu:P14879	aoj:1404	ICPC · japan-2019 · Reordering the Documents
+luogu:P14880	aoj:1405	ICPC · japan-2019 · Halting Problem
+luogu:P14881	aoj:1406	ICPC · japan-2019 · Ambiguous Encoding
+luogu:P14882	aoj:1407	ICPC · japan-2019 · Parentheses Editor
+luogu:P14883	aoj:1408	ICPC · japan-2019 · One-Way Conveyors
+luogu:P14884	aoj:1409	ICPC · japan-2019 · Fun Region
+luogu:P14885	aoj:1410	ICPC · japan-2019 · Draw in Straight Lines
+luogu:P14893	aoj:1389	ICPC · japan-2018 · Digits Are Not Just Characters
+luogu:P14894	aoj:1390	ICPC · japan-2018 · Arithmetic Progressions
+luogu:P14895	aoj:1391	ICPC · japan-2018 · Emergency Evacuation
+luogu:P14896	aoj:1392	ICPC · japan-2018 · Shortest Common Non-Subsequence
+luogu:P14897	aoj:1393	ICPC · japan-2018 · Eulerian Flight Tour
+luogu:P14898	aoj:1394	ICPC · japan-2018 · Fair Chocolate-Cutting
+luogu:P14899	aoj:1395	ICPC · japan-2018 · What Goes Up Must Come Down
+luogu:P14900	aoj:1396	ICPC · japan-2018 · Four-Coloring
+luogu:P14901	aoj:1397	ICPC · japan-2018 · Ranks
+luogu:P14902	aoj:1398	ICPC · japan-2018 · Colorful Tree
+luogu:P14903	aoj:1399	ICPC · japan-2018 · Sixth Sense
+luogu:P15135	kattis:adjustingdrones	ICPC · swerc-2025 · Adjusting Drones
+luogu:P15136	kattis:billionplayersgame	ICPC · swerc-2025 · Billion Players Game
+luogu:P15137	kattis:chamberofsecrets2	ICPC · swerc-2025 · Chamber of Secrets 2
+luogu:P15138	kattis:dungeonequilibrium	ICPC · swerc-2025 · Dungeon Equilibrium
+luogu:P15139	kattis:expansionplan2	ICPC · swerc-2025 · Expansion Plan 2
+luogu:P15140	kattis:factorytable	ICPC · swerc-2025 · Factory Table
+luogu:P15141	kattis:gitgud	ICPC · swerc-2025 · Git Gud
+luogu:P15142	kattis:hypersmawkbros	ICPC · swerc-2025 · Hyper Smawk Bros
+luogu:P15143	kattis:isaacqueries	ICPC · swerc-2025 · Isaac's Queries
+luogu:P15144	kattis:jewelsbuilding	ICPC · swerc-2025 · Jewels Building
+luogu:P15145	kattis:keygen3	ICPC · swerc-2025 · Keygen 3
+luogu:P15207	kattis:arcadecrane	ICPC · nwerc-2025 · Arcade Crane
+luogu:P15208	kattis:bisectingbargain	ICPC · nwerc-2025 · Bisecting Bargain
+luogu:P15209	kattis:canalcrossing	ICPC · nwerc-2025 · Canal Crossing
+luogu:P15210	kattis:dreamcatcher	ICPC · nwerc-2025 · Dreamcatcher
+luogu:P15211	kattis:erraticlights	ICPC · nwerc-2025 · Erratic Lights
+luogu:P15212	kattis:groupphoto	ICPC · nwerc-2025 · Group Photo
+luogu:P15214	kattis:illuminatedstalls	ICPC · nwerc-2025 · Illuminated Stalls
+luogu:P15216	kattis:kitfinding	ICPC · nwerc-2025 · KIT Finding
+luogu:P15217	kattis:lastchristmas	ICPC · nwerc-2025 · Last Christmas
+luogu:P15218	uva:13282	ICPC · swerc-2017 · Cakey McCakeFace
+luogu:P15219	kattis:table	ICPC · swerc-2017 · Table
+luogu:P15220	uva:13284	ICPC · swerc-2017 · Macarons
+luogu:P15221	uva:13285	ICPC · swerc-2017 · Candy Chain
+luogu:P15222	uva:13286	ICPC · swerc-2017 · Ingredients
+luogu:P15223	uva:13287	ICPC · swerc-2017 · Shattered Cake
+luogu:P15224	uva:13288	ICPC · swerc-2017 · Cordon Bleu
+luogu:P15225	uva:13289	ICPC · swerc-2017 · Kabobs
+luogu:P15226	uva:13290	ICPC · swerc-2017 · Burglary
+luogu:P15227	uva:13291	ICPC · swerc-2017 · Frosting on the Cake
+luogu:P15228	uva:13292	ICPC · swerc-2017 · Blowing Candles
+luogu:P15328	kattis:aroundthetable	ICPC · germany-2025 · Around the Table
+luogu:P15329	kattis:bustlingbusride	ICPC · germany-2025 · Bustling Busride
+luogu:P15330	kattis:congklak	ICPC · germany-2025 · Congklak
+luogu:P15331	kattis:demandforcycling	ICPC · germany-2025 · Demand for Cycling
+luogu:P15332	kattis:engineeringexcellence	ICPC · germany-2025 · Engineering Excellence
+luogu:P15333	kattis:fairandsquare	ICPC · germany-2025 · Fair and Square
+luogu:P15334	kattis:generatingcoolpasswordscompany	ICPC · germany-2025 · Generating Cool Passwords Company
+luogu:P15335	kattis:happyhookup	ICPC · germany-2025 · Happy Hookup
+luogu:P15336	kattis:islandurbanism	ICPC · germany-2025 · Island Urbanism
+luogu:P15338	kattis:karlsruheskyline	ICPC · germany-2025 · Karlsruhe Skyline
+luogu:P15339	kattis:labourlaws	ICPC · germany-2025 · Labour Laws
+luogu:P15340	kattis:mexhex	ICPC · germany-2025 · Mex Hex
+luogu:P15428	kattis:fairshare	ICPC · nwerc-2025 · Fair Share
+luogu:P15476	kattis:kingdoms	ICPC · cerc-2012 · Kingdoms
+luogu:P15477	kattis:whowantstoliveforever	ICPC · cerc-2012 · Who Wants to Live Forever?
+luogu:P15478	kattis:chemistsvows	ICPC · cerc-2012 · Chemist's vows
+luogu:P15479	kattis:nonboringsequences	ICPC · cerc-2012 · Non-boring sequences
+luogu:P15480	kattis:wordequations	ICPC · cerc-2012 · Word Equations
+luogu:P15482	kattis:jewelheist	ICPC · cerc-2012 · Jewel Heist
+luogu:P15483	kattis:dartscores	ICPC · cerc-2012 · Darts
+luogu:P15484	kattis:thedragonandtheknights	ICPC · cerc-2012 · The Dragon and the Knights
+luogu:P15485	kattis:conservation	ICPC · cerc-2012 · Conservation
+luogu:P15486	kattis:graphicmadness	ICPC · cerc-2012 · Graphic Madness
+luogu:P15875	kattis:acornquarrels	ICPC · nac-2026 · Acorn Quarrels
+luogu:P15876	kattis:bossrush	ICPC · nac-2026 · Boss Rush
+luogu:P15877	kattis:cablepruning	ICPC · nac-2026 · Cable Pruning
+luogu:P15878	kattis:drawyourdeck	ICPC · nac-2026 · Draw Your Deck
+luogu:P15879	kattis:eviljudges	ICPC · nac-2026 · Evil Judges
+luogu:P15880	kattis:friendmeetup	ICPC · nac-2026 · Friend Meetup
+luogu:P15881	kattis:gemstonedowsing	ICPC · nac-2026 · Gemstone Dowsing
+luogu:P15882	kattis:heistofthecentury	ICPC · nac-2026 · Heist of the Century
+luogu:P15883	kattis:idontmisspennies	ICPC · nac-2026 · I Don't Miss Pennies
+luogu:P15884	kattis:jellyfusion	ICPC · nac-2026 · Jelly Fusion
+luogu:P15885	kattis:kindergartenrevisited	ICPC · nac-2026 · Kindergarten Revisited
+luogu:P15886	kattis:leakingsantassecrets	ICPC · nac-2026 · Leaking Santa's Secrets
+luogu:P15887	kattis:makiconveyorbelt	ICPC · nac-2026 · Maki Conveyor Belt
+luogu:P15995	kattis:anothercoinweighingpuzzle	ICPC · nac-2020 · Another Coin Weighing Puzzle
+luogu:P15996	kattis:minibattleship	ICPC · nac-2020 · Mini Battleship
+luogu:P15997	kattis:bomas	ICPC · nac-2020 · Bomas
+luogu:P15998	kattis:allkill	ICPC · nac-2020 · All Kill
+luogu:P15999	kattis:gridguardian	ICPC · nac-2020 · Grid Guardian
+luogu:P16001	kattis:icpccamp	ICPC · nac-2020 · ICPC Camp
+luogu:P16002	kattis:letterwheels	ICPC · nac-2020 · Letter Wheels
+luogu:P16003	kattis:editingexplosion	ICPC · nac-2020 · Editing Explosion
+luogu:P16004	kattis:lunchtimenamerecall	ICPC · nac-2020 · Lunchtime Name Recall
+luogu:P16005	kattis:rootedsubtrees	ICPC · nac-2020 · Rooted Subtrees
+luogu:P16006	kattis:tombraider	ICPC · nac-2020 · Tomb Raider
+luogu:P16013	kattis:andpermutation	ICPC · nac-2021 · AND Permutation
+luogu:P16014	kattis:appleorchard	ICPC · nac-2021 · Apple Orchard
+luogu:P16015	kattis:cleaningrobot	ICPC · nac-2021 · Cleaning Robot
+luogu:P16016	kattis:contestconstruction	ICPC · nac-2021 · Contest Construction
+luogu:P16017	kattis:ketekcounting	ICPC · nac-2021 · Ketek Counting
+luogu:P16018	kattis:mountainouspalindromesubarray	ICPC · nac-2021 · Mountainous Palindromic Subarray
+luogu:P16019	kattis:permutationcfg	ICPC · nac-2021 · Permutation CFG
+luogu:P16020	kattis:specialcycle	ICPC · nac-2021 · Special Cycle
+luogu:P16021	kattis:thekingsguards	ICPC · nac-2021 · The King's Guards
+luogu:P16022	kattis:thepaladin	ICPC · nac-2021 · The Paladin
+luogu:P16023	kattis:tokengame	ICPC · nac-2021 · Token Game
+luogu:P16024	kattis:travelog	ICPC · nac-2021 · TraveLog
+luogu:P16025	kattis:youbethejudge2	ICPC · nac-2021 · You be The Judge, Again
+luogu:P16041	kattis:contacttracing2	ICPC · nac-2022 · Contact Tracing
+luogu:P16042	kattis:cookiecutter2	ICPC · nac-2022 · Cookie Cutter
+luogu:P16043	kattis:cram	ICPC · nac-2022 · Cram
+luogu:P16044	kattis:doublesort	ICPC · nac-2022 · Double Sort
+luogu:P16045	kattis:gcdharmony	ICPC · nac-2022 · GCD Harmony
+luogu:P16046	kattis:leaderboardeffect	ICPC · nac-2022 · Leaderboard Effect
+luogu:P16047	kattis:raftingtrip	ICPC · nac-2022 · Rafting Trip
+luogu:P16048	kattis:rankedchoicespoiling	ICPC · nac-2022 · Ranked Choice Spoiling
+luogu:P16049	kattis:reset	ICPC · nac-2022 · Reset
+luogu:P16050	kattis:tictactoecounting	ICPC · nac-2022 · Tic Tac Toe Counting
+luogu:P16051	kattis:transparency	ICPC · nac-2022 · Transparency
+luogu:P16052	kattis:triangularlogs	ICPC · nac-2022 · Triangular Logs
+luogu:P16053	kattis:wordladder3	ICPC · nac-2022 · Word Ladder
+luogu:P16069	kattis:allergentesting	ICPC · nac-2023 · Allergen Testing
+luogu:P16070	kattis:atreeandtwoedges	ICPC · nac-2023 · A Tree and Two Edges
+luogu:P16071	kattis:brokenminimumspanningtree	ICPC · nac-2023 · Broken Minimum Spanning Tree
+luogu:P16072	kattis:failfast	ICPC · nac-2023 · Fail Fast
+luogu:P16073	kattis:firstlast	ICPC · nac-2023 · First Last
+luogu:P16074	kattis:foursquare	ICPC · nac-2023 · Four Square
+luogu:P16075	kattis:frequentflier	ICPC · nac-2023 · Frequent Flier
+luogu:P16076	kattis:gameshowelimination	ICPC · nac-2023 · Game Show Elimination
+luogu:P16077	kattis:powerofdivisors	ICPC · nac-2023 · Power of Divisors
+luogu:P16078	kattis:repetitivestringinvention	ICPC · nac-2023 · Repetitive String Invention
+luogu:P16079	kattis:spacealignment	ICPC · nac-2023 · Space Alignment
+luogu:P16080	kattis:splittingpairs	ICPC · nac-2023 · Splitting Pairs
+luogu:P16081	kattis:whowatchesthewatchmen	ICPC · nac-2023 · Who Watches the Watchmen?
+luogu:P16082	kattis:arresteddevelopment	ICPC · nac-2024 · Arrested Development
+luogu:P16083	kattis:champernownesubstring	ICPC · nac-2024 · Champernowne Substring
+luogu:P16084	kattis:comparator	ICPC · nac-2024 · Comparator
+luogu:P16085	kattis:dihedralgroup	ICPC · nac-2024 · Dihedral Group
+luogu:P16086	kattis:housedeconstruction	ICPC · nac-2024 · House Deconstruction
+luogu:P16087	kattis:magicbeancube	ICPC · nac-2024 · Magic Bean
+luogu:P16088	kattis:manhattanwalk	ICPC · nac-2024 · Manhattan Walk
+luogu:P16089	kattis:mountaincraft	ICPC · nac-2024 · MountainCraft
+luogu:P16090	kattis:notanotherconstructive	ICPC · nac-2024 · Not Another Constructive!
+luogu:P16091	kattis:passportstamps	ICPC · nac-2024 · Passport Stamps
+luogu:P16092	kattis:shadowline	ICPC · nac-2024 · Shadow Line
+luogu:P16093	kattis:squareoftriangles	ICPC · nac-2024 · Square of Triangles
+luogu:P16094	kattis:traininground2	ICPC · nac-2024 · Training, Round 2
+luogu:P16095	kattis:pieceofcake	ICPC · naipc-2019 · Piece of Cake
+luogu:P16096	kattis:busyboard	ICPC · naipc-2019 · Busy Board
+luogu:P16097	kattis:costofliving	ICPC · naipc-2019 · Cost of Living
+luogu:P16098	kattis:itsamodmodmodmodworld	ICPC · naipc-2019 · It's a Mod, Mod, Mod, Mod World
+luogu:P16099	kattis:monotony	ICPC · naipc-2019 · Monotony
+luogu:P16100	kattis:heapsoffun	ICPC · naipc-2019 · Heaps of Fun
+luogu:P16101	kattis:intersectingrectangles	ICPC · naipc-2019 · Intersecting Rectangles
+luogu:P16102	kattis:rocketpoweredhovercraft	ICPC · naipc-2019 · Rocket Powered Hovercraft
+luogu:P16103	kattis:cuttingstrings	ICPC · naipc-2019 · Cutting Strings
+luogu:P16104	kattis:subsequencesinsubstrings	ICPC · naipc-2019 · Subsequences in Substrings
+luogu:P16105	kattis:knightofthetarotcards	ICPC · naipc-2019 · Knight of the Tarot Cards
+luogu:P16106	kattis:planestrainsbutnotautomobiles	ICPC · naipc-2019 · Planes, Trains, but not Automobiles
+luogu:P16107	kattis:xorsequences	ICPC · naipc-2019 · XOR Sequences
+luogu:P16127	kattis:cutitout	ICPC · naipc-2018 · Cut It Out!
+luogu:P16128	kattis:doubleclique	ICPC · naipc-2018 · Double Clique
+luogu:P16129	kattis:flashingfluorescents	ICPC · naipc-2018 · Flashing Fluorescents
+luogu:P16130	kattis:missinggnomes	ICPC · naipc-2018 · Missing Gnomes
+luogu:P16131	kattis:prefixfreecode	ICPC · naipc-2018 · Prefix Free Code
+luogu:P16132	kattis:probedroids	ICPC · naipc-2018 · Probe Droids
+luogu:P16133	kattis:rainbowgraph	ICPC · naipc-2018 · Rainbow Graph
+luogu:P16134	kattis:recovery	ICPC · naipc-2018 · Recovery
+luogu:P16135	kattis:redblacktree	ICPC · naipc-2018 · Red Black Tree
+luogu:P16136	kattis:winterfestival	ICPC · naipc-2018 · Winter Festival
+luogu:P16137	kattis:zoninghouses	ICPC · naipc-2018 · Zoning Houses
+luogu:P16142	kattis:piecesofparentheses	ICPC · naipc-2017 · Pieces of Parentheses
+luogu:P16143	kattis:starsinacan	ICPC · naipc-2017 · Stars in a Can
+luogu:P16144	kattis:stretchingstreamers	ICPC · naipc-2017 · Stretching Streamers
+luogu:P16145	kattis:heapstrees	ICPC · naipc-2017 · Heaps from Trees
+luogu:P16146	kattis:blazingnewtrails	ICPC · naipc-2017 · Blazing New Trails
+luogu:P16147	kattis:idf	ICPC · naipc-2017 · Incremental Double Free Strings
+luogu:P16148	kattis:applemarket	ICPC · naipc-2017 · Apple Market
+luogu:P16149	kattis:maxcolorclique	ICPC · naipc-2017 · Maximum Color Clique
+luogu:P16150	kattis:skiresort	ICPC · naipc-2017 · Ski Resort
+luogu:P16151	kattis:yinyangstones	ICPC · naipc-2017 · Yin and Yang Stones
+luogu:P16152	kattis:unbalancedparentheses	ICPC · naipc-2017 · Unbalanced Parentheses
+luogu:P16153	kattis:antiques	ICPC · naipc-2016 · Fancy Antiques
+luogu:P16154	kattis:bracketnotation	ICPC · naipc-2016 · Alternative Bracket Notation
+luogu:P16155	kattis:greetings	ICPC · naipc-2016 · Greetings!
+luogu:P16156	kattis:programmingteam	ICPC · naipc-2016 · Programming Team
+luogu:P16157	kattis:kinversions	ICPC · naipc-2016 · K-Inversions
+luogu:P16158	kattis:scenes	ICPC · naipc-2016 · Mountain Scenes
+luogu:P16159	kattis:symmetry	ICPC · naipc-2016 · Symmetry
+luogu:P16160	kattis:thief	ICPC · naipc-2016 · Jewel Thief
+luogu:P16161	kattis:tourists	ICPC · naipc-2016 · Tourists
+luogu:P16162	kattis:whiteboard	ICPC · naipc-2016 · Whiteboard
+luogu:P16163	kattis:yatp	ICPC · naipc-2016 · YATP
+luogu:P16164	kattis:areaofeffect	ICPC · naipc-2015 · Area of Effect
+luogu:P16165	kattis:canyon	ICPC · naipc-2015 · Canyon Mapping
+luogu:P16166	kattis:checkerboard	ICPC · naipc-2015 · Magic Checkerboard
+luogu:P16167	kattis:extensiveor	ICPC · naipc-2015 · Extensive Or
+luogu:P16168	kattis:primal	ICPC · naipc-2015 · Primal Partitions
+luogu:P16169	kattis:sandart	ICPC · naipc-2015 · Sand Art
+luogu:P16170	kattis:stretching	ICPC · naipc-2015 · String Stretching
+luogu:P16171	kattis:vending	ICPC · naipc-2015 · Vending Machine
+luogu:P16172	kattis:zamboni	ICPC · naipc-2015 · Rainbow Zamboni
+luogu:P16173	kattis:zigzag	ICPC · naipc-2015 · Zig Zag Nametag
+luogu:P16174	kattis:banjo	ICPC · naipc-2014 · Banjo
+luogu:P16175	kattis:cheats	ICPC · naipc-2014 · Cheats
+luogu:P16176	kattis:diplomacy	ICPC · naipc-2014 · Diplomacy
+luogu:P16177	kattis:fantasticproblem	ICPC · naipc-2014 · Fantastic Problem
+luogu:P16178	kattis:gcds	ICPC · naipc-2014 · GCDs
+luogu:P16179	kattis:goldbandits	ICPC · naipc-2014 · Gold Bandits
+luogu:P16180	kattis:estate	ICPC · naipc-2014 · Integer Estate Agent
+luogu:P16181	kattis:reconnaissance	ICPC · naipc-2014 · Reconnaissance
+luogu:P16182	kattis:supermario169	ICPC · naipc-2014 · Super Mario 169
+luogu:P16183	kattis:twoknights	ICPC · naipc-2014 · Two Knights' Poem
+luogu:P16973	kattis:ascendingphoto	ICPC · nwerc-2017 · Ascending Photo
+luogu:P16974	kattis:bossbattle	ICPC · nwerc-2017 · Boss Battle
+luogu:P16975	kattis:connectdots	ICPC · nwerc-2017 · Connect the Dots
+luogu:P16976	kattis:dunglish	ICPC · nwerc-2017 · Dunglish
+luogu:P16977	kattis:englishrestaurant	ICPC · nwerc-2017 · English Restaurant
+luogu:P16978	kattis:factorfree	ICPC · nwerc-2017 · Factor-Free Tree
+luogu:P16979	kattis:glyphrecognition	ICPC · nwerc-2017 · Glyph Recognition
+luogu:P16980	kattis:highscore2	ICPC · nwerc-2017 · High Score
+luogu:P16981	kattis:installingapps	ICPC · nwerc-2017 · Installing Apps
+luogu:P16982	kattis:jugglingtroupe	ICPC · nwerc-2017 · Juggling Troupe
+luogu:P16983	kattis:knockout	ICPC · nwerc-2017 · Knockout Tournament
+luogu:P16984	kattis:accesspoints	ICPC · nwerc-2018 · Access Points
+luogu:P16985	kattis:brexitnegotiations	ICPC · nwerc-2018 · Brexit Negotiations
+luogu:P16986	kattis:circuitdesign	ICPC · nwerc-2018 · Circuit Board Design
+luogu:P16987	kattis:datepickup	ICPC · nwerc-2018 · Date Pickup
+luogu:P16988	kattis:equality	ICPC · nwerc-2018 · Equality Control
+luogu:P16989	kattis:fastestspeedrun	ICPC · nwerc-2018 · Fastest Speedrun
+luogu:P16990	kattis:gamedesign	ICPC · nwerc-2018 · Game Design
+luogu:P16991	kattis:harddrive	ICPC · nwerc-2018 · Hard Drive
+luogu:P16992	kattis:inflation	ICPC · nwerc-2018 · Inflation
+luogu:P16993	kattis:jinxedbetting	ICPC · nwerc-2018 · Jinxed Betting
+luogu:P16994	kattis:kleptography	ICPC · nwerc-2018 · Kleptography
+luogu:P16999	kattis:averagerank	ICPC · nwerc-2019 · Average Rank
+luogu:P17000	kattis:balancedcut	ICPC · nwerc-2019 · Balanced Cut
+luogu:P17001	kattis:canvasline	ICPC · nwerc-2019 · Canvas Line
+luogu:P17002	kattis:disposableswitches	ICPC · nwerc-2019 · Disposable Switches
+luogu:P17003	kattis:expeditiouscubing	ICPC · nwerc-2019 · Expeditious Cubing
+luogu:P17004	kattis:firetrucksarered	ICPC · nwerc-2019 · Firetrucks Are Red
+luogu:P17005	kattis:gnollhypothesis	ICPC · nwerc-2019 · Gnoll Hypothesis
+luogu:P17006	kattis:heightprofile	ICPC · nwerc-2019 · Height Profile
+luogu:P17007	kattis:inverteddeck	ICPC · nwerc-2019 · Inverted Deck
+luogu:P17008	kattis:jackdawsandcrows	ICPC · nwerc-2019 · Jackdaws And Crows
+luogu:P17009	kattis:kitesurfing	ICPC · nwerc-2019 · Kitesurfing
+luogu:P17026	kattis:atomicenergy	ICPC · nwerc-2020 · Atomic Energy
+luogu:P17027	kattis:bulldozer	ICPC · nwerc-2020 · Bulldozer
+luogu:P17028	kattis:conteststruggles	ICPC · nwerc-2020 · Contest Struggles
+luogu:P17029	kattis:dragonballs	ICPC · nwerc-2020 · Dragon Balls
+luogu:P17030	kattis:endgame	ICPC · nwerc-2020 · Endgame
+luogu:P17031	kattis:flightcollision	ICPC · nwerc-2020 · Flight Collision
+luogu:P17032	kattis:greatexpectations	ICPC · nwerc-2020 · Great Expectations
+luogu:P17033	kattis:hotsprings	ICPC · nwerc-2020 · Hot Springs
+luogu:P17034	kattis:islandtour	ICPC · nwerc-2020 · Island Tour
+luogu:P17035	kattis:jointexcavation	ICPC · nwerc-2020 · Joint Excavation
+luogu:P17036	kattis:keyboardd	ICPC · nwerc-2020 · Keyboardd
+luogu:P17037	kattis:accessdenied	ICPC · nwerc-2021 · Access Denied
+luogu:P17038	kattis:boredombuster	ICPC · nwerc-2021 · Boredom Buster
+luogu:P17039	kattis:cuttingedge	ICPC · nwerc-2021 · Cutting Edge
+luogu:P17040	kattis:dysoncircle	ICPC · nwerc-2021 · Dyson Circle
+luogu:P17041	kattis:exchangestudents	ICPC · nwerc-2021 · Exchange Students
+luogu:P17042	kattis:flatlandolympics	ICPC · nwerc-2021 · Flatland Olympics
+luogu:P17043	kattis:glossaryarrangement	ICPC · nwerc-2021 · Glossary Arrangement
+luogu:P17044	kattis:heatingup	ICPC · nwerc-2021 · Heating Up
+luogu:P17046	kattis:jetset	ICPC · nwerc-2021 · Jet Set
+luogu:P17047	kattis:knitpicking	ICPC · nwerc-2021 · Knitpicking
+luogu:P17048	kattis:luckyshirt	ICPC · nwerc-2021 · Lucky Shirt
+luogu:P17049	kattis:alternatingalgorithm	ICPC · nwerc-2022 · Alternating Algorithm
+luogu:P17050	kattis:bottleflip	ICPC · nwerc-2022 · Bottle Flip
+luogu:P17051	kattis:circularcaramelcookie	ICPC · nwerc-2022 · Circular Caramel Cookie
+luogu:P17052	kattis:delftdistance	ICPC · nwerc-2022 · Delft Distance
+luogu:P17054	kattis:fasterthanlight	ICPC · nwerc-2022 · Faster Than Light
+luogu:P17055	kattis:goingincircles	ICPC · nwerc-2022 · Going in Circles
+luogu:P17056	kattis:highqualitytree	ICPC · nwerc-2022 · High-quality Tree
+luogu:P17057	kattis:interviewquestion	ICPC · nwerc-2022 · Interview Question
+luogu:P17058	kattis:justiceserved	ICPC · nwerc-2022 · Justice Served
+luogu:P17059	kattis:kebabpizza	ICPC · nwerc-2022 · Kebab Pizza
+luogu:P17060	kattis:lastguess	ICPC · nwerc-2022 · Last Guess
+luogu:P17342	kattis:alittleleftoverpizza	ICPC · east-na-ecna-2025 · A Little Leftover Pizza
+luogu:P17343	kattis:andor	ICPC · east-na-ecna-2025 · Andor Strikes Again
+luogu:P17344	kattis:arod	ICPC · east-na-ecna-2025 · AROD
+luogu:P17345	kattis:butiwanttowin	ICPC · east-na-ecna-2025 · But I Want to Win
+luogu:P17346	kattis:chesssolitaire	ICPC · east-na-ecna-2025 · Chess Solitaire
+luogu:P17347	kattis:fractionalsequence	ICPC · east-na-ecna-2025 · Fractional Sequence
+luogu:P17348	kattis:howmanyballs	ICPC · east-na-ecna-2025 · How Many Balls?
+luogu:P17349	kattis:moveitslowpoke	ICPC · east-na-ecna-2025 · Move It, Slowpoke!
+luogu:P17350	kattis:numberpyramid	ICPC · east-na-ecna-2025 · Number Pyramid
+luogu:P17351	kattis:polyominotiling	ICPC · east-na-ecna-2025 · Polyomino Tiling
+luogu:P17352	kattis:triptych	ICPC · east-na-ecna-2025 · Triptych
+luogu:P17353	kattis:valleygulls	ICPC · east-na-ecna-2025 · Valley Gulls
+luogu:P17354	kattis:astackofgold	ICPC · east-na-2024 · A Stack of Gold
+luogu:P17355	kattis:averagesubstringvalue	ICPC · east-na-2024 · Average Substring Value
+luogu:P17356	kattis:balancingart	ICPC · east-na-2024 · Balancing Art
+luogu:P17357	kattis:brownianbears	ICPC · east-na-2024 · Brownian Bears
+luogu:P17358	kattis:fencesmakegoodneighbors	ICPC · east-na-2024 · Fences Make Good Neighbors
+luogu:P17359	kattis:leapfrogencryption	ICPC · east-na-2024 · Leapfrog Encryption
+luogu:P17361	kattis:marchingorders	ICPC · east-na-2024 · Marching Orders
+luogu:P17362	kattis:ooohisee	ICPC · east-na-2024 · Oooh I See
+luogu:P17363	kattis:pascalmeetsboole	ICPC · east-na-2024 · Pascal Meets Boole
+luogu:P17364	kattis:ponylessexpress	ICPC · east-na-2024 · Pony-less Express
+luogu:P17365	kattis:repetitiveroutes	ICPC · east-na-2024 · Repetitive Routes
+luogu:P17366	kattis:smartpasswordvalidation	ICPC · east-na-2024 · Smart Password Validation
+luogu:P17379	kattis:bouquetofballoons	ICPC · pacnw-2025 · Bouquet of Balloons
+luogu:P17380	kattis:busseating	ICPC · pacnw-2025 · Bus Seating
+luogu:P17381	kattis:closestequalpair	ICPC · pacnw-2025 · Closest Equal Pair
+luogu:P17382	kattis:farthestcity	ICPC · pacnw-2025 · Farthest City
+luogu:P17383	kattis:fractalpainting	ICPC · pacnw-2025 · Fractal Painting
+luogu:P17384	kattis:friendships	ICPC · pacnw-2025 · Friendships
+luogu:P17385	kattis:honkaistressrelief	ICPC · pacnw-2025 · Honkai Stress Relief
+luogu:P17386	kattis:kthking	ICPC · pacnw-2025 · K-th King
+luogu:P17387	kattis:pairlinkedmokepon	ICPC · pacnw-2025 · Pair Linked Mokepon
+luogu:P17388	kattis:serverroom	ICPC · pacnw-2025 · Server Room
+luogu:P17390	kattis:traininground4	ICPC · pacnw-2025 · Training, Round 4
+luogu:P17391	kattis:triangleoftriangles	ICPC · pacnw-2025 · Triangle of Triangles
+poj:1002	uva:755	ICPC · ecna-1999 · 487--3279
+poj:1006	uva:756	ICPC · ecna-1999 · Biorhythms
+poj:1007	uva:612	ICPC · ecna-1998 · DNA Sorting
+poj:1011	uva:307	ICPC · cerc-1995 · Sticks
+poj:1012	uva:305	ICPC · cerc-1995 · Joseph
+poj:1013	uva:608	ICPC · ecna-1998 · Counterfeit Dollar
+poj:1015	uva:323	ICPC · swerc-1996 · Jury Compromise
+poj:1016	uva:613	ICPC · ecna-1998 · Numbers That Count
+poj:1025	uva:304	ICPC · cerc-1995 · Department
+poj:1026	uva:306	ICPC · cerc-1995 · Cipher
+poj:1027	uva:758	ICPC · ecna-1999 · The Same Game
+poj:1029	uva:665	ICPC · neerc-1998 · False coin
+poj:1030	uva:666	ICPC · neerc-1998 · Rating
+poj:1031	uva:667	ICPC · neerc-1998 · Fence
+poj:1032	uva:668	ICPC · neerc-1998 · Parliament
+poj:1033	uva:669	ICPC · neerc-1998 · Defragment
+poj:1034	uva:670	ICPC · neerc-1998 · The dog task
+poj:1035	uva:671	ICPC · ctu-fee-local-2004 · Spell Checker
+poj:1036	uva:672	ICPC · neerc-1998 · Gangsters
+poj:1039	uva:303	ICPC · cerc-1995 · Pipe
+poj:1041	uva:302	ICPC · cerc-1995 · John's trip
+poj:1042	uva:757	ICPC · ecna-1999 · Gone Fishing
+poj:1044	uva:700	ICPC · mcerc-1999 · Date Bugs
+poj:1085	uva:751	ICPC · ecna-1999 · Triangle War
+poj:1086	uva:752	ICPC · ecna-1999 · Unscrambling Images
+poj:1087	uva:753	ICPC · ecna-1999 · A Plug for UNIX
+poj:1093	uva:709	ICPC · mcerc-1999 · Formatting Text
+poj:1102	uva:706	ICPC · mcerc-1999 · LC-Display
+poj:1104	uva:707	ICPC · mcerc-1999 · Robbery
+poj:1105	uva:712	ICPC · mcerc-1999 · S-Trees
+poj:1112	uva:1627	ICPC · neerc-2001 · Team them up!
+poj:1113	uva:1303	ICPC · neerc-2001 · Wall
+poj:1117	uva:1654	ICPC · neerc-2001 · Pairs of integers
+poj:1118	uva:270	ICPC · ecna-1994 · Lining Up
+poj:1126	uva:271	ICPC · ecna-1994 · Simply Syntax
+poj:1127	uva:273	ICPC · ecna-1994 · Jack Straws
+poj:1132	uva:320	ICPC · swerc-1996 · Border
+poj:1134	uva:317	ICPC · swerc-1996 · Hexagon
+poj:1135	uva:318	ICPC · swerc-1996 · Domino Effect
+poj:1136	uva:319	ICPC · swerc-1996 · Pendulum
+poj:1137	uva:321	ICPC · nena-atlantic-2001 · The New Villa
+poj:1138	uva:322	ICPC · swerc-1996 · Ships
+poj:1139	uva:274	ICPC · ecna-1994 · Cat and Mouse
+poj:1140	uva:275	ICPC · ecna-1994 · Expanding Fractions
+poj:1141	uva:1626	ICPC · neerc-2001 · Brackets sequence
+poj:1142	uva:10042	ICPC · mcerc-2000 · Smith Numbers
+poj:1198	uva:1724	ICPC · cerc-2002 · Solitaire
+poj:1199	uva:1122	ICPC · swerc-2002 · Left Labyrinths
+poj:1200	uva:1123	ICPC · swerc-2002 · Crazy Search
+poj:1202	uva:1722	ICPC · cerc-2002 · Family
+poj:1203	uva:1725	ICPC · cerc-2002 · Timetable
+poj:1204	uva:1127	ICPC · swerc-2002 · Word Puzzles
+poj:1205	uva:1128	ICPC · swerc-2002 · Water Treatment Plants
+poj:1206	uva:1311	ICPC · swerc-2002 · Servers
+poj:1256	uva:195	ICPC · swerc-1995 · Anagram
+poj:1263	uva:659	ICPC · swerc-1998 · Reflections
+poj:1272	uva:192	ICPC · swerc-1995 · Synchronous Design
+poj:1363	uva:514	ICPC · cerc-1997 · Rails
+poj:1364	uva:515	ICPC · cerc-1997 · King
+poj:1365	uva:516	ICPC · cerc-1997 · Prime Land
+poj:1366	uva:517	ICPC · cerc-1997 · Word
+poj:1367	uva:518	ICPC · cerc-1997 · Time
+poj:1369	uva:520	ICPC · cerc-1997 · Append
+poj:1370	uva:521	ICPC · cerc-1997 · Gossiping
+poj:1371	uva:308	ICPC · cerc-1996 · Tin Cutter
+poj:1372	uva:309	ICPC · cerc-1996 · FORCAL
+poj:1373	uva:310	ICPC · cerc-1996 · L--system
+poj:1391	uva:10044	ICPC · mcerc-2000 · Erdos Numbers
+poj:1392	uva:10040	ICPC · mcerc-2000 · Ouroboros Snake
+poj:1393	uva:10046	ICPC · mcerc-2000 · Fold-up Patterns
+poj:1396	uva:1544	ICPC · cerc-2000 · Simple Arithmetics
+poj:1397	uva:1545	ICPC · cerc-2000 · The Bulk
+poj:1398	uva:1546	ICPC · cerc-2000 · Complete the sequence!
+poj:1399	uva:1547	ICPC · cerc-2000 · Direct Visibility
+poj:1402	uva:1548	ICPC · cerc-2000 · The Game of Master-Mind
+poj:1410	uva:191	ICPC · swerc-1995 · Intersection
+poj:1419	uva:193	ICPC · swerc-1995 · Graph Coloring
+poj:1420	uva:196	ICPC · swerc-1995 · Spreadsheet
+poj:1421	uva:198	ICPC · swerc-1995 · Peter's Calculator
+poj:1430	uva:1118	ICPC · cerc-2001 · Binary Stirling Numbers
+poj:1444	uva:503	ICPC · neerc-1996 · Parallelepiped walk
+poj:1445	uva:504	ICPC · neerc-1996 · Random Number
+poj:1446	uva:505	ICPC · neerc-1996 · Moscow time
+poj:1454	uva:324	ICPC · ncna-1993 · Factorial Frequencies
+poj:1456	uva:1316	ICPC · seerc-2003 · Supermarket
+poj:1463	uva:1292	ICPC · seerc-2000 · Strategic game
+poj:1467	uva:1293	ICPC · seerc-2000 · Symbolic Derivation
+poj:1472	uva:586	ICPC · swerc-1997 · Instant Complexity
+poj:1473	uva:587	ICPC · swerc-1997 · There's treasure everywhere!
+poj:1474	uva:588	ICPC · swerc-1997 · Video Surveillance
+poj:1475	uva:589	ICPC · swerc-1997 · Pushing Boxes
+poj:1476	uva:590	ICPC · swerc-1997 · Always on the run
+poj:1477	uva:591	ICPC · swerc-1997 · Box of Bricks
+poj:1478	uva:592	ICPC · swerc-1997 · Island of Logic
+poj:1479	uva:593	ICPC · swerc-1997 · MBone
+poj:1480	uva:656	ICPC · swerc-1998 · Optimal Programs
+poj:1481	uva:657	ICPC · swerc-1998 · The Die Is Cast
+poj:1482	uva:658	ICPC · swerc-1998 · It's not a Bug, it's a Feature!
+poj:1483	uva:660	ICPC · swerc-1998 · Going in circles on Alpha Centauri
+poj:1484	uva:661	ICPC · swerc-1998 · Blowing Fuses
+poj:1485	uva:662	ICPC · swerc-1998 · Fast Food
+poj:1486	uva:663	ICPC · swerc-1998 · Sorting Slides
+poj:1487	uva:664	ICPC · swerc-1998 · Single-player Games
+poj:1488	uva:272	ICPC · ecna-1994 · TeX Quotes
+poj:1489	uva:276	ICPC · ecna-1994 · Egyptian Multiplication
+poj:1490	uva:277	ICPC · ecna-1994 · Cabinets
+poj:1492	uva:413	ICPC · ecna-1995 · Up and Down Sequences
+poj:1493	uva:414	ICPC · ecna-1995 · Machined Surfaces
+poj:1494	uva:415	ICPC · ecna-1995 · Sunrise
+poj:1495	uva:416	ICPC · ecna-1995 · LED Test
+poj:1496	uva:417	ICPC · ecna-1995 · Word Index
+poj:1497	uva:418	ICPC · ecna-1995 · Molecules
+poj:1498	uva:419	ICPC · ecna-1996 · Matching Meetings
+poj:1501	uva:422	ICPC · ecna-1996 · Word-Search Wonder
+poj:1502	uva:423	ICPC · ecna-1996 · MPI Maelstrom
+poj:1503	uva:424	ICPC · ecna-1996 · Integer Inquiry
+poj:1504	uva:713	ICPC · cerc-1998 · Adding Reversed Numbers
+poj:1505	uva:714	ICPC · cerc-1998 · Copying Books
+poj:1506	uva:715	ICPC · cerc-1998 · Substitution Cipher
+poj:1507	uva:716	ICPC · cerc-1998 · Commedia dell' arte
+poj:1508	uva:718	ICPC · cerc-1998 · Skyscraper Floors
+poj:1509	uva:719	ICPC · cerc-1998 · Glass Beads
+poj:1510	uva:720	ICPC · cerc-1998 · Hares and Foxes
+poj:1511	uva:721	ICPC · cerc-1998 · Invitation Cards
+poj:1512	uva:606	ICPC · ecna-1998 · Keeps Going and Going and ...
+poj:1513	uva:607	ICPC · ecna-1998 · Scheduling Lectures
+poj:1514	uva:609	ICPC · ecna-1998 · Metal Cutting
+poj:1515	uva:610	ICPC · ecna-1998 · Street Directions
+poj:1516	uva:611	ICPC · ecna-1998 · Parallel Deadlock
+poj:1537	uva:325	ICPC · ncna-1993 · Identifying Legal Pascal Real Constants
+poj:1538	uva:326	ICPC · ncna-1993 · Extrapolation Using a Difference Table
+poj:1539	uva:327	ICPC · ncna-1993 · Evaluating Simple C Expressions
+poj:1612	uva:1198	ICPC · taiwan-2003 · The Geodetic Set Problem
+poj:1639	uva:1537	ICPC · ecna-2000 · Picnic Planning
+poj:1640	uva:1538	ICPC · ecna-2000 · Poly-polygonal Numbers
+poj:1641	uva:1539	ICPC · ecna-2000 · Rational Approximation
+poj:1643	uva:1540	ICPC · ecna-2000 · Checker's Check
+poj:1644	uva:1541	ICPC · ecna-2000 · To Bet or Not To Bet
+poj:1645	uva:1542	ICPC · ecna-2000 · BSP Trees
+poj:1706	uva:765	ICPC · neerc-1997 · References
+poj:1707	uva:766	ICPC · neerc-1997 · Sum of powers
+poj:1709	uva:768	ICPC · neerc-1997 · Crossword
+poj:1710	uva:769	ICPC · neerc-1997 · Magic of David Copperfield
+poj:1711	uva:770	ICPC · neerc-1997 · Puncher
+poj:1712	uva:771	ICPC · neerc-1997 · Flying Stars
+poj:1713	uva:772	ICPC · neerc-1997 · Divide et unita
+poj:1746	uva:10143	ICPC · neerc-1999 · Loan
+poj:1749	uva:10145	ICPC · neerc-1999 · Lock Manager
+poj:1752	uva:10148	ICPC · neerc-1999 · Advertisement
+poj:1754	uva:1553	ICPC · neerc-2000 · Buffer Manager
+poj:1755	uva:1298	ICPC · neerc-2000 · Triathlon
+poj:1756	uva:1568	ICPC · neerc-2000 · Domino Puzzle
+poj:1757	uva:1554	ICPC · neerc-2000 · Binary Search
+poj:1758	uva:1299	ICPC · neerc-2000 · Frontier
+poj:1759	uva:1555	ICPC · neerc-2000 · Garland
+poj:1760	uva:1556	ICPC · hungary-2014 · Disk Tree
+poj:1762	uva:1320	ICPC · cerc-2003 · Bundling
+poj:1764	uva:1321	ICPC · cerc-2003 · Dice Contest
+poj:1769	uva:1322	ICPC · cerc-2003 · Minimizing maximizer
+poj:1895	uva:1324	ICPC · neerc-2003 · Bring Them There
+poj:1897	uva:1591	ICPC · neerc-2003 · Data Mining
+poj:1901	uva:1325	ICPC · neerc-2003 · Hypertransmission
+poj:1903	uva:1326	ICPC · neerc-2003 · Jurassic Remains
+poj:1904	uva:1327	ICPC · neerc-2003 · King’s Quest
+poj:1962	uva:1329	ICPC · seerc-2004 · Corporative Network
+poj:1964	uva:1330	ICPC · seerc-2004 · City Game
+poj:1966	uva:1660	ICPC · seerc-2004 · Cable TV Network
+poj:1967	uva:1632	ICPC · seerc-2004 · Alibaba
+poj:2159	uva:1339	ICPC · neerc-2004 · Ancient Cipher
+poj:2164	uva:1340	ICPC · neerc-2004 · Find the Border
+poj:2176	uva:1630	ICPC · neerc-2002 · Folding
+poj:2177	uva:1313	ICPC · neerc-2002 · Ghost Busters
+poj:2522	uva:10581	ICPC · alberta-2003 · Partitioning for fun and profit
+poj:2523	uva:10582	ICPC · alberta-2003 · ASCII Labyrinth
+poj:2524	uva:10583	ICPC · alberta-2003 · Ubiquitous Religions
+poj:2525	uva:10584	ICPC · alberta-2003 · Text Formalization
+poj:2526	uva:10585	ICPC · alberta-2003 · Center of symmetry
+poj:2527	uva:10586	ICPC · alberta-2003 · Polynomial Remains
+poj:2528	uva:10587	ICPC · alberta-2003 · Mayor's posters
+poj:2529	uva:10588	ICPC · alberta-2003 · Queuing at the doctors
+sgu:162	spoj:PIR	ICPC · north-russia-2002 · Pyramids
+sgu:187	spoj:TWIST	ICPC · south-russia-2003 · Twist and whirl - want to cheat
+spoj:ACODE	poj:2033	ICPC · ecna-2004 · Alphacode
+spoj:ADDREV	uva:713	ICPC · cerc-1998 · Adding Reversed Numbers
+spoj:ALIBB	uva:1632	ICPC · seerc-2004 · Alibaba
+spoj:ALICE	uva:1500	ICPC · chengdu-2011 · Alice and Bob
+spoj:ALICEBOB	poj:1429	ICPC · cerc-2001 · Alice and Bob
+spoj:ALPHSOUP	uva:12387	ICPC · swerc-2011 · Alphabet Soup
+spoj:APRIME	poj:2034	ICPC · ecna-2004 · Anti-prime Sequences
+spoj:ARITH	uva:1544	ICPC · cerc-2000 · Simple Arithmetics
+spoj:ASSEMBLY	uva:12276	ICPC · swerc-2010 · Assembly Line
+spoj:BALLOT	uva:12390	ICPC · swerc-2011 · Distributing Ballot Boxes
+spoj:BASE	uva:389	ICPC · mcpc-1995 · Basically Speaking
+spoj:BEADS	uva:719	ICPC · cerc-1998 · Glass Beads
+spoj:BINSTIRL	uva:1118	ICPC · cerc-2001 · Binary Stirling Numbers
+spoj:BNYINT	uva:1430	ICPC · hangzhou-2008 · Binary Integer
+spoj:BOILING	kattis:vegetables	ICPC · nordic-2013 · Boiling Vegetables
+spoj:BOOK	poj:1968	ICPC · seerc-2004 · Booklets
+spoj:BOOKCASE	uva:12099	ICPC · nwerc-2006 · The Bookcase
+spoj:BOOKS1	uva:714	ICPC · cerc-1998 · Copying Books
+spoj:BRIDGES2	kattis:bridgesofsanmochti	ICPC · mcpc-2008 · The Bridges of San Mochti
+spoj:BUD13TLB	uva:12689	ICPC · thailand-2013 · Teaching Hazard
+spoj:BULK	uva:1545	ICPC · cerc-2000 · The Bulk
+spoj:BULLETIN	kattis:bulletinboard	ICPC · mcpc-2008 · Bulletin Board
+spoj:BUNDLE	uva:1320	ICPC · cerc-2003 · Bundling
+spoj:CABLETV	uva:1660	ICPC · seerc-2004 · Cable TV Network
+spoj:CAKE4	uva:12332	ICPC · shanghai-2011 · Share the Cakes
+spoj:CAVE	poj:1963	ICPC · seerc-2004 · Cave Exploration
+spoj:CERC07S	uva:1402	ICPC · cerc-2007 · Robotic Sort
+spoj:CERC07W	uva:1403	ICPC · cerc-2007 · Tough Water Level
+spoj:CGW	uva:1501	ICPC · chengdu-2011 · Construct the Great Wall
+spoj:CISTFILL	poj:1434	ICPC · cerc-2001 · Fill the cisterns!
+spoj:CMEXPR	poj:1400	ICPC · cerc-2000 · Complicated Expressions
+spoj:CMPANS	uva:12271	ICPC · swerc-2010 · Comparing Answers
+spoj:CMPLS	uva:1546	ICPC · cerc-2000 · Complete the sequence!
+spoj:CODE1	poj:1381	ICPC · cerc-1999 · Secret Code
+spoj:COIN	uva:12388	ICPC · swerc-2011 · Coin Collecting
+spoj:COMMEDIA	uva:716	ICPC · cerc-1998 · Commedia dell' arte
+spoj:CONDUIT	poj:2036	ICPC · ecna-2004 · I Conduit!
+spoj:COPYDNA	uva:11365	ICPC · nordic-2007 · Copying DNA
+spoj:CORNET	uva:1329	ICPC · seerc-2004 · Corporative Network
+spoj:CROBOTS	poj:2632	ICPC · nordic-2005 · Crashing Robots
+spoj:CRYPTON	poj:2635	ICPC · nordic-2005 · The Embarrassed Cryptographer
+spoj:CTGAME	uva:1330	ICPC · seerc-2004 · City Game
+spoj:CTRICK	kattis:cardtrick2	ICPC · nordic-2006 · Card Trick
+spoj:CUBARTWK	uva:1445	ICPC · japan-2009 · Cubist Artwork
+spoj:CUBERT	poj:1965	ICPC · seerc-2004 · Cube Root
+spoj:CUBES	uva:386	ICPC · mcpc-1995 · Perfect Cubes
+spoj:CUCKOO	uva:11363	ICPC · nordic-2007 · Cuckoo Hashing
+spoj:DARTS	uva:12200	ICPC · swerc-2009 · Darts
+spoj:DICE1	uva:1321	ICPC · cerc-2003 · Dice Contest
+spoj:DIRVS	uva:1547	ICPC · cerc-2000 · Direct Visibility
+spoj:DIV15	poj:2969	ICPC · west-neerc-2004 · Divisibility by 15
+spoj:DNA	uva:385	ICPC · mcpc-1995 · DNA Translation
+spoj:DOMECIR	uva:1473	ICPC · neerc-2010 · Dome of Circus
+spoj:DONUT	uva:12389	ICPC · swerc-2011 · Cybercrime Donut Investigation
+spoj:ELEVTRBL	kattis:elevatortrouble	ICPC · nordic-2011 · Elevator Trouble
+spoj:ENCODE	kattis:encodedcoordinates	ICPC · bapc-2013 · Encoded Coordinates
+spoj:EQBOX	poj:1380	ICPC · cerc-1999 · Equipment Box
+spoj:EXCHNG	poj:1433	ICPC · cerc-2001 · Exchanges
+spoj:FAKESCOR	uva:12272	ICPC · swerc-2010 · Fake Scoreboard
+spoj:FAMILY	uva:1722	ICPC · cerc-2002 · Family
+spoj:FCSYS	uva:1432	ICPC · hangzhou-2008 · Fire-Control System
+spoj:FCTRL	poj:1401	ICPC · cerc-2000 · Factorial
+spoj:GCPC11A	kattis:facultydividingpowers	ICPC · germany-2011 · Faculty Dividing Powers
+spoj:GCPC11B	kattis:geneticfraud	ICPC · germany-2011 · Genetic Fraud
+spoj:GCPC11C	kattis:indianajones	ICPC · germany-2011 · Indiana Jones and the Lost Soccer Cup
+spoj:GCPC11D	kattis:magicstar	ICPC · germany-2011 · Magic Star
+spoj:GCPC11E	kattis:magicalcrafting	ICPC · germany-2011 · Magical Crafting
+spoj:GCPC11G	kattis:securityzone	ICPC · germany-2011 · Security Zone
+spoj:GCPC11H	kattis:sightseeing2	ICPC · germany-2011 · Sightseeing
+spoj:GCPC11I	kattis:suitingweavers	ICPC · germany-2011 · Suiting Weavers
+spoj:GCPC11J	kattis:timetolive	ICPC · germany-2011 · Time to Live
+spoj:GENETIC2	uva:12201	ICPC · swerc-2009 · Genetics
+spoj:GRAVEYRD	uva:12202	ICPC · swerc-2009 · Haunted Graveyard
+spoj:GRE	uva:1502	ICPC · chengdu-2011 · GRE Words
+spoj:GSM	uva:12391	ICPC · swerc-2011 · Game, Set and Match
+spoj:GUESSNM2	uva:12392	ICPC · swerc-2011 · Guess the Numbers
+spoj:HANGLET	poj:1768	ICPC · cerc-2003 · Hang or not to hang
+spoj:HAPPYTL	uva:12205	ICPC · swerc-2009 · Happy Telephones
+spoj:HAREFOX	uva:720	ICPC · cerc-1998 · Hares and Foxes
+spoj:HEADSHOT	uva:1636	ICPC · neerc-2009 · Headshot
+spoj:HELPR2D2	uva:1136	ICPC · swerc-2003 · Help R2-D2!
+spoj:HEXAGON	uva:317	ICPC · swerc-1996 · Hexagon
+spoj:HEXTILE	kattis:hextileequations	ICPC · mcpc-2008 · Hex Tile Equations
+spoj:HFLY	uva:1255	ICPC · thailand-2009 · Airplane Parking
+spoj:HITOMISS	poj:2035	ICPC · ecna-2004 · Hit or Miss
+spoj:HOTLINE	poj:1403	ICPC · cerc-2000 · Hotline
+spoj:IKEYB	poj:1404	ICPC · cerc-2000 · I-Keyboard
+spoj:IMPORT	uva:388	ICPC · mcpc-1995 · Galactic Import
+spoj:INCARDS	uva:721	ICPC · cerc-1998 · Invitation Cards
+spoj:INCR	poj:3556	ICPC · west-neerc-2005 · Increasing subsequences
+spoj:INTERVAL	poj:1201	ICPC · cerc-2002 · Intervals
+spoj:JITU	uva:1503	ICPC · chengdu-2011 · Ji-Tu Problem
+spoj:JMPMNKEY	uva:12274	ICPC · swerc-2010 · Jumping Monkey
+spoj:JPIX	uva:1156	ICPC · cerc-2005 · Pixel Shuffle
+spoj:JRIDE	uva:507	ICPC · uio-ifi-1997 · Jill rides again
+spoj:LABYR1	poj:1383	ICPC · cerc-1999 · Labyrinth
+spoj:LAWNMWR	uva:12269	ICPC · swerc-2010 · Lawn Mower
+spoj:LAZYPROG	poj:2970	ICPC · west-neerc-2004 · The lazy programmer
+spoj:LIGHTS2	uva:12199	ICPC · swerc-2009 · Lights
+spoj:LOCKKEY	uva:12277	ICPC · swerc-2010 · Locks and keys
+spoj:MARKUP	uva:391	ICPC · mcpc-1995 · Mark-up
+spoj:MARTIAN	uva:1366	ICPC · cerc-2005 · Martian Mining
+spoj:MAWORK	uva:1130	ICPC · swerc-2003 · Men at work
+spoj:MCU20A	kattis:trianglegame	ICPC · benin-2016 · The Triangle Game
+spoj:MCU20E	uva:1526	ICPC · mcpc-2000 · Edge Detection
+spoj:MCUR98	uva:640	ICPC · mcpc-1998 · Self Numbers
+spoj:MDOLLS	uva:11368	ICPC · nordic-2007 · Nested Dolls
+spoj:MELAR10	uva:12242	ICPC · latam-2010 · Electric Needs
+spoj:MHLAR10	uva:12245	ICPC · latam-2010 · Hyperactive Girl
+spoj:MICEMAZE	uva:1112	ICPC · swerc-2001 · Mice and Maze
+spoj:MILAR10	uva:12246	ICPC · hungary-2011 · Ingenious Metro
+spoj:MINIMAX	uva:1322	ICPC · cerc-2003 · Minimizing maximizer
+spoj:MJLAR10	uva:12247	ICPC · latam-2010 · Jollo
+spoj:MMIND	uva:1548	ICPC · cerc-2000 · The Game of Master-Mind
+spoj:MMINMAX	poj:2066	ICPC · nwerc-2004 · Minimax Triangulation
+spoj:MMINPAID	poj:3411	ICPC · west-neerc-2002 · Paid Roads
+spoj:MORSE	poj:1432	ICPC · cerc-2001 · Decoding Morse sequences
+spoj:MSE06E	uva:1126	ICPC · seerc-2006 · Payment System
+spoj:MTREECOL	uva:1205	ICPC · beijing-2004 · Color a Tree
+spoj:NECKDEC	poj:2639	ICPC · nordic-2005 · Necklace Decomposition
+spoj:NECKLACE	poj:2968	ICPC · west-neerc-2004 · Necklace
+spoj:NOCHANGE	uva:1120	ICPC · swerc-2001 · No Change
+spoj:NWERC04H	poj:2065	ICPC · nwerc-2004 · SETI
+spoj:NWERC05	uva:12076	ICPC · nwerc-2005 · Unequalled Consumption
+spoj:NWERC10G	uva:12265	ICPC · hungary-2011 · Selling Land
+spoj:NWERC10H	uva:12266	ICPC · nwerc-2010 · Stock Prices
+spoj:NWERC11C	uva:1513	ICPC · nwerc-2011 · Movie collection
+spoj:NWERC11D	uva:1514	ICPC · nwerc-2011 · Piece it together
+spoj:NWERC11E	kattis:pleasegofirst	ICPC · nwerc-2011 · Please, go first
+spoj:NWERC11F	uva:1515	ICPC · nwerc-2011 · Pool construction
+spoj:NWERC11G	uva:1516	ICPC · nwerc-2011 · Smoking gun
+spoj:NWERC11I	uva:1517	ICPC · nwerc-2011 · Tracking RFIDs
+spoj:NWERC11J	uva:1518	ICPC · nwerc-2011 · Train delays
+spoj:ORZ	uva:1367	ICPC · cerc-2005 · Nuclear Plants
+spoj:PAIRINT	uva:1654	ICPC · neerc-2001 · Pairs of integers
+spoj:PALINDNA	uva:12273	ICPC · swerc-2010 · Palindromic DNA
+spoj:PARSUMS	uva:12393	ICPC · swerc-2011 · Non-negative Partial Sums
+spoj:PERIOD	poj:1961	ICPC · seerc-2004 · Period
+spoj:PERIODIC	uva:12270	ICPC · swerc-2010 · Periodic Points
+spoj:PERMCODE	kattis:permcode	ICPC · mcpc-2004 · Permutation Code
+spoj:PFDEP	uva:1119	ICPC · swerc-2001 · Project File Dependencies
+spoj:PHONELST	uva:11362	ICPC · nordic-2007 · Phone List
+spoj:PHONY	uva:1137	ICPC · swerc-2003 · Phony primes
+spoj:PHU09K	uva:1259	ICPC · thailand-2009 · Highway Patrol
+spoj:PIGBANK	poj:1384	ICPC · cerc-1999 · Piggy-Bank
+spoj:PK11E	uva:12350	ICPC · thailand-2011 · Queen Game
+spoj:PK11F	uva:12351	ICPC · thailand-2011 · Spelling Suggestion
+spoj:PK11I	uva:12354	ICPC · thailand-2011 · Paths in a Tree
+spoj:PKD	uva:1256	ICPC · thailand-2009 · Rating Hazard
+spoj:PLYGRND	poj:2640	ICPC · nordic-2005 · Playground
+spoj:PMATRIX	uva:12167	ICPC · nwerc-2008 · Proving Equivalences
+spoj:PPATH	uva:12101	ICPC · nwerc-2006 · Prime Path
+spoj:PQUEUE	uva:12100	ICPC · nwerc-2006 · Printer Queue
+spoj:PRMLX	uva:153	ICPC · werc-1992 · Permalex
+spoj:PROPKEY	poj:1382	ICPC · cerc-1999 · The Proper Key
+spoj:QB	uva:12334	ICPC · shanghai-2011 · Quelling Blade
+spoj:RAIN1	poj:1765	ICPC · cerc-2003 · November Rain
+spoj:REGPOLYG	uva:12395	ICPC · swerc-2011 · Regular Convex Polygon
+spoj:RENT	uva:1133	ICPC · swerc-2003 · Rent your airplane and make money
+spoj:REVFIB	uva:12333	ICPC · hungary-2016 · Revenge of Fibonacci
+spoj:RMTLAND	uva:12396	ICPC · swerc-2011 · Remoteland
+spoj:RNUMBER	uva:504	ICPC · neerc-1996 · Random Number
+spoj:ROBOTGRI	kattis:robotsonagrid	ICPC · nordic-2011 · Robots on a Grid
+spoj:ROUTING	kattis:routing	ICPC · swerc-2009 · Routing
+spoj:RPGAMES	poj:2037	ICPC · ecna-2004 · Roll Playing Games
+spoj:RUNAWAY	poj:1379	ICPC · cerc-1999 · Run Away
+spoj:SAMER08A	uva:12144	ICPC · latam-2008 · Almost Shortest Path
+spoj:SAMER08B	uva:12145	ICPC · hungary-2009 · Bases
+spoj:SAMER08E	uva:12148	ICPC · latam-2008 · Electricity
+spoj:SAMER08F	uva:12149	ICPC · latam-2008 · Feynman
+spoj:SAMER08G	uva:12150	ICPC · latam-2008 · Pole Position
+spoj:SAMER08H	uva:12151	ICPC · latam-2008 · Higgs Boson
+spoj:SAMER08I	uva:12152	ICPC · latam-2008 · Traveling Shoemaker Problem
+spoj:SAMER08J	uva:12153	ICPC · latam-2008 · Bora Bora
+spoj:SAMER08K	uva:12154	ICPC · latam-2008 · Shrinking Polygons
+spoj:SCPC11B	uva:11850	ICPC · syria-2011 · Alaska
+spoj:SCRAPER	uva:718	ICPC · cerc-1998 · Skyscraper Floors
+spoj:SCYPHER	uva:715	ICPC · cerc-1998 · Substitution Cipher
+spoj:SEGVIS	poj:1436	ICPC · cerc-2001 · Horizontally visible segments
+spoj:SENSORNT	kattis:sensornetwork	ICPC · swerc-2010 · Sensor Network
+spoj:SEQUENCE	uva:390	ICPC · mcpc-1995 · Letter Sequence Analysis
+spoj:SERIALN	kattis:serialnumbers	ICPC · mcpc-2008 · Serial Numbers
+spoj:SERVERS	uva:1311	ICPC · swerc-2002 · Servers
+spoj:SETSTACK	uva:12096	ICPC · nwerc-2006 · The SetStack Computer
+spoj:SHORTCUT	poj:1763	ICPC · cerc-2003 · Shortcut
+spoj:SHUFFLES	kattis:shuffles	ICPC · seusa-2014 · Shuffles
+spoj:SILVER	uva:11847	ICPC · colombia-maraton-2010 · Cut the Silver Bar
+spoj:SLALOM2	kattis:slalom	ICPC · swerc-2009 · Slalom
+spoj:SOLIT	uva:1724	ICPC · cerc-2002 · Solitaire
+spoj:SQDANCE	uva:1131	ICPC · swerc-2003 · Square dance
+spoj:STAMMER	uva:12206	ICPC · swerc-2009 · Stammering Aliens
+spoj:STONE	poj:1385	ICPC · cerc-1999 · Lifting the Stone
+spoj:STREDUCE	poj:3401	ICPC · west-neerc-2001 · String reduction
+spoj:SUDOKU2	kattis:sudoku	ICPC · nwerc-2006 · Sudoku
+spoj:TCUTTER	uva:308	ICPC · cerc-1996 · Tin Cutter
+spoj:TICKET	uva:12098	ICPC · nwerc-2006 · Ticket to Ride
+spoj:TOANDFRO	poj:2039	ICPC · ecna-2004 · To and Fro
+spoj:TQ	uva:12331	ICPC · shanghai-2011 · Triangles and Quadrangle
+spoj:TRANK	poj:2038	ICPC · ecna-2004 · Team Rankings
+spoj:TRANSL	poj:2040	ICPC · ecna-2004 · Translations
+spoj:TREE2	poj:1767	ICPC · cerc-2003 · Which is Next
+spoj:TRICKTRT	uva:12197	ICPC · swerc-2009 · Trick or Treat
+spoj:TRIOPT	poj:3559	ICPC · west-neerc-2005 · Trigonometric optimization
+spoj:TRIPINV	kattis:megainversions	ICPC · nordic-2011 · Mega Inversions
+spoj:TTABLE	uva:1725	ICPC · cerc-2002 · Timetable
+spoj:TWENTYQ	uva:1252	ICPC · japan-2009 · Twenty Questions
+spoj:UQAS	uva:12330	ICPC · shanghai-2011 · Universal Question Answering System
+spoj:VBWORK	uva:12329	ICPC · shanghai-2011 · Very Boring Homework
+spoj:WAR	uva:1334	ICPC · cerc-2004 · Art of War
+spoj:WIJGT	poj:1292	ICPC · south-america-2002 · Will Indiana Jones Get There?
+spoj:WILD	uva:1365	ICPC · cerc-2005 · Wild West
+spoj:WORDS1	poj:1386	ICPC · cerc-1999 · Play on Words
+spoj:WPUZZLES	uva:1127	ICPC · swerc-2002 · Word Puzzles
+spoj:XC	uva:12327	ICPC · shanghai-2011 · Xavier is Learning to Count
+spoj:YOKOC	uva:1604	ICPC · japan-2006 · Cubic Eight-Puzzle
+spoj:YOKOF	uva:1374	ICPC · japan-2006 · Power Calculus
+spoj:YOKOH	uva:1375	ICPC · japan-2006 · The Best Name for Your Baby
+spoj:YUMMY	uva:12326	ICPC · shanghai-2011 · Yummy Triangular Pizza
+timus:1060	poj:1753	ICPC · neerc-2000 · Flip Game
+timus:1061	uva:1553	ICPC · neerc-2000 · Buffer Manager
+timus:1062	uva:1298	ICPC · neerc-2000 · Triathlon
+timus:1063	uva:1568	ICPC · neerc-2000 · Domino Puzzle
+timus:1064	uva:1554	ICPC · neerc-2000 · Binary Search
+timus:1065	uva:1299	ICPC · neerc-2000 · Frontier
+timus:1066	uva:1555	ICPC · neerc-2000 · Garland
+timus:1067	uva:1556	ICPC · hungary-2014 · Disk Tree
+timus:1158	poj:1625	ICPC · north-russia-2001 · Censored!
+timus:1160	poj:1861	ICPC · north-russia-2001 · Network
+timus:1161	poj:1862	ICPC · north-russia-2001 · Stripies
+timus:1162	poj:1860	ICPC · north-russia-2001 · Currency Exchange
+timus:1164	poj:1629	ICPC · north-russia-2001 · Fillword
+timus:1165	poj:1863	ICPC · north-russia-2001 · Subnumber
+timus:1166	poj:1864	ICPC · north-russia-2001 · Funny Card Game
+timus:1182	uva:1627	ICPC · neerc-2001 · Team them up!
+timus:1183	uva:1626	ICPC · neerc-2001 · Brackets sequence
+timus:1184	poj:1064	ICPC · ctu-fee-local-2004 · Cable Master
+timus:1185	uva:1303	ICPC · neerc-2001 · Wall
+timus:1186	poj:1114	ICPC · neerc-2001 · Chemical reactions
+timus:1187	poj:1115	ICPC · neerc-2001 · Statistical trouble
+timus:1188	poj:1116	ICPC · neerc-2001 · Library
+timus:1189	uva:1654	ICPC · neerc-2001 · Pairs of integers
+timus:1233	poj:2171	ICPC · neerc-2002 · Amusing Numbers
+timus:1234	poj:2172	ICPC · neerc-2002 · Bricks
+timus:1235	poj:2173	ICPC · neerc-2002 · Cricket Field
+timus:1236	poj:2174	ICPC · neerc-2002 · Decoding Task
+timus:1237	poj:2175	ICPC · neerc-2002 · Evacuation Plan
+timus:1238	uva:1630	ICPC · neerc-2002 · Folding
+timus:1239	uva:1313	ICPC · neerc-2002 · Ghost Busters
+timus:1240	poj:2178	ICPC · neerc-2002 · Heroes Of Might And Magic
+timus:1241	poj:2179	ICPC · neerc-2002 · Inlay Cutters

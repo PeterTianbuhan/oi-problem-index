@@ -1,0 +1,459 @@
+event	day	task	handle	source
+AHOI 2006	D1	1	luogu:P5775	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2006	D1	2	luogu:P4303	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2006	D2	1	luogu:P4300	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2006	D2	2	luogu:P4567	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2006	D2	3	luogu:P4538	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2008	D1	1	luogu:P4280	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2008	D1	3	luogu:P4281	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2008	D2	1	luogu:P4282	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2008	D2	2	luogu:P4283	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2008	D2	3	luogu:P4793	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2009	D1	2	luogu:P4127	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2009	D2	1	luogu:P2165	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2009	D2	2	luogu:P2051	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2009	D2	3	luogu:P2039	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2012	-	1	luogu:P2532	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2012	-	2	luogu:P2533	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2012	-	3	luogu:P2534	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2012	-	4	luogu:P2535	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2013	D1	1	luogu:P5228	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2013	D1	2	luogu:P5229	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2013	D1	3	luogu:P5230	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2013	D2	1	luogu:P4396	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2013	D2	2	luogu:P5227	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2013	D2	3	luogu:P4248	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2014	D1	1	luogu:P4039	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2014	D1	2	luogu:P4040	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2014	D1	3	luogu:P4042	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2014	D2	1	luogu:P4043	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2014	D2	2	luogu:P4044	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2014	D2	3	luogu:P4041	https://www.a-learner.com/blog/oi/provincial_oi
+AHOI 2018	D1	1	luogu:P4424	https://wzoi.cn/s/28/2939
+AHOI 2018	D1	2	luogu:P4425	https://wzoi.cn/s/28/2940
+AHOI 2018	D1	3	luogu:P4426	https://wzoi.cn/s/28/2941
+AHOI 2018	D2	1	luogu:P4436	https://wzoi.cn/s/28/2942
+AHOI 2018	D2	2	luogu:P4437	https://wzoi.cn/s/28/2943
+AHOI 2018	D2	3	luogu:P4438	https://wzoi.cn/s/28/2944
+CQOI 2014	-	1	luogu:P3164	https://www.a-learner.com/blog/oi/provincial_oi
+CQOI 2014	-	2	luogu:P3163	https://www.a-learner.com/blog/oi/provincial_oi
+CQOI 2014	-	3	luogu:P3166	https://www.a-learner.com/blog/oi/provincial_oi
+CQOI 2014	-	4	luogu:P3165	https://www.a-learner.com/blog/oi/provincial_oi
+CQOI 2014	-	5	luogu:P3167	https://www.a-learner.com/blog/oi/provincial_oi
+CQOI 2015	-	1	luogu:P3172	https://www.a-learner.com/blog/oi/provincial_oi
+CQOI 2015	-	2	luogu:P3171	https://www.a-learner.com/blog/oi/provincial_oi
+CQOI 2015	-	3	luogu:P3168	https://www.a-learner.com/blog/oi/provincial_oi
+CQOI 2015	-	4	luogu:P3169	https://www.a-learner.com/blog/oi/provincial_oi
+CQOI 2015	-	5	luogu:P3170	https://www.a-learner.com/blog/oi/provincial_oi
+HAOI 2018	D1	1	luogu:P4495	https://www.a-learner.com/blog/oi/provincial_oi
+HAOI 2018	D1	2	luogu:P4494	https://www.a-learner.com/blog/oi/provincial_oi
+HAOI 2018	D1	3	luogu:P4493	https://www.a-learner.com/blog/oi/provincial_oi
+HAOI 2018	D2	1	luogu:P4492	https://www.a-learner.com/blog/oi/provincial_oi
+HAOI 2018	D2	2	luogu:P4491	https://www.a-learner.com/blog/oi/provincial_oi
+HEOI 2013	D1	1	luogu:P4095	https://www.a-learner.com/blog/oi/provincial_oi
+HEOI 2013	D1	2	luogu:P4096	https://www.a-learner.com/blog/oi/provincial_oi
+HEOI 2013	D1	3	loj:3800	https://www.a-learner.com/blog/oi/provincial_oi
+HEOI 2013	D2	1	luogu:P4098	https://www.a-learner.com/blog/oi/provincial_oi
+HEOI 2013	D2	2	luogu:P4099	https://www.a-learner.com/blog/oi/provincial_oi
+HEOI 2013	D2	3	luogu:P4100	https://www.a-learner.com/blog/oi/provincial_oi
+HEOI 2015	D1	1	luogu:P4107	https://www.a-learner.com/blog/oi/provincial_oi
+HEOI 2015	D1	2	luogu:P4108	https://www.a-learner.com/blog/oi/provincial_oi
+HEOI 2015	D1	3	luogu:P4109	https://www.a-learner.com/blog/oi/provincial_oi
+HEOI 2015	D2	1	luogu:P4110	https://www.a-learner.com/blog/oi/provincial_oi
+HEOI 2015	D2	2	luogu:P4111	https://www.a-learner.com/blog/oi/provincial_oi
+HEOI 2015	D2	3	luogu:P4112	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2004	D1	1	luogu:P2285	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2004	D1	2	luogu:P2286	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2004	D1	3	luogu:P2287	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2004	D1	4	luogu:P2289	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2004	D2	1	luogu:P2290	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2004	D2	3	luogu:P2292	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2004	D2	4	luogu:P2293	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2004	D2	5	luogu:P2262	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2005	D1	1	luogu:P2313	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2005	D1	2	luogu:P2314	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2005	D1	3	luogu:P2315	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2005	D1	4	luogu:P2294	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2005	D2	1	luogu:P2288	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2005	D2	2	luogu:P2316	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2005	D2	3	luogu:P2317	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2005	D2	4	luogu:P2318	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2006	D1	1	luogu:P2319	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2006	D1	2	luogu:P2320	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2006	D1	3	luogu:P2060	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2006	D1	4	luogu:P2321	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2006	D2	1	luogu:P2322	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2006	D2	2	luogu:P2323	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2006	D2	3	luogu:P4176	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2006	D2	4	luogu:P4540	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2007	D1	1	luogu:P3189	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2007	D1	2	luogu:P3187	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2007	D1	3	luogu:P3192	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2007	D1	4	luogu:P3190	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2007	D2	1	luogu:P3185	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2007	D2	4	luogu:P3186	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2008	D1	2	luogu:P2624	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2008	D1	3	luogu:P3197	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2008	D1	4	luogu:P3196	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2008	D2	1	luogu:P3193	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2008	D2	3	luogu:P3195	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2010	D1	1	luogu:P3205	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2010	D1	2	luogu:P3209	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2010	D1	3	luogu:P3207	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2010	D1	4	luogu:P3204	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2010	D2	2	luogu:P3206	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2010	D2	3	luogu:P3203	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2010	D2	4	luogu:P3208	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2011	D1	1	luogu:P3216	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2011	D1	2	luogu:P3213	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2011	D1	3	luogu:P3218	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2011	D1	4	luogu:P3215	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2011	D2	1	luogu:P3212	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2011	D2	2	luogu:P3211	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2011	D2	3	luogu:P3217	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2011	D2	4	luogu:P3214	https://www.a-learner.com/blog/oi/provincial_oi
+HNOI 2012	D1	1	luogu:P3221	https://wzoi.cn/s/28/1741
+HNOI 2012	D1	2	luogu:P3220	https://wzoi.cn/s/28/1742
+HNOI 2012	D1	3	luogu:P3223	https://wzoi.cn/s/28/1743
+HNOI 2012	D1	4	luogu:P3225	https://wzoi.cn/s/28/1744
+HNOI 2012	D2	1	luogu:P3219	https://wzoi.cn/s/28/1745
+HNOI 2012	D2	2	luogu:P3222	https://wzoi.cn/s/28/1746
+HNOI 2012	D2	3	luogu:P3224	https://wzoi.cn/s/28/1747
+HNOI 2012	D2	4	luogu:P3226	https://wzoi.cn/s/28/1748
+HNOI 2013	D1	1	luogu:P3230	https://wzoi.cn/s/28/1723
+HNOI 2013	D1	2	luogu:P3231	https://wzoi.cn/s/28/1724
+HNOI 2013	D1	3	luogu:P3229	https://wzoi.cn/s/28/1725
+HNOI 2013	D2	1	luogu:P3228	https://wzoi.cn/s/28/1726
+HNOI 2013	D2	2	luogu:P3232	https://wzoi.cn/s/28/1727
+HNOI 2013	D2	3	luogu:P3227	https://wzoi.cn/s/28/1728
+HNOI 2014	D1	1	luogu:P3236	https://wzoi.cn/s/28/1717
+HNOI 2014	D1	2	luogu:P3233	https://wzoi.cn/s/28/1718
+HNOI 2014	D1	3	luogu:P3237	https://wzoi.cn/s/28/1719
+HNOI 2014	D2	1	luogu:P3234	https://wzoi.cn/s/28/1720
+HNOI 2014	D2	2	luogu:P3238	https://wzoi.cn/s/28/1721
+HNOI 2014	D2	3	luogu:P3235	https://wzoi.cn/s/28/1722
+HNOI 2015	D1	1	luogu:P3239	https://wzoi.cn/s/28/1711
+HNOI 2015	D1	2	luogu:P3242	https://wzoi.cn/s/28/1712
+HNOI 2015	D1	3	luogu:P3243	https://wzoi.cn/s/28/1713
+HNOI 2015	D2	1	luogu:P3244	https://wzoi.cn/s/28/1714
+HNOI 2015	D2	2	luogu:P3241	https://wzoi.cn/s/28/1715
+HNOI 2015	D2	3	luogu:P3240	https://wzoi.cn/s/28/1716
+HNOI 2016	D1	1	luogu:P3247	https://wzoi.cn/s/28/1696
+HNOI 2016	D1	2	luogu:P3250	https://wzoi.cn/s/28/1697
+HNOI 2016	D1	3	luogu:P3248	https://wzoi.cn/s/28/1698
+HNOI 2016	D2	2	luogu:P3249	https://wzoi.cn/s/28/1700
+HNOI 2016	D2	3	luogu:P3245	https://wzoi.cn/s/28/1701
+HNOI 2017	D1	1	luogu:P3721	https://wzoi.cn/s/28/1690
+HNOI 2017	D1	2	luogu:P3722	https://wzoi.cn/s/28/1691
+HNOI 2017	D1	3	luogu:P3723	https://wzoi.cn/s/28/1692
+HNOI 2017	D2	1	luogu:P3724	https://wzoi.cn/s/28/1693
+HNOI 2018	D1	1	uoj:384	https://www.cnblogs.com/xzyxzy/p/10656805.html
+HNOI 2018	D1	2	bzoj:5286	https://www.cnblogs.com/xzyxzy/p/10656805.html
+HNOI 2018	D1	3	bzoj:5287	https://www.cnblogs.com/xzyxzy/p/10656805.html
+HNOI 2018	D2	1	bzoj:5288	https://www.cnblogs.com/xzyxzy/p/10656805.html
+HNOI 2018	D2	2	bzoj:5289	https://www.cnblogs.com/xzyxzy/p/10656805.html
+HNOI 2018	D2	3	bzoj:5290	https://www.cnblogs.com/xzyxzy/p/10656805.html
+JSOI 2014 R1	-	1	luogu:P7233	https://www.a-learner.com/blog/oi/provincial_oi
+JSOI 2014 R1	-	2	luogu:P7240	https://www.a-learner.com/blog/oi/provincial_oi
+JSOI 2014 R1	-	3	bzoj:5039	https://www.a-learner.com/blog/oi/provincial_oi
+JSOI 2014 R2	D1	1	luogu:P4039	https://www.a-learner.com/blog/oi/provincial_oi
+JSOI 2014 R2	D1	2	luogu:P4040	https://www.a-learner.com/blog/oi/provincial_oi
+JSOI 2014 R2	D1	3	luogu:P4042	https://www.a-learner.com/blog/oi/provincial_oi
+JSOI 2014 R2	D2	1	luogu:P4043	https://www.a-learner.com/blog/oi/provincial_oi
+JSOI 2014 R2	D2	2	luogu:P4044	https://www.a-learner.com/blog/oi/provincial_oi
+JSOI 2014 R2	D2	3	luogu:P4041	https://www.a-learner.com/blog/oi/provincial_oi
+JSOI 2014 R3	D1	1	luogu:P7232	https://www.a-learner.com/blog/oi/provincial_oi
+JSOI 2014 R3	D1	2	bzoj:5032	https://www.a-learner.com/blog/oi/provincial_oi
+JSOI 2014 R3	D1	3	luogu:P7251	https://www.a-learner.com/blog/oi/provincial_oi
+JSOI 2014 R3	D2	1	luogu:P7234	https://www.a-learner.com/blog/oi/provincial_oi
+JSOI 2014 R3	D2	2	bzoj:5035	https://www.a-learner.com/blog/oi/provincial_oi
+JSOI 2014 R3	D2	3	bzoj:5036	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2005	D1	1	luogu:P2324	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2005	D1	2	luogu:P2325	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2005	D1	3	luogu:P1896	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2005	D1	4	luogu:P2327	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2005	D2	1	luogu:P2328	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2005	D2	2	luogu:P2329	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2005	D2	4	luogu:P2331	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2006	D1	1	luogu:P4539	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2006	D1	2	luogu:P5040	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2006	D1	3	luogu:P4157	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2006	D2	1	luogu:P2332	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2006	D2	2	luogu:P6011	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2006	D2	3	luogu:P2333	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2006	D2	4	luogu:P2334	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2007	D1	1	luogu:P2470	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2007	D1	2	luogu:P2471	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2007	D1	3	luogu:P2472	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2007	D2	1	luogu:P4166	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2007	D2	2	luogu:P2053	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2007	D2	3	luogu:P4165	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2007	D3	1	luogu:P4163	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2007	D3	2	luogu:P4467	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2007	D3	3	luogu:P4468	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2007	D3	4	luogu:P4469	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2008	D1	1	luogu:P2473	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2008	D1	2	luogu:P2474	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2008	D1	3	luogu:P2475	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2008	D2	1	luogu:P2476	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2008	D2	3	luogu:P2506	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2008	D3	1	luogu:P2507	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2008	D3	2	luogu:P2509	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2008	D3	3	luogu:P2538	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2010	D1	1	luogu:P2567	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2010	D1	2	bzoj:1854	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2010	D1	3	luogu:P2569	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2010	D2	1	bzoj:1856	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2010	D2	2	luogu:P2571	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2010	D2	3	luogu:P2572	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2012	D1	1	loj:2373	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2012	D1	2	luogu:P2336	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2012	D1	3	luogu:P2337	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2012	D2	1	luogu:P5038	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2012	D2	2	luogu:P5842	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2012	D2	3	luogu:P5843	https://www.a-learner.com/blog/oi/provincial_oi
+SCOI 2015	D1	1	luogu:P4251	https://wzoi.cn/s/28/1841
+SCOI 2015	D1	2	luogu:P4155	https://wzoi.cn/s/28/1845
+SCOI 2015	D1	3	luogu:P4250	https://wzoi.cn/s/28/2115
+SCOI 2015	D2	1	luogu:P4253	https://wzoi.cn/s/28/2116
+SCOI 2015	D2	2	luogu:P5226	https://wzoi.cn/s/28/2117
+SCOI 2015	D2	3	luogu:P4216	https://wzoi.cn/s/28/2118
+SCOI 2016	D1	1	luogu:P3294	https://wzoi.cn/s/28/1359
+SCOI 2016	D1	2	luogu:P3292	https://wzoi.cn/s/28/1729
+SCOI 2016	D1	3	luogu:P3295	https://wzoi.cn/s/28/1730
+SCOI 2016	D2	1	luogu:P3291	https://wzoi.cn/s/28/1731
+SCOI 2016	D2	2	luogu:P3293	https://wzoi.cn/s/28/1732
+SCOI 2016	D2	3	luogu:P3290	https://wzoi.cn/s/28/1822
+SDOI 2009 R1	D1	1	luogu:P2410	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2009 R1	D1	2	luogu:P2407	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2009 R1	D1	3	luogu:P2157	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2009 R1	D2	1	luogu:P2154	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2009 R1	D2	2	luogu:P2156	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2009 R1	D2	3	luogu:P2148	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2009 R2	D1	1	luogu:P2151	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2009 R2	D1	2	luogu:P2152	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2009 R2	D1	3	luogu:P2153	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2009 R2	D2	1	luogu:P1972	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2009 R2	D2	2	luogu:P2167	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2009 R2	D2	3	luogu:P2149	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2010 R1	D1	1	luogu:P2446	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2010 R1	D1	2	luogu:P2447	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2010 R1	D1	3	luogu:P2403	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2010 R1	D2	1	luogu:P2467	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2010 R1	D2	2	luogu:P2468	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2010 R1	D2	3	luogu:P2469	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2010 R2	D1	1	luogu:P2480	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2010 R2	D1	2	luogu:P2478	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2010 R2	D1	3	bzoj:1941	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2010 R2	D2	1	luogu:P2481	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2010 R2	D2	2	luogu:P2482	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2010 R2	D2	3	bzoj:1975	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2011 R1	D1	1	luogu:P2484	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2011 R1	D1	2	luogu:P2485	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2011 R1	D1	3	luogu:P2486	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2011 R1	D2	1	luogu:P2487	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2011 R1	D2	2	luogu:P2488	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2011 R1	D2	3	luogu:P2489	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2011 R2	D1	1	luogu:P2490	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2011 R2	D1	2	luogu:P2491	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2011 R2	D1	3	luogu:P2492	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2011 R2	D2	1	luogu:P2493	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2011 R2	D2	2	luogu:P2494	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2011 R2	D2	3	loj:3789	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2012 R2	D1	2	luogu:P2496	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2012 R2	D1	3	luogu:P2497	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2012 R2	D2	1	luogu:P2498	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2012 R2	D2	2	luogu:P2499	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2012 R2	D2	3	luogu:P2500	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2013 R1	D1	1	luogu:P3306	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2013 R1	D1	2	luogu:P3302	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2013 R1	D1	3	luogu:P3304	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2013 R1	D2	1	luogu:P3301	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2013 R1	D2	2	luogu:P3305	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2013 R1	D2	3	luogu:P3303	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2013 R2	D1	1	luogu:P3296	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2013 R2	D1	2	luogu:P3298	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2013 R2	D1	3	luogu:P3297	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2013 R2	D2	1	luogu:P3307	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2013 R2	D2	2	luogu:P3299	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2013 R2	D2	3	luogu:P3300	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2014 R1	D1	1	luogu:P3312	https://wzoi.cn/s/28/2971
+SDOI 2014 R1	D1	2	luogu:P3311	https://wzoi.cn/s/28/2972
+SDOI 2014 R1	D1	3	luogu:P3313	https://wzoi.cn/s/28/2860
+SDOI 2014 R1	D2	1	luogu:P3308	https://wzoi.cn/s/28/2973
+SDOI 2014 R1	D2	2	luogu:P3309	https://wzoi.cn/s/28/2975
+SDOI 2014 R1	D2	3	luogu:P3317	https://wzoi.cn/s/28/2974
+SDOI 2014 R2	D1	1	luogu:P3315	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2014 R2	D1	3	luogu:P3314	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2014 R2	D2	2	luogu:P3310	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2014 R2	D2	3	luogu:P3316	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2015 R1	D1	1	luogu:P3322	https://wzoi.cn/s/28/2951
+SDOI 2015 R1	D1	2	luogu:P3320	https://wzoi.cn/s/28/2952
+SDOI 2015 R1	D1	3	luogu:P3321	https://wzoi.cn/s/28/2953
+SDOI 2015 R1	D2	1	luogu:P3324	https://wzoi.cn/s/28/2954
+SDOI 2015 R1	D2	2	luogu:P3327	https://wzoi.cn/s/28/2955
+SDOI 2015 R1	D2	3	luogu:P5618	https://wzoi.cn/s/28/2967
+SDOI 2015 R2	D1	1	luogu:P3328	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2015 R2	D1	2	luogu:P3323	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2015 R2	D1	3	luogu:P3318	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2015 R2	D2	1	luogu:P3325	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2015 R2	D2	2	luogu:P3319	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2015 R2	D2	3	luogu:P3326	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2016 R1	D1	1	luogu:P4067	https://wzoi.cn/s/28/1761
+SDOI 2016 R1	D1	2	luogu:P4068	https://wzoi.cn/s/28/1762
+SDOI 2016 R1	D1	3	luogu:P4069	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2016 R1	D2	1	luogu:P4070	https://wzoi.cn/s/28/1764
+SDOI 2016 R1	D2	2	luogu:P4071	https://wzoi.cn/s/28/1765
+SDOI 2016 R1	D2	3	luogu:P4072	https://wzoi.cn/s/28/1766
+SDOI 2016 R2	D1	2	luogu:P4076	https://wzoi.cn/s/28/1768
+SDOI 2016 R2	D2	1	luogu:P4078	https://wzoi.cn/s/28/1770
+SDOI 2016 R2	D2	2	luogu:P4079	https://wzoi.cn/s/28/1771
+SDOI 2016 R2	D2	3	luogu:P4080	https://wzoi.cn/s/28/1772
+SDOI 2017 R1	D1	1	luogu:P3704	https://wzoi.cn/s/28/1749
+SDOI 2017 R1	D1	2	luogu:P3703	https://wzoi.cn/s/28/1750
+SDOI 2017 R1	D1	3	luogu:P3702	https://wzoi.cn/s/28/1751
+SDOI 2017 R1	D2	1	luogu:P3705	https://wzoi.cn/s/28/1752
+SDOI 2017 R1	D2	2	luogu:P3706	https://wzoi.cn/s/28/1753
+SDOI 2017 R1	D2	3	luogu:P3707	https://wzoi.cn/s/28/1754
+SDOI 2017 R2	D1	1	luogu:P3779	https://wzoi.cn/s/28/1755
+SDOI 2017 R2	D1	2	luogu:P3780	https://wzoi.cn/s/28/1756
+SDOI 2017 R2	D1	3	luogu:P3781	https://wzoi.cn/s/28/1757
+SDOI 2017 R2	D2	1	luogu:P3783	https://wzoi.cn/s/28/1758
+SDOI 2017 R2	D2	2	luogu:P3784	https://wzoi.cn/s/28/1759
+SDOI 2017 R2	D2	3	luogu:P3785	https://wzoi.cn/s/28/1760
+SDOI 2018 R2	D1	1	luogu:P4605	https://wzoi.cn/s/28/2945
+SDOI 2018 R2	D1	2	luogu:P4606	https://wzoi.cn/s/28/2946
+SDOI 2018 R2	D1	3	luogu:P4607	https://wzoi.cn/s/28/2947
+SDOI 2018 R2	D2	1	luogu:P4618	https://wzoi.cn/s/28/2948
+SDOI 2018 R2	D2	2	luogu:P4619	https://wzoi.cn/s/28/2949
+SDOI 2018 R2	D2	3	luogu:P4620	https://wzoi.cn/s/28/2950
+SDOI 2022 R1	-	1	loj:3721	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2022 R1	-	2	loj:3722	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2022 R1	-	3	loj:3723	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2022 R2	-	1	loj:3724	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2022 R2	-	2	loj:3725	https://www.a-learner.com/blog/oi/provincial_oi
+SDOI 2022 R2	-	3	loj:3726	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2001	D1	1	luogu:P2527	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2001	D1	2	luogu:P2528	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2001	D1	3	luogu:P2526	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2001	D2	1	luogu:P2530	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2001	D2	2	luogu:P2531	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2001	D2	3	luogu:P2529	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2002	D1	1	luogu:P1434	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2002	D1	2	luogu:P1291	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2002	D1	3	luogu:P6267	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2002	D2	1	luogu:P6268	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2002	D2	2	luogu:P6269	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2003	D2	3	luogu:P4066	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2004	D2	2	luogu:P4412	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2008	D1	1	luogu:P4246	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2008	D1	2	luogu:P4285	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2008	D1	3	luogu:P4286	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2008	D2	1	luogu:P4026	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2008	D2	2	luogu:P4279	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2012	D1	1	luogu:P3828	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2012	D1	2	luogu:P3829	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2012	D1	3	luogu:P3830	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2014	D1	3	luogu:P5213	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2014	D2	1	luogu:P5214	https://www.a-learner.com/blog/oi/provincial_oi
+SHOI 2014	D2	3	luogu:P5215	https://www.a-learner.com/blog/oi/provincial_oi
+TJOI 2015	D1	1	luogu:P3973	https://www.a-learner.com/blog/oi/provincial_oi
+TJOI 2015	D1	2	luogu:P3974	https://www.a-learner.com/blog/oi/provincial_oi
+TJOI 2015	D1	3	luogu:P3975	https://www.a-learner.com/blog/oi/provincial_oi
+TJOI 2015	D2	1	luogu:P3976	https://www.a-learner.com/blog/oi/provincial_oi
+TJOI 2015	D2	2	luogu:P3977	https://www.a-learner.com/blog/oi/provincial_oi
+TJOI 2015	D2	3	luogu:P3978	https://www.a-learner.com/blog/oi/provincial_oi
+TJOI 2017	D1	2	luogu:P3759	https://www.a-learner.com/blog/oi/provincial_oi
+TJOI 2017	D1	3	luogu:P3760	https://www.a-learner.com/blog/oi/provincial_oi
+TJOI 2017	D2	1	luogu:P3761	https://www.a-learner.com/blog/oi/provincial_oi
+TJOI 2017	D2	2	luogu:P3762	https://www.a-learner.com/blog/oi/provincial_oi
+TJOI 2017	D2	3	luogu:P3763	https://www.a-learner.com/blog/oi/provincial_oi
+TJOI 2018	D1	1	luogu:P4588	https://www.a-learner.com/blog/oi/provincial_oi
+TJOI 2018	D1	2	luogu:P4589	https://www.a-learner.com/blog/oi/provincial_oi
+TJOI 2018	D1	3	luogu:P4590	https://www.a-learner.com/blog/oi/provincial_oi
+TJOI 2018	D2	1	luogu:P4591	https://www.a-learner.com/blog/oi/provincial_oi
+TJOI 2018	D2	2	luogu:P4592	https://www.a-learner.com/blog/oi/provincial_oi
+TJOI 2018	D2	3	luogu:P4593	https://www.a-learner.com/blog/oi/provincial_oi
+ZJOI 2006	D1	1	luogu:P2584	https://wzoi.cn/s/28/1682
+ZJOI 2006	D1	2	luogu:P2585	https://wzoi.cn/s/28/1683
+ZJOI 2006	D1	3	wzoi:1684	https://wzoi.cn/s/28/1684
+ZJOI 2006	D1	4	luogu:P1772	https://wzoi.cn/s/28/1685
+ZJOI 2006	D2	1	luogu:P2589	https://wzoi.cn/s/28/1686
+ZJOI 2006	D2	2	luogu:P2593	https://wzoi.cn/s/28/1687
+ZJOI 2006	D2	3	luogu:P2596	https://wzoi.cn/s/28/1688
+ZJOI 2006	D2	4	luogu:P4409	https://wzoi.cn/s/28/1689
+ZJOI 2007	D1	1	luogu:P1169	https://wzoi.cn/s/28/1674
+ZJOI 2007	D1	2	luogu:P1110	https://wzoi.cn/s/28/1675
+ZJOI 2007	D1	3	luogu:P1129	https://wzoi.cn/s/28/1676
+ZJOI 2007	D1	4	luogu:P1131	https://wzoi.cn/s/28/1677
+ZJOI 2007	D2	1	luogu:P2272	https://wzoi.cn/s/28/1678
+ZJOI 2007	D2	2	luogu:P4682	https://wzoi.cn/s/28/1679
+ZJOI 2007	D2	3	luogu:P2056	https://wzoi.cn/s/28/1680
+ZJOI 2007	D2	4	luogu:P2120	https://wzoi.cn/s/28/1681
+ZJOI 2008	D1	1	luogu:P2586	https://wzoi.cn/s/28/1666
+ZJOI 2008	D1	2	luogu:P2587	https://wzoi.cn/s/28/1667
+ZJOI 2008	D1	3	luogu:P2588	https://wzoi.cn/s/28/1668
+ZJOI 2008	D1	4	luogu:P2590	https://wzoi.cn/s/28/1669
+ZJOI 2008	D2	1	luogu:P2592	https://wzoi.cn/s/28/1670
+ZJOI 2008	D2	2	luogu:P2600	https://wzoi.cn/s/28/1671
+ZJOI 2008	D2	3	luogu:P2603	https://wzoi.cn/s/28/1672
+ZJOI 2008	D2	4	luogu:P2607	https://wzoi.cn/s/28/1673
+ZJOI 2009	D1	1	luogu:P2591	https://wzoi.cn/s/28/1658
+ZJOI 2009	D1	2	luogu:P2055	https://wzoi.cn/s/28/1659
+ZJOI 2009	D1	4	luogu:P2595	https://wzoi.cn/s/28/1661
+ZJOI 2009	D2	2	luogu:P2598	https://wzoi.cn/s/28/1663
+ZJOI 2009	D2	3	luogu:P2599	https://wzoi.cn/s/28/1664
+ZJOI 2009	D2	4	luogu:P2601	https://wzoi.cn/s/28/1665
+ZJOI 2010	D1	1	luogu:P2602	https://wzoi.cn/s/28/1652
+ZJOI 2010	D1	2	luogu:P2604	https://wzoi.cn/s/28/1653
+ZJOI 2010	D1	3	luogu:P2605	https://wzoi.cn/s/28/1654
+ZJOI 2010	D2	1	luogu:P2606	https://wzoi.cn/s/28/1655
+ZJOI 2010	D2	2	luogu:P2608	https://wzoi.cn/s/28/1656
+ZJOI 2010	D2	3	luogu:P2570	https://wzoi.cn/s/28/1657
+ZJOI 2011	D1	1	luogu:P3331	https://wzoi.cn/s/28/1646
+ZJOI 2011	D1	2	luogu:P3330	https://wzoi.cn/s/28/1647
+ZJOI 2011	D1	3	luogu:P3329	https://wzoi.cn/s/28/1648
+ZJOI 2011	D2	1	luogu:P4541	https://wzoi.cn/s/28/1649
+ZJOI 2011	D2	2	luogu:P4542	https://wzoi.cn/s/28/1650
+ZJOI 2011	D2	3	luogu:P4679	https://wzoi.cn/s/28/1651
+ZJOI 2012	D1	1	luogu:P2609	https://wzoi.cn/s/28/1639
+ZJOI 2012	D1	2	luogu:P2610	https://wzoi.cn/s/28/1640
+ZJOI 2012	D1	3	luogu:P2611	https://wzoi.cn/s/28/1642
+ZJOI 2012	D2	1	luogu:P2597	https://wzoi.cn/s/28/1643
+ZJOI 2012	D2	2	luogu:P2173	https://wzoi.cn/s/28/1644
+ZJOI 2012	D2	3	luogu:P2612	https://wzoi.cn/s/28/1645
+ZJOI 2013	D1	1	luogu:P3332	https://wzoi.cn/s/28/1452
+ZJOI 2013	D1	2	luogu:P3335	https://wzoi.cn/s/28/1453
+ZJOI 2013	D1	3	luogu:P3337	https://wzoi.cn/s/28/1454
+ZJOI 2013	D2	1	luogu:P3334	https://wzoi.cn/s/28/1455
+ZJOI 2013	D2	2	luogu:P3333	https://wzoi.cn/s/28/1456
+ZJOI 2013	D2	3	luogu:P3336	https://wzoi.cn/s/28/1457
+ZJOI 2014	D1	1	luogu:P3341	https://wzoi.cn/s/28/1446
+ZJOI 2014	D1	2	luogu:P3338	https://wzoi.cn/s/28/1447
+ZJOI 2014	D1	3	luogu:P3340	https://wzoi.cn/s/28/1448
+ZJOI 2014	D2	2	luogu:P3339	https://wzoi.cn/s/28/1450
+ZJOI 2014	D2	3	luogu:P3342	https://wzoi.cn/s/28/1451
+ZJOI 2015	D1	1	luogu:P3345	https://wzoi.cn/s/28/1440
+ZJOI 2015	D1	2	luogu:P3343	https://wzoi.cn/s/28/1441
+ZJOI 2015	D1	3	luogu:P3346	https://wzoi.cn/s/28/1442
+ZJOI 2015	D2	1	uoj:116	https://wzoi.cn/s/28/1443
+ZJOI 2015	D2	2	loj:2138	https://wzoi.cn/s/28/1444
+ZJOI 2015	D2	3	wzoi:1445	https://wzoi.cn/s/28/1445
+ZJOI 2016	D1	1	luogu:P5830	https://wzoi.cn/s/28/1434
+ZJOI 2016	D1	2	luogu:P3350	https://wzoi.cn/s/28/1435
+ZJOI 2016	D1	3	luogu:P3349	https://wzoi.cn/s/28/1436
+ZJOI 2016	D2	1	luogu:P3348	https://wzoi.cn/s/28/1437
+ZJOI 2016	D2	2	luogu:P3352	https://wzoi.cn/s/28/1438
+ZJOI 2016	D2	3	luogu:P3351	https://wzoi.cn/s/28/1439
+ZJOI 2017	D1	1	luogu:P3687	https://wzoi.cn/s/28/1428
+ZJOI 2017	D1	2	luogu:P3688	https://wzoi.cn/s/28/1429
+ZJOI 2017	D1	3	luogu:P3689	https://wzoi.cn/s/28/1430
+ZJOI 2017	D2	1	luogu:P5209	https://wzoi.cn/s/28/1431
+ZJOI 2017	D2	2	luogu:P5210	https://wzoi.cn/s/28/1432
+ZJOI 2017	D2	3	luogu:P5211	https://wzoi.cn/s/28/1433
+ZJOI 2018	D1	1	luogu:P4337	https://wzoi.cn/s/28/2516
+ZJOI 2018	D1	2	luogu:P4338	https://wzoi.cn/s/28/2517
+ZJOI 2018	D1	3	luogu:P4339	https://wzoi.cn/s/28/2518
+ZJOI 2018	D2	1	luogu:P4500	https://wzoi.cn/s/28/2742
+ZJOI 2018	D2	2	luogu:P4501	https://wzoi.cn/s/28/2743
+ZJOI 2018	D2	3	luogu:P4502	https://wzoi.cn/s/28/2744

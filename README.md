@@ -2,7 +2,7 @@
 
 用一个题号，查到这道题在哪些地方出现过。
 
-[按年份翻比赛](#按年份翻比赛) · [下载数据库](https://github.com/PeterTianbuhan/oi-problem-index/releases/latest) · [数据格式与 SQL](docs/schema.md) · [补一条记录](CONTRIBUTING.md)
+[按年份翻比赛](#按年份翻比赛) · [覆盖情况](docs/coverage.md) · [下载数据库](https://github.com/PeterTianbuhan/oi-problem-index/releases/latest) · [数据格式与 SQL](docs/schema.md) · [补一条记录](CONTRIBUTING.md)
 
 ## 天天爱跑步
 
@@ -16,15 +16,21 @@
 
 ## 按年份翻比赛
 
-[IOI](browse/IOI.md) · [NOI](browse/NOI.md) · [NOIP](browse/NOIP.md) · [CSP-J/S](browse/CSP.md) · [联合省选](browse/联合省选.md) · [APIO](browse/APIO.md) · [USACO](browse/USACO.md)
+- 国内赛事　[NOI](browse/NOI.md) · [NOIP](browse/NOIP.md) · [CSP-J/S](browse/CSP.md) · [联合省选](browse/联合省选.md) · [各省选拔赛](browse/省选.md) · [GESP](browse/GESP.md) · [HKOI](browse/HKOI.md)
+- 国际赛事　[IOI](browse/IOI.md) · [APIO](browse/APIO.md) · [ICPC 总决赛](browse/ICPC-WF.md) · [Baltic OI](browse/BOI.md) · [CEOI](browse/CEOI.md) · [EGOI](browse/EGOI.md) · [eJOI](browse/eJOI.md)
+- 各国赛事　[USACO](browse/USACO.md) · [JOI](browse/JOI.md) · [JOISC](browse/JOISC.md) · [JOIG](browse/JOIG.md) · [韩国选拔赛](browse/KTSC.md) · [英国 BIO](browse/BIO.md)
 
-从 [IOI 1989](browse/IOI.md#1989) 翻到 [IOI 2026](browse/IOI.md#2026)，也可以看看 [1997 年 NOIP 两组同名的《棋盘问题》](browse/NOIP.md#1997)。每个题号都能点开。
+[2020 年联合省选](browse/联合省选.md#2020)的《冰火战士》是 A 卷第一天第一题，也是 B 卷第一天第三题。查任一位置都会得到同一条记录。另一个例子是 ICPC 总决赛的《斯芬克斯的谜语》，它同时出现在 [2022 年 W 题](browse/ICPC-WF.md#2022)和 [2023 年 A 题](browse/ICPC-WF.md#2023)。
 
-2026 年 12 月首版收录 **64,074 个题目条目**，关联 **102,982 个来源编号**。其中 31,815 个条目有多个编号。按目前确认的同题关系归并，仍可能存在待核对的异名题。
+## 这一版收了多少
 
-- [比赛记录](data/contests)涵盖 5,226 个场次或组别，30,248 条参赛题记录中有 26,734 条标明题位。
-- [文献和训练引用](data/refs)包含 1,321 处 OI Wiki 引用、四本书的公开配套索引及其他训练记录。AtCoder Daily Training 的 31,444 次选题单独记录，不增加比赛场次。
-- [来源编号](data/sites)涉及 44 种编号体系，包含题站、书中编号、内部链接编号和历史档案。只收录索引与公开链接，题面和评测数据留在原站。
+[2026 年 12 月第二版](https://github.com/PeterTianbuhan/oi-problem-index/releases/tag/v2026.12.17.2) 收录 **103,024 个题目条目**，对应 **155,280 个来源编号**。其中 39,016 个条目有多个编号，包含同一题站的历史号和内部号。仍可能有尚未关联的译名。
+
+- [比赛记录](data/contests)覆盖 6,582 个场次或组别。38,235 次题目出现中，有 36,384 次能定位到题位。
+- [文献和训练引用](data/refs)包含 1,321 处 OI Wiki 引用、849 处 CP-Algorithms 引用和四本书的公开配套索引。AtCoder Daily Training 的 31,444 次选题单独记录。
+- [来源编号](data/sites)涉及 78 种编号体系，含题站、档案和书中编号。题面和测试数据留在原站。
+
+[覆盖情况与已知空白](docs/coverage.md)列出了哪些年份能按题序查询、哪些仍然缺题位，以及两组外部链接的测试结果。
 
 ## 直接使用
 
@@ -41,6 +47,9 @@ python3 index.py show 'UOJ 261'
 python3 index.py show 'NOIP 2016 提高组 D1 T2'
 python3 index.py search '天天爱跑步'
 python3 index.py contest 'IOI 2008'
+python3 index.py show 'JOISC 2025 D1 T1'
+python3 index.py show 'ICPC 2023 WF A'
+python3 index.py show 'GCJ 2019 1C C'
 python3 index.py --json show 'ABC042 C'
 ```
 
@@ -56,7 +65,7 @@ printf '%s\n' '洛谷 P1600' 'CF4A' 'https://uoj.ac/problem/261' | python3 index
 
 欢迎补充比赛、翻译名、其他题站的编号，或指出两条记录不该合并。最简单的方式是[贴出题号和一个公开出处](https://github.com/PeterTianbuhan/oi-problem-index/issues)。也可以按[贡献说明](CONTRIBUTING.md)直接修改 TSV。
 
-代码与文档采用 MIT。编者对独立整理的事实索引所享有的权利按 CC0 开放。合订版另含 OI Wiki 贡献者的 CC BY-SA 4.0 引用表。[发布页](https://github.com/PeterTianbuhan/oi-problem-index/releases/latest)也提供不含该表的 `oi-core` 版本。第三方作品保留各自权利，详见[来源与许可](SOURCES.md)。
+代码与文档采用 MIT。编者对独立整理的事实索引所享有的权利按 CC0 开放。合订版另含 OI Wiki 和 CP-Algorithms 贡献者的两张 CC BY-SA 4.0 引用表。[发布页](https://github.com/PeterTianbuhan/oi-problem-index/releases/latest)也提供省去这两张表的 `oi-core` 版本。第三方作品保留各自权利，详见[来源与许可](SOURCES.md)。
 
 ---
 

@@ -1,0 +1,147 @@
+handle	topic
+cf:1014A2	*special
+cf:1229A	brute force
+cf:1229A	graphs
+cf:1229A	greedy
+cf:1229B	binary search
+cf:1229B	data structures
+cf:1229B	dfs and similar
+cf:1229B	dp
+cf:1229B	graphs
+cf:1229B	math
+cf:1229B	number theory
+cf:1229B	trees
+cf:1229C	brute force
+cf:1229C	graphs
+cf:1229D	math
+cf:1229E1	brute force
+cf:1229E1	probabilities
+cf:1229E2	brute force
+cf:1229E2	probabilities
+cf:1229F	dp
+cf:1230C	brute force
+cf:1230C	graphs
+cf:1230D	brute force
+cf:1230D	dfs and similar
+cf:1230D	graphs
+cf:1230D	greedy
+cf:1230E	math
+cf:1230E	number theory
+cf:1230E	trees
+cf:1230F	graphs
+cf:1231A	implementation
+cf:1231B	greedy
+cf:1231B	implementation
+cf:1273A	*special
+cf:1273B	*special
+cf:1273C	*special
+cf:1273D	*special
+cf:1274A	*special
+cf:1274B	*special
+cf:1432A	*special
+cf:1432B	*special
+cf:1432B	math
+cf:1432C	*special
+cf:1432C	math
+cf:1432D	*special
+cf:1432D	constructive algorithms
+cf:1432E	*special
+cf:1432E	greedy
+cf:1432F	*special
+cf:1432F	greedy
+cf:1432F	implementation
+cf:1441A	combinatorics
+cf:1441A	greedy
+cf:1441B	graphs
+cf:1441B	shortest paths
+cf:1441C	divide and conquer
+cf:1441C	greedy
+cf:1441E	games
+cf:1441E	interactive
+cf:1522A	*special
+cf:1522A	interactive
+cf:170A	*special
+cf:299C	games
+cf:299C	greedy
+cf:421B	implementation
+cf:421C	implementation
+cf:421E	data structures
+cf:529A	data structures
+cf:529A	greedy
+cf:529A	hashing
+cf:529A	string suffix structures
+cf:529A	strings
+cf:529C	data structures
+cf:529C	sortings
+cf:529D	data structures
+cf:529D	greedy
+cf:529E	brute force
+cf:537A	*special
+cf:634F	two pointers
+cf:642A	*special
+cf:642A	interactive
+cf:663B	brute force
+cf:663B	constructive algorithms
+cf:663B	greedy
+cf:663B	strings
+cf:663C	dfs and similar
+cf:663C	graphs
+cf:663D	brute force
+cf:663D	dp
+cf:663D	greedy
+cf:663E	bitmasks
+cf:663E	divide and conquer
+cf:663E	dp
+cf:664C	greedy
+cf:664D	2-sat
+cf:664D	dfs and similar
+cf:664D	dsu
+cf:664D	graphs
+cf:684A2	*special
+cf:684A2	interactive
+cf:684A2	math
+cf:684A2	probabilities
+cf:781A	brute force
+cf:781A	constructive algorithms
+cf:781A	dfs and similar
+cf:781A	graphs
+cf:781A	greedy
+cf:781A	trees
+cf:781B	2-sat
+cf:781B	brute force
+cf:781B	graph matchings
+cf:781B	graphs
+cf:781B	greedy
+cf:781B	implementation
+cf:781B	shortest paths
+cf:781B	strings
+cf:781C	brute force
+cf:781C	constructive algorithms
+cf:781C	dfs and similar
+cf:781C	graphs
+cf:781C	trees
+cf:781D	bitmasks
+cf:781D	brute force
+cf:781D	dp
+cf:781D	graphs
+cf:781D	matrices
+cf:781E	data structures
+cf:781F	binary search
+cf:781F	geometry
+cf:781F	two pointers
+cf:782A	implementation
+cf:782B	binary search
+cf:782B	ternary search
+cf:782C	dfs and similar
+cf:782C	graphs
+cf:782C	greedy
+cf:782C	trees
+cf:782D	graphs
+cf:782D	greedy
+cf:782D	shortest paths
+cf:782D	strings
+cf:782E	constructive algorithms
+cf:782E	dfs and similar
+cf:782E	graphs
+cf:782E	greedy
+cf:782F	matrices

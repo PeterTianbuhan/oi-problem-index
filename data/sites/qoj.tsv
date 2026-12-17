@@ -1,8 +1,13 @@
 handle	title	url
 qoj:72	Mergers	https://qoj.ac/problem/72
 qoj:261	2015 - Pipes	https://qoj.ac/problem/261
+qoj:292	酗酒者	https://qoj.ac/problem/292
+qoj:294	电路板	https://qoj.ac/problem/294
+qoj:296	括号序列计数	https://qoj.ac/problem/296
+qoj:297	里面还是外面	https://qoj.ac/problem/297
 qoj:371	2017 - Dragon 2	https://qoj.ac/problem/371
 qoj:402	2016 - Matryoshka	https://qoj.ac/problem/402
+qoj:415	消防	https://qoj.ac/problem/415
 qoj:436	Swapping Cities	https://qoj.ac/problem/436
 qoj:789	2017 - One-Way Streets	https://qoj.ac/contest/193/problem/789
 qoj:793	2017 - Palindromic Partitions	https://qoj.ac/problem/793/
@@ -12,7 +17,113 @@ qoj:1212	2015 - Navigation	https://qoj.ac/problem/1212
 qoj:1213	2015 - Inheritance	https://qoj.ac/problem/1213
 qoj:1267	Count on a Tree II Striking Back	https://qoj.ac/contest/503/problem/1267
 qoj:1407	2014 - Kanji Shiritori	https://qoj.ac/problem/1407
+qoj:2582	物理实验	https://qoj.ac/problem/2582
+qoj:2583	战略游戏	https://qoj.ac/problem/2583
+qoj:2584	反回文串	https://qoj.ac/problem/2584
+qoj:2585	原题识别	https://qoj.ac/problem/2585
+qoj:2586	旧试题	https://qoj.ac/problem/2586
+qoj:2587	荣誉称号	https://qoj.ac/problem/2587
 qoj:2744	Werewolf	https://qoj.ac/problem/2744
+qoj:2856	数字表格	https://qoj.ac/problem/2856
+qoj:2857	树点涂色	https://qoj.ac/problem/2857
+qoj:2858	序列计数	https://qoj.ac/problem/2858
+qoj:2859	新生舞会	https://qoj.ac/problem/2859
+qoj:2860	硬币游戏	https://qoj.ac/problem/2860
+qoj:2861	相关分析	https://qoj.ac/problem/2861
+qoj:2862	龙与地下城	https://qoj.ac/problem/2862
+qoj:2863	苹果树	https://qoj.ac/problem/2863
+qoj:2864	切树游戏	https://qoj.ac/problem/2864
+qoj:2865	天才黑客	https://qoj.ac/problem/2865
+qoj:2866	遗忘的集合	https://qoj.ac/problem/2866
+qoj:2867	文本校正	https://qoj.ac/problem/2867
+qoj:3395	数表	https://qoj.ac/problem/3395
+qoj:3396	数数	https://qoj.ac/problem/3396
+qoj:3397	旅行	https://qoj.ac/problem/3397
+qoj:3398	LIS	https://qoj.ac/problem/3398
+qoj:3399	向量集	https://qoj.ac/problem/3399
+qoj:3400	重建	https://qoj.ac/problem/3400
+qoj:4055	整数序列	https://qoj.ac/problem/4055
+qoj:4056	进制转换	https://qoj.ac/problem/4056
+qoj:4057	子串统计	https://qoj.ac/problem/4057
+qoj:4058	小 N 的独立集	https://qoj.ac/problem/4058
+qoj:4059	无处存储	https://qoj.ac/problem/4059
+qoj:4060	多边形	https://qoj.ac/problem/4060
+qoj:4100	储能表	https://qoj.ac/problem/4100
+qoj:4101	数字配对	https://qoj.ac/problem/4101
+qoj:4102	游戏	https://qoj.ac/problem/4102
+qoj:4103	生成魔咒	https://qoj.ac/problem/4103
+qoj:4104	排列计数	https://qoj.ac/problem/4104
+qoj:4105	征途	https://qoj.ac/problem/4105
+qoj:4106	硬币游戏	https://qoj.ac/problem/4106
+qoj:4107	墙上的句子	https://qoj.ac/problem/4107
+qoj:4108	模式字符串	https://qoj.ac/problem/4108
+qoj:4109	探险路线	https://qoj.ac/problem/4109
+qoj:4110	齿轮	https://qoj.ac/problem/4110
+qoj:4111	平凡的骰子	https://qoj.ac/problem/4111
+qoj:4112	排序	https://qoj.ac/problem/4112
+qoj:4113	寻宝游戏	https://qoj.ac/problem/4113
+qoj:4114	序列统计	https://qoj.ac/problem/4114
+qoj:4115	星际战争	https://qoj.ac/problem/4115
+qoj:4116	约数个数和	https://qoj.ac/problem/4116
+qoj:4117	道路修建	https://qoj.ac/problem/4117
+qoj:4118	音质检测	https://qoj.ac/problem/4118
+qoj:4119	旅行计划	https://qoj.ac/problem/4119
+qoj:4120	双旋转字符串	https://qoj.ac/problem/4120
+qoj:4121	模拟电路	https://qoj.ac/problem/4121
+qoj:4122	嫁接树	https://qoj.ac/problem/4122
+qoj:4123	立体图	https://qoj.ac/problem/4123
+qoj:4124	随机数生成器	https://qoj.ac/problem/4124
+qoj:4125	森林	https://qoj.ac/problem/4125
+qoj:4126	直径	https://qoj.ac/problem/4126
+qoj:4127	方程	https://qoj.ac/problem/4127
+qoj:4128	费用流	https://qoj.ac/problem/4128
+qoj:4129	淘金	https://qoj.ac/problem/4129
+qoj:4130	刺客信条	https://qoj.ac/problem/4130
+qoj:4131	泉	https://qoj.ac/problem/4131
+qoj:4132	逃考	https://qoj.ac/problem/4132
+qoj:4133	项链	https://qoj.ac/problem/4133
+qoj:4134	保护出题人	https://qoj.ac/problem/4134
+qoj:4135	城市规划	https://qoj.ac/problem/4135
+qoj:4143	体育课	https://qoj.ac/problem/4143
+qoj:4144	基站建设	https://qoj.ac/problem/4144
+qoj:4145	拯救小云公主	https://qoj.ac/problem/4145
+qoj:4146	象棋	https://qoj.ac/problem/4146
+qoj:4147	集合	https://qoj.ac/problem/4147
+qoj:4148	打地鼠	https://qoj.ac/problem/4148
+qoj:4149	计算器	https://qoj.ac/problem/4149
+qoj:4150	染色	https://qoj.ac/problem/4150
+qoj:4151	拦截导弹	https://qoj.ac/problem/4151
+qoj:4152	工作安排	https://qoj.ac/problem/4152
+qoj:4153	迷宫探险	https://qoj.ac/problem/4153
+qoj:4154	黑白棋	https://qoj.ac/problem/4154
+qoj:4156	火星移民	https://qoj.ac/problem/4156
+qoj:4157	贪食蛇	https://qoj.ac/problem/4157
+qoj:4158	保密	https://qoj.ac/problem/4158
+qoj:4159	消耗战	https://qoj.ac/problem/4159
+qoj:4160	大陆争霸	https://qoj.ac/problem/4160
+qoj:4161	外星千足虫	https://qoj.ac/problem/4161
+qoj:4162	所驼门王的宝藏	https://qoj.ac/problem/4162
+qoj:4163	地精部落	https://qoj.ac/problem/4163
+qoj:4164	粟粟的书架	https://qoj.ac/problem/4164
+qoj:4165	星际竞速	https://qoj.ac/problem/4165
+qoj:4166	古代猪文	https://qoj.ac/problem/4166
+qoj:4167	城市规划	https://qoj.ac/problem/4167
+qoj:4168	Hide and Seek	https://qoj.ac/problem/4168
+qoj:4169	代码拍卖会	https://qoj.ac/problem/4169
+qoj:4170	猪国杀	https://qoj.ac/problem/4170
+qoj:4171	魔法猪学院	https://qoj.ac/problem/4171
+qoj:4172	最优图像	https://qoj.ac/problem/4172
+qoj:4173	地图复原	https://qoj.ac/problem/4173
+qoj:4174	学校食堂	https://qoj.ac/problem/4174
+qoj:4175	虔诚的墓主人	https://qoj.ac/problem/4175
+qoj:4176	细胞探索	https://qoj.ac/problem/4176
+qoj:4177	E&D	https://qoj.ac/problem/4177
+qoj:4178	HH 去散步	https://qoj.ac/problem/4178
+qoj:4179	SuperGCD	https://qoj.ac/problem/4179
+qoj:4180	晨跑	https://qoj.ac/problem/4180
+qoj:4181	HH 的项链	https://qoj.ac/problem/4181
+qoj:4182	Bill 的挑战	https://qoj.ac/problem/4182
+qoj:4183	Elaxia 的路线	https://qoj.ac/problem/4183
 qoj:5531	2016 - ICC	https://qoj.ac/problem/5531
 qoj:5532	2016 - Kangaroo	https://qoj.ac/contest/1107/problem/5532
 qoj:6206	2022 - Magic Cards	https://qoj.ac/contest/1336/problem/6206

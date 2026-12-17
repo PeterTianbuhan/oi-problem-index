@@ -41,6 +41,7 @@ spoj:ACTIV	Activities	https://www.spoj.com/problems/ACTIV/
 spoj:ADAAPHID	Ada and Aphids	https://www.spoj.com/problems/ADAAPHID/
 spoj:ADAAPPLE	Ada and Apple	https://www.spoj.com/problems/ADAAPPLE/
 spoj:ADABANKET	Ada and Banquet	https://www.spoj.com/problems/ADABANKET/
+spoj:ADABEHIVE	Ada and Behives	https://www.spoj.com/problems/ADABEHIVE/
 spoj:ADABERRY	Ada and Mulberry	https://www.spoj.com/problems/ADABERRY/
 spoj:ADABLOOM	Ada and Bloom	https://www.spoj.com/problems/ADABLOOM/
 spoj:ADABRANC	Ada and Branches	https://www.spoj.com/problems/ADABRANC/
@@ -680,6 +681,7 @@ spoj:CHRIS	On the Way to Find Chris	https://www.spoj.com/problems/CHRIS/
 spoj:CIJEVI	Cijevi	https://www.spoj.com/problems/CIJEVI/
 spoj:CINEMACON	Cinema Conundrum	https://www.spoj.com/problems/CINEMACON/
 spoj:CIPHERJ	Cipher	https://www.spoj.com/problems/CIPHERJ/
+spoj:CIRCINT	SPOJ CIRCINT	https://www.spoj.com/problems/CIRCINT/
 spoj:CIRCIRC	Missing Side	https://www.spoj.com/problems/CIRCIRC/
 spoj:CIRCLE_E	Three Circle Problem (EASY)	https://www.spoj.com/problems/CIRCLE_E/
 spoj:CIRCLE_H	Three Circle Problem (HARD)	https://www.spoj.com/problems/CIRCLE_H/
@@ -1013,6 +1015,7 @@ spoj:DIVISER9	Divisors VI	https://www.spoj.com/problems/DIVISER9/
 spoj:DIVISION	Divisiblity by 3	https://www.spoj.com/problems/DIVISION/
 spoj:DIVREL	Divisibility Relation	https://www.spoj.com/problems/DIVREL/
 spoj:DIVSEQ	DIVSEQ	https://www.spoj.com/problems/DIVSEQ/
+spoj:DIVSUM	SPOJ DIVSUM	https://www.spoj.com/problems/DIVSUM/
 spoj:DIVSUM2	Divisor Summation (Hard)	https://www.spoj.com/problems/DIVSUM2/
 spoj:DIXDOOM	Dixon Dominoes	https://www.spoj.com/problems/DIXDOOM/
 spoj:DIXIE001	Evil Overlord Cypher	https://www.spoj.com/problems/DIXIE001/
@@ -1168,6 +1171,7 @@ spoj:EXPR1	Expression	https://www.spoj.com/problems/EXPR1/
 spoj:EXPR3	Counting Expressions	https://www.spoj.com/problems/EXPR3/
 spoj:EXPR4	Counting Expressions II	https://www.spoj.com/problems/EXPR4/
 spoj:EXPRESS	Expressions	https://www.spoj.com/problems/EXPRESS/
+spoj:EZDIJKST	Easy Dijkstra Problem	https://www.spoj.com/problems/EZDIJKST/
 spoj:FACEFRND	Friends of Friends	https://www.spoj.com/problems/FACEFRND/
 spoj:FACENEMY	Face the mate	https://www.spoj.com/problems/FACENEMY/
 spoj:FACT0	Integer Factorization (15 digits)	https://www.spoj.com/problems/FACT0/
@@ -1571,6 +1575,7 @@ spoj:HKNAP	Huge Knap Sack	https://www.spoj.com/problems/HKNAP/
 spoj:HLP_RAMS	Topper Rama Rao	https://www.spoj.com/problems/HLP_RAMS/
 spoj:HLPRSRCH	Help a researcher	https://www.spoj.com/problems/HLPRSRCH/
 spoj:HMBY	Hablu Wants to Buy	https://www.spoj.com/problems/HMBY/
+spoj:HMLIS	SPOJ HMLIS	https://www.spoj.com/problems/HMLIS/
 spoj:HMRO	Help the Military Recruitment Office!	https://www.spoj.com/problems/HMRO/
 spoj:HNSUBWAY	Hanoi Subway System Construction	https://www.spoj.com/problems/HNSUBWAY/
 spoj:HNUMBERS	HNumbers	https://www.spoj.com/problems/HNUMBERS/
@@ -1778,6 +1783,7 @@ spoj:JEDNAKOS	JEDNAKOST	https://www.spoj.com/problems/JEDNAKOS/
 spoj:JERRY	Jerry and his cheese	https://www.spoj.com/problems/JERRY/
 spoj:JEWELS	Jewelry and Fashion	https://www.spoj.com/problems/JEWELS/
 spoj:JGTLE	Jalil Got TLE	https://www.spoj.com/problems/JGTLE/
+spoj:JHNSN	Johnsons Algorithm	https://www.spoj.com/problems/JHNSN/
 spoj:JITU	Ji-Tu Problem	https://www.spoj.com/problems/JITU/
 spoj:JLEAGUE	Justice League	https://www.spoj.com/problems/JLEAGUE/
 spoj:JLNT	Jarin Loves New Task	https://www.spoj.com/problems/JLNT/
@@ -1905,6 +1911,7 @@ spoj:LAWRENCE	Lawrence of Arabia	https://www.spoj.com/problems/LAWRENCE/
 spoj:LAZYCOWS	Lazy Cows	https://www.spoj.com/problems/LAZYCOWS/
 spoj:LAZYPROG	The lazy programmer	https://www.spoj.com/problems/LAZYPROG/
 spoj:LCA	Lowest Common Ancestor	https://www.spoj.com/problems/LCA/
+spoj:LCASQ	Lowest Common Ancestor	https://www.spoj.com/problems/LCASQ/
 spoj:LCDS	Longest Common Difference Subsequence	https://www.spoj.com/problems/LCDS/
 spoj:LCKYCONT	Lucky Controller	https://www.spoj.com/problems/LCKYCONT/
 spoj:LCM	The Time of Day	https://www.spoj.com/problems/LCM/
@@ -1988,6 +1995,7 @@ spoj:LVADER	Luke vs. Darth Vader	https://www.spoj.com/problems/LVADER/
 spoj:LWAR	Lethal Warfare	https://www.spoj.com/problems/LWAR/
 spoj:M00PAIR	0 0 Pairs	https://www.spoj.com/problems/M00PAIR/
 spoj:M3TILE	LATGACH3	https://www.spoj.com/problems/M3TILE/
+spoj:M5TILE	SPOJ M5TILE (Five Tiling)	https://www.spoj.com/problems/M5TILE/
 spoj:M_SEQ	Mosty! Find Gn	https://www.spoj.com/problems/M_SEQ/
 spoj:MA1	A1 Road	https://www.spoj.com/problems/MA1/
 spoj:MABJ	Magical Bus Journey	https://www.spoj.com/problems/MABJ/
@@ -2184,6 +2192,7 @@ spoj:MNERED	NERED	https://www.spoj.com/problems/MNERED/
 spoj:MNIU	My Name is UMMM!	https://www.spoj.com/problems/MNIU/
 spoj:MNMXPATH	Min Max 01 Path	https://www.spoj.com/problems/MNMXPATH/
 spoj:MNNITAR	Arya Rage	https://www.spoj.com/problems/MNNITAR/
+spoj:MNTILE	SPOJ MNTILE (MxN Tiling)	https://www.spoj.com/problems/MNTILE/
 spoj:MOBILE	Mobile	https://www.spoj.com/problems/MOBILE/
 spoj:MOBILE2	Mobiles	https://www.spoj.com/problems/MOBILE2/
 spoj:MOBIVINA	MobiZone vs VinaGone	https://www.spoj.com/problems/MOBIVINA/
@@ -2344,6 +2353,8 @@ spoj:NITT4	Tiles	https://www.spoj.com/problems/NITT4/
 spoj:NITT8	Dating Rishi	https://www.spoj.com/problems/NITT8/
 spoj:NITTROAD	Roads of NITT	https://www.spoj.com/problems/NITTROAD/
 spoj:NKDIV	N..K..Divide	https://www.spoj.com/problems/NKDIV/
+spoj:NKLEAVES	SPOJ NKLEAVES	https://www.spoj.com/problems/NKLEAVES/
+spoj:NKTEAM	SPOJ NKTEAM	https://www.spoj.com/problems/NKTEAM/
 spoj:NNS	Nearest Neighbor Search	https://www.spoj.com/problems/NNS/
 spoj:NNUM	One of the Simpsons symbols	https://www.spoj.com/problems/NNUM/
 spoj:NOCHANGE	No Change	https://www.spoj.com/problems/NOCHANGE/
@@ -2833,6 +2844,7 @@ spoj:RLTOUR	Robert Langdon & Florence	https://www.spoj.com/problems/RLTOUR/
 spoj:RMID	SPOJ RMID - Running Median	https://www.spoj.com/problems/RMID/
 spoj:RMID2	SPOJ RMID2 - Running Median Again	https://www.spoj.com/problems/RMID2/
 spoj:RMOVIE	A Romantic Movie Outing	https://www.spoj.com/problems/RMOVIE/
+spoj:RMQSQ	SPOJ RMQSQ	https://www.spoj.com/problems/RMQSQ/
 spoj:RMTLAND	Remoteland	https://www.spoj.com/problems/RMTLAND/
 spoj:RNDORDER	The Least Number	https://www.spoj.com/problems/RNDORDER/
 spoj:RNG	Random Number Generator	https://www.spoj.com/problems/RNG/
@@ -3321,6 +3333,7 @@ spoj:TLIGHTS	Traffic Lights	https://www.spoj.com/problems/TLIGHTS/
 spoj:TLL237	Addicted	https://www.spoj.com/problems/TLL237/
 spoj:TMB	Thousands ByteMan March	https://www.spoj.com/problems/TMB/
 spoj:TMSUM	The Maximize Sum	https://www.spoj.com/problems/TMSUM/
+spoj:TNVFC1M	Miraculous	https://www.spoj.com/problems/TNVFC1M/
 spoj:TOANDFRO	To and Fro	https://www.spoj.com/problems/TOANDFRO/
 spoj:TOE1	Tic-Tac-Toe ( I )	https://www.spoj.com/problems/TOE1/
 spoj:TOE2	Tic-Tac-Toe ( II )	https://www.spoj.com/problems/TOE2/
@@ -3330,6 +3343,7 @@ spoj:TOMJERRY	Tom and Jerry	https://www.spoj.com/problems/TOMJERRY/
 spoj:TOP10	Top 10	https://www.spoj.com/problems/TOP10/
 spoj:TOPCODE	The Top-Code	https://www.spoj.com/problems/TOPCODE/
 spoj:TOPOLAND	To Poland	https://www.spoj.com/problems/TOPOLAND/
+spoj:TOPOSORT	Topological Sorting	https://www.spoj.com/problems/TOPOSORT/
 spoj:TORNJEVI	TORNJEVI	https://www.spoj.com/problems/TORNJEVI/
 spoj:TOSCORE	To Score or not to score	https://www.spoj.com/problems/TOSCORE/
 spoj:TOUGH	Bits. Exponents and Gcd	https://www.spoj.com/problems/TOUGH/

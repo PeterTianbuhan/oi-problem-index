@@ -1,0 +1,446 @@
+handle	same_as	basis
+atcoder:joi2026final_a	ojuz:JOI26_dango	JOI 2026 Final D1 T1 · dango
+atcoder:joi2026final_b	ojuz:JOI26_garden	JOI 2026 Final D1 T2 · garden
+atcoder:joi2026final_c	ojuz:JOI26_multi	JOI 2026 Final D1 T3 · multi
+atcoder:joi2026final_d	ojuz:JOI26_casino	JOI 2026 Final D2 T1 · casino
+atcoder:joi2026final_e	ojuz:JOI26_joitour	JOI 2026 Final D2 T2 · joitour
+atcoder:joi2026final_f	ojuz:JOI26_teleporter	JOI 2026 Final D2 T3 · teleporter
+atcoder:joi2026final_g	ojuz:JOI26_rainfall	JOI 2026 Final D3 T1 · rainfall
+atcoder:joi2026final_h	ojuz:JOI26_scarecrows	JOI 2026 Final D3 T2 · scarecrows
+atcoder:joi2026final_i	ojuz:JOI26_stamps	JOI 2026 Final D3 T3 · stamps
+atcoder:joi2026final_j	ojuz:JOI26_baker	JOI 2026 Final D4 T1 · baker
+atcoder:joi2026final_k	ojuz:JOI26_festival	JOI 2026 Final D4 T2 · festival
+atcoder:joi2026final_l	ojuz:JOI26_voltage	JOI 2026 Final D4 T3 · voltage
+atcoder:joisc2012_constellation	ojuz:JOI12_constellation	JOISC 2012 D2 T2 · constellation
+atcoder:joisc2012_invitation	ojuz:JOI12_invitation	JOISC 2012 D4 T3 · invitation
+atcoder:joisc2012_rotate	ojuz:JOI12_rotate	JOISC 2012 D2 T3 · rotate
+atcoder:joisc2013_cake	ojuz:JOI13_cake	JOISC 2013 D3 T1 · cake
+atcoder:joisc2013_collecting	ojuz:JOI13_collecting	JOISC 2013 D1 T2 · collecting
+atcoder:joisc2013_construction	ojuz:JOI13_construction	JOISC 2013 D2 T1 · construction
+atcoder:joisc2013_koala	ojuz:JOI13_koala	JOISC 2013 D3 T2 · koala
+atcoder:joisc2013_mascots	ojuz:JOI13_mascots	JOISC 2013 D2 T2 · mascots
+atcoder:joisc2013_mountain	ojuz:JOI13_mountain	JOISC 2013 D3 T3 · mountain
+atcoder:joisc2013_spy	ojuz:JOI13_spy	JOISC 2013 D2 T3 · spy
+atcoder:joisc2014_a	ojuz:JOI14_bus	JOISC 2014 D1 T1 · bus
+atcoder:joisc2014_b	ojuz:JOI14_growing	JOISC 2014 D1 T2 · growing
+atcoder:joisc2014_c	ojuz:JOI14_historical	JOISC 2014 D1 T3 · historical
+atcoder:joisc2014_d	ojuz:JOI14_ramen	JOISC 2014 D1 T4 · ramen
+atcoder:joisc2014_e	ojuz:JOI14_bottle	JOISC 2014 D2 T1 · bottle
+atcoder:joisc2014_f	ojuz:JOI14_friends	JOISC 2014 D2 T2 · friends
+atcoder:joisc2014_g	ojuz:JOI14_stamps	JOISC 2014 D2 T3 · stamps
+atcoder:joisc2014_h	ojuz:JOI14_joioji	JOISC 2014 D3 T1 · joioji
+atcoder:joisc2014_i	ojuz:JOI14_scarecrows	JOISC 2014 D3 T2 · scarecrows
+atcoder:joisc2014_j	ojuz:JOI14_voltage	JOISC 2014 D3 T3 · voltage
+atcoder:joisc2014_k	ojuz:JOI14_constellation2	JOISC 2014 D4 T1 · constellation2
+atcoder:joisc2014_l	ojuz:JOI14_kanji	JOISC 2014 D4 T2 · kanji
+atcoder:joisc2014_m	ojuz:JOI14_straps	JOISC 2014 D4 T3 · straps
+atcoder:joisc2015_a	ojuz:JOI15_copypaste2	JOISC 2015 D1 T1 · copypaste2
+atcoder:joisc2015_e	ojuz:JOI15_building3	JOISC 2015 D2 T1 · building3
+atcoder:joisc2015_f	ojuz:JOI15_keys	JOISC 2015 D2 T2 · keys
+atcoder:joisc2015_g	ojuz:JOI15_road_development	JOISC 2015 D2 T3 · road_development
+atcoder:joisc2015_h	ojuz:JOI15_aaqqz	JOISC 2015 D3 T1 · aaqqz
+atcoder:joisc2015_i	ojuz:JOI15_cardgame2	JOISC 2015 D3 T2 · cardgame2
+atcoder:joisc2015_l	ojuz:JOI15_memory	JOISC 2015 D4 T2 · memory
+atcoder:joisc2015_m	ojuz:JOI15_walls	JOISC 2015 D4 T3 · walls
+atcoder:joisc2016_a	ojuz:JOI16_matryoshka	JOISC 2016 D1 T1 · matryoshka
+atcoder:joisc2016_b	ojuz:JOI16_memory2	JOISC 2016 D1 T2 · memory2
+atcoder:joisc2016_c	ojuz:JOI16_solitaire	JOISC 2016 D1 T3 · solitaire
+atcoder:joisc2016_d	ojuz:JOI16_employment	JOISC 2016 D2 T1 · employment
+atcoder:joisc2016_e	ojuz:JOI16_sandwich	JOISC 2016 D2 T2 · sandwich
+atcoder:joisc2016_f	ojuz:JOI16_toilets	JOISC 2016 D2 T3 · toilets
+atcoder:joisc2016_g	ojuz:JOI16_dungeon2	JOISC 2016 D3 T1 · dungeon2
+atcoder:joisc2016_h	ojuz:JOI16_sushi	JOISC 2016 D3 T2 · sushi
+atcoder:joisc2016_i	ojuz:JOI16_telegraph	JOISC 2016 D3 T3 · telegraph
+atcoder:joisc2016_j	ojuz:JOI16_skating	JOISC 2016 D4 T1 · skating
+atcoder:joisc2016_k	ojuz:JOI16_snowy	JOISC 2016 D4 T2 · snowy
+atcoder:joisc2016_l	ojuz:JOI16_worst_reporter2	JOISC 2016 D4 T3 · worst_reporter2
+atcoder:joisc2017_a	uoj:355	JOISC 2017 D1 T1 · cultivation
+atcoder:joisc2017_b	uoj:356	JOISC 2017 D1 T2 · port_facility
+atcoder:joisc2017_c	uoj:357	JOISC 2017 D1 T3 · sparklers
+atcoder:joisc2017_d	uoj:358	JOISC 2017 D2 T1 · arranging_tickets
+atcoder:joisc2017_e	ojuz:JOI17_broken_device	JOISC 2017 D2 T2 · broken_device
+atcoder:joisc2017_f	uoj:360	JOISC 2017 D2 T3 · railway_trip
+atcoder:joisc2017_g	uoj:361	JOISC 2017 D3 T1 · coach
+atcoder:joisc2017_h	uoj:362	JOISC 2017 D3 T2 · long_mansion
+atcoder:joisc2017_i	ojuz:JOI17_park	JOISC 2017 D3 T3 · natural_park
+atcoder:joisc2017_j	uoj:364	JOISC 2017 D4 T1 · abduction2
+atcoder:joisc2017_k	uoj:365	JOISC 2017 D4 T2 · city
+atcoder:joisc2017_l	uoj:366	JOISC 2017 D4 T3 · dragon2
+atcoder:joisc2018_a	ojuz:JOI18_construction	JOISC 2018 D1 T1 · construction
+atcoder:joisc2018_b	ojuz:JOI18_fences	JOISC 2018 D1 T2 · fences
+atcoder:joisc2018_c	ojuz:JOI18_tents	JOISC 2018 D1 T3 · tents
+atcoder:joisc2018_d	ojuz:JOI18_asceticism	JOISC 2018 D2 T1 · asceticism
+atcoder:joisc2018_e	ojuz:JOI18_road	JOISC 2018 D2 T2 · road
+atcoder:joisc2018_f	ojuz:JOI18_worst_reporter3	JOISC 2018 D2 T3 · worst_reporter3
+atcoder:joisc2018_g	ojuz:JOI18_airline	JOISC 2018 D3 T1 · airline
+atcoder:joisc2018_h	ojuz:JOI18_bitaro	JOISC 2018 D3 T2 · bitaro
+atcoder:joisc2018_i	ojuz:JOI18_security_gate	JOISC 2018 D3 T3 · security_gate
+atcoder:joisc2018_j	ojuz:JOI18_candies	JOISC 2018 D4 T1 · candies
+atcoder:joisc2018_k	ojuz:JOI18_library	JOISC 2018 D4 T2 · library
+atcoder:joisc2018_l	ojuz:JOI18_wild_boar	JOISC 2018 D4 T3 · wild_boar
+atcoder:joisc2019_a	ojuz:JOI19_examination	JOISC 2019 D1 T1 · examination
+atcoder:joisc2019_b	ojuz:JOI19_meetings	JOISC 2019 D1 T2 · meetings
+atcoder:joisc2019_c	ojuz:JOI19_naan	JOISC 2019 D1 T3 · naan
+atcoder:joisc2019_d	ojuz:JOI19_antennas	JOISC 2019 D2 T1 · antennas
+atcoder:joisc2019_e	ojuz:JOI19_dishes	JOISC 2019 D2 T2 · dishes
+atcoder:joisc2019_f	ojuz:JOI19_transportations	JOISC 2019 D2 T3 · transportations
+atcoder:joisc2019_g	ojuz:JOI19_designated_cities	JOISC 2019 D3 T1 · designated
+atcoder:joisc2019_h	ojuz:JOI19_lamps	JOISC 2019 D3 T2 · lamps
+atcoder:joisc2019_i	ojuz:JOI19_timeleap	JOISC 2019 D3 T3 · timeleap
+atcoder:joisc2019_j	ojuz:JOI19_cake3	JOISC 2019 D4 T1 · cake3
+atcoder:joisc2019_k	ojuz:JOI19_mergers	JOISC 2019 D4 T2 · mergers
+atcoder:joisc2019_l	ojuz:JOI19_minerals	JOISC 2019 D4 T3 · minerals
+atcoder:joisc2020_a	ojuz:JOI20_building4	JOISC 2020 D1 T1 · building4
+atcoder:joisc2020_b	ojuz:JOI20_hamburg	JOISC 2020 D1 T2 · hamburg
+atcoder:joisc2020_c	ojuz:JOI20_sweeping	JOISC 2020 D1 T3 · sweeping
+atcoder:joisc2020_d	ojuz:JOI20_chameleon	JOISC 2020 D2 T1 · chameleon
+atcoder:joisc2020_e	ojuz:JOI20_joitter2	JOISC 2020 D2 T2 · joitter2
+atcoder:joisc2020_f	ojuz:JOI20_ruins3	JOISC 2020 D2 T3 · ruins3
+atcoder:joisc2020_g	ojuz:JOI20_constellation3	JOISC 2020 D3 T1 · constellation3
+atcoder:joisc2020_h	ojuz:JOI20_harvest	JOISC 2020 D3 T2 · harvest
+atcoder:joisc2020_i	ojuz:JOI20_stray	JOISC 2020 D3 T3 · stray
+atcoder:joisc2020_j	ojuz:JOI20_capital_city	JOISC 2020 D4 T1 · capital_city
+atcoder:joisc2020_q	ojuz:JOI20_treatment	JOISC 2020 D4 T3 · treatment
+atcoder:joisc2021_b	ojuz:JOI21_fever	JOISC 2021 D1 T2 · fever
+atcoder:joisc2021_c	ojuz:JOI21_foodcourt	JOISC 2021 D1 T3 · foodcourt
+atcoder:joisc2021_d	ojuz:JOI21_escape_route	JOISC 2021 D2 T1 · escape_route
+atcoder:joisc2021_e	ojuz:JOI21_road_construction	JOISC 2021 D2 T2 · road_construction
+atcoder:joisc2021_g	ojuz:JOI21_shopping	JOISC 2021 D2 T3 · shopping
+atcoder:joisc2021_h	ojuz:JOI21_ancient_machine	JOISC 2021 D3 T1 · ancient_machine
+atcoder:joisc2021_i	ojuz:JOI21_bodyguard	JOISC 2021 D3 T2 · bodyguard
+atcoder:joisc2021_j	ojuz:JOI21_meetings2	JOISC 2021 D3 T3 · meetings2
+atcoder:joisc2021_k	ojuz:JOI21_event2	JOISC 2021 D4 T1 · event2
+atcoder:joisc2021_l	ojuz:JOI21_navigation2	JOISC 2021 D4 T2 · navigation2
+atcoder:joisc2021_m	ojuz:JOI21_worst_reporter4	JOISC 2021 D4 T3 · worst_reporter4
+atcoder:joisc2022_a	ojuz:JOI22_jail	JOISC 2022 D1 T1 · jail
+atcoder:joisc2022_b	ojuz:JOI22_kyoto	JOISC 2022 D1 T2 · kyoto
+atcoder:joisc2022_c	ojuz:JOI22_misspelling	JOISC 2022 D1 T3 · misspelling
+atcoder:joisc2022_d	ojuz:JOI22_copypaste3	JOISC 2022 D2 T1 · copypaste3
+atcoder:joisc2022_e	ojuz:JOI22_flights	JOISC 2022 D2 T2 · flights
+atcoder:joisc2022_f	ojuz:JOI22_team	JOISC 2022 D2 T3 · team
+atcoder:joisc2022_g	ojuz:JOI22_device2	JOISC 2022 D3 T1 · device2
+atcoder:joisc2022_h	ojuz:JOI22_sprinkler	JOISC 2022 D3 T2 · sprinkler
+atcoder:joisc2022_i	ojuz:JOI22_sugar	JOISC 2022 D3 T3 · sugar
+atcoder:joisc2022_j	ojuz:JOI22_dango3	JOISC 2022 D4 T1 · dango3
+atcoder:joisc2022_k	ojuz:JOI22_fish2	JOISC 2022 D4 T2 · fish2
+atcoder:joisc2022_l	ojuz:JOI22_reconstruction	JOISC 2022 D4 T3 · reconstruction
+atcoder:joisp2023_a	ojuz:JOI23_currencies	JOISC 2023 D1 T1 · currencies
+atcoder:joisp2023_b	ojuz:JOI23_festival2	JOISC 2023 D1 T2 · festival2
+atcoder:joisp2023_c	ojuz:JOI23_passport	JOISC 2023 D1 T3 · passport
+atcoder:joisp2023_e	ojuz:JOI23_council	JOISC 2023 D2 T2 · council
+atcoder:joisp2023_f	ojuz:JOI23_mizuyokan2	JOISC 2023 D2 T3 · mizuyokan2
+atcoder:joisp2023_g	ojuz:JOI23_chorus	JOISC 2023 D3 T1 · chorus
+atcoder:joisp2023_h	ojuz:JOI23_cookies	JOISC 2023 D3 T2 · cookies
+atcoder:joisp2023_i	ojuz:JOI23_tourism	JOISC 2023 D3 T3 · tourism
+atcoder:joisp2023_k	ojuz:JOI23_guard	JOISC 2023 D4 T2 · guard
+atcoder:joisp2023_l	ojuz:JOI23_travel	JOISC 2023 D4 T3 · travel
+atcoder:joisp2024_a	ojuz:JOI24_fish3	JOISC 2024 D1 T1 · fish3
+atcoder:joisp2024_b	ojuz:JOI24_ski2	JOISC 2024 D1 T2 · ski2
+atcoder:joisp2024_c	ojuz:JOI24_spy3	JOISC 2024 D1 T3 · spy3
+atcoder:joisp2024_d	ojuz:JOI24_boardgame	JOISC 2024 D2 T1 · boardgame
+atcoder:joisp2024_e	ojuz:JOI24_tricolor	JOISC 2024 D2 T2 · tricolor
+atcoder:joisp2024_f	ojuz:JOI24_vegetables5	JOISC 2024 D2 T3 · vegetables5
+atcoder:joisp2024_g	ojuz:JOI24_collection	JOISC 2024 D3 T1 · collection
+atcoder:joisp2024_h	ojuz:JOI24_joitour	JOISC 2024 D3 T2 · joitour
+atcoder:joisp2024_i	ojuz:JOI24_tower	JOISC 2024 D3 T3 · tower
+atcoder:joisp2024_j	ojuz:JOI24_escape2	JOISC 2024 D4 T1 · escape2
+atcoder:joisp2024_k	ojuz:JOI24_island	JOISC 2024 D4 T2 · island
+atcoder:joisp2024_l	ojuz:JOI24_tabletennis	JOISC 2024 D4 T3 · tabletennis
+atcoder:joisp2025_a	ojuz:JOI25_exhibition3	JOISC 2025 D1 T1 · exhibition3
+atcoder:joisp2025_b	ojuz:JOI25_fortune3	JOISC 2025 D1 T2 · fortune3
+atcoder:joisp2025_c	ojuz:JOI25_travel2	JOISC 2025 D1 T3 · travel2
+atcoder:joisp2025_d	ojuz:JOI25_ambulance	JOISC 2025 D2 T1 · ambulance
+atcoder:joisp2025_e	ojuz:JOI25_stamps4	JOISC 2025 D2 T2 · stamps4
+atcoder:joisp2025_f	ojuz:JOI25_thief	JOISC 2025 D2 T3 · thief
+atcoder:joisp2025_g	ojuz:JOI25_brave3	JOISC 2025 D3 T1 · brave3
+atcoder:joisp2025_h	ojuz:JOI25_conference	JOISC 2025 D3 T2 · conference
+atcoder:joisp2025_i	ojuz:JOI25_multi	JOISC 2025 D3 T3 · multi
+atcoder:joisp2025_j	ojuz:JOI25_circuit2	JOISC 2025 D4 T1 · circuit2
+atcoder:joisp2025_k	ojuz:JOI25_migration	JOISC 2025 D4 T2 · migration
+atcoder:joisp2025_l	ojuz:JOI25_uiro	JOISC 2025 D4 T3 · uiro
+dmoj:joi18scd1p1	ojuz:JOI18_construction	JOISC 2018 D1 T1 · construction
+dmoj:joi18scd1p2	ojuz:JOI18_fences	JOISC 2018 D1 T2 · fences
+dmoj:joi18scd1p3	ojuz:JOI18_tents	JOISC 2018 D1 T3 · tents
+dmoj:joi20scd1p3	ojuz:JOI20_sweeping	JOISC 2020 D1 T3 · sweeping
+dmoj:joi20scd2p2	ojuz:JOI20_joitter2	JOISC 2020 D2 T2 · joitter2
+dmoj:joi20scd2p3	ojuz:JOI20_ruins3	JOISC 2020 D2 T3 · ruins3
+dmoj:joi20scd3p1	ojuz:JOI20_constellation3	JOISC 2020 D3 T1 · constellation3
+dmoj:joi20scd3p2	ojuz:JOI20_harvest	JOISC 2020 D3 T2 · harvest
+dmoj:joi20scd4p1	ojuz:JOI20_capital_city	JOISC 2020 D4 T1 · capital_city
+dmoj:joi21scd1p1	ojuz:JOI21_aerobatics	JOISC 2021 D1 T1 · aerobatics
+dmoj:joi21scd3p3	ojuz:JOI21_meetings2	JOISC 2021 D3 T3 · meetings2
+dmoj:joi21scd4p1	ojuz:JOI21_event2	JOISC 2021 D4 T1 · event2
+dmoj:joi22scd1p1	ojuz:JOI22_jail	JOISC 2022 D1 T1 · jail
+loj:2734	ojuz:JOI16_toilets	JOISC 2016 D2 T3 · toilets
+loj:2737	ojuz:JOI16_telegraph	JOISC 2016 D3 T3 · telegraph
+loj:2740	ojuz:JOI16_worst_reporter2	JOISC 2016 D4 T3 · worst_reporter2
+loj:2831	ojuz:JOI18_construction	JOISC 2018 D1 T1 · construction
+loj:2832	ojuz:JOI18_fences	JOISC 2018 D1 T2 · fences
+loj:2833	ojuz:JOI18_tents	JOISC 2018 D1 T3 · tents
+loj:2834	ojuz:JOI18_asceticism	JOISC 2018 D2 T1 · asceticism
+loj:2836	ojuz:JOI18_worst_reporter3	JOISC 2018 D2 T3 · worst_reporter3
+loj:2840	ojuz:JOI18_candies	JOISC 2018 D4 T1 · candies
+loj:2842	ojuz:JOI18_wild_boar	JOISC 2018 D4 T3 · wild_boar
+loj:2874	ojuz:JOI14_historical	JOISC 2014 D1 T3 · historical
+loj:2876	ojuz:JOI14_bottle	JOISC 2014 D2 T1 · bottle
+loj:2877	ojuz:JOI14_friends	JOISC 2014 D2 T2 · friends
+loj:2878	ojuz:JOI14_stamps	JOISC 2014 D2 T3 · stamps
+loj:2881	ojuz:JOI14_voltage	JOISC 2014 D3 T3 · voltage
+loj:2882	ojuz:JOI14_constellation2	JOISC 2014 D4 T1 · constellation2
+loj:2884	ojuz:JOI14_straps	JOISC 2014 D4 T3 · straps
+loj:2997	atcoder:joisc2015_d	JOISC 2015 D1 T4 · ioioi_cards
+loj:3006	ojuz:JOI15_walls	JOISC 2015 D4 T3 · walls
+loj:3030	ojuz:JOI19_examination	JOISC 2019 D1 T1 · examination
+loj:3031	ojuz:JOI19_meetings	JOISC 2019 D1 T2 · meetings
+loj:3032	ojuz:JOI19_naan	JOISC 2019 D1 T3 · naan
+loj:3037	ojuz:JOI19_lamps	JOISC 2019 D3 T2 · lamps
+loj:3039	ojuz:JOI19_cake3	JOISC 2019 D4 T1 · cake3
+loj:3040	ojuz:JOI19_mergers	JOISC 2019 D4 T2 · mergers
+loj:3041	ojuz:JOI19_minerals	JOISC 2019 D4 T3 · minerals
+loj:3273	ojuz:JOI20_sweeping	JOISC 2020 D1 T3 · sweeping
+loj:3274	ojuz:JOI20_chameleon	JOISC 2020 D2 T1 · chameleon
+loj:3276	ojuz:JOI20_ruins3	JOISC 2020 D2 T3 · ruins3
+loj:3278	ojuz:JOI20_harvest	JOISC 2020 D3 T2 · harvest
+loj:3280	ojuz:JOI20_capital_city	JOISC 2020 D4 T1 · capital_city
+loj:3281	ojuz:JOI20_dango2	JOISC 2020 D4 T2 · dango2
+loj:3282	ojuz:JOI20_treatment	JOISC 2020 D4 T3 · treatment
+loj:3490	ojuz:JOI21_escape_route	JOISC 2021 D2 T1 · escape_route
+loj:3494	ojuz:JOI21_bodyguard	JOISC 2021 D3 T2 · bodyguard
+loj:3685	ojuz:JOI22_jail	JOISC 2022 D1 T1 · jail
+loj:3694	ojuz:JOI22_dango3	JOISC 2022 D4 T1 · dango3
+loj:3695	ojuz:JOI22_fish2	JOISC 2022 D4 T2 · fish2
+loj:3970	ojuz:JOI23_council	JOISC 2023 D2 T2 · council
+loj:3976	ojuz:JOI23_guard	JOISC 2023 D4 T2 · guard
+loj:4148	ojuz:JOI24_fish3	JOISC 2024 D1 T1 · fish3
+loj:4151	ojuz:JOI24_boardgame	JOISC 2024 D2 T1 · boardgame
+loj:4156	ojuz:JOI24_tower	JOISC 2024 D3 T3 · tower
+loj:4157	ojuz:JOI24_escape2	JOISC 2024 D4 T1 · escape2
+loj:4159	ojuz:JOI24_tabletennis	JOISC 2024 D4 T3 · tabletennis
+loj:5044	ojuz:JOI25_exhibition3	JOISC 2025 D1 T1 · exhibition3
+loj:5048	ojuz:JOI25_stamps4	JOISC 2025 D2 T2 · stamps4
+loj:5051	ojuz:JOI25_conference	JOISC 2025 D3 T2 · conference
+loj:5055	ojuz:JOI25_uiro	JOISC 2025 D4 T3 · uiro
+loj:5111	atcoder:joisc2013_bustour	JOISC 2013 D1 T1 · bustour
+loj:5112	ojuz:JOI13_collecting	JOISC 2013 D1 T2 · collecting
+loj:5113	atcoder:joisc2013_communication	JOISC 2013 D1 T3 · communication
+loj:5117	ojuz:JOI13_spy	JOISC 2013 D2 T3 · spy
+loj:5118	ojuz:JOI13_cake	JOISC 2013 D3 T1 · cake
+loj:5119	ojuz:JOI13_koala	JOISC 2013 D3 T2 · koala
+loj:5122	atcoder:joisc2013_presents	JOISC 2013 D4 T2 · presents
+loj:5123	atcoder:joisc2013_spaceships	JOISC 2013 D4 T3 · spaceships
+loj:5663	ojuz:JOI26_dango	JOI 2026 Final D1 T1 · dango
+loj:5664	ojuz:JOI26_garden	JOI 2026 Final D1 T2 · garden
+loj:5667	ojuz:JOI26_joitour	JOI 2026 Final D2 T2 · joitour
+loj:5668	ojuz:JOI26_teleporter	JOI 2026 Final D2 T3 · teleporter
+loj:5669	ojuz:JOI26_rainfall	JOI 2026 Final D3 T1 · rainfall
+loj:5670	ojuz:JOI26_scarecrows	JOI 2026 Final D3 T2 · scarecrows
+loj:5671	ojuz:JOI26_stamps	JOI 2026 Final D3 T3 · stamps
+loj:5672	ojuz:JOI26_baker	JOI 2026 Final D4 T1 · baker
+loj:5673	ojuz:JOI26_festival	JOI 2026 Final D4 T2 · festival
+loj:5674	ojuz:JOI26_voltage	JOI 2026 Final D4 T3 · voltage
+luogu:P4138	ojuz:JOI14_straps	JOISC 2014 D4 T3 · straps
+luogu:P6891	ojuz:JOI20_building4	JOISC 2020 D1 T1 · building4
+luogu:P7211	ojuz:JOI20_chameleon	JOISC 2020 D2 T1 · chameleon
+luogu:P7212	ojuz:JOI20_joitter2	JOISC 2020 D2 T2 · joitter2
+luogu:P7213	ojuz:JOI20_ruins3	JOISC 2020 D2 T3 · ruins3
+luogu:P7214	ojuz:JOI20_treatment	JOISC 2020 D4 T3 · treatment
+luogu:P7215	ojuz:JOI20_capital_city	JOISC 2020 D4 T1 · capital_city
+luogu:P7216	ojuz:JOI20_hamburg	JOISC 2020 D1 T2 · hamburg
+luogu:P7217	ojuz:JOI20_harvest	JOISC 2020 D3 T2 · harvest
+luogu:P7218	ojuz:JOI20_dango2	JOISC 2020 D4 T2 · dango2
+luogu:P7220	ojuz:JOI20_sweeping	JOISC 2020 D1 T3 · sweeping
+luogu:P7558	ojuz:JOI21_aerobatics	JOISC 2021 D1 T1 · aerobatics
+luogu:P7559	ojuz:JOI21_fever	JOISC 2021 D1 T2 · fever
+luogu:P7560	ojuz:JOI21_foodcourt	JOISC 2021 D1 T3 · foodcourt
+luogu:P7561	ojuz:JOI21_road_construction	JOISC 2021 D2 T2 · road_construction
+luogu:P7562	ojuz:JOI21_event2	JOISC 2021 D4 T1 · event2
+luogu:P7563	ojuz:JOI21_worst_reporter4	JOISC 2021 D4 T3 · worst_reporter4
+luogu:P7564	ojuz:JOI21_bodyguard	JOISC 2021 D3 T2 · bodyguard
+luogu:P7565	ojuz:JOI21_meetings2	JOISC 2021 D3 T3 · meetings2
+luogu:P9329	ojuz:JOI23_currencies	JOISC 2023 D1 T1 · currencies
+luogu:P9330	ojuz:JOI23_festival2	JOISC 2023 D1 T2 · festival2
+luogu:P9331	ojuz:JOI23_passport	JOISC 2023 D1 T3 · passport
+luogu:P9332	atcoder:joisp2023_d	JOISC 2023 D2 T1 · conveyor
+luogu:P9333	ojuz:JOI23_council	JOISC 2023 D2 T2 · council
+luogu:P9334	ojuz:JOI23_mizuyokan2	JOISC 2023 D2 T3 · mizuyokan2
+luogu:P9338	ojuz:JOI23_chorus	JOISC 2023 D3 T1 · chorus
+luogu:P9339	ojuz:JOI23_cookies	JOISC 2023 D3 T2 · cookies
+luogu:P9340	ojuz:JOI23_tourism	JOISC 2023 D3 T3 · tourism
+luogu:P9341	ojuz:JOI23_guard	JOISC 2023 D4 T2 · guard
+luogu:P9342	ojuz:JOI23_travel	JOISC 2023 D4 T3 · travel
+luogu:P9520	ojuz:JOI22_jail	JOISC 2022 D1 T1 · jail
+luogu:P9521	ojuz:JOI22_kyoto	JOISC 2022 D1 T2 · kyoto
+luogu:P9522	ojuz:JOI22_misspelling	JOISC 2022 D1 T3 · misspelling
+luogu:P9523	ojuz:JOI22_copypaste3	JOISC 2022 D2 T1 · copypaste3
+luogu:P9524	ojuz:JOI22_flights	JOISC 2022 D2 T2 · flights
+luogu:P9525	ojuz:JOI22_team	JOISC 2022 D2 T3 · team
+luogu:P9526	ojuz:JOI22_device2	JOISC 2022 D3 T1 · device2
+luogu:P9527	ojuz:JOI22_sprinkler	JOISC 2022 D3 T2 · sprinkler
+luogu:P9528	ojuz:JOI22_sugar	JOISC 2022 D3 T3 · sugar
+luogu:P9529	ojuz:JOI22_dango3	JOISC 2022 D4 T1 · dango3
+luogu:P9530	ojuz:JOI22_fish2	JOISC 2022 D4 T2 · fish2
+luogu:P9531	ojuz:JOI22_reconstruction	JOISC 2022 D4 T3 · reconstruction
+luogu:P9734	ojuz:JOI21_escape_route	JOISC 2021 D2 T1 · escape_route
+luogu:P10430	ojuz:JOI24_fish3	JOISC 2024 D1 T1 · fish3
+luogu:P10431	ojuz:JOI24_tricolor	JOISC 2024 D2 T2 · tricolor
+luogu:P10432	ojuz:JOI24_ski2	JOISC 2024 D1 T2 · ski2
+luogu:P10433	ojuz:JOI24_boardgame	JOISC 2024 D2 T1 · boardgame
+luogu:P10434	ojuz:JOI24_spy3	JOISC 2024 D1 T3 · spy3
+luogu:P10435	ojuz:JOI24_vegetables5	JOISC 2024 D2 T3 · vegetables5
+luogu:P10436	ojuz:JOI24_collection	JOISC 2024 D3 T1 · collection
+luogu:P10437	ojuz:JOI24_joitour	JOISC 2024 D3 T2 · joitour
+luogu:P10438	ojuz:JOI24_tower	JOISC 2024 D3 T3 · tower
+luogu:P10439	ojuz:JOI24_escape2	JOISC 2024 D4 T1 · escape2
+luogu:P10440	ojuz:JOI24_island	JOISC 2024 D4 T2 · island
+luogu:P10441	ojuz:JOI24_tabletennis	JOISC 2024 D4 T3 · tabletennis
+luogu:P11983	ojuz:JOI25_exhibition3	JOISC 2025 D1 T1 · exhibition3
+luogu:P11984	ojuz:JOI25_fortune3	JOISC 2025 D1 T2 · fortune3
+luogu:P11985	ojuz:JOI25_travel2	JOISC 2025 D1 T3 · travel2
+luogu:P11986	ojuz:JOI25_ambulance	JOISC 2025 D2 T1 · ambulance
+luogu:P11987	ojuz:JOI25_stamps4	JOISC 2025 D2 T2 · stamps4
+luogu:P11988	ojuz:JOI25_thief	JOISC 2025 D2 T3 · thief
+luogu:P11989	ojuz:JOI25_brave3	JOISC 2025 D3 T1 · brave3
+luogu:P11990	ojuz:JOI25_conference	JOISC 2025 D3 T2 · conference
+luogu:P11991	ojuz:JOI25_multi	JOISC 2025 D3 T3 · multi
+luogu:P11992	ojuz:JOI25_circuit2	JOISC 2025 D4 T1 · circuit2
+luogu:P11993	ojuz:JOI25_migration	JOISC 2025 D4 T2 · migration
+luogu:P11994	ojuz:JOI25_uiro	JOISC 2025 D4 T3 · uiro
+luogu:P14204	atcoder:joisp2023_j	JOISC 2023 D4 T1 · battle
+luogu:P14386	ojuz:JOI17_broken_device	JOISC 2017 D2 T2 · broken_device
+luogu:P14403	ojuz:JOI16_snowy	JOISC 2016 D4 T2 · snowy
+luogu:P14405	ojuz:JOI15_copypaste2	JOISC 2015 D1 T1 · copypaste2
+luogu:P14406	atcoder:joisc2015_b	JOISC 2015 D1 T2 · enjoi
+luogu:P14407	atcoder:joisc2015_c	JOISC 2015 D1 T3 · growing2
+luogu:P14408	atcoder:joisc2015_d	JOISC 2015 D1 T4 · ioioi_cards
+luogu:P14409	ojuz:JOI15_building3	JOISC 2015 D2 T1 · building3
+luogu:P14410	ojuz:JOI15_keys	JOISC 2015 D2 T2 · keys
+luogu:P14411	ojuz:JOI15_road_development	JOISC 2015 D2 T3 · road_development
+luogu:P14413	ojuz:JOI15_cardgame2	JOISC 2015 D3 T2 · cardgame2
+luogu:P14414	atcoder:joisc2015_j	JOISC 2015 D3 T3 · navigation
+luogu:P14415	atcoder:joisc2015_k	JOISC 2015 D4 T1 · inheritance
+luogu:P14416	ojuz:JOI15_memory	JOISC 2015 D4 T2 · memory
+luogu:P14417	ojuz:JOI15_walls	JOISC 2015 D4 T3 · walls
+luogu:P14418	ojuz:JOI14_bus	JOISC 2014 D1 T1 · bus
+luogu:P14419	ojuz:JOI14_growing	JOISC 2014 D1 T2 · growing
+luogu:P14420	ojuz:JOI14_historical	JOISC 2014 D1 T3 · historical
+luogu:P14421	ojuz:JOI14_ramen	JOISC 2014 D1 T4 · ramen
+luogu:P14422	ojuz:JOI14_bottle	JOISC 2014 D2 T1 · bottle
+luogu:P14423	ojuz:JOI14_friends	JOISC 2014 D2 T2 · friends
+luogu:P14424	ojuz:JOI14_stamps	JOISC 2014 D2 T3 · stamps
+luogu:P14426	ojuz:JOI14_scarecrows	JOISC 2014 D3 T2 · scarecrows
+luogu:P14427	ojuz:JOI14_voltage	JOISC 2014 D3 T3 · voltage
+luogu:P14428	ojuz:JOI14_constellation2	JOISC 2014 D4 T1 · constellation2
+luogu:P14429	ojuz:JOI14_kanji	JOISC 2014 D4 T2 · kanji
+luogu:P14430	atcoder:joisc2013_bustour	JOISC 2013 D1 T1 · bustour
+luogu:P14431	ojuz:JOI13_collecting	JOISC 2013 D1 T2 · collecting
+luogu:P14432	atcoder:joisc2013_communication	JOISC 2013 D1 T3 · communication
+luogu:P14433	atcoder:joisc2013_joi_poster	JOISC 2013 D1 T4 · joi_poster
+luogu:P14434	ojuz:JOI13_construction	JOISC 2013 D2 T1 · construction
+luogu:P14435	ojuz:JOI13_mascots	JOISC 2013 D2 T2 · mascots
+luogu:P14436	ojuz:JOI13_spy	JOISC 2013 D2 T3 · spy
+luogu:P14438	ojuz:JOI13_cake	JOISC 2013 D3 T1 · cake
+luogu:P14439	ojuz:JOI13_koala	JOISC 2013 D3 T2 · koala
+luogu:P14440	ojuz:JOI13_mountain	JOISC 2013 D3 T3 · mountain
+luogu:P14441	atcoder:joisc2013_messenger	JOISC 2013 D4 T1 · messenger
+luogu:P14442	atcoder:joisc2013_presents	JOISC 2013 D4 T2 · presents
+luogu:P14443	atcoder:joisc2013_spaceships	JOISC 2013 D4 T3 · spaceships
+luogu:P15939	ojuz:JOI26_dango	JOI 2026 Final D1 T1 · dango
+luogu:P15940	ojuz:JOI26_garden	JOI 2026 Final D1 T2 · garden
+luogu:P15941	ojuz:JOI26_multi	JOI 2026 Final D1 T3 · multi
+luogu:P15942	ojuz:JOI26_casino	JOI 2026 Final D2 T1 · casino
+luogu:P15943	ojuz:JOI26_joitour	JOI 2026 Final D2 T2 · joitour
+luogu:P15944	ojuz:JOI26_teleporter	JOI 2026 Final D2 T3 · teleporter
+luogu:P15945	ojuz:JOI26_rainfall	JOI 2026 Final D3 T1 · rainfall
+luogu:P15946	ojuz:JOI26_scarecrows	JOI 2026 Final D3 T2 · scarecrows
+luogu:P15947	ojuz:JOI26_stamps	JOI 2026 Final D3 T3 · stamps
+luogu:P15948	ojuz:JOI26_baker	JOI 2026 Final D4 T1 · baker
+luogu:P15949	ojuz:JOI26_festival	JOI 2026 Final D4 T2 · festival
+luogu:P15950	ojuz:JOI26_voltage	JOI 2026 Final D4 T3 · voltage
+luogu:P18164	atcoder:joisc2012_building2	JOISC 2012 D1 T1 · building2
+luogu:P18165	atcoder:joisc2012_fish	JOISC 2012 D1 T2 · fish
+luogu:P18166	atcoder:joisc2012_joi_flag	JOISC 2012 D1 T3 · joi_flag
+luogu:P18168	ojuz:JOI12_constellation	JOISC 2012 D2 T2 · constellation
+luogu:P18169	ojuz:JOI12_rotate	JOISC 2012 D2 T3 · rotate
+luogu:P18170	atcoder:joisc2012_fortune_telling	JOISC 2012 D3 T1 · fortune_telling
+luogu:P18171	atcoder:joisc2012_kangaroo	JOISC 2012 D3 T2 · kangaroo
+luogu:P18172	atcoder:joisc2012_sokoban	JOISC 2012 D3 T3 · sokoban
+luogu:P18173	atcoder:joisc2012_chinese	JOISC 2012 D4 T1 · chinese
+luogu:P18174	atcoder:joisc2012_copypaste	JOISC 2012 D4 T2 · copypaste
+luogu:P18175	ojuz:JOI12_invitation	JOISC 2012 D4 T3 · invitation
+uoj:363	ojuz:JOI17_park	JOISC 2017 D3 T3 · natural_park
+uoj:501	ojuz:JOI20_building4	JOISC 2020 D1 T1 · building4
+uoj:502	ojuz:JOI20_hamburg	JOISC 2020 D1 T2 · hamburg
+uoj:503	ojuz:JOI20_sweeping	JOISC 2020 D1 T3 · sweeping
+uoj:504	ojuz:JOI20_chameleon	JOISC 2020 D2 T1 · chameleon
+uoj:505	ojuz:JOI20_joitter2	JOISC 2020 D2 T2 · joitter2
+uoj:506	ojuz:JOI20_ruins3	JOISC 2020 D2 T3 · ruins3
+uoj:507	ojuz:JOI20_constellation3	JOISC 2020 D3 T1 · constellation3
+uoj:508	ojuz:JOI20_harvest	JOISC 2020 D3 T2 · harvest
+uoj:509	ojuz:JOI20_stray	JOISC 2020 D3 T3 · stray
+uoj:510	ojuz:JOI20_capital_city	JOISC 2020 D4 T1 · capital_city
+uoj:511	ojuz:JOI20_dango2	JOISC 2020 D4 T2 · dango2
+uoj:512	ojuz:JOI20_treatment	JOISC 2020 D4 T3 · treatment
+uoj:610	ojuz:JOI21_aerobatics	JOISC 2021 D1 T1 · aerobatics
+uoj:611	ojuz:JOI21_fever	JOISC 2021 D1 T2 · fever
+uoj:612	ojuz:JOI21_foodcourt	JOISC 2021 D1 T3 · foodcourt
+uoj:613	ojuz:JOI21_escape_route	JOISC 2021 D2 T1 · escape_route
+uoj:614	ojuz:JOI21_road_construction	JOISC 2021 D2 T2 · road_construction
+uoj:615	ojuz:JOI21_shopping	JOISC 2021 D2 T3 · shopping
+uoj:616	ojuz:JOI21_ancient_machine	JOISC 2021 D3 T1 · ancient_machine
+uoj:617	ojuz:JOI21_bodyguard	JOISC 2021 D3 T2 · bodyguard
+uoj:618	ojuz:JOI21_meetings2	JOISC 2021 D3 T3 · meetings2
+uoj:619	ojuz:JOI21_event2	JOISC 2021 D4 T1 · event2
+uoj:620	ojuz:JOI21_navigation2	JOISC 2021 D4 T2 · navigation2
+uoj:621	ojuz:JOI21_worst_reporter4	JOISC 2021 D4 T3 · worst_reporter4
+uoj:722	ojuz:JOI22_jail	JOISC 2022 D1 T1 · jail
+uoj:723	ojuz:JOI22_kyoto	JOISC 2022 D1 T2 · kyoto
+uoj:724	ojuz:JOI22_misspelling	JOISC 2022 D1 T3 · misspelling
+uoj:725	ojuz:JOI22_copypaste3	JOISC 2022 D2 T1 · copypaste3
+uoj:726	ojuz:JOI22_flights	JOISC 2022 D2 T2 · flights
+uoj:727	ojuz:JOI22_team	JOISC 2022 D2 T3 · team
+uoj:728	ojuz:JOI22_device2	JOISC 2022 D3 T1 · device2
+uoj:729	ojuz:JOI22_sprinkler	JOISC 2022 D3 T2 · sprinkler
+uoj:730	ojuz:JOI22_sugar	JOISC 2022 D3 T3 · sugar
+uoj:731	ojuz:JOI22_dango3	JOISC 2022 D4 T1 · dango3
+uoj:732	ojuz:JOI22_fish2	JOISC 2022 D4 T2 · fish2
+uoj:733	ojuz:JOI22_reconstruction	JOISC 2022 D4 T3 · reconstruction
+uoj:848	ojuz:JOI23_passport	JOISC 2023 D1 T3 · passport
+uoj:849	atcoder:joisp2023_d	JOISC 2023 D2 T1 · conveyor
+uoj:850	ojuz:JOI23_council	JOISC 2023 D2 T2 · council
+uoj:851	ojuz:JOI23_mizuyokan2	JOISC 2023 D2 T3 · mizuyokan2
+uoj:852	ojuz:JOI23_chorus	JOISC 2023 D3 T1 · chorus
+uoj:853	ojuz:JOI23_cookies	JOISC 2023 D3 T2 · cookies
+uoj:854	ojuz:JOI23_tourism	JOISC 2023 D3 T3 · tourism
+uoj:856	ojuz:JOI23_guard	JOISC 2023 D4 T2 · guard
+uoj:857	ojuz:JOI23_travel	JOISC 2023 D4 T3 · travel
+uoj:871	ojuz:JOI24_fish3	JOISC 2024 D1 T1 · fish3
+uoj:873	ojuz:JOI24_ski2	JOISC 2024 D1 T2 · ski2
+uoj:874	ojuz:JOI24_boardgame	JOISC 2024 D2 T1 · boardgame
+uoj:876	ojuz:JOI24_vegetables5	JOISC 2024 D2 T3 · vegetables5
+uoj:877	ojuz:JOI24_collection	JOISC 2024 D3 T1 · collection
+uoj:878	ojuz:JOI24_joitour	JOISC 2024 D3 T2 · joitour
+uoj:879	ojuz:JOI24_tower	JOISC 2024 D3 T3 · tower
+uoj:880	ojuz:JOI24_escape2	JOISC 2024 D4 T1 · escape2
+uoj:881	ojuz:JOI24_island	JOISC 2024 D4 T2 · island
+uoj:882	ojuz:JOI24_tabletennis	JOISC 2024 D4 T3 · tabletennis
+uoj:967	ojuz:JOI25_exhibition3	JOISC 2025 D1 T1 · exhibition3
+uoj:969	ojuz:JOI25_travel2	JOISC 2025 D1 T3 · travel2
+uoj:970	ojuz:JOI25_ambulance	JOISC 2025 D2 T1 · ambulance
+uoj:971	ojuz:JOI25_stamps4	JOISC 2025 D2 T2 · stamps4
+uoj:972	ojuz:JOI25_thief	JOISC 2025 D2 T3 · thief
+uoj:973	ojuz:JOI25_brave3	JOISC 2025 D3 T1 · brave3
+uoj:974	ojuz:JOI25_conference	JOISC 2025 D3 T2 · conference
+uoj:975	ojuz:JOI25_multi	JOISC 2025 D3 T3 · multi
+uoj:976	ojuz:JOI25_circuit2	JOISC 2025 D4 T1 · circuit2
+uoj:977	ojuz:JOI25_migration	JOISC 2025 D4 T2 · migration
+uoj:978	ojuz:JOI25_uiro	JOISC 2025 D4 T3 · uiro
+uoj:1071	ojuz:JOI26_dango	JOI 2026 Final D1 T1 · dango
+uoj:1072	ojuz:JOI26_garden	JOI 2026 Final D1 T2 · garden
+uoj:1075	ojuz:JOI26_joitour	JOI 2026 Final D2 T2 · joitour
+uoj:1076	ojuz:JOI26_teleporter	JOI 2026 Final D2 T3 · teleporter
+uoj:1077	ojuz:JOI26_rainfall	JOI 2026 Final D3 T1 · rainfall
+uoj:1078	ojuz:JOI26_scarecrows	JOI 2026 Final D3 T2 · scarecrows
+uoj:1079	ojuz:JOI26_stamps	JOI 2026 Final D3 T3 · stamps
+uoj:1080	ojuz:JOI26_baker	JOI 2026 Final D4 T1 · baker
+uoj:1081	ojuz:JOI26_festival	JOI 2026 Final D4 T2 · festival
+uoj:1082	ojuz:JOI26_voltage	JOI 2026 Final D4 T3 · voltage

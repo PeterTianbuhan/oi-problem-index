@@ -1,0 +1,173 @@
+handle	same_as	basis
+biko:1805	loj:4256	KTSC 2024 R1 · average
+biko:1806	loj:4257	KTSC 2024 R1 · fruitgame
+biko:1807	loj:4258	KTSC 2024 R1 · police
+biko:1808	loj:4259	KTSC 2024 R1 · railroad2
+biko:1809	loj:4264	KTSC 2023 R1 · dungeon
+biko:1810	loj:4265	KTSC 2023 R1 · ringroad2
+biko:1811	loj:4266	KTSC 2023 R1 · taxi
+biko:1812	ioitst:2023/1/workshop	KTSC 2023 R1 · workshop
+biko:1813	loj:4268	KTSC 2023 R2 · base
+biko:1814	loj:4269	KTSC 2023 R2 · meeting2
+biko:1815	loj:4270	KTSC 2023 R2 · students
+biko:1816	loj:4271	KTSC 2023 R2 · teambuilding
+biko:1817	loj:4272	KTSC 2022 R1 · evolution
+biko:1818	loj:4273	KTSC 2022 R1 · flappybird
+biko:1819	loj:4274	KTSC 2022 R1 · histogram
+biko:1820	loj:4275	KTSC 2022 R1 · squirrel
+biko:1821	loj:4276	KTSC 2022 R2 · codingtest
+biko:1822	loj:4277	KTSC 2022 R2 · colorful
+biko:1823	loj:4278	KTSC 2022 R2 · marbles
+biko:1824	loj:4279	KTSC 2022 R2 · security
+biko:1825	loj:4280	KTSC 2021 R1 · card
+biko:1826	loj:4281	KTSC 2021 R1 · communication
+biko:1827	loj:4282	KTSC 2021 R1 · lag
+biko:1828	ioitst:2021/1/railroad	KTSC 2021 R1 · railroad
+biko:1829	loj:4284	KTSC 2021 R2 · gun
+biko:1830	loj:4285	KTSC 2021 R2 · meeting
+biko:1831	loj:4286	KTSC 2021 R2 · monkey
+biko:1832	loj:4287	KTSC 2021 R2 · streetlight
+biko:1833	loj:4288	KTSC 2020 R1 · match
+biko:1834	loj:4289	KTSC 2020 R1 · breakthru
+biko:1835	loj:4290	KTSC 2020 R1 · shortcut
+biko:1836	loj:4291	KTSC 2020 R1 · paint
+biko:1837	loj:4292	KTSC 2020 R2 · dial
+biko:1838	loj:4293	KTSC 2020 R2 · onetwothree
+biko:1839	loj:4295	KTSC 2020 R2 · train
+biko:1840	loj:4294	KTSC 2020 R2 · ising
+biko:2173	loj:4260	KTSC 2024 R2 · island
+biko:2174	loj:4261	KTSC 2024 R2 · jumpgame
+biko:2175	loj:4262	KTSC 2024 R2 · palindrome
+biko:2176	loj:4263	KTSC 2024 R2 · virus
+biko:4957	loj:4738	KTSC 2019 R1 · tree
+biko:4958	loj:4739	KTSC 2019 R1 · goat
+biko:4959	loj:4740	KTSC 2019 R1 · oil
+biko:4960	loj:4741	KTSC 2019 R1 · stations
+biko:4961	loj:4742	KTSC 2019 R2 · sprout
+biko:4962	loj:4743	KTSC 2019 R2 · cactus
+biko:4963	loj:4744	KTSC 2019 R2 · polygon
+biko:4964	loj:4745	KTSC 2019 R2 · plain
+biko:5108	loj:4815	KTSC 2025 R1 · particles
+biko:5109	ioitst:2025/1/grid_encoding	KTSC 2025 R1 · grid_encoding
+biko:5110	loj:4817	KTSC 2025 R1 · safezone
+biko:5111	loj:4816	KTSC 2025 R1 · roadwork
+biko:5114	loj:4821	KTSC 2025 R2 · raft
+biko:5137	loj:4819	KTSC 2025 R2 · maxsum
+biko:5138	loj:4820	KTSC 2025 R2 · numbering
+biko:5139	loj:4818	KTSC 2025 R2 · evolution2
+biko:5668	loj:5618	KTSC 2026 R1 · balance
+biko:5669	loj:5619	KTSC 2026 R1 · communication2
+biko:5670	loj:5620	KTSC 2026 R1 · grid
+biko:5671	loj:5621	KTSC 2026 R1 · operation
+biko:5674	loj:5622	KTSC 2026 R2 · sauce
+biko:5675	loj:5623	KTSC 2026 R2 · sorting
+biko:5676	loj:5624	KTSC 2026 R2 · squirrel2
+biko:5677	loj:5625	KTSC 2026 R2 · tower
+ioitst:2019/1/goat	loj:4739	KTSC 2019 R1 · goat
+ioitst:2019/1/oil	loj:4740	KTSC 2019 R1 · oil
+ioitst:2019/1/stations	loj:4741	KTSC 2019 R1 · stations
+ioitst:2019/1/tree	loj:4738	KTSC 2019 R1 · tree
+ioitst:2019/2/cactus	loj:4743	KTSC 2019 R2 · cactus
+ioitst:2019/2/plain	loj:4745	KTSC 2019 R2 · plain
+ioitst:2019/2/polygon	loj:4744	KTSC 2019 R2 · polygon
+ioitst:2019/2/sprout	loj:4742	KTSC 2019 R2 · sprout
+ioitst:2020/1/breakthru	loj:4289	KTSC 2020 R1 · breakthru
+ioitst:2020/1/match	loj:4288	KTSC 2020 R1 · match
+ioitst:2020/1/paint	loj:4291	KTSC 2020 R1 · paint
+ioitst:2020/1/shortcut	loj:4290	KTSC 2020 R1 · shortcut
+ioitst:2020/2/dial	loj:4292	KTSC 2020 R2 · dial
+ioitst:2020/2/ising	loj:4294	KTSC 2020 R2 · ising
+ioitst:2020/2/onetwothree	loj:4293	KTSC 2020 R2 · onetwothree
+ioitst:2020/2/train	loj:4295	KTSC 2020 R2 · train
+ioitst:2021/1/card	loj:4280	KTSC 2021 R1 · card
+ioitst:2021/1/communication	loj:4281	KTSC 2021 R1 · communication
+ioitst:2021/1/lag	loj:4282	KTSC 2021 R1 · lag
+ioitst:2021/2/gun	loj:4284	KTSC 2021 R2 · gun
+ioitst:2021/2/meeting	loj:4285	KTSC 2021 R2 · meeting
+ioitst:2021/2/monkey	loj:4286	KTSC 2021 R2 · monkey
+ioitst:2021/2/streetlight	loj:4287	KTSC 2021 R2 · streetlight
+ioitst:2022/1/evolution	loj:4272	KTSC 2022 R1 · evolution
+ioitst:2022/1/flappybird	loj:4273	KTSC 2022 R1 · flappybird
+ioitst:2022/1/histogram	loj:4274	KTSC 2022 R1 · histogram
+ioitst:2022/1/squirrel	loj:4275	KTSC 2022 R1 · squirrel
+ioitst:2022/2/codingtest	loj:4276	KTSC 2022 R2 · codingtest
+ioitst:2022/2/colorful	loj:4277	KTSC 2022 R2 · colorful
+ioitst:2022/2/marbles	loj:4278	KTSC 2022 R2 · marbles
+ioitst:2022/2/security	loj:4279	KTSC 2022 R2 · security
+ioitst:2023/1/dungeon	loj:4264	KTSC 2023 R1 · dungeon
+ioitst:2023/1/ringroad2	loj:4265	KTSC 2023 R1 · ringroad2
+ioitst:2023/1/taxi	loj:4266	KTSC 2023 R1 · taxi
+ioitst:2023/2/base	loj:4268	KTSC 2023 R2 · base
+ioitst:2023/2/meeting2	loj:4269	KTSC 2023 R2 · meeting2
+ioitst:2023/2/students	loj:4270	KTSC 2023 R2 · students
+ioitst:2023/2/teambuilding	loj:4271	KTSC 2023 R2 · teambuilding
+ioitst:2024/1/average	loj:4256	KTSC 2024 R1 · average
+ioitst:2024/1/fruitgame	loj:4257	KTSC 2024 R1 · fruitgame
+ioitst:2024/1/police	loj:4258	KTSC 2024 R1 · police
+ioitst:2024/1/railroad2	loj:4259	KTSC 2024 R1 · railroad2
+ioitst:2024/2/island	loj:4260	KTSC 2024 R2 · island
+ioitst:2024/2/jumpgame	loj:4261	KTSC 2024 R2 · jumpgame
+ioitst:2024/2/palindrome	loj:4262	KTSC 2024 R2 · palindrome
+ioitst:2024/2/virus	loj:4263	KTSC 2024 R2 · virus
+ioitst:2025/1/particles	loj:4815	KTSC 2025 R1 · particles
+ioitst:2025/1/roadwork	loj:4816	KTSC 2025 R1 · roadwork
+ioitst:2025/1/safezone	loj:4817	KTSC 2025 R1 · safezone
+ioitst:2025/2/evolution2	loj:4818	KTSC 2025 R2 · evolution2
+ioitst:2025/2/maxsum	loj:4819	KTSC 2025 R2 · maxsum
+ioitst:2025/2/numbering	loj:4820	KTSC 2025 R2 · numbering
+ioitst:2025/2/raft	loj:4821	KTSC 2025 R2 · raft
+ioitst:2026/1/balance	loj:5618	KTSC 2026 R1 · balance
+ioitst:2026/1/communication2	loj:5619	KTSC 2026 R1 · communication2
+ioitst:2026/1/grid	loj:5620	KTSC 2026 R1 · grid
+ioitst:2026/1/operation	loj:5621	KTSC 2026 R1 · operation
+ioitst:2026/2/sauce	loj:5622	KTSC 2026 R2 · sauce
+ioitst:2026/2/sorting	loj:5623	KTSC 2026 R2 · sorting
+ioitst:2026/2/squirrel2	loj:5624	KTSC 2026 R2 · squirrel2
+ioitst:2026/2/tower	loj:5625	KTSC 2026 R2 · tower
+luogu:P11235	loj:4256	KTSC 2024 R1 · average · 평균 최대화
+luogu:P11236	loj:4257	KTSC 2024 R1 · fruitgame · 과일 게임
+luogu:P11237	loj:4258	KTSC 2024 R1 · police · 경찰과 도둑
+luogu:P11238	loj:4259	KTSC 2024 R1 · railroad2 · 철도 2
+luogu:P11239	loj:4261	KTSC 2024 R2 · jumpgame · 점프 게임
+luogu:P11240	loj:4262	KTSC 2024 R2 · palindrome · 팰린드롬 판별하기
+luogu:P11241	loj:4263	KTSC 2024 R2 · virus · 바이러스
+luogu:P11252	loj:4260	KTSC 2024 R2 · island · 섬
+luogu:P11341	loj:4264	KTSC 2023 R1 · dungeon · 던전
+luogu:P11342	loj:4265	KTSC 2023 R1 · ringroad2 · 외곽 순환 도로 2
+luogu:P11343	loj:4266	KTSC 2023 R1 · taxi · 택시 여행
+luogu:P11345	loj:4268	KTSC 2023 R2 · base · 기지 간소화
+luogu:P11346	loj:4269	KTSC 2023 R2 · meeting2 · 회의실 2
+luogu:P11347	loj:4270	KTSC 2023 R2 · students · 학생들
+luogu:P11348	loj:4271	KTSC 2023 R2 · teambuilding · 팀 만들기
+luogu:P11583	loj:4272	KTSC 2022 R1 · evolution · 진화
+luogu:P11584	loj:4273	KTSC 2022 R1 · flappybird · 플래피 버드
+luogu:P11585	loj:4274	KTSC 2022 R1 · histogram · 히스토그램
+luogu:P11586	loj:4275	KTSC 2022/1/squirrel · 松鼠
+luogu:P11587	loj:4276	KTSC 2022 R2 · codingtest · 코딩 테스트
+luogu:P11588	loj:4277	KTSC 2022 R2 · colorful · 알록달록한 괄호열
+luogu:P11589	loj:4278	KTSC 2022 R2 · marbles · 마법 구슬 찾기
+luogu:P11590	loj:4279	KTSC 2022 R2 · security · 보안 시스템
+luogu:P11942	ioitst:2025/1/grid_encoding	KTSC 2025 R1 · grid_encoding · 그리드 복원
+luogu:P11943	loj:4815	KTSC 2025 R1 · particles · 입자 가속기
+luogu:P11944	loj:4816	KTSC 2025 R1 · roadwork · 다리 보수 공사
+luogu:P11945	loj:4817	KTSC 2025 R1 · safezone · 안전 지대
+luogu:P11946	loj:4818	KTSC 2025/2/evolution2 · 信竞天择 2 / evolution
+luogu:P11947	loj:4819	KTSC 2025 R2 · maxsum · 멋진 구간
+luogu:P11948	loj:4820	KTSC 2025 R2 · numbering · 넘버링
+luogu:P11949	loj:4821	KTSC 2025 R2 · raft · 뗏목 제작
+luogu:P11975	loj:4280	KTSC 2021 R1 · card · 카드 뒤집기 게임
+luogu:P11976	loj:4281	KTSC 2021 R1 · communication · 통신망
+luogu:P11977	loj:4282	KTSC 2021 R1 · lag · 렉
+luogu:P11978	ioitst:2021/1/railroad	KTSC 2021 R1 · railroad · 철도
+luogu:P11979	loj:4284	KTSC 2021 R2 · gun · 총 쏘기
+luogu:P11980	loj:4285	KTSC 2021 R2 · meeting · 회의실
+luogu:P11981	loj:4286	KTSC 2021 R2 · monkey · 원숭이
+luogu:P11982	loj:4287	KTSC 2021 R2 · streetlight · 가로등
+luogu:P15582	loj:5618	KTSC 2026 R1 · balance · 균형잡힌 수열
+luogu:P15583	loj:5619	KTSC 2026 R1 · communication2 · 통신망 2
+luogu:P15584	loj:5620	KTSC 2026/1/grid · 网格树 / Grid Tree
+luogu:P15585	loj:5621	KTSC 2026/1/operation · 绝妙区间 2 / Wonderful Interval 2
+luogu:P15586	loj:5622	KTSC 2026/2/sauce · 五万酱汁 / 50,000 Sauces
+luogu:P15587	loj:5623	KTSC 2026 R2 · sorting · 정렬하기
+luogu:P15588	loj:5624	KTSC 2026/2/squirrel2 · 飞扬的松鼠 2 / Flying Squirrel 2
+luogu:P15589	loj:5625	KTSC 2026/2/tower · 瞭望塔 / Observation Tower
